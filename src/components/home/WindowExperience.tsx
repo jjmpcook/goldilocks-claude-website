@@ -148,9 +148,6 @@ export function WindowExperience() {
           </div>
         </motion.div>
 
-        {/* curtain light at the edges */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-[10vw] bg-gradient-to-r from-chocolate/90 to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-[10vw] bg-gradient-to-l from-chocolate/90 to-transparent" />
 
         {/* hero copy */}
         <motion.div
