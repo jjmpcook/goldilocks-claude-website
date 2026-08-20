@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 
 import { Logo } from "@/components/brand/Logo";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -9,19 +10,23 @@ export function StubPage({
   image,
   lede,
   body,
+  logo,
+  contact,
 }: {
   eyebrow: string;
   title: string;
   image: string;
   lede: string;
   body: string;
+  logo?: ReactNode;
+  contact?: ReactNode;
 }) {
   return (
     <>
       <header className="absolute inset-x-0 top-0 z-50">
         <div className="mx-auto max-w-6xl px-6 py-6">
           <Link to="/" aria-label="Goldilocks List — home" className="block w-36 md:w-44">
-            <Logo />
+            {logo ?? <Logo />}
           </Link>
         </div>
       </header>
@@ -48,12 +53,16 @@ export function StubPage({
           <p className="display text-[clamp(1.5rem,3vw,2.25rem)]">{lede}</p>
           <p className="mt-8 text-sm leading-relaxed text-muted-foreground">{body}</p>
           <div className="mt-10 h-px w-24 bg-goldenrod" />
-          <Link
-            to="/"
-            className="mt-10 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
-          >
-            Back to the list
-          </Link>
+          {contact ? (
+            <div className="mt-10">{contact}</div>
+          ) : (
+            <Link
+              to="/"
+              className="mt-10 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
+            >
+              Back to the list
+            </Link>
+          )}
         </section>
       </main>
 
