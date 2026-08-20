@@ -53,12 +53,16 @@ export function StubPage({
           <p className="display text-[clamp(1.5rem,3vw,2.25rem)]">{lede}</p>
           <p className="mt-8 text-sm leading-relaxed text-muted-foreground">{body}</p>
           <div className="mt-10 h-px w-24 bg-goldenrod" />
-          <Link
-            to="/"
-            className="mt-10 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
-          >
-            Back to the list
-          </Link>
+          {contact ? (
+            <div className="mt-10">{contact}</div>
+          ) : (
+            <Link
+              to="/"
+              className="mt-10 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
+            >
+              Back to the list
+            </Link>
+          )}
         </section>
       </main>
 
