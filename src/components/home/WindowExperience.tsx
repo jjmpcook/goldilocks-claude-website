@@ -148,7 +148,6 @@ export function WindowExperience() {
           </div>
         </motion.div>
 
-
         {/* hero copy */}
         <motion.div
           style={{ opacity: heroOpacity, y: heroY, willChange: "opacity, transform" }}
