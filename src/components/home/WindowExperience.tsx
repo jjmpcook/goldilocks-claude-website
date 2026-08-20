@@ -32,16 +32,19 @@ function CityLayer({
     index === 0 ? [1, 1, 1, 0] : [0, 1, 1, 0],
   );
   const scale = useTransform(progress, [a - fade, b + fade], [1.12, 1.0]);
+  // keep off-screen layers out of the compositor entirely
+  const visibility = useTransform(opacity, (v) => (v <= 0.001 ? "hidden" : "visible"));
 
   return (
     <motion.img
       src={image}
       alt={`View over ${name}`}
       loading={index === 0 ? "eager" : "lazy"}
+      decoding="async"
       width={1024}
       height={1536}
-      style={{ opacity, scale }}
-      className="absolute inset-0 h-full w-full object-cover brightness-110 saturate-[1.05]"
+      style={{ opacity, scale, visibility, willChange: "opacity, transform", backfaceVisibility: "hidden" }}
+      className="absolute inset-0 h-full w-full object-cover"
     />
   );
 }
@@ -89,7 +92,6 @@ export function WindowExperience() {
 
   // The window itself: full-bleed at first, easing back into the room.
   const frameScale = useTransform(scrollYProgress, [0, 0.12, 0.9, 1], [1.06, 1, 0.98, 0.82]);
-  const frameRadius = useTransform(scrollYProgress, [0, 0.12], [0, 2]);
   const wallOpacity = useTransform(scrollYProgress, [0, 0.14, 0.9, 1], [0, 0.55, 0.55, 1]);
   const roomOpacity = useTransform(scrollYProgress, [0.86, 1], [0, 0.55]);
   const closingOpacity = useTransform(scrollYProgress, [0.9, 0.97], [0, 1]);
@@ -106,15 +108,17 @@ export function WindowExperience() {
           aria-hidden="true"
           width={1920}
           height={1088}
-          style={{ opacity: roomOpacity }}
+          loading="lazy"
+          decoding="async"
+          style={{ opacity: roomOpacity, willChange: "opacity" }}
           className="absolute inset-0 h-full w-full object-cover"
         />
         <motion.div style={{ opacity: wallOpacity }} className="absolute inset-0 bg-chocolate" />
 
         {/* the window */}
         <motion.div
-          style={{ scale: frameScale, borderRadius: frameRadius }}
-          className="absolute inset-x-[4vw] inset-y-[6vh] overflow-hidden shadow-[0_60px_120px_-40px_rgba(0,0,0,0.65)] md:inset-x-[8vw] md:inset-y-[7vh]"
+          style={{ scale: frameScale, willChange: "transform" }}
+          className="absolute inset-x-[4vw] inset-y-[6vh] overflow-hidden md:inset-x-[8vw] md:inset-y-[7vh]"
         >
           <div className="absolute inset-0 overflow-hidden">
             {destinations.map((d, i) => (
@@ -161,11 +165,11 @@ export function WindowExperience() {
 
         {/* hero copy */}
         <motion.div
-          style={{ opacity: heroOpacity, y: heroY }}
+          style={{ opacity: heroOpacity, y: heroY, willChange: "opacity, transform" }}
           className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center bg-[radial-gradient(ellipse_at_50%_50%,rgba(47,41,42,0.34),transparent_62%)] px-6 text-center"
         >
           <p className="eyebrow text-goldenrod">A curated list for families of five</p>
-          <h1 className="display mt-6 max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-ivory drop-shadow-[0_2px_24px_rgba(47,41,42,0.55)]">
+          <h1 className="display mt-6 max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-ivory [text-shadow:0_2px_24px_rgba(47,41,42,0.55)]">
             Beautiful hotels.
             <br />
             Rooms that actually fit.
