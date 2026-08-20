@@ -40,8 +40,8 @@ function CityLayer({
       loading={index === 0 ? "eager" : "lazy"}
       width={1024}
       height={1536}
-      style={{ opacity, scale }}
-      className="absolute inset-0 h-full w-full object-cover brightness-110 saturate-[1.05]"
+      style={{ opacity, scale, willChange: "opacity, transform", backfaceVisibility: "hidden" }}
+      className="absolute inset-0 h-full w-full object-cover"
     />
   );
 }
