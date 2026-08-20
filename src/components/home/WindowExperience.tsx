@@ -112,8 +112,8 @@ export function WindowExperience() {
 
         {/* the window */}
         <motion.div
-          style={{ scale: frameScale, borderRadius: frameRadius }}
-          className="absolute inset-x-[4vw] inset-y-[6vh] overflow-hidden shadow-[0_60px_120px_-40px_rgba(0,0,0,0.65)] md:inset-x-[8vw] md:inset-y-[7vh]"
+          style={{ scale: frameScale, willChange: "transform" }}
+          className="absolute inset-x-[4vw] inset-y-[6vh] overflow-hidden md:inset-x-[8vw] md:inset-y-[7vh]"
         >
           <div className="absolute inset-0 overflow-hidden">
             {destinations.map((d, i) => (
