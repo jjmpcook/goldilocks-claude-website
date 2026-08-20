@@ -1,0 +1,73 @@
+import { Link } from "@tanstack/react-router";
+import { motion, useReducedMotion } from "motion/react";
+
+import { destinations } from "@/data/site";
+
+export function Destinations() {
+  const reduced = useReducedMotion() ?? false;
+
+  return (
+    <section id="destinations" className="scroll-mt-24 bg-background py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-6">
+        <div className="flex flex-wrap items-end justify-between gap-6 border-b border-goldenrod/50 pb-6">
+          <div>
+            <p className="eyebrow text-goldenrod">Browse by destination</p>
+            <h2 className="display mt-4 text-[clamp(2rem,4.6vw,3.5rem)]">Five cities, so far.</h2>
+          </div>
+          <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
+            Each one visited, measured and argued over. Added slowly, and only when a hotel earns
+            its place.
+          </p>
+        </div>
+
+        <div className="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 md:grid md:grid-cols-6 md:gap-6 md:overflow-visible md:pb-0">
+          {destinations.map((d, i) => (
+            <motion.article
+              key={d.slug}
+              initial={reduced ? { opacity: 1 } : { opacity: 0, y: 28 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: reduced ? 0 : 0.8, delay: reduced ? 0 : i * 0.07 }}
+              className={[
+                "group w-[78vw] shrink-0 snap-start sm:w-[52vw] md:w-auto",
+                ["md:col-span-4", "md:col-span-2", "md:col-span-3", "md:col-span-3", "md:col-span-6"][
+                  i
+                ],
+              ].join(" ")}
+            >
+              <Link to="/destinations/$city" params={{ city: d.slug }} className="block">
+                <div className="relative overflow-hidden bg-muted">
+                  <img
+                    src={d.image}
+                    alt={`${d.name}, ${d.country}`}
+                    loading="lazy"
+                    width={1024}
+                    height={1536}
+                    className={[
+                      "w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]",
+                      i === 0
+                        ? "h-[58vh] min-h-[380px]"
+                        : i === 4
+                          ? "h-[46vh] min-h-[320px]"
+                          : "h-[42vh] min-h-[300px]",
+                    ].join(" ")}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-chocolate/70 via-transparent to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 p-5">
+                    <h3 className="display text-[clamp(1.5rem,2.6vw,2.25rem)] text-ivory">
+                      {d.name}
+                    </h3>
+                    <p className="eyebrow mt-2 text-ivory/70">{d.hotels} hotels</p>
+                  </div>
+                </div>
+                <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground transition-colors group-hover:text-foreground">
+                  {d.note}
+                </p>
+              </Link>
+            </motion.article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -1,24 +1,43 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import { WindowExperience } from "@/components/home/WindowExperience";
+import { Pullback } from "@/components/home/Pullback";
+import { Destinations } from "@/components/home/Destinations";
+import { LatestFinds } from "@/components/home/LatestFinds";
+import { Planning } from "@/components/home/Planning";
+import { SiteHeader } from "@/components/layout/SiteHeader";
+import { SiteFooter } from "@/components/layout/SiteFooter";
+
+const title = "Goldilocks List — Beautiful hotels, rooms that actually fit";
+const description =
+  "A curated list of beautiful, well-located hotels with rooms that genuinely sleep a family of five. Paris, New York, London, San Francisco and Tokyo.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <SiteHeader />
+      <main>
+        <WindowExperience />
+        <Pullback />
+        <Destinations />
+        <LatestFinds />
+        <Planning />
+      </main>
+      <SiteFooter />
+    </>
   );
 }
