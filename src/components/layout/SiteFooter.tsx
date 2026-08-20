@@ -3,6 +3,13 @@ import { Link } from "@tanstack/react-router";
 import { Logo } from "@/components/brand/Logo";
 import { destinations } from "@/data/site";
 
+const contact = {
+  name: "Justine Cook",
+  title: "Travel Advisor",
+  url: "https://www.foratravel.com/advisor/justine-cook",
+  email: "mailto:justine.cook@fora.travel",
+};
+
 export function SiteFooter() {
   return (
     <footer className="bg-charcoal">
