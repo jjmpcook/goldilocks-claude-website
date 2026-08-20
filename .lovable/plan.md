@@ -14,7 +14,7 @@ An editorial, cinematic homepage built around one signature idea: an oversized h
 
 **Type**: Instrument Serif for headlines (high-contrast editorial), Work Sans for body and UI. Loaded via a `<link>` in the root route.
 
-**Logo**: a swappable `<Logo />` component renders a refined Instrument Serif wordmark for now. When you upload the real logo it becomes a one-file change — drop the asset in and the component points at it. Everything else stays untouched.
+**Logo**: your uploaded wordmark is the brand anchor, served from the CDN and rendered through a single swappable `<Logo />` component so it can be refined later with one change. Its orange-and-goldenrod script sets the accent logic — the palette's Bright Orange and Goldenrod are the logo's colours, which is exactly why they stay reserved for emphasis rather than large fields. Against ivory the mark sits at full colour; on dark chocolate bands it appears as an ivory-tinted variant. A square, padded copy of the mark also becomes the site favicon.
 
 ## Homepage sections
 
