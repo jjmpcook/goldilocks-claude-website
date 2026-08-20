@@ -162,11 +162,11 @@ export function WindowExperience() {
 
         {/* hero copy */}
         <motion.div
-          style={{ opacity: heroOpacity, y: heroY }}
+          style={{ opacity: heroOpacity, y: heroY, willChange: "opacity, transform" }}
           className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center bg-[radial-gradient(ellipse_at_50%_50%,rgba(47,41,42,0.34),transparent_62%)] px-6 text-center"
         >
           <p className="eyebrow text-goldenrod">A curated list for families of five</p>
-          <h1 className="display mt-6 max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-ivory drop-shadow-[0_2px_24px_rgba(47,41,42,0.55)]">
+          <h1 className="display mt-6 max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-ivory [text-shadow:0_2px_24px_rgba(47,41,42,0.55)]">
             Beautiful hotels.
             <br />
             Rooms that actually fit.
