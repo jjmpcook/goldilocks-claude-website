@@ -133,17 +133,6 @@ export function WindowExperience() {
             ))}
           </div>
 
-          {/* glass: light falling across the pane */}
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-ivory/14 via-transparent to-chocolate/10" />
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_115%,transparent_45%,rgba(51,43,31,0.28))]" />
-
-          {/* mullions */}
-          <div className="pointer-events-none absolute inset-0">
-            <div className="absolute left-1/2 top-0 h-full w-[3px] -translate-x-1/2 bg-chocolate/85" />
-            <div className="absolute left-0 top-[58%] h-[3px] w-full bg-chocolate/85" />
-            <div className="absolute inset-0 border-[10px] border-chocolate/90 md:border-[14px]" />
-          </div>
-
           {/* destination captions */}
           <div className="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10">
             {destinations.map((d, i) => (
