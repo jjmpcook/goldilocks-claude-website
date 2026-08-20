@@ -92,9 +92,9 @@ export function WindowExperience() {
 
   // The window itself: full-bleed at first, easing back into the room.
   const frameScale = useTransform(scrollYProgress, [0, 0.12, 0.9, 1], [1.06, 1, 0.98, 0.82]);
-  const wallOpacity = useTransform(scrollYProgress, [0, 0.14, 0.9, 1], [0, 0.55, 0.55, 1]);
-  const roomOpacity = useTransform(scrollYProgress, [0.86, 1], [0, 0.55]);
-  const closingOpacity = useTransform(scrollYProgress, [0.9, 0.97], [0, 1]);
+  const wallOpacity = useTransform(scrollYProgress, [0, 0.14, 0.72, 0.95], [0, 0.5, 0.5, 0.12]);
+  const roomOpacity = useTransform(scrollYProgress, [0.7, 0.95], [0, 0.92]);
+  const closingOpacity = useTransform(scrollYProgress, [0.75, 0.85, 1], [0, 1, 1]);
 
   if (reduced) return <StaticWindow />;
 
