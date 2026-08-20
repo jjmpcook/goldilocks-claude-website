@@ -86,9 +86,9 @@ export function WindowExperience() {
     offset: ["start start", "end end"],
   });
 
-  // Hero copy sits over the glass, then clears the frame.
-  const heroOpacity = useTransform(scrollYProgress, [0, 0.06, 0.11], [1, 1, 0]);
-  const heroY = useTransform(scrollYProgress, [0, 0.11], [0, -40]);
+  // Hero copy stays pinned and readable for the whole window sequence.
+  const heroOpacity = useTransform(scrollYProgress, [0, 1], [1, 1]);
+  const heroY = useTransform(scrollYProgress, [0, 1], [0, 0]);
 
   // The window itself: full-bleed at first, easing back into the room.
   const frameScale = useTransform(scrollYProgress, [0, 0.12, 0.9, 1], [1.06, 1, 0.98, 0.82]);
