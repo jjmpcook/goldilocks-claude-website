@@ -32,15 +32,18 @@ function CityLayer({
     index === 0 ? [1, 1, 1, 0] : [0, 1, 1, 0],
   );
   const scale = useTransform(progress, [a - fade, b + fade], [1.12, 1.0]);
+  // keep off-screen layers out of the compositor entirely
+  const visibility = useTransform(opacity, (v) => (v <= 0.001 ? "hidden" : "visible"));
 
   return (
     <motion.img
       src={image}
       alt={`View over ${name}`}
       loading={index === 0 ? "eager" : "lazy"}
+      decoding="async"
       width={1024}
       height={1536}
-      style={{ opacity, scale, willChange: "opacity, transform", backfaceVisibility: "hidden" }}
+      style={{ opacity, scale, visibility, willChange: "opacity, transform", backfaceVisibility: "hidden" }}
       className="absolute inset-0 h-full w-full object-cover"
     />
   );
