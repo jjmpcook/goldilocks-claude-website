@@ -64,7 +64,7 @@ function StaticWindow() {
       <div className="relative mx-auto flex min-h-[88vh] max-w-5xl flex-col justify-end px-6 pb-24 pt-40">
         <p className="eyebrow text-goldenrod">A curated list for families of five</p>
         <h1 className="display mt-6 max-w-3xl text-[clamp(2.75rem,8vw,6rem)] text-ivory">
-          Beautiful hotels. Rooms that actually fit.
+          Beautiful hotels. Everyone fits.
         </h1>
         <a
           href="#destinations"
@@ -94,7 +94,7 @@ export function WindowExperience() {
   const frameScale = useTransform(scrollYProgress, [0, 0.12, 0.9, 1], [1.06, 1, 0.98, 0.82]);
   const wallOpacity = useTransform(scrollYProgress, [0, 0.14, 0.72, 0.95], [0, 0.5, 0.5, 0.12]);
   const roomOpacity = useTransform(scrollYProgress, [0.7, 0.95], [0, 0.92]);
-  const closingOpacity = useTransform(scrollYProgress, [0.75, 0.85, 1], [0, 1, 1]);
+  
 
   if (reduced) return <StaticWindow />;
 
@@ -157,7 +157,7 @@ export function WindowExperience() {
           <h1 className="display mt-6 max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-ivory [text-shadow:0_2px_24px_rgba(47,41,42,0.55)]">
             Beautiful hotels.
             <br />
-            Rooms that actually fit.
+            Everyone fits.
           </h1>
           <a
             href="#destinations"
@@ -167,15 +167,6 @@ export function WindowExperience() {
           </a>
         </motion.div>
 
-        {/* the reveal line */}
-        <motion.div
-          style={{ opacity: closingOpacity }}
-          className="pointer-events-none absolute inset-x-0 bottom-16 flex justify-center px-6 text-center"
-        >
-          <p className="display max-w-2xl text-[clamp(1.5rem,3.4vw,2.6rem)] text-ivory">
-            And then you turn around.
-          </p>
-        </motion.div>
       </div>
     </div>
   );
