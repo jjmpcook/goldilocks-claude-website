@@ -10,7 +10,7 @@ export function Pullback() {
   return (
     <section className="relative bg-chocolate py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="eyebrow text-goldenrod">The part nobody photographs</p>
+        <p className="eyebrow text-goldenrod">The part nobody documents</p>
         <h2 className="display mt-5 max-w-2xl text-[clamp(2rem,4.6vw,3.5rem)] text-ivory">
           The view was never the hard part.
         </h2>
