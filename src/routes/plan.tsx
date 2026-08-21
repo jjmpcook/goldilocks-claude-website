@@ -4,6 +4,7 @@ import familyPhoto from "@/assets/family-photo.png.asset.json";
 import travelLogoAsset from "@/assets/Goldilocks_travel_logo_transparent.png.asset.json";
 import planningImg from "@/assets/planning.jpg";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { SiteHeader } from "@/components/layout/SiteHeader";
 
 const title = "Travel Planning for Families of 5 — Goldilocks Travel";
 const description =
@@ -83,19 +84,17 @@ const process = [
 export function PlanPage() {
   return (
     <div className="wes bg-cream">
-      <header className="absolute inset-x-0 top-0 z-50">
-        <div className="mx-auto max-w-6xl px-6 py-6">
-          <Link to="/" aria-label="Goldilocks Travel — home" className="block w-36 md:w-44">
-            <img
-              src={travelLogoAsset.url}
-              alt="Goldilocks Travel"
-              width={1000}
-              height={1000}
-              className="h-auto w-full object-contain"
-            />
-          </Link>
-        </div>
-      </header>
+      <SiteHeader
+        logo={
+          <img
+            src={travelLogoAsset.url}
+            alt="Goldilocks Travel"
+            width={1000}
+            height={1000}
+            className="h-auto w-full object-contain"
+          />
+        }
+      />
 
       <main>
         {/* Hero — symmetrical poster */}

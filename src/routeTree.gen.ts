@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BookRouteImport } from './routes/book'
 import { Route as PlanRouteImport } from './routes/plan'
 import { Route as DestinationsCityRouteImport } from './routes/destinations.$city'
 import { Route as StoriesSlugRouteImport } from './routes/stories.$slug'
@@ -17,6 +18,11 @@ import { Route as StoriesSlugRouteImport } from './routes/stories.$slug'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BookRoute = BookRouteImport.update({
+  id: '/book',
+  path: '/book',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlanRoute = PlanRouteImport.update({
@@ -37,12 +43,14 @@ const StoriesSlugRoute = StoriesSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/book': typeof BookRoute
   '/plan': typeof PlanRoute
   '/destinations/$city': typeof DestinationsCityRoute
   '/stories/$slug': typeof StoriesSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/book': typeof BookRoute
   '/plan': typeof PlanRoute
   '/destinations/$city': typeof DestinationsCityRoute
   '/stories/$slug': typeof StoriesSlugRoute
@@ -50,20 +58,28 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/book': typeof BookRoute
   '/plan': typeof PlanRoute
   '/destinations/$city': typeof DestinationsCityRoute
   '/stories/$slug': typeof StoriesSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/plan' | '/destinations/$city' | '/stories/$slug'
+  fullPaths: '/' | '/book' | '/plan' | '/destinations/$city' | '/stories/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/plan' | '/destinations/$city' | '/stories/$slug'
-  id: '__root__' | '/' | '/plan' | '/destinations/$city' | '/stories/$slug'
+  to: '/' | '/book' | '/plan' | '/destinations/$city' | '/stories/$slug'
+  id:
+    | '__root__'
+    | '/'
+    | '/book'
+    | '/plan'
+    | '/destinations/$city'
+    | '/stories/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BookRoute: typeof BookRoute
   PlanRoute: typeof PlanRoute
   DestinationsCityRoute: typeof DestinationsCityRoute
   StoriesSlugRoute: typeof StoriesSlugRoute
@@ -76,6 +92,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/book': {
+      id: '/book'
+      path: '/book'
+      fullPath: '/book'
+      preLoaderRoute: typeof BookRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/plan': {
@@ -104,6 +127,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BookRoute: BookRoute,
   PlanRoute: PlanRoute,
   DestinationsCityRoute: DestinationsCityRoute,
   StoriesSlugRoute: StoriesSlugRoute,
