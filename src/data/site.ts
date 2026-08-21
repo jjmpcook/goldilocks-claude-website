@@ -55,6 +55,7 @@ export const destinations: Destination[] = [
     name: "London",
     country: "United Kingdom",
     image: londonImg,
+    homeImage: londonSketch.url,
     icon: londonIcon,
     block: "bg-sky-pastel",
     note: "Georgian proportions, and the rare fifth bed that isn't a cot.",
