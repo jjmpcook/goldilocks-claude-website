@@ -2,7 +2,6 @@ import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion } from "motion/react";
 
 import { destinations } from "@/data/site";
-import { CityIcon, SketchUnderline } from "@/components/annotations/CityIcons";
 
 export function Destinations() {
   const reduced = useReducedMotion() ?? false;
@@ -16,7 +15,6 @@ export function Destinations() {
             <h2 className="poster mt-4 text-[clamp(1.9rem,4.6vw,3.4rem)] leading-[1.08] text-chocolate">
               Five cities, so far.
             </h2>
-            <SketchUnderline className="mt-1 h-5 w-[min(18rem,70%)]" />
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-chocolate/70">
             Each city visited, measured and argued over — with the family-of-five rooms noted hotel
@@ -58,14 +56,9 @@ export function Destinations() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-chocolate/70 via-transparent to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-5">
-                    <CityIcon
-                      slug={d.slug}
-                      delay={0.15}
-                      className="h-24 w-auto max-w-[80%] drop-shadow-[0_2px_12px_rgba(0,0,0,0.55)] md:h-28"
-                    />
-                    <h3 className="sr-only">{d.name}</h3>
-                    <p className="eyebrow mt-3 text-ivory/80">
-                      {d.name} · {d.hotels} hotels
+                    <h3 className="poster text-2xl text-ivory">{d.name}</h3>
+                    <p className="eyebrow mt-1 text-ivory/80">
+                      {d.hotels} hotels
                     </p>
                   </div>
                 </div>
