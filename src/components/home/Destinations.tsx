@@ -41,7 +41,7 @@ export function Destinations() {
                 <div
                   className={[
                     "relative overflow-hidden border-4 border-chocolate",
-                    d.homeImage ? d.block : "bg-muted",
+                    d.homeImage ? d.homeBlock ?? d.block : "bg-muted",
                   ].join(" ")}
                 >
                   <img
