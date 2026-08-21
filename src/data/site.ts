@@ -24,7 +24,7 @@ export const destinations: Destination[] = [
     name: "Paris",
     country: "France",
     image: parisImg,
-    note: "where the family rooms live behind the quietest courtyards.",
+    note: "Where the family rooms live behind the quietest courtyards.",
     windowNote: "Zinc roofs, first light",
     hotels: 14,
   },
