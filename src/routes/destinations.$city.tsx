@@ -49,9 +49,9 @@ function DestinationPage() {
 
       <main>
         {/* Split-screen poster hero */}
-        <section className="grid pt-20 md:grid-cols-2 md:pt-28">
+        <section className="grid pt-28 md:grid-cols-2 md:pt-40">
           <div
-            className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col items-center justify-center px-6 pt-16 pb-14 text-center md:px-12 md:pt-24 md:pb-20`}
+            className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
           >
             <p className="eyebrow text-chocolate/70">{destination.country}</p>
             <h1 className="poster mt-5 text-[clamp(2.8rem,8vw,5.5rem)] leading-[1.08] text-ember">
