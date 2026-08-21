@@ -55,13 +55,15 @@ function DestinationPage() {
             <h1 className="poster mt-5 text-[clamp(2.8rem,8vw,5.5rem)] leading-[1.08] text-ember">
               {destination.name}
             </h1>
-            <img
-              src={destination.icon}
-              alt={`Hand-drawn sketch of a ${destination.name} hotel facade`}
-              width={640}
-              height={640}
-              className="mt-8 w-52 max-w-full md:w-64"
-            />
+            {destination.icon && (
+              <img
+                src={destination.icon}
+                alt={`Hand-drawn sketch of a ${destination.name} hotel facade`}
+                width={640}
+                height={640}
+                className="mt-8 w-52 max-w-full md:w-64"
+              />
+            )}
             <p className="mt-8 max-w-md text-base leading-relaxed text-chocolate/80">
               {destination.note}
             </p>

@@ -7,7 +7,6 @@ import parisIcon from "@/assets/icon-paris.png.asset.json";
 import newYorkIcon from "@/assets/icon-new-york.png.asset.json";
 import londonIcon from "@/assets/icon-london.png.asset.json";
 import sanFranciscoIcon from "@/assets/icon-san-francisco.png.asset.json";
-import tokyoIcon from "@/assets/icon-tokyo.png.asset.json";
 import storyOneImg from "@/assets/story-one.jpg";
 import storyTwoImg from "@/assets/story-two.jpg";
 import storyThreeImg from "@/assets/story-three.jpg";
@@ -18,7 +17,7 @@ export type Destination = {
   name: string;
   country: string;
   image: string;
-  icon: string;
+  icon?: string;
   block: string;
   note: string;
   windowNote: string;
@@ -75,7 +74,6 @@ export const destinations: Destination[] = [
     name: "Tokyo",
     country: "Japan",
     image: tokyoImg,
-    icon: tokyoIcon.url,
     block: "bg-cream",
     note: "Small by design — which makes the ones that fit five extraordinary.",
     windowNote: "Backstreets, blue hour",
