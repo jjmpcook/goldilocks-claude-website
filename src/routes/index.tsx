@@ -50,21 +50,21 @@ function Index() {
       <main>
         <WindowExperience />
         <Pullback />
+        <Planning />
         <Destinations />
         <LatestFinds />
-        <Planning />
         <section className="bg-mustard">
           <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 py-14 md:flex-row md:items-center">
             <div>
-              <p className="eyebrow text-coral">Book directly</p>
+              <p className="eyebrow text-coral">BOOK THROUGH ME</p>
               <h2 className="poster mt-3 max-w-2xl text-[clamp(1.5rem,3vw,2.25rem)] text-chocolate">
                 Already found the room you want?
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-chocolate/80">
-                Hotels booked through the portal come with the same preferred-partner perks at the same rate as booking direct.
+                Hotels booked through me come with the same preferred-partner perks at the same rate as booking direct.
               </p>
             </div>
-            <ClientPortalLink label="Open the client portal" comingSoonLabel="Client portal" />
+            <ClientPortalLink label="Open the client portal" comingSoonLabel="Book through me" />
           </div>
         </section>
       </main>
