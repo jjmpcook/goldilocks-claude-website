@@ -9,14 +9,15 @@ export function ClientPortalLink({
 }) {
   if (!clientBookingPortalUrl) {
     return (
-      <span className="inline-flex items-center gap-2 text-xs tracking-[0.18em] text-ivory/50 uppercase">
+      <span className="inline-flex items-center gap-2 text-xs tracking-[0.18em] text-chocolate/70 uppercase">
         {comingSoonLabel}
-        <span className="rounded-full bg-goldenrod/20 px-2 py-0.5 text-[0.65rem] font-medium text-goldenrod">
+        <span className="rounded-full bg-chocolate px-2 py-0.5 text-[0.65rem] font-medium text-ivory">
           Coming soon
         </span>
       </span>
     );
   }
+
 
   return (
     <a
