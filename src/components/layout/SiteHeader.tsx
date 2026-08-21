@@ -73,10 +73,10 @@ export function SiteHeader({ logo }: { logo?: ReactNode }) {
           </div>
 
           <Link to="/book" className={linkClass}>
-            Book the List
+            Book
           </Link>
           <Link to="/plan" className={linkClass}>
-            Plan a Trip
+            Plan
           </Link>
         </nav>
 
@@ -109,14 +109,14 @@ export function SiteHeader({ logo }: { logo?: ReactNode }) {
             onClick={() => setOpenMenu(false)}
             className="block border-t-2 border-chocolate px-5 py-3 text-xs tracking-[0.22em] text-chocolate uppercase"
           >
-            Book the List
+            Book
           </Link>
           <Link
             to="/plan"
             onClick={() => setOpenMenu(false)}
             className="block border-t-2 border-chocolate px-5 py-3 text-xs tracking-[0.22em] text-chocolate uppercase"
           >
-            Plan a Trip
+            Plan
           </Link>
         </div>
       )}
