@@ -2,12 +2,18 @@ import { useRef } from "react";
 import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from "motion/react";
 
-import { destinations } from "@/data/site";
+import { destinations, type Destination } from "@/data/site";
 import heroRoom from "@/assets/hero-room.jpg";
 
 // Hero window order: Tokyo opens, then the sequence moves through the cities,
 // ending on Paris so Paris appears out the window as the camera pulls back.
-const windowSequence = [destinations[4], destinations[1], destinations[2], destinations[3], destinations[0]];
+const windowSequence: Destination[] = [
+  destinations[4]!,
+  destinations[1]!,
+  destinations[2]!,
+  destinations[3]!,
+  destinations[0]!,
+];
 
 function CityLayer({
   progress,
