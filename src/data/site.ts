@@ -22,6 +22,7 @@ export type Destination = {
   homeImage?: string;
   icon?: string;
   block: string;
+  homeBlock?: string;
   note: string;
   windowNote: string;
   hotels: number;
@@ -58,6 +59,7 @@ export const destinations: Destination[] = [
     homeImage: londonSketch.url,
     icon: londonIcon,
     block: "bg-sky-pastel",
+    homeBlock: "bg-mustard",
     note: "Georgian proportions, and the rare fifth bed that isn't a cot.",
     windowNote: "Stucco terraces, soft mist",
     hotels: 12,
