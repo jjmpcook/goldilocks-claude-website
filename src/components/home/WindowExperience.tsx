@@ -204,13 +204,11 @@ function CityCaption({
   index,
   total,
   name,
-  note,
 }: {
   progress: MotionValue<number>;
   index: number;
   total: number;
   name: string;
-  note: string;
 }) {
   const start = 0.1;
   const end = 0.9;
