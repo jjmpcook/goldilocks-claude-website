@@ -224,7 +224,6 @@ function CityCaption({
 
   return (
     <motion.div style={{ opacity, y }} className="absolute bottom-6 left-6 md:bottom-10 md:left-10">
-      <p className="eyebrow text-goldenrod">{note}</p>
       <p className="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">{name}</p>
     </motion.div>
   );
