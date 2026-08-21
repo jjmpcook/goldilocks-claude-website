@@ -64,7 +64,7 @@ function Index() {
                 Hotels booked through me come with the same preferred-partner perks at the same rate as booking direct.
               </p>
             </div>
-            <ClientPortalLink label="Open the client portal" comingSoonLabel="Book through me" />
+            <ClientPortalLink label="Open the client portal" comingSoonLabel="Client portal" />
           </div>
         </section>
       </main>
