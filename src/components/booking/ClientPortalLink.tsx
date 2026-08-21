@@ -22,11 +22,12 @@ export function ClientPortalLink({
   return (
     <a
       href={clientBookingPortalUrl}
-      className="inline-block border-b border-goldenrod pb-1 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:border-ivory hover:text-goldenrod"
+      className="inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
       target="_blank"
       rel="noreferrer"
     >
       {label}
     </a>
   );
+
 }
