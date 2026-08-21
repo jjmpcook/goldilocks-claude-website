@@ -107,7 +107,7 @@ export function PlanPage() {
               <br />
               fits
             </h1>
-            <p className="mx-auto mt-7 max-w-xl text-sm leading-relaxed text-chocolate/80">
+            <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-chocolate/80">
               I plan trips for families of five into well-appointed, amenity-rich hotels — and book
               them through preferred partner programs so that breakfast, credits and upgrades come
               with the room rather than the invoice.
