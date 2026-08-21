@@ -16,7 +16,7 @@ export function Planning() {
             className="w-full object-cover"
           />
           <p className="mt-4 text-xs tracking-[0.18em] text-ivory/60 uppercase">
-            Us, five of us, Annecy
+            The Cooks, Family of Five, Annecy
           </p>
         </div>
 
