@@ -114,3 +114,6 @@ export const stories: Story[] = [
       "A small detail with an outsized effect on how the first morning of a trip actually goes.",
   },
 ];
+
+// Set this URL when the client booking portal is available. Leave empty to show a "Coming soon" placeholder.
+export const clientBookingPortalUrl = ""; // e.g. "https://portal.example.com"
