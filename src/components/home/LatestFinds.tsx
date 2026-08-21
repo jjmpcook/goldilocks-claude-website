@@ -9,7 +9,7 @@ export function LatestFinds() {
   return (
     <section className="bg-background pb-24 md:pb-32">
       {/* featured spread */}
-      <div className="bg-chocolate">
+      <div className="border-y border-goldenrod/40 bg-background">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-2 md:py-24">
           <Link to="/stories/$slug" params={{ slug: featuredStory.slug }} className="group block">
             <div className="overflow-hidden">
@@ -24,18 +24,18 @@ export function LatestFinds() {
             </div>
           </Link>
           <div>
-            <p className="eyebrow text-goldenrod">Latest finds — featured</p>
-            <h2 className="display mt-5 text-[clamp(1.9rem,4vw,3.1rem)] text-ivory">
+            <p className="eyebrow text-ember">Latest finds — featured</p>
+            <h2 className="display mt-5 text-[clamp(1.9rem,4vw,3.1rem)]">
               {featuredStory.title}
             </h2>
-            <p className="mt-6 max-w-md text-sm leading-relaxed text-ivory/70">
+            <p className="mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">
               {featuredStory.excerpt}
             </p>
-            <p className="hand mt-6 text-goldenrod">{featuredStory.fitNote}</p>
+            <p className="hand mt-6 text-ember">{featuredStory.fitNote}</p>
             <Link
               to="/stories/$slug"
               params={{ slug: featuredStory.slug }}
-              className="mt-8 inline-block border-b border-goldenrod pb-1 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:text-goldenrod"
+              className="mt-8 inline-block border-b border-ember pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:text-ember"
             >
               Read the find
             </Link>
