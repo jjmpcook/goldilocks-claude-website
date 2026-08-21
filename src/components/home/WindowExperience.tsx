@@ -76,9 +76,6 @@ function WindowFrame({
         className,
       ].join(" ")}
     >
-      {/* inner depth step — makes the frame feel molded, not a flat border */}
-      <div className="pointer-events-none absolute inset-[6px] z-10 rounded-t-[980px_110px] border border-chocolate/40 md:inset-[8px]" />
-
       {/* glass reflection / atmospheric sheen */}
       <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-tr from-ivory/5 via-transparent to-ivory/10" />
 
