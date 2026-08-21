@@ -59,7 +59,7 @@ function PosterHero() {
           <br />
           Everyone fits.
         </h1>
-        <p className="mx-auto mt-7 max-w-xl text-sm leading-relaxed text-chocolate/80">
+        <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-chocolate/80">
           Hotels I have checked against a family of five — connecting rooms, family suites and real
           floor plans in Paris, New York, London, San Francisco and Tokyo.
         </p>
