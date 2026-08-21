@@ -168,7 +168,7 @@ export function PlanPage() {
             <div>
               <p className="eyebrow text-goldenrod">Who plans your trip</p>
               <h2 className="display mt-5 text-[clamp(1.9rem,4vw,3.1rem)] text-ivory">
-                I've booked the bad room so you don't have to.
+                Built for families of five, from someone raising one.
               </h2>
               <p className="mt-6 max-w-md text-sm leading-relaxed text-ivory/80">
                 We're a family of five. I know what happens when the "family room" turns out to be a
