@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useRef, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from "motion/react";
 
@@ -59,6 +59,49 @@ function CityLayer({
   );
 }
 
+function WindowFrame({
+  children,
+  showMullions = true,
+  className = "",
+}: {
+  children: ReactNode;
+  showMullions?: boolean;
+  className?: string;
+}) {
+  return (
+    <div
+      className={[
+        "relative h-full w-full overflow-hidden rounded-t-[999px_120px]",
+        "border-[10px] border-chocolate md:border-[14px]",
+        "shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]",
+        "ring-1 ring-inset ring-ivory/20",
+        className,
+      ].join(" ")}
+    >
+      {/* inner depth step — makes the frame feel molded, not a flat border */}
+      <div className="pointer-events-none absolute inset-[6px] z-10 rounded-t-[980px_110px] border border-chocolate/40 md:inset-[8px]" />
+
+      {/* glass reflection / atmospheric sheen */}
+      <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-tr from-ivory/5 via-transparent to-ivory/10" />
+      <div className="pointer-events-none absolute inset-0 z-20 shadow-[inset_0_0_90px_rgba(0,0,0,0.35)]" />
+
+      {children}
+
+      {/* mullions — thin vertical bars that divide the view into real window panes */}
+      {showMullions && (
+        <div className="pointer-events-none absolute inset-0 z-30 flex justify-between px-[18%] md:px-[20%]">
+          <div className="h-full w-[2px] bg-chocolate/70 md:w-[3px]" />
+          <div className="h-full w-[2px] bg-chocolate/70 md:w-[3px]" />
+        </div>
+      )}
+
+      {/* window sill / ledge */}
+      <div className="pointer-events-none absolute -bottom-3 -left-5 -right-5 z-30 h-6 rounded-sm bg-chocolate shadow-[0_8px_20px_rgba(0,0,0,0.35)] md:-bottom-4 md:-left-8 md:-right-8 md:h-8" />
+      <div className="pointer-events-none absolute -bottom-3 -left-5 -right-5 z-30 h-[2px] rounded-sm bg-ivory/15 md:-bottom-4 md:-left-8 md:-right-8" />
+    </div>
+  );
+}
+
 function HeroCopy() {
   return (
     <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-40 pb-16 text-center md:pt-52">
@@ -81,13 +124,12 @@ function HeroCopy() {
   );
 }
 
-
 function StaticWindow() {
   const first = windowSequence[0]!;
   return (
     <section className="relative h-screen overflow-hidden bg-mint">
       <div className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16">
-        <div className="relative h-full w-full overflow-hidden rounded-t-[999px_120px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
+        <WindowFrame>
           <img
             src={first.image}
             alt={`View over ${first.name}`}
@@ -95,8 +137,7 @@ function StaticWindow() {
             height={1536}
             className="absolute inset-0 h-full w-full object-cover"
           />
-          <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_90px_rgba(0,0,0,0.35)]" />
-        </div>
+        </WindowFrame>
       </div>
       <HeroCopy />
     </section>
@@ -139,7 +180,7 @@ export function WindowExperience() {
                 style={{ scale: frameScale, willChange: "transform" }}
                 className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16"
               >
-                <div className="relative h-full w-full overflow-hidden rounded-t-[999px_120px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
+                <WindowFrame>
                   <div className="absolute inset-0 overflow-hidden">
                     {windowSequence.map((d, i) => (
                       <CityLayer
@@ -153,9 +194,6 @@ export function WindowExperience() {
                     ))}
                   </div>
 
-                  {/* soft light falling in from the glass */}
-                  <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_90px_rgba(0,0,0,0.35)]" />
-
                   {/* destination captions */}
                   <div className="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10">
                     {windowSequence.map((d, i) => (
@@ -168,7 +206,7 @@ export function WindowExperience() {
                       />
                     ))}
                   </div>
-                </div>
+                </WindowFrame>
               </motion.div>
 
               {/* the room we are standing in, revealed as the camera pulls back */}
