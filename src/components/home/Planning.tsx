@@ -32,9 +32,11 @@ export function Planning() {
             the shape of the days around them.
           </p>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-ivory/80">
-            It's consultative rather than concierge — you'll get opinions, floor plans and a plan
-            you can actually follow.
+            It's consultative rather than concierge — and where a hotel is a preferred partner, the
+            same room comes with daily breakfast, a hotel or food and beverage credit, and a
+            category upgrade when it's available.
           </p>
+
           <Link
             to="/plan"
             className="mt-8 inline-block border-b border-goldenrod pb-1 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:border-ivory hover:text-goldenrod"
