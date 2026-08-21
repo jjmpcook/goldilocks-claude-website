@@ -82,7 +82,6 @@ function WindowFrame({
 
       {/* window sill / ledge */}
       <div className="pointer-events-none absolute -bottom-3 -left-5 -right-5 z-30 h-6 rounded-sm bg-chocolate shadow-[0_8px_20px_rgba(0,0,0,0.35)] md:-bottom-4 md:-left-8 md:-right-8 md:h-8" />
-      <div className="pointer-events-none absolute -bottom-3 -left-5 -right-5 z-30 h-[2px] rounded-sm bg-ivory/15 md:-bottom-4 md:-left-8 md:-right-8" />
     </div>
   );
 }
