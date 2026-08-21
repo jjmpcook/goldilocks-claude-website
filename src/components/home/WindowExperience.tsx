@@ -76,16 +76,21 @@ function StaticWindow() {
   const first = destinations[0]!;
   return (
     <section className="relative h-screen overflow-hidden bg-chocolate">
-      <img
-        src={first.image}
-        alt={`View over ${first.name}`}
-        width={1024}
-        height={1536}
-        className="absolute inset-0 h-full w-full object-cover"
-      />
-      <div className="absolute inset-0 bg-chocolate/35" />
+      <div className="absolute inset-x-4 top-20 bottom-10 md:inset-x-16 md:top-24 md:bottom-16">
+        <div className="relative h-full w-full overflow-hidden rounded-t-[999px_180px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
+          <img
+            src={first.image}
+            alt={`View over ${first.name}`}
+            width={1024}
+            height={1536}
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+          <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_90px_rgba(0,0,0,0.35)]" />
+        </div>
+      </div>
       <HeroCopy />
     </section>
+
   );
 }
 
