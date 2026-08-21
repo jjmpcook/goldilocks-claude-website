@@ -19,6 +19,7 @@ export type Destination = {
   name: string;
   country: string;
   image: string;
+  homeImage?: string;
   icon?: string;
   block: string;
   note: string;
