@@ -24,7 +24,7 @@ export function Planning() {
         <div>
           <p className="eyebrow text-goldenrod">Travel planning</p>
           <h2 className="display mt-5 text-[clamp(1.9rem,4vw,3.1rem)] text-ivory">
-            When you'd rather not do the reading.
+            When you value the research, but your time is better spent elsewhere.
           </h2>
           <p className="mt-6 max-w-md text-sm leading-relaxed text-ivory/80">
             I plan a small number of trips for families of 5 each season — the list applied to your
