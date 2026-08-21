@@ -12,6 +12,7 @@ export function StubPage({
   body,
   logo,
   contact,
+  action,
 }: {
   eyebrow: string;
   title: string;
@@ -20,6 +21,7 @@ export function StubPage({
   body: string;
   logo?: ReactNode;
   contact?: ReactNode;
+  action?: ReactNode;
 }) {
   return (
     <>
@@ -52,6 +54,7 @@ export function StubPage({
         <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
           <p className="display text-[clamp(1.5rem,3vw,2.25rem)]">{lede}</p>
           <p className="mt-8 text-sm leading-relaxed text-muted-foreground">{body}</p>
+          {action && <div className="mt-10">{action}</div>}
           <div className="mt-10 h-px w-24 bg-goldenrod" />
           {contact ? (
             <div className="mt-10">{contact}</div>
