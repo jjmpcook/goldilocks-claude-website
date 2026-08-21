@@ -152,12 +152,12 @@ export function WindowExperience() {
 
                   {/* destination captions */}
                   <div className="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10">
-                    {destinations.map((d, i) => (
+                    {windowSequence.map((d, i) => (
                       <CityCaption
                         key={d.slug}
                         progress={scrollYProgress}
                         index={i}
-                        total={destinations.length}
+                        total={windowSequence.length}
                         name={d.name}
                         note={d.windowNote}
                       />
