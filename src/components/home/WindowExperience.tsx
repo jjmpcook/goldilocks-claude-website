@@ -135,12 +135,12 @@ export function WindowExperience() {
               >
                 <div className="relative h-full w-full overflow-hidden rounded-t-[999px_120px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
                   <div className="absolute inset-0 overflow-hidden">
-                    {destinations.map((d, i) => (
+                    {windowSequence.map((d, i) => (
                       <CityLayer
                         key={d.slug}
                         progress={scrollYProgress}
                         index={i}
-                        total={destinations.length}
+                        total={windowSequence.length}
                         image={d.image}
                         name={d.name}
                       />
