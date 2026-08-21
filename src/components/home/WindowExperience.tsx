@@ -104,9 +104,12 @@ export function WindowExperience() {
   });
 
   // The window itself: full-bleed at first, easing back into the room.
-  const frameScale = useTransform(scrollYProgress, [0, 0.12, 0.9, 1], [1.06, 1, 0.98, 0.9]);
+  const frameScale = useTransform(scrollYProgress, [0, 0.12, 0.8, 1], [1.06, 1, 0.98, 0.72]);
   const wallOpacity = useTransform(scrollYProgress, [0, 0.14, 0.55, 0.75], [0, 0.5, 0.2, 0]);
-  const roomOpacity = useTransform(scrollYProgress, [0.45, 0.7, 1], [0, 0.92, 0.92]);
+  // camera pulls back: the room we are standing in closes over the window
+  const roomOpacity = useTransform(scrollYProgress, [0.78, 0.92, 1], [0, 1, 1]);
+  const roomScale = useTransform(scrollYProgress, [0.78, 1], [1.12, 1]);
+  const roomVisibility = useTransform(roomOpacity, (v) => (v <= 0.001 ? "hidden" : "visible"));
 
   if (reduced) return <StaticWindow />;
 
@@ -160,6 +163,23 @@ export function WindowExperience() {
                 </div>
               </motion.div>
 
+              {/* the room we are standing in, revealed as the camera pulls back */}
+              <motion.img
+                src={heroRoom}
+                alt=""
+                aria-hidden="true"
+                width={1920}
+                height={1088}
+                loading="lazy"
+                decoding="async"
+                style={{
+                  opacity: roomOpacity,
+                  scale: roomScale,
+                  visibility: roomVisibility,
+                  willChange: "opacity, transform",
+                }}
+                className="absolute inset-0 h-full w-full object-cover"
+              />
 
               <HeroCopy />
             </div>
