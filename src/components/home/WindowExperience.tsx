@@ -79,9 +79,6 @@ function WindowFrame({
       {/* inner depth step — makes the frame feel molded, not a flat border */}
       <div className="pointer-events-none absolute inset-[6px] z-10 rounded-t-[980px_110px] border border-chocolate/40 md:inset-[8px]" />
 
-      {/* shadow cast by the frame onto the photo behind it */}
-      <div className="pointer-events-none absolute inset-0 z-20 rounded-t-[999px_120px] shadow-[inset_0_0_0_2px_rgba(0,0,0,0.55),inset_0_0_60px_rgba(0,0,0,0.5)]" />
-
       {/* glass reflection / atmospheric sheen */}
       <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-tr from-ivory/5 via-transparent to-ivory/10" />
 
