@@ -156,6 +156,63 @@
   letter-spacing: 0.01em;
 }
 
+/*
+ * "Pastel Punch" test skin — Wes Anderson-inspired grading layered over the
+ * existing brand anchors. Scoped to .wes so it only affects the pages that
+ * opt in (currently /plan).
+ */
+.wes {
+  --mint: oklch(0.885 0.062 165);
+  --mustard: oklch(0.833 0.129 88);
+  --coral: oklch(0.772 0.128 30);
+  --sky: oklch(0.869 0.052 220);
+  --cream: oklch(0.963 0.028 92);
+}
+
+@utility poster {
+  font-family: "Anton", "Work Sans", ui-sans-serif, sans-serif;
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+
+@utility bg-mint {
+  background-color: var(--mint);
+}
+
+@utility bg-mustard {
+  background-color: var(--mustard);
+}
+
+@utility bg-coral {
+  background-color: var(--coral);
+}
+
+@utility bg-sky-pastel {
+  background-color: var(--sky);
+}
+
+@utility bg-cream {
+  background-color: var(--cream);
+}
+
+@utility text-coral {
+  color: var(--coral);
+}
+
+@utility text-mint {
+  color: var(--mint);
+}
+
+@utility text-mustard {
+  color: var(--mustard);
+}
+
+@utility border-coral {
+  border-color: var(--coral);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
