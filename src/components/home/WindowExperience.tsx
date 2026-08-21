@@ -61,11 +61,9 @@ function CityLayer({
 
 function WindowFrame({
   children,
-  showMullions = true,
   className = "",
 }: {
   children: ReactNode;
-  showMullions?: boolean;
   className?: string;
 }) {
   return (
@@ -81,19 +79,13 @@ function WindowFrame({
       {/* inner depth step — makes the frame feel molded, not a flat border */}
       <div className="pointer-events-none absolute inset-[6px] z-10 rounded-t-[980px_110px] border border-chocolate/40 md:inset-[8px]" />
 
+      {/* shadow cast by the frame onto the photo behind it */}
+      <div className="pointer-events-none absolute inset-0 z-20 rounded-t-[999px_120px] shadow-[inset_0_0_0_2px_rgba(0,0,0,0.55),inset_0_0_60px_rgba(0,0,0,0.5)]" />
+
       {/* glass reflection / atmospheric sheen */}
       <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-tr from-ivory/5 via-transparent to-ivory/10" />
-      <div className="pointer-events-none absolute inset-0 z-20 shadow-[inset_0_0_90px_rgba(0,0,0,0.35)]" />
 
       {children}
-
-      {/* mullions — thin vertical bars that divide the view into real window panes */}
-      {showMullions && (
-        <div className="pointer-events-none absolute inset-0 z-30 flex justify-between px-[18%] md:px-[20%]">
-          <div className="h-full w-[2px] bg-chocolate/70 md:w-[3px]" />
-          <div className="h-full w-[2px] bg-chocolate/70 md:w-[3px]" />
-        </div>
-      )}
 
       {/* window sill / ledge */}
       <div className="pointer-events-none absolute -bottom-3 -left-5 -right-5 z-30 h-6 rounded-sm bg-chocolate shadow-[0_8px_20px_rgba(0,0,0,0.35)] md:-bottom-4 md:-left-8 md:-right-8 md:h-8" />
