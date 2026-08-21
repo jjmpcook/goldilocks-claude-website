@@ -2,6 +2,7 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 
 import { destinations } from "@/data/site";
 import { StubPage } from "@/components/layout/StubPage";
+import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
 
 export const Route = createFileRoute("/destinations/$city")({
   loader: ({ params }) => {
@@ -40,6 +41,12 @@ function DestinationPage() {
       image={destination.image}
       lede={destination.note}
       body={`${destination.hotels} hotels in ${destination.name} are on the list. The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth the walk — is being written now.`}
+      action={
+        <ClientPortalLink
+          label="Book a hotel in this city"
+          comingSoonLabel="Book a hotel in this city"
+        />
+      }
     />
   );
 }
