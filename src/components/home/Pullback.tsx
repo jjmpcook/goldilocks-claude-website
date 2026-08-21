@@ -11,7 +11,7 @@ export function Pullback() {
     <section className="relative bg-cream py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
         <p className="eyebrow text-coral">The detail no one puts in the brochure</p>
-        <h2 className="poster mt-5 max-w-2xl text-[clamp(1.9rem,4.6vw,3.4rem)] text-chocolate">
+        <h2 className="poster mt-5 max-w-2xl text-[clamp(1.9rem,4.6vw,3.4rem)] leading-[1.08] text-chocolate">
           A beautiful view is easy. A room that fits everyone is not.
         </h2>
 
@@ -60,7 +60,7 @@ export function Pullback() {
         </motion.div>
 
         <div className="mt-14 grid gap-10 border-t-4 border-chocolate pt-10 md:grid-cols-[1.2fr_1fr]">
-          <p className="poster text-[clamp(1.6rem,3.4vw,2.5rem)] text-chocolate">
+          <p className="poster text-[clamp(1.6rem,3.4vw,2.5rem)] leading-[1.08] text-chocolate">
             Beautiful, well located, and built for your family of 5+.
           </p>
           <p className="max-w-md text-sm leading-relaxed text-chocolate/70">

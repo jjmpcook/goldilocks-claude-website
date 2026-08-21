@@ -13,7 +13,7 @@ export function Destinations() {
         <div className="flex flex-wrap items-end justify-between gap-6 border-b-4 border-chocolate pb-6">
           <div>
             <p className="eyebrow text-coral">Browse trips for families of 5 by destination</p>
-            <h2 className="poster mt-4 text-[clamp(1.9rem,4.6vw,3.4rem)] text-chocolate">
+            <h2 className="poster mt-4 text-[clamp(1.9rem,4.6vw,3.4rem)] leading-[1.08] text-chocolate">
               Five cities, so far.
             </h2>
             <SketchUnderline className="mt-1 h-5 w-[min(18rem,70%)]" />
