@@ -41,22 +41,7 @@ function BookNow({ label = "Book now" }: { label?: string }) {
       >
         {label}
       </a>
-      <div className="flex items-center gap-3">
-        <ClientPortalLink />
-        <span className="text-xs text-chocolate/60">or</span>
-        <a
-          href="https://secure.foratravel.com/intake/goldilocks-travel/288Mcmr5XY"
-          className="inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
-        >
-          Send an inquiry
-        </a>
-        <a
-          href="mailto:justine.cook@fora.travel"
-          className="inline-block border-b border-chocolate/40 pb-1 text-xs tracking-[0.22em] text-chocolate/70 uppercase transition-colors hover:border-ember hover:text-ember"
-        >
-          Email Me
-        </a>
-      </div>
+      <ClientPortalLink />
     </div>
   );
 }
