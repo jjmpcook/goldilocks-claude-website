@@ -64,7 +64,7 @@ function WindowFrame({
   showMullions = true,
   className = "",
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   showMullions?: boolean;
   className?: string;
 }) {
