@@ -2,19 +2,23 @@ import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion } from "motion/react";
 
 import { destinations } from "@/data/site";
+import { CityIcon, SketchUnderline } from "@/components/annotations/CityIcons";
 
 export function Destinations() {
   const reduced = useReducedMotion() ?? false;
 
   return (
-    <section id="destinations" className="scroll-mt-24 bg-background py-20 md:py-28">
+    <section id="destinations" className="scroll-mt-24 bg-steel py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
-        <div className="flex flex-wrap items-end justify-between gap-6 border-b border-goldenrod/50 pb-6">
+        <div className="flex flex-wrap items-end justify-between gap-6 border-b border-ivory/25 pb-6">
           <div>
             <p className="eyebrow text-goldenrod">Browse trips for families of 5 by destination</p>
-            <h2 className="display mt-4 text-[clamp(2rem,4.6vw,3.5rem)]">Five cities, so far.</h2>
+            <h2 className="display mt-4 text-[clamp(2rem,4.6vw,3.5rem)] text-ivory">
+              Five cities, so far.
+            </h2>
+            <SketchUnderline className="mt-1 h-5 w-[min(18rem,70%)]" />
           </div>
-          <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
+          <p className="max-w-sm text-sm leading-relaxed text-ivory/70">
             Each city visited, measured and argued over — with the family-of-five rooms noted hotel
             by hotel. Added slowly, and only when a hotel earns its place.
           </p>
@@ -54,13 +58,18 @@ export function Destinations() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-chocolate/70 via-transparent to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-5">
-                    <h3 className="display text-[clamp(1.5rem,2.6vw,2.25rem)] text-ivory">
-                      {d.name}
-                    </h3>
-                    <p className="eyebrow mt-2 text-ivory/70">{d.hotels} hotels</p>
+                    <CityIcon
+                      slug={d.slug}
+                      delay={0.15}
+                      className="h-16 w-auto max-w-[70%] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] md:h-20"
+                    />
+                    <h3 className="sr-only">{d.name}</h3>
+                    <p className="eyebrow mt-3 text-ivory/80">
+                      {d.name} · {d.hotels} hotels
+                    </p>
                   </div>
                 </div>
-                <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground transition-colors group-hover:text-foreground">
+                <p className="mt-4 max-w-xs text-sm leading-relaxed text-ivory/70 transition-colors group-hover:text-ivory">
                   {d.note}
                 </p>
               </Link>
