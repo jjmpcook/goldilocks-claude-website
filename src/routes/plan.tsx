@@ -60,10 +60,6 @@ const perks = [
     label: "Welcome amenity",
     body: "Something small and genuine on arrival — a note, a plate for the table, an experience the hotel is proud of.",
   },
-  {
-    label: "No planning fee surprises",
-    body: "Hotel bookings through my preferred partner programs cost you the same rate as booking direct. The added value comes from the partnership, not from your budget.",
-  },
 ];
 
 const process = [
