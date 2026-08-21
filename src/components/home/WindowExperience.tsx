@@ -180,7 +180,7 @@ export function WindowExperience() {
                 style={{ scale: frameScale, willChange: "transform" }}
                 className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16"
               >
-                <div className="relative h-full w-full overflow-hidden rounded-t-[999px_120px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
+                <WindowFrame>
                   <div className="absolute inset-0 overflow-hidden">
                     {windowSequence.map((d, i) => (
                       <CityLayer
@@ -194,9 +194,6 @@ export function WindowExperience() {
                     ))}
                   </div>
 
-                  {/* soft light falling in from the glass */}
-                  <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_90px_rgba(0,0,0,0.35)]" />
-
                   {/* destination captions */}
                   <div className="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10">
                     {windowSequence.map((d, i) => (
@@ -209,7 +206,7 @@ export function WindowExperience() {
                       />
                     ))}
                   </div>
-                </div>
+                </WindowFrame>
               </motion.div>
 
               {/* the room we are standing in, revealed as the camera pulls back */}
