@@ -61,7 +61,7 @@ export function Pullback() {
 
         <div className="mt-14 grid gap-10 border-t border-ivory/15 pt-10 md:grid-cols-[1.2fr_1fr]">
           <p className="display text-[clamp(1.75rem,3.6vw,2.75rem)] text-ivory">
-            Beautiful, well located and your family of 5+ fits.
+            Beautiful, well located, and built for your family of 5+.
           </p>
           <p className="max-w-md text-sm leading-relaxed text-ivory/70">
             Every hotel on the list is measured against the same quiet question: where does the
