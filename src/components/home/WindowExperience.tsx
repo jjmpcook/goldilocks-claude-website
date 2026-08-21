@@ -72,7 +72,6 @@ function WindowFrame({
         "relative h-full w-full overflow-hidden rounded-t-[999px_120px]",
         "border-[10px] border-chocolate md:border-[14px]",
         "shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]",
-        "ring-1 ring-inset ring-ivory/20",
         className,
       ].join(" ")}
     >
