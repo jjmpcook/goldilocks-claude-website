@@ -54,7 +54,7 @@ export function CityIcon({
   delay = 0,
 }: CityIconProps & { slug: string }) {
   const reduced = useReducedMotion() ?? false;
-  const d = paths[slug] ?? paths.paris;
+  const d = paths[slug] ?? paths["paris"] ?? [];
 
   return (
     <svg
