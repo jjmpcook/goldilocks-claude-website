@@ -165,7 +165,6 @@ export function WindowExperience() {
                         index={i}
                         total={windowSequence.length}
                         name={d.name}
-                        note={d.windowNote}
                       />
                     ))}
                   </div>
