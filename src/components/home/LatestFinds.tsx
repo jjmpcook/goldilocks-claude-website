@@ -78,6 +78,15 @@ export function LatestFinds() {
             </motion.article>
           ))}
         </div>
+
+        <div className="mt-12 flex justify-center">
+          <Link
+            to="/book"
+            className="inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
+          >
+            Explore the List
+          </Link>
+        </div>
       </div>
     </section>
   );

@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion } from "motion/react";
 
 import floorplan from "@/assets/floorplan-waterfront.png.asset.json";
@@ -70,6 +71,12 @@ export function Pullback() {
             layouts, floor plan by floor plan.
           </p>
         </div>
+        <Link
+          to="/book"
+          className="mt-10 inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
+        >
+          Explore the List
+        </Link>
       </div>
     </section>
   );
