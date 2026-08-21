@@ -107,11 +107,10 @@ export function WindowExperience() {
 
   return (
     <>
-      <PosterHero />
-      <div ref={ref} className="relative h-[520vh] bg-mint">
-        <div className="sticky top-0 h-screen overflow-hidden bg-mint">
-          <div className="mx-auto h-full max-w-5xl px-6 pb-16 md:pb-20">
-            <div className="relative h-full overflow-hidden border-8 border-chocolate bg-chocolate">
+      <div ref={ref} className="relative h-[520vh] bg-chocolate">
+        <div className="sticky top-0 h-screen overflow-hidden bg-chocolate">
+          <div className="h-full">
+            <div className="relative h-full overflow-hidden bg-chocolate">
               {/* the room we are standing in, revealed on pullback */}
               <motion.img
                 src={heroRoom}
@@ -161,6 +160,8 @@ export function WindowExperience() {
                   ))}
                 </div>
               </motion.div>
+
+              <HeroCopy />
             </div>
           </div>
         </div>
