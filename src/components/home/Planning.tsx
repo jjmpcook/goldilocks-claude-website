@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-import planningImg from "@/assets/planning.jpg";
+import familyPhoto from "@/assets/family-photo.png.asset.json";
 
 export function Planning() {
   return (
@@ -8,14 +8,18 @@ export function Planning() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1fr_1.1fr] md:py-28">
         <div className="relative">
           <img
-            src={planningImg}
-            alt="A travel notebook, pen and folded map on a linen surface"
+            src={familyPhoto.url}
+            alt="Justine Cook with her family of five by a lake in the French Alps"
             loading="lazy"
-            width={1280}
-            height={1280}
+            width={1456}
+            height={1092}
             className="w-full object-cover"
           />
+          <p className="mt-4 text-xs tracking-[0.18em] text-ivory/60 uppercase">
+            Us, five of us, Annecy
+          </p>
         </div>
+
 
         <div>
           <p className="eyebrow text-goldenrod">Travel planning</p>
@@ -28,9 +32,11 @@ export function Planning() {
             the shape of the days around them.
           </p>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-ivory/80">
-            It's consultative rather than concierge — you'll get opinions, floor plans and a plan
-            you can actually follow.
+            It's consultative rather than concierge — and where a hotel is a preferred partner, the
+            same room comes with daily breakfast, a hotel or food and beverage credit, and a
+            category upgrade when it's available.
           </p>
+
           <Link
             to="/plan"
             className="mt-8 inline-block border-b border-goldenrod pb-1 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:border-ivory hover:text-goldenrod"
