@@ -60,8 +60,7 @@ function HeroCopy() {
         Everyone fits.
       </h1>
       <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">
-        Hotels I have checked against a family of five — connecting rooms, family suites and real
-        floor plans in Paris, New York, London, San Francisco and Tokyo.
+        Connecting rooms, family suites, and real floor plans — in the cities families love most.
       </p>
       <a
         href="#destinations"
