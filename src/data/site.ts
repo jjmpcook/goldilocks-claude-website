@@ -7,6 +7,10 @@ import parisIcon from "@/assets/icon-paris-v2.png.asset.json";
 import newYorkIcon from "@/assets/icon-new-york-v2.png.asset.json";
 import londonIcon from "@/assets/icon-london-color-notext.png";
 import londonSketch from "@/assets/london-sketch-plaque.png.asset.json";
+import parisSketch from "@/assets/paris-sketch-plaque.png.asset.json";
+import newYorkSketch from "@/assets/new-york-sketch-plaque.png.asset.json";
+import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png.asset.json";
+import tokyoSketch from "@/assets/tokyo-sketch-plaque.png.asset.json";
 import sanFranciscoIcon from "@/assets/sketch-san-francisco.png.asset.json";
 import tokyoIcon from "@/assets/sketch-tokyo.png.asset.json";
 import storyOneImg from "@/assets/story-one.jpg";
@@ -34,8 +38,10 @@ export const destinations: Destination[] = [
     name: "Paris",
     country: "France",
     image: parisImg,
+    homeImage: parisSketch.url,
     icon: parisIcon.url,
     block: "bg-mint",
+    homeBlock: "bg-mint",
     note: "Where the family rooms live behind the quietest courtyards.",
     windowNote: "Zinc roofs, first light",
     hotels: 14,
@@ -45,8 +51,10 @@ export const destinations: Destination[] = [
     name: "New York",
     country: "United States",
     image: newYorkImg,
+    homeImage: newYorkSketch.url,
     icon: newYorkIcon.url,
     block: "bg-mustard",
+    homeBlock: "bg-blush",
     note: "Two bathrooms is the whole game here. A few places manage it.",
     windowNote: "Water towers, late gold",
     hotels: 11,
@@ -69,8 +77,10 @@ export const destinations: Destination[] = [
     name: "San Francisco",
     country: "United States",
     image: sanFranciscoImg,
+    homeImage: sanFranciscoSketch.url,
     icon: sanFranciscoIcon.url,
     block: "bg-blush",
+    homeBlock: "bg-cream",
     note: "Hill-top suites with real living rooms, if you know where to look.",
     windowNote: "Bay windows, fog rolling",
     hotels: 8,
@@ -80,8 +90,10 @@ export const destinations: Destination[] = [
     name: "Tokyo",
     country: "Japan",
     image: tokyoImg,
+    homeImage: tokyoSketch.url,
     icon: tokyoIcon.url,
     block: "bg-cream",
+    homeBlock: "bg-mint",
     note: "Small by design — which makes the ones that fit five extraordinary.",
     windowNote: "Backstreets, blue hour",
     hotels: 9,
