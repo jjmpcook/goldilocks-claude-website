@@ -63,7 +63,7 @@ function StaticWindow() {
       <div className="absolute inset-0 bg-chocolate/45" />
       <div className="relative mx-auto flex min-h-[88vh] max-w-5xl flex-col justify-end px-6 pb-24 pt-40">
         <p className="eyebrow text-goldenrod">A curated list of trips for families of 5</p>
-        <h1 className="display mt-6 max-w-3xl text-[clamp(2.75rem,8vw,6rem)] text-ivory">
+        <h1 className="poster mt-6 max-w-3xl text-[clamp(2.5rem,7.5vw,5.5rem)] text-ivory">
           Beautiful hotels. Everyone fits.
         </h1>
         <a
@@ -154,7 +154,7 @@ export function WindowExperience() {
           className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center bg-[radial-gradient(ellipse_at_50%_50%,rgba(47,41,42,0.34),transparent_62%)] px-6 text-center"
         >
           <p className="eyebrow text-goldenrod">A curated list of trips for families of 5</p>
-          <h1 className="display mt-6 max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-ivory [text-shadow:0_2px_24px_rgba(47,41,42,0.55)]">
+          <h1 className="poster mt-6 max-w-4xl text-[clamp(2.5rem,7vw,6rem)] text-ivory [text-shadow:0_2px_24px_rgba(47,41,42,0.55)]">
             Beautiful hotels.
             <br />
             Everyone fits.
@@ -198,7 +198,7 @@ function CityCaption({
   return (
     <motion.div style={{ opacity, y }} className="absolute bottom-6 left-6 md:bottom-10 md:left-10">
       <p className="eyebrow text-goldenrod">{note}</p>
-      <p className="display mt-2 text-[clamp(1.75rem,4vw,3rem)] text-ivory">{name}</p>
+      <p className="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">{name}</p>
     </motion.div>
   );
 }
