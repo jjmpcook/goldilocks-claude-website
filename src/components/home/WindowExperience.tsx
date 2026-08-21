@@ -53,7 +53,7 @@ function HeroCopy() {
   return (
     <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-32 pb-16 text-center md:pt-40">
       <p className="eyebrow text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">A curated list of trips for families of 5</p>
-      <h1 className="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] leading-[1.05] text-ember">
+      <h1 className="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] leading-[1.08] text-ember">
         Beautiful hotels.
         <br />
         Everyone fits.
