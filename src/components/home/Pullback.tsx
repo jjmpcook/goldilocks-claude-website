@@ -66,7 +66,8 @@ export function Pullback() {
           <p className="max-w-md text-sm leading-relaxed text-ivory/70">
             Every hotel on the list is measured against the same quiet question: where does the
             fifth person actually sleep? Not a cot wedged by the bathroom door — a real bed, in a
-            room you'd be glad to wake up in.
+            room you'd be glad to wake up in. Connecting rooms, family suites and true five-sleeper
+            layouts, floor plan by floor plan.
           </p>
         </div>
       </div>
