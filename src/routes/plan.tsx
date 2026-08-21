@@ -136,7 +136,7 @@ export function PlanPage() {
         <section className="bg-cream">
           <div className="mx-auto max-w-6xl px-6 py-20 text-center md:py-28">
             <p className="eyebrow text-coral">What comes with the room</p>
-            <h2 className="poster mx-auto mt-5 max-w-3xl text-[clamp(1.9rem,5vw,3.6rem)] text-chocolate">
+            <h2 className="poster mx-auto mt-5 max-w-3xl text-[clamp(1.9rem,5vw,3.6rem)] leading-[1.08] text-chocolate">
               Value you can count
             </h2>
             <p className="mx-auto mt-6 max-w-2xl text-sm leading-relaxed text-chocolate/70">
@@ -161,7 +161,7 @@ export function PlanPage() {
                     ][i % 5]
                   }`}
                 >
-                  <h3 className="poster text-2xl text-chocolate">{perk.label}</h3>
+                  <h3 className="poster text-2xl leading-[1.08] text-chocolate">{perk.label}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-chocolate/80">{perk.body}</p>
                 </div>
               ))}
@@ -184,7 +184,7 @@ export function PlanPage() {
             </div>
             <div>
               <p className="eyebrow text-coral">Who plans your trip</p>
-              <h2 className="poster mt-5 text-[clamp(1.9rem,4.4vw,3.2rem)] text-chocolate">
+              <h2 className="poster mt-5 text-[clamp(1.9rem,4.4vw,3.2rem)] leading-[1.08] text-chocolate">
                 Built for families of five, from someone raising one.
               </h2>
               <p className="mt-6 max-w-md text-sm leading-relaxed text-chocolate/80">
@@ -209,14 +209,14 @@ export function PlanPage() {
         <section className="bg-cream">
           <div className="mx-auto max-w-6xl px-6 py-20 text-center md:py-28">
             <p className="eyebrow text-coral">How it works</p>
-            <h2 className="poster mx-auto mt-5 max-w-2xl text-[clamp(1.9rem,5vw,3.6rem)] text-chocolate">
+            <h2 className="poster mx-auto mt-5 max-w-2xl text-[clamp(1.9rem,5vw,3.6rem)] leading-[1.08] text-chocolate">
               Three steps
             </h2>
             <div className="mt-14 grid gap-10 text-left md:grid-cols-3">
               {process.map((s) => (
                 <div key={s.step} className="border-t-4 border-chocolate pt-6">
                   <p className="poster text-4xl text-ember">{s.step}</p>
-                  <h3 className="poster mt-3 text-xl text-chocolate">{s.title}</h3>
+                  <h3 className="poster mt-3 text-xl leading-[1.08] text-chocolate">{s.title}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-chocolate/70">{s.body}</p>
                 </div>
               ))}
@@ -227,7 +227,7 @@ export function PlanPage() {
         {/* CTA */}
         <section className="bg-mustard">
           <div className="mx-auto max-w-3xl px-6 py-20 text-center md:py-28">
-            <h2 className="poster text-[clamp(2rem,6vw,4rem)] text-chocolate">
+            <h2 className="poster text-[clamp(2rem,6vw,4rem)] leading-[1.08] text-chocolate">
               Tell me where you're going
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-chocolate/75">
