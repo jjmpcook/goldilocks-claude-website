@@ -49,50 +49,43 @@ function CityLayer({
   );
 }
 
-function PosterHero() {
+function HeroCopy() {
   return (
-    <section className="relative isolate overflow-hidden bg-mint">
-      <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
-        <p className="eyebrow text-chocolate/70">A curated list of trips for families of 5</p>
-        <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] text-ember">
-          Beautiful hotels.
-          <br />
-          Everyone fits.
-        </h1>
-        <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-chocolate/80">
-          Hotels I have checked against a family of five — connecting rooms, family suites and real
-          floor plans in Paris, New York, London, San Francisco and Tokyo.
-        </p>
-        <a
-          href="#destinations"
-          className="mt-9 inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
-        >
-          Explore the List
-        </a>
-      </div>
-    </section>
+    <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-32 text-center md:pt-40">
+      <p className="eyebrow text-ivory/80">A curated list of trips for families of 5</p>
+      <h1 className="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] text-ember drop-shadow-[0_2px_18px_rgba(0,0,0,0.45)]">
+        Beautiful hotels.
+        <br />
+        Everyone fits.
+      </h1>
+      <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ivory/85 drop-shadow-[0_1px_10px_rgba(0,0,0,0.5)]">
+        Hotels I have checked against a family of five — connecting rooms, family suites and real
+        floor plans in Paris, New York, London, San Francisco and Tokyo.
+      </p>
+      <a
+        href="#destinations"
+        className="pointer-events-auto mt-8 inline-block bg-ivory px-7 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-ember hover:text-ivory"
+      >
+        Explore the List
+      </a>
+    </div>
   );
 }
 
 function StaticWindow() {
   const first = destinations[0]!;
   return (
-    <>
-      <PosterHero />
-      <section className="bg-mint">
-        <div className="mx-auto max-w-5xl px-6 pb-16 md:pb-20">
-          <div className="border-8 border-chocolate">
-            <img
-              src={first.image}
-              alt={`View over ${first.name}`}
-              width={1024}
-              height={1536}
-              className="h-[46vh] w-full object-cover md:h-[62vh]"
-            />
-          </div>
-        </div>
-      </section>
-    </>
+    <section className="relative h-screen overflow-hidden bg-chocolate">
+      <img
+        src={first.image}
+        alt={`View over ${first.name}`}
+        width={1024}
+        height={1536}
+        className="absolute inset-0 h-full w-full object-cover"
+      />
+      <div className="absolute inset-0 bg-chocolate/35" />
+      <HeroCopy />
+    </section>
   );
 }
 
