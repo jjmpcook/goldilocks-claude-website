@@ -128,38 +128,44 @@ export function WindowExperience() {
                 className="absolute inset-0 bg-chocolate"
               />
 
-              {/* the window */}
+              {/* the window we are looking out of */}
               <motion.div
                 style={{ scale: frameScale, willChange: "transform" }}
-                className="absolute inset-0 overflow-hidden"
+                className="absolute inset-x-4 top-20 bottom-10 md:inset-x-16 md:top-24 md:bottom-16"
               >
-                <div className="absolute inset-0 overflow-hidden">
-                  {destinations.map((d, i) => (
-                    <CityLayer
-                      key={d.slug}
-                      progress={scrollYProgress}
-                      index={i}
-                      total={destinations.length}
-                      image={d.image}
-                      name={d.name}
-                    />
-                  ))}
-                </div>
+                <div className="relative h-full w-full overflow-hidden rounded-t-[999px_180px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
+                  <div className="absolute inset-0 overflow-hidden">
+                    {destinations.map((d, i) => (
+                      <CityLayer
+                        key={d.slug}
+                        progress={scrollYProgress}
+                        index={i}
+                        total={destinations.length}
+                        image={d.image}
+                        name={d.name}
+                      />
+                    ))}
+                  </div>
 
-                {/* destination captions */}
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10">
-                  {destinations.map((d, i) => (
-                    <CityCaption
-                      key={d.slug}
-                      progress={scrollYProgress}
-                      index={i}
-                      total={destinations.length}
-                      name={d.name}
-                      note={d.windowNote}
-                    />
-                  ))}
+                  {/* soft light falling in from the glass */}
+                  <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_90px_rgba(0,0,0,0.35)]" />
+
+                  {/* destination captions */}
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10">
+                    {destinations.map((d, i) => (
+                      <CityCaption
+                        key={d.slug}
+                        progress={scrollYProgress}
+                        index={i}
+                        total={destinations.length}
+                        name={d.name}
+                        note={d.windowNote}
+                      />
+                    ))}
+                  </div>
                 </div>
               </motion.div>
+
 
               <HeroCopy />
             </div>
