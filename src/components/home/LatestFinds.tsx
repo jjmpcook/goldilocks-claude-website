@@ -25,7 +25,7 @@ export function LatestFinds() {
           </Link>
           <div>
             <p className="eyebrow text-ember">Latest finds — featured</p>
-            <h2 className="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] text-chocolate">
+            <h2 className="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] leading-[1.08] text-chocolate">
               {featuredStory.title}
             </h2>
             <p className="mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">
@@ -45,7 +45,7 @@ export function LatestFinds() {
 
       <div className="mx-auto max-w-6xl px-6 pt-16 md:pt-24">
         <div className="flex items-end justify-between border-b-4 border-chocolate pb-6">
-          <h2 className="poster text-[clamp(1.6rem,3.4vw,2.6rem)] text-chocolate">More recent finds</h2>
+          <h2 className="poster text-[clamp(1.6rem,3.4vw,2.6rem)] leading-[1.08] text-chocolate">More recent finds</h2>
           <p className="eyebrow text-muted-foreground">Updated monthly</p>
         </div>
 
@@ -71,7 +71,7 @@ export function LatestFinds() {
                   />
                 </div>
                 <p className="eyebrow mt-5 text-goldenrod">{s.city}</p>
-                <h3 className="poster mt-3 text-[clamp(1.25rem,2.2vw,1.6rem)] text-chocolate">{s.title}</h3>
+                <h3 className="poster mt-3 text-[clamp(1.25rem,2.2vw,1.6rem)] leading-[1.08] text-chocolate">{s.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.excerpt}</p>
                 <p className="hand mt-4 text-steel">{s.fitNote}</p>
               </Link>

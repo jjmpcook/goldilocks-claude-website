@@ -23,7 +23,7 @@ export function Planning() {
 
         <div>
           <p className="eyebrow text-coral">Travel planning</p>
-          <h2 className="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] text-chocolate">
+          <h2 className="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] leading-[1.08] text-chocolate">
             When you value the research, but your time is better spent elsewhere.
           </h2>
           <p className="mt-6 max-w-md text-sm leading-relaxed text-chocolate/80">
