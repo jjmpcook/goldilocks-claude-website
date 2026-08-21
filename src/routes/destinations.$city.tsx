@@ -32,6 +32,14 @@ export const Route = createFileRoute("/destinations/$city")({
   component: DestinationPage,
 });
 
+const blockClasses: Record<string, string> = {
+  "bg-mint": "bg-mint",
+  "bg-mustard": "bg-mustard",
+  "bg-sky-pastel": "bg-sky-pastel",
+  "bg-blush": "bg-blush",
+  "bg-cream": "bg-cream",
+};
+
 function DestinationPage() {
   const { destination } = Route.useLoaderData();
 
@@ -49,7 +57,7 @@ function DestinationPage() {
         {/* Split-screen poster hero */}
         <section className="grid md:grid-cols-2">
           <div
-            className={`${destination.block} flex flex-col justify-center px-6 pt-36 pb-14 md:px-12 md:pt-40 md:pb-20`}
+            className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col justify-center px-6 pt-36 pb-14 md:px-12 md:pt-40 md:pb-20`}
           >
             <p className="eyebrow text-chocolate/70">{destination.country}</p>
             <h1 className="poster mt-5 text-[clamp(2.8rem,8vw,5.5rem)] leading-[1.08] text-ember">
