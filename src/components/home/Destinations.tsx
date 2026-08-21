@@ -61,7 +61,7 @@ export function Destinations() {
                     <CityIcon
                       slug={d.slug}
                       delay={0.15}
-                      className="h-16 w-auto max-w-[70%] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] md:h-20"
+                      className="h-24 w-auto max-w-[80%] drop-shadow-[0_2px_12px_rgba(0,0,0,0.55)] md:h-28"
                     />
                     <h3 className="sr-only">{d.name}</h3>
                     <p className="eyebrow mt-3 text-ivory/80">
