@@ -3,6 +3,11 @@ import newYorkImg from "@/assets/city-newyork.jpg";
 import londonImg from "@/assets/city-london.jpg";
 import sanFranciscoImg from "@/assets/city-sanfrancisco.jpg";
 import tokyoImg from "@/assets/city-tokyo.jpg";
+import parisIcon from "@/assets/icon-paris.png.asset.json";
+import newYorkIcon from "@/assets/icon-new-york.png.asset.json";
+import londonIcon from "@/assets/icon-london.png.asset.json";
+import sanFranciscoIcon from "@/assets/icon-san-francisco.png.asset.json";
+import tokyoIcon from "@/assets/icon-tokyo.png.asset.json";
 import storyOneImg from "@/assets/story-one.jpg";
 import storyTwoImg from "@/assets/story-two.jpg";
 import storyThreeImg from "@/assets/story-three.jpg";
@@ -13,6 +18,8 @@ export type Destination = {
   name: string;
   country: string;
   image: string;
+  icon: string;
+  block: string;
   note: string;
   windowNote: string;
   hotels: number;
@@ -24,6 +31,8 @@ export const destinations: Destination[] = [
     name: "Paris",
     country: "France",
     image: parisImg,
+    icon: parisIcon.url,
+    block: "bg-mint",
     note: "Where the family rooms live behind the quietest courtyards.",
     windowNote: "Zinc roofs, first light",
     hotels: 14,
@@ -33,6 +42,8 @@ export const destinations: Destination[] = [
     name: "New York",
     country: "United States",
     image: newYorkImg,
+    icon: newYorkIcon.url,
+    block: "bg-mustard",
     note: "Two bathrooms is the whole game here. A few places manage it.",
     windowNote: "Water towers, late gold",
     hotels: 11,
@@ -42,6 +53,8 @@ export const destinations: Destination[] = [
     name: "London",
     country: "United Kingdom",
     image: londonImg,
+    icon: londonIcon.url,
+    block: "bg-sky-pastel",
     note: "Georgian proportions, and the rare fifth bed that isn't a cot.",
     windowNote: "Stucco terraces, soft mist",
     hotels: 12,
@@ -51,6 +64,8 @@ export const destinations: Destination[] = [
     name: "San Francisco",
     country: "United States",
     image: sanFranciscoImg,
+    icon: sanFranciscoIcon.url,
+    block: "bg-blush",
     note: "Hill-top suites with real living rooms, if you know where to look.",
     windowNote: "Bay windows, fog rolling",
     hotels: 8,
@@ -60,6 +75,8 @@ export const destinations: Destination[] = [
     name: "Tokyo",
     country: "Japan",
     image: tokyoImg,
+    icon: tokyoIcon.url,
+    block: "bg-cream",
     note: "Small by design — which makes the ones that fit five extraordinary.",
     windowNote: "Backstreets, blue hour",
     hotels: 9,
