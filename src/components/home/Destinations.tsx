@@ -38,15 +38,24 @@ export function Destinations() {
               ].join(" ")}
             >
               <Link to="/destinations/$city" params={{ city: d.slug }} className="block">
-                <div className="relative overflow-hidden border-4 border-chocolate bg-muted">
+                <div
+                  className={[
+                    "relative overflow-hidden border-4 border-chocolate",
+                    d.homeImage ? d.block.replace("bg-", "bg-") : "bg-muted",
+                  ].join(" ")}
+                  style={{ backgroundColor: d.homeImage ? undefined : undefined }}
+                >
                   <img
-                    src={d.image}
+                    src={d.homeImage ?? d.image}
                     alt={`${d.name}, ${d.country}`}
                     loading="lazy"
                     width={1024}
                     height={1536}
                     className={[
-                      "w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]",
+                      "w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]",
+                      d.homeImage
+                        ? "h-[58vh] min-h-[380px] object-contain p-6 md:p-8"
+                        : "object-cover",
                       i === 0
                         ? "h-[58vh] min-h-[380px]"
                         : i === 4
@@ -54,13 +63,15 @@ export function Destinations() {
                           : "h-[42vh] min-h-[300px]",
                     ].join(" ")}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-chocolate/70 via-transparent to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-5">
-                    <h3 className="poster text-2xl text-ivory">{d.name}</h3>
-                    <p className="eyebrow mt-1 text-ivory/80">
-                      {d.hotels} hotels
-                    </p>
-                  </div>
+                  {!d.homeImage && (
+                    <>
+                      <div className="absolute inset-0 bg-gradient-to-t from-chocolate/70 via-transparent to-transparent" />
+                      <div className="absolute inset-x-0 bottom-0 p-5">
+                        <h3 className="poster text-2xl text-ivory">{d.name}</h3>
+                        <p className="eyebrow mt-1 text-ivory/80">{d.hotels} hotels</p>
+                      </div>
+                    </>
+                  )}
                 </div>
                 <p className="mt-4 max-w-xs text-sm leading-relaxed text-chocolate/70 transition-colors group-hover:text-chocolate">
                   {d.note}
