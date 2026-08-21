@@ -75,6 +75,7 @@ export const destinations: Destination[] = [
     name: "Tokyo",
     country: "Japan",
     image: tokyoImg,
+    icon: tokyoIcon.url,
     block: "bg-cream",
     note: "Small by design — which makes the ones that fit five extraordinary.",
     windowNote: "Backstreets, blue hour",
