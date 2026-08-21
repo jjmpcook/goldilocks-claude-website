@@ -67,21 +67,8 @@ function WindowFrame({
   className?: string;
 }) {
   return (
-    <div
-      className={[
-        "relative h-full w-full overflow-hidden rounded-t-[999px_120px]",
-        "border-[10px] border-chocolate md:border-[14px]",
-        "shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)]",
-        className,
-      ].join(" ")}
-    >
-      {/* glass reflection / atmospheric sheen */}
-      <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-tr from-ivory/5 via-transparent to-ivory/10" />
-
+    <div className={["relative h-full w-full overflow-hidden", className].join(" ")}>
       {children}
-
-      {/* window sill / ledge */}
-      <div className="pointer-events-none absolute -bottom-3 -left-5 -right-5 z-30 h-6 rounded-sm bg-chocolate shadow-[0_8px_20px_rgba(0,0,0,0.35)] md:-bottom-4 md:-left-8 md:-right-8 md:h-8" />
     </div>
   );
 }
