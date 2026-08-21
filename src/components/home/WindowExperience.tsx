@@ -116,22 +116,11 @@ export function WindowExperience() {
         <div className="sticky top-0 h-screen overflow-hidden bg-chocolate">
           <div className="h-full">
             <div className="relative h-full overflow-hidden bg-chocolate">
-              {/* the room we are standing in, revealed on pullback */}
-              <motion.img
-                src={heroRoom}
-                alt=""
-                aria-hidden="true"
-                width={1920}
-                height={1088}
-                loading="lazy"
-                decoding="async"
-                style={{ opacity: roomOpacity, willChange: "opacity" }}
-                className="absolute inset-0 h-full w-full object-cover"
-              />
               <motion.div
                 style={{ opacity: wallOpacity }}
                 className="absolute inset-0 bg-chocolate"
               />
+
 
               {/* the window we are looking out of */}
               <motion.div
