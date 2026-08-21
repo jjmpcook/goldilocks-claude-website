@@ -7,12 +7,12 @@ export function LatestFinds() {
   const reduced = useReducedMotion() ?? false;
 
   return (
-    <section className="bg-background pb-24 md:pb-32">
+    <section className="bg-cream pb-24 md:pb-32">
       {/* featured spread */}
-      <div className="border-y border-goldenrod/40 bg-background">
+      <div className="border-y-4 border-chocolate bg-cream">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-2 md:py-24">
           <Link to="/stories/$slug" params={{ slug: featuredStory.slug }} className="group block">
-            <div className="overflow-hidden">
+            <div className="overflow-hidden border-8 border-chocolate">
               <img
                 src={featuredStory.image}
                 alt={featuredStory.title}
@@ -25,7 +25,7 @@ export function LatestFinds() {
           </Link>
           <div>
             <p className="eyebrow text-ember">Latest finds — featured</p>
-            <h2 className="display mt-5 text-[clamp(1.9rem,4vw,3.1rem)]">
+            <h2 className="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] text-chocolate">
               {featuredStory.title}
             </h2>
             <p className="mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">
@@ -44,8 +44,8 @@ export function LatestFinds() {
       </div>
 
       <div className="mx-auto max-w-6xl px-6 pt-16 md:pt-24">
-        <div className="flex items-end justify-between border-b border-goldenrod/50 pb-6">
-          <h2 className="display text-[clamp(1.75rem,3.4vw,2.75rem)]">More recent finds</h2>
+        <div className="flex items-end justify-between border-b-4 border-chocolate pb-6">
+          <h2 className="poster text-[clamp(1.6rem,3.4vw,2.6rem)] text-chocolate">More recent finds</h2>
           <p className="eyebrow text-muted-foreground">Updated monthly</p>
         </div>
 
@@ -60,7 +60,7 @@ export function LatestFinds() {
               className="group"
             >
               <Link to="/stories/$slug" params={{ slug: s.slug }} className="block">
-                <div className="overflow-hidden bg-muted">
+                <div className="overflow-hidden border-4 border-chocolate bg-muted">
                   <img
                     src={s.image}
                     alt={s.title}
@@ -71,7 +71,7 @@ export function LatestFinds() {
                   />
                 </div>
                 <p className="eyebrow mt-5 text-goldenrod">{s.city}</p>
-                <h3 className="display mt-3 text-[clamp(1.35rem,2.2vw,1.75rem)]">{s.title}</h3>
+                <h3 className="poster mt-3 text-[clamp(1.25rem,2.2vw,1.6rem)] text-chocolate">{s.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.excerpt}</p>
                 <p className="hand mt-4 text-steel">{s.fitNote}</p>
               </Link>

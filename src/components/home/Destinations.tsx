@@ -8,17 +8,17 @@ export function Destinations() {
   const reduced = useReducedMotion() ?? false;
 
   return (
-    <section id="destinations" className="scroll-mt-24 bg-steel py-20 md:py-28">
+    <section id="destinations" className="scroll-mt-24 bg-sky-pastel py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
-        <div className="flex flex-wrap items-end justify-between gap-6 border-b border-ivory/25 pb-6">
+        <div className="flex flex-wrap items-end justify-between gap-6 border-b-4 border-chocolate pb-6">
           <div>
-            <p className="eyebrow text-goldenrod">Browse trips for families of 5 by destination</p>
-            <h2 className="display mt-4 text-[clamp(2rem,4.6vw,3.5rem)] text-ivory">
+            <p className="eyebrow text-coral">Browse trips for families of 5 by destination</p>
+            <h2 className="poster mt-4 text-[clamp(1.9rem,4.6vw,3.4rem)] text-chocolate">
               Five cities, so far.
             </h2>
             <SketchUnderline className="mt-1 h-5 w-[min(18rem,70%)]" />
           </div>
-          <p className="max-w-sm text-sm leading-relaxed text-ivory/70">
+          <p className="max-w-sm text-sm leading-relaxed text-chocolate/70">
             Each city visited, measured and argued over — with the family-of-five rooms noted hotel
             by hotel. Added slowly, and only when a hotel earns its place.
           </p>
@@ -40,7 +40,7 @@ export function Destinations() {
               ].join(" ")}
             >
               <Link to="/destinations/$city" params={{ city: d.slug }} className="block">
-                <div className="relative overflow-hidden bg-muted">
+                <div className="relative overflow-hidden border-4 border-chocolate bg-muted">
                   <img
                     src={d.image}
                     alt={`${d.name}, ${d.country}`}
@@ -69,7 +69,7 @@ export function Destinations() {
                     </p>
                   </div>
                 </div>
-                <p className="mt-4 max-w-xs text-sm leading-relaxed text-ivory/70 transition-colors group-hover:text-ivory">
+                <p className="mt-4 max-w-xs text-sm leading-relaxed text-chocolate/70 transition-colors group-hover:text-chocolate">
                   {d.note}
                 </p>
               </Link>

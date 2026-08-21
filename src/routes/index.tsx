@@ -45,7 +45,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <>
+    <div className="wes">
       <SiteHeader />
       <main>
         <WindowExperience />
@@ -53,14 +53,14 @@ function Index() {
         <Destinations />
         <LatestFinds />
         <Planning />
-        <section className="bg-chocolate">
+        <section className="bg-mustard">
           <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 py-14 md:flex-row md:items-center">
             <div>
-              <p className="eyebrow text-goldenrod">Book directly</p>
-              <h2 className="display mt-3 max-w-2xl text-[clamp(1.5rem,3vw,2.25rem)] text-ivory">
+              <p className="eyebrow text-coral">Book directly</p>
+              <h2 className="poster mt-3 max-w-2xl text-[clamp(1.5rem,3vw,2.25rem)] text-chocolate">
                 Already found the room you want?
               </h2>
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-ivory/70">
+              <p className="mt-3 max-w-xl text-sm leading-relaxed text-chocolate/80">
                 Hotels booked through the portal come with the same preferred-partner perks at the same rate as booking direct.
               </p>
             </div>
@@ -69,6 +69,6 @@ function Index() {
         </section>
       </main>
       <SiteFooter />
-    </>
+    </div>
   );
 }

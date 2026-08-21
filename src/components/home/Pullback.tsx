@@ -8,10 +8,10 @@ export function Pullback() {
   const reduced = useReducedMotion() ?? false;
 
   return (
-    <section className="relative bg-chocolate py-20 md:py-28">
+    <section className="relative bg-cream py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="eyebrow text-goldenrod">The detail no one puts in the brochure</p>
-        <h2 className="display mt-5 max-w-2xl text-[clamp(2rem,4.6vw,3.5rem)] text-ivory">
+        <p className="eyebrow text-coral">The detail no one puts in the brochure</p>
+        <h2 className="poster mt-5 max-w-2xl text-[clamp(1.9rem,4.6vw,3.4rem)] text-chocolate">
           A beautiful view is easy. A room that fits everyone is not.
         </h2>
 
@@ -27,9 +27,9 @@ export function Pullback() {
               src={floorplan.url}
               alt="Floor plan of connecting waterfront rooms: a king room and a two-queen room"
               loading="lazy"
-              className="w-full bg-ivory object-contain"
+              className="w-full border-8 border-chocolate bg-ivory object-contain"
             />
-            <figcaption className="mt-3 text-xs tracking-[0.18em] text-ivory/60 uppercase">
+            <figcaption className="mt-3 text-xs tracking-[0.18em] text-chocolate/60 uppercase">
               Connecting: king + two queens
             </figcaption>
           </figure>
@@ -39,9 +39,9 @@ export function Pullback() {
               src={roomTwoQueens.url}
               alt="Hotel room with two queen beds and a bay view window"
               loading="lazy"
-              className="w-full object-cover"
+              className="w-full border-8 border-chocolate object-cover"
             />
-            <figcaption className="mt-3 text-xs tracking-[0.18em] text-ivory/60 uppercase">
+            <figcaption className="mt-3 text-xs tracking-[0.18em] text-chocolate/60 uppercase">
               Two queens — the kids' side
             </figcaption>
           </figure>
@@ -51,19 +51,19 @@ export function Pullback() {
               src={roomKing.url}
               alt="Hotel room with a king bed and a window sofa"
               loading="lazy"
-              className="w-full object-cover"
+              className="w-full border-8 border-chocolate object-cover"
             />
-            <figcaption className="mt-3 text-xs tracking-[0.18em] text-ivory/60 uppercase">
+            <figcaption className="mt-3 text-xs tracking-[0.18em] text-chocolate/60 uppercase">
               King, with a full-length window sofa
             </figcaption>
           </figure>
         </motion.div>
 
-        <div className="mt-14 grid gap-10 border-t border-ivory/15 pt-10 md:grid-cols-[1.2fr_1fr]">
-          <p className="display text-[clamp(1.75rem,3.6vw,2.75rem)] text-ivory">
+        <div className="mt-14 grid gap-10 border-t-4 border-chocolate pt-10 md:grid-cols-[1.2fr_1fr]">
+          <p className="poster text-[clamp(1.6rem,3.4vw,2.5rem)] text-chocolate">
             Beautiful, well located, and built for your family of 5+.
           </p>
-          <p className="max-w-md text-sm leading-relaxed text-ivory/70">
+          <p className="max-w-md text-sm leading-relaxed text-chocolate/70">
             Every hotel on the list is measured against the same quiet question: where does the
             fifth person actually sleep? Not a cot wedged by the bathroom door — a real bed, in a
             room you'd be glad to wake up in. Connecting rooms, family suites and true five-sleeper
