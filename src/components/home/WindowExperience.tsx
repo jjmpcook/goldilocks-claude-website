@@ -2,8 +2,18 @@ import { useRef } from "react";
 import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from "motion/react";
 
-import { destinations } from "@/data/site";
+import { destinations, type Destination } from "@/data/site";
 import heroRoom from "@/assets/hero-room.jpg";
+
+// Hero window order: Tokyo opens, then the sequence moves through the cities,
+// ending on Paris so Paris appears out the window as the camera pulls back.
+const windowSequence: Destination[] = [
+  destinations[4]!,
+  destinations[1]!,
+  destinations[2]!,
+  destinations[3]!,
+  destinations[0]!,
+];
 
 function CityLayer({
   progress,
@@ -73,7 +83,7 @@ function HeroCopy() {
 
 
 function StaticWindow() {
-  const first = destinations[0]!;
+  const first = windowSequence[0]!;
   return (
     <section className="relative h-screen overflow-hidden bg-mint">
       <div className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16">
@@ -90,7 +100,6 @@ function StaticWindow() {
       </div>
       <HeroCopy />
     </section>
-
   );
 }
 
@@ -132,12 +141,12 @@ export function WindowExperience() {
               >
                 <div className="relative h-full w-full overflow-hidden rounded-t-[999px_120px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
                   <div className="absolute inset-0 overflow-hidden">
-                    {destinations.map((d, i) => (
+                    {windowSequence.map((d, i) => (
                       <CityLayer
                         key={d.slug}
                         progress={scrollYProgress}
                         index={i}
-                        total={destinations.length}
+                        total={windowSequence.length}
                         image={d.image}
                         name={d.name}
                       />
@@ -149,12 +158,12 @@ export function WindowExperience() {
 
                   {/* destination captions */}
                   <div className="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10">
-                    {destinations.map((d, i) => (
+                    {windowSequence.map((d, i) => (
                       <CityCaption
                         key={d.slug}
                         progress={scrollYProgress}
                         index={i}
-                        total={destinations.length}
+                        total={windowSequence.length}
                         name={d.name}
                         note={d.windowNote}
                       />
