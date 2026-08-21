@@ -44,7 +44,7 @@ function DestinationPage() {
   const { destination } = Route.useLoaderData();
 
   return (
-    <>
+    <div className="wes">
       <header className="absolute inset-x-0 top-0 z-50">
         <div className="mx-auto max-w-6xl px-6 py-6">
           <Link to="/" aria-label="Goldilocks List — home" className="block w-36 md:w-44">
@@ -113,6 +113,6 @@ function DestinationPage() {
       </main>
 
       <SiteFooter />
-    </>
+    </div>
   );
 }
