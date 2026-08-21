@@ -52,7 +52,6 @@ function CityLayer({
 function HeroCopy() {
   return (
     <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-32 pb-16 text-center md:pt-40">
-      <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-full bg-gradient-to-b from-black/60 via-black/35 to-transparent" />
       <p className="eyebrow text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">A curated list of trips for families of 5</p>
       <h1 className="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] text-ember [text-shadow:0_2px_10px_rgba(0,0,0,0.85),0_0_36px_rgba(0,0,0,0.6)]">
         Beautiful hotels.
@@ -71,6 +70,7 @@ function HeroCopy() {
     </div>
   );
 }
+
 
 function StaticWindow() {
   const first = destinations[0]!;
