@@ -51,7 +51,7 @@ function CityLayer({
 
 function HeroCopy() {
   return (
-    <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-32 pb-16 text-center md:pt-40">
+    <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-40 pb-16 text-center md:pt-52">
       <p className="eyebrow text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">A curated list of trips for families of 5</p>
       <h1 className="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] leading-[1.08] text-ember">
         Beautiful hotels.
@@ -59,7 +59,7 @@ function HeroCopy() {
         Everyone fits.
       </h1>
       <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">
-        Connecting rooms, family suites, and real floor plans — in the cities families love most.
+        Connecting rooms, family suites, and real floor plans — in the cities families love{"\u00a0"}most.
       </p>
       <a
         href="#destinations"
@@ -77,7 +77,7 @@ function StaticWindow() {
   return (
     <section className="relative h-screen overflow-hidden bg-mint">
       <div className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16">
-        <div className="relative h-full w-full overflow-hidden rounded-t-[999px_180px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
+        <div className="relative h-full w-full overflow-hidden rounded-t-[999px_120px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
           <img
             src={first.image}
             alt={`View over ${first.name}`}
@@ -130,7 +130,7 @@ export function WindowExperience() {
                 style={{ scale: frameScale, willChange: "transform" }}
                 className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16"
               >
-                <div className="relative h-full w-full overflow-hidden rounded-t-[999px_180px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
+                <div className="relative h-full w-full overflow-hidden rounded-t-[999px_120px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
                   <div className="absolute inset-0 overflow-hidden">
                     {destinations.map((d, i) => (
                       <CityLayer
