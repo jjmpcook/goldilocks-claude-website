@@ -12,7 +12,7 @@ import newYorkSketch from "@/assets/new-york-sketch-plaque.png.asset.json";
 import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png.asset.json";
 import tokyoSketch from "@/assets/tokyo-sketch-plaque.png.asset.json";
 import tokyoIcon from "@/assets/tokyo-architectural-sketch-notext.png.asset.json";
-import sanFranciscoIcon from "@/assets/sketch-san-francisco.png.asset.json";
+import sanFranciscoIcon from "@/assets/icon-sf-color.png.asset.json";
 import storyOneImg from "@/assets/story-one.jpg";
 import storyTwoImg from "@/assets/story-two.jpg";
 import storyThreeImg from "@/assets/story-three.jpg";
