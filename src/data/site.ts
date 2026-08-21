@@ -6,6 +6,7 @@ import tokyoImg from "@/assets/city-tokyo.jpg";
 import parisIcon from "@/assets/icon-paris-v2.png.asset.json";
 import newYorkIcon from "@/assets/icon-new-york-v2.png.asset.json";
 import londonIcon from "@/assets/icon-london-color-notext.png";
+import londonSketch from "@/assets/london-sketch-plaque.png.asset.json";
 import sanFranciscoIcon from "@/assets/sketch-san-francisco.png.asset.json";
 import tokyoIcon from "@/assets/sketch-tokyo.png.asset.json";
 import storyOneImg from "@/assets/story-one.jpg";
@@ -18,6 +19,7 @@ export type Destination = {
   name: string;
   country: string;
   image: string;
+  homeImage?: string;
   icon?: string;
   block: string;
   note: string;
@@ -53,6 +55,7 @@ export const destinations: Destination[] = [
     name: "London",
     country: "United Kingdom",
     image: londonImg,
+    homeImage: londonSketch.url,
     icon: londonIcon,
     block: "bg-sky-pastel",
     note: "Georgian proportions, and the rare fifth bed that isn't a cot.",
