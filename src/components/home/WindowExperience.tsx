@@ -165,7 +165,6 @@ export function WindowExperience() {
                         index={i}
                         total={windowSequence.length}
                         name={d.name}
-                        note={d.windowNote}
                       />
                     ))}
                   </div>
@@ -204,13 +203,11 @@ function CityCaption({
   index,
   total,
   name,
-  note,
 }: {
   progress: MotionValue<number>;
   index: number;
   total: number;
   name: string;
-  note: string;
 }) {
   const start = 0.1;
   const end = 0.9;
@@ -224,7 +221,6 @@ function CityCaption({
 
   return (
     <motion.div style={{ opacity, y }} className="absolute bottom-6 left-6 md:bottom-10 md:left-10">
-      <p className="eyebrow text-goldenrod">{note}</p>
       <p className="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">{name}</p>
     </motion.div>
   );
