@@ -102,7 +102,7 @@ export function PlanPage() {
         <section className="relative isolate overflow-hidden bg-mint">
           <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
             <p className="eyebrow text-chocolate/70">Travel planning for families of 5</p>
-            <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] text-ember">
+            <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] leading-[1.05] text-ember">
               Everyone
               <br />
               fits

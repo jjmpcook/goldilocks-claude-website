@@ -53,7 +53,7 @@ function HeroCopy() {
   return (
     <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-32 pb-16 text-center md:pt-40">
       <p className="eyebrow text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">A curated list of trips for families of 5</p>
-      <h1 className="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] text-ember [text-shadow:0_2px_10px_rgba(0,0,0,0.85),0_0_36px_rgba(0,0,0,0.6)]">
+      <h1 className="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] leading-[1.05] text-ember">
         Beautiful hotels.
         <br />
         Everyone fits.
@@ -76,7 +76,7 @@ function StaticWindow() {
   const first = destinations[0]!;
   return (
     <section className="relative h-screen overflow-hidden bg-mint">
-      <div className="absolute inset-x-4 top-20 bottom-10 md:inset-x-16 md:top-24 md:bottom-16">
+      <div className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16">
         <div className="relative h-full w-full overflow-hidden rounded-t-[999px_180px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
           <img
             src={first.image}
@@ -128,7 +128,7 @@ export function WindowExperience() {
               {/* the window we are looking out of */}
               <motion.div
                 style={{ scale: frameScale, willChange: "transform" }}
-                className="absolute inset-x-4 top-20 bottom-10 md:inset-x-16 md:top-24 md:bottom-16"
+                className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16"
               >
                 <div className="relative h-full w-full overflow-hidden rounded-t-[999px_180px] border-[10px] border-chocolate shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] md:border-[14px]">
                   <div className="absolute inset-0 overflow-hidden">
