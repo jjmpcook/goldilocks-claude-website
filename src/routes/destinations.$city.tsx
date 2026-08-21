@@ -1,7 +1,8 @@
-import { createFileRoute, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import { destinations } from "@/data/site";
-import { StubPage } from "@/components/layout/StubPage";
+import { Logo } from "@/components/brand/Logo";
+import { SiteFooter } from "@/components/layout/SiteFooter";
 import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
 
 export const Route = createFileRoute("/destinations/$city")({
@@ -35,18 +36,73 @@ function DestinationPage() {
   const { destination } = Route.useLoaderData();
 
   return (
-    <StubPage
-      eyebrow={destination.country}
-      title={destination.name}
-      image={destination.image}
-      lede={destination.note}
-      body={`${destination.hotels} hotels in ${destination.name} are on the list. The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth the walk — is being written now.`}
-      action={
-        <ClientPortalLink
-          label="Book a hotel in this city"
-          comingSoonLabel="Book a hotel in this city"
-        />
-      }
-    />
+    <>
+      <header className="absolute inset-x-0 top-0 z-50">
+        <div className="mx-auto max-w-6xl px-6 py-6">
+          <Link to="/" aria-label="Goldilocks List — home" className="block w-36 md:w-44">
+            <Logo />
+          </Link>
+        </div>
+      </header>
+
+      <main>
+        {/* Split-screen poster hero */}
+        <section className="grid md:grid-cols-2">
+          <div
+            className={`${destination.block} flex flex-col justify-center px-6 pt-36 pb-14 md:px-12 md:pt-40 md:pb-20`}
+          >
+            <p className="eyebrow text-chocolate/70">{destination.country}</p>
+            <h1 className="poster mt-5 text-[clamp(2.8rem,8vw,5.5rem)] leading-[1.08] text-ember">
+              {destination.name}
+            </h1>
+            <img
+              src={destination.icon}
+              alt={`Hand-drawn sketch of a ${destination.name} hotel facade`}
+              width={640}
+              height={640}
+              className="mt-8 w-52 max-w-full md:w-64"
+            />
+            <p className="mt-8 max-w-md text-base leading-relaxed text-chocolate/80">
+              {destination.note}
+            </p>
+          </div>
+
+          <div className="relative min-h-[45vh] md:min-h-[80vh]">
+            <img
+              src={destination.image}
+              alt={`A view over ${destination.name}`}
+              width={1280}
+              height={960}
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+          </div>
+        </section>
+
+        <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
+          <p className="display text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
+            {destination.hotels} hotels in {destination.name} are on the list.
+          </p>
+          <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
+            The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth the
+            walk — is being written now.
+          </p>
+          <div className="mt-10">
+            <ClientPortalLink
+              label="Book a hotel in this city"
+              comingSoonLabel="Book a hotel in this city"
+            />
+          </div>
+          <div className="mt-10 h-px w-24 bg-goldenrod" />
+          <Link
+            to="/"
+            className="mt-10 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
+          >
+            Back to the list
+          </Link>
+        </section>
+      </main>
+
+      <SiteFooter />
+    </>
   );
 }
