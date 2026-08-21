@@ -3,7 +3,7 @@ import newYorkImg from "@/assets/city-newyork.jpg";
 import londonImg from "@/assets/city-london.jpg";
 import sanFranciscoImg from "@/assets/city-sanfrancisco.jpg";
 import tokyoImg from "@/assets/city-tokyo.jpg";
-import parisIcon from "@/assets/icon-paris-v2.png.asset.json";
+import parisIcon from "@/assets/paris-architectural-sketch-notext.png.asset.json";
 import newYorkIcon from "@/assets/icon-new-york-v2.png.asset.json";
 import londonIcon from "@/assets/icon-london-color-notext.png";
 import londonSketch from "@/assets/london-sketch-plaque.png.asset.json";
