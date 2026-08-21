@@ -7,6 +7,7 @@ import { LatestFinds } from "@/components/home/LatestFinds";
 import { Planning } from "@/components/home/Planning";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
 
 const title = "Goldilocks List — Trips for Families of 5 in Beautiful Hotels";
 const description =
@@ -52,6 +53,20 @@ function Index() {
         <Destinations />
         <LatestFinds />
         <Planning />
+        <section className="bg-chocolate">
+          <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 py-14 md:flex-row md:items-center">
+            <div>
+              <p className="eyebrow text-goldenrod">Book directly</p>
+              <h2 className="display mt-3 max-w-2xl text-[clamp(1.5rem,3vw,2.25rem)] text-ivory">
+                Already found the room you want?
+              </h2>
+              <p className="mt-3 max-w-xl text-sm leading-relaxed text-ivory/70">
+                Hotels booked through the portal come with the same preferred-partner perks at the same rate as booking direct.
+              </p>
+            </div>
+            <ClientPortalLink label="Open the client portal" comingSoonLabel="Client portal" />
+          </div>
+        </section>
       </main>
       <SiteFooter />
     </>
