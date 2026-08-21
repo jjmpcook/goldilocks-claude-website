@@ -82,7 +82,7 @@ const process = [
 
 export function PlanPage() {
   return (
-    <>
+    <div className="wes bg-cream">
       <header className="absolute inset-x-0 top-0 z-50">
         <div className="mx-auto max-w-6xl px-6 py-6">
           <Link to="/" aria-label="Goldilocks Travel — home" className="block w-36 md:w-44">
@@ -98,43 +98,48 @@ export function PlanPage() {
       </header>
 
       <main>
-        {/* Hero */}
-        <section className="relative isolate min-h-[78vh] overflow-hidden bg-chocolate">
-          <img
-            src={planningImg}
-            alt="A travel notebook, pen and folded map on a linen surface"
-            width={1280}
-            height={1280}
-            className="absolute inset-0 h-full w-full object-cover opacity-60"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-chocolate via-chocolate/70 to-chocolate/40" />
-          <div className="relative mx-auto flex min-h-[78vh] max-w-6xl flex-col justify-end px-6 pb-20 pt-40">
-            <p className="eyebrow text-goldenrod">Travel planning for families of 5</p>
-            <h1 className="display mt-5 max-w-4xl text-[clamp(2.25rem,6vw,4.5rem)] text-ivory">
-              The same beautiful hotel. Better value, and a room that fits everyone.
+        {/* Hero — symmetrical poster */}
+        <section className="relative isolate overflow-hidden bg-mint">
+          <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
+            <p className="eyebrow text-chocolate/70">Travel planning for families of 5</p>
+            <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] text-ember">
+              Everyone
+              <br />
+              fits
             </h1>
-            <p className="mt-7 max-w-xl text-sm leading-relaxed text-ivory/80">
+            <p className="mx-auto mt-7 max-w-xl text-sm leading-relaxed text-chocolate/80">
               I plan trips for families of five into well-appointed, amenity-rich hotels — and book
               them through preferred partner programs so that breakfast, credits and upgrades come
               with the room rather than the invoice.
             </p>
             <a
               href="mailto:justine.cook@fora.travel?subject=Trip%20planning%20enquiry"
-              className="mt-10 inline-block w-fit border-b border-goldenrod pb-1 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:border-ivory hover:text-goldenrod"
+              className="mt-9 inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
             >
               Start a trip
             </a>
           </div>
+          <div className="mx-auto max-w-5xl px-6 pb-16 md:pb-20">
+            <div className="border-8 border-chocolate">
+              <img
+                src={planningImg}
+                alt="A travel notebook, pen and folded map on a linen surface"
+                width={1280}
+                height={1280}
+                className="h-[38vh] w-full object-cover md:h-[46vh]"
+              />
+            </div>
+          </div>
         </section>
 
         {/* Value proposition */}
-        <section className="bg-ivory">
-          <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-            <p className="eyebrow text-ember">What comes with the room</p>
-            <h2 className="display mt-5 max-w-3xl text-[clamp(1.9rem,4vw,3.1rem)]">
-              Value you can count, at hotels you'd choose anyway.
+        <section className="bg-cream">
+          <div className="mx-auto max-w-6xl px-6 py-20 text-center md:py-28">
+            <p className="eyebrow text-coral">What comes with the room</p>
+            <h2 className="poster mx-auto mt-5 max-w-3xl text-[clamp(1.9rem,5vw,3.6rem)] text-chocolate">
+              Value you can count
             </h2>
-            <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+            <p className="mx-auto mt-6 max-w-2xl text-sm leading-relaxed text-chocolate/70">
               Most of the hotels I can use in an itinerary sit in preferred partner programs. When
               they do, the same room booked through me comes with added benefits at no extra cost —
               usually daily breakfast, a hotel or food and beverage credit, and a complimentary
@@ -142,12 +147,22 @@ export function PlanPage() {
               always tell you exactly which ones apply before you book.
             </p>
 
-            <div className="mt-14 grid gap-x-12 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
-              {perks.map((perk) => (
-                <div key={perk.label}>
-                  <div className="h-px w-10 bg-goldenrod" />
-                  <h3 className="display mt-5 text-xl">{perk.label}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{perk.body}</p>
+            <div className="mt-14 grid gap-6 text-left md:grid-cols-2 lg:grid-cols-3">
+              {perks.map((perk, i) => (
+                <div
+                  key={perk.label}
+                  className={`border-4 border-chocolate p-7 ${
+                    [
+                      "bg-mustard",
+                      "bg-sky-pastel",
+                      "bg-blush",
+                      "bg-mint",
+                      "bg-coral",
+                    ][i % 5]
+                  }`}
+                >
+                  <h3 className="poster text-2xl text-chocolate">{perk.label}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-chocolate/80">{perk.body}</p>
                 </div>
               ))}
             </div>
@@ -155,52 +170,54 @@ export function PlanPage() {
         </section>
 
         {/* Personal */}
-        <section className="bg-steel">
+        <section className="bg-sky-pastel">
           <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1.1fr_1fr] md:py-28">
-            <img
-              src={familyPhoto.url}
-              alt="Justine Cook with her family of five by a lake in the French Alps"
-              loading="lazy"
-              width={1456}
-              height={1092}
-              className="w-full object-cover"
-            />
+            <div className="border-8 border-chocolate">
+              <img
+                src={familyPhoto.url}
+                alt="Justine Cook with her family of five by a lake in the French Alps"
+                loading="lazy"
+                width={1456}
+                height={1092}
+                className="w-full object-cover"
+              />
+            </div>
             <div>
-              <p className="eyebrow text-goldenrod">Who plans your trip</p>
-              <h2 className="display mt-5 text-[clamp(1.9rem,4vw,3.1rem)] text-ivory">
+              <p className="eyebrow text-coral">Who plans your trip</p>
+              <h2 className="poster mt-5 text-[clamp(1.9rem,4.4vw,3.2rem)] text-chocolate">
                 Built for families of five, from someone raising one.
               </h2>
-              <p className="mt-6 max-w-md text-sm leading-relaxed text-ivory/80">
+              <p className="mt-6 max-w-md text-sm leading-relaxed text-chocolate/80">
                 We're a family of five. I know what happens when the "family room" turns out to be a
                 double with a rollaway wedged beside the bathroom door, and I know how much a second
                 bathroom is worth on the fourth morning of a trip.
               </p>
-              <p className="mt-4 max-w-md text-sm leading-relaxed text-ivory/80">
+              <p className="mt-4 max-w-md text-sm leading-relaxed text-chocolate/80">
                 So I plan the way I book for us: the hotel first, the layout verified, the value
                 stacked — then the days built around it.
               </p>
-              <p className="mt-6 text-sm text-ivory">
+              <p className="mt-6 text-sm text-chocolate">
                 <span className="font-medium">Justine Cook</span>
-                <span className="mx-2 text-ivory/40">·</span>
-                <span className="text-ivory/70">Travel Advisor</span>
+                <span className="mx-2 text-chocolate/40">·</span>
+                <span className="text-chocolate/70">Travel Advisor</span>
               </p>
             </div>
           </div>
         </section>
 
         {/* Process */}
-        <section className="bg-ivory">
-          <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-            <p className="eyebrow text-ember">How it works</p>
-            <h2 className="display mt-5 max-w-2xl text-[clamp(1.9rem,4vw,3.1rem)]">
-              Three steps, and a plan you can actually follow.
+        <section className="bg-cream">
+          <div className="mx-auto max-w-6xl px-6 py-20 text-center md:py-28">
+            <p className="eyebrow text-coral">How it works</p>
+            <h2 className="poster mx-auto mt-5 max-w-2xl text-[clamp(1.9rem,5vw,3.6rem)] text-chocolate">
+              Three steps
             </h2>
-            <div className="mt-14 grid gap-10 md:grid-cols-3">
+            <div className="mt-14 grid gap-10 text-left md:grid-cols-3">
               {process.map((s) => (
-                <div key={s.step}>
-                  <p className="eyebrow text-goldenrod">{s.step}</p>
-                  <h3 className="display mt-4 text-2xl">{s.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.body}</p>
+                <div key={s.step} className="border-t-4 border-chocolate pt-6">
+                  <p className="poster text-4xl text-ember">{s.step}</p>
+                  <h3 className="poster mt-3 text-xl text-chocolate">{s.title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-chocolate/70">{s.body}</p>
                 </div>
               ))}
             </div>
@@ -208,12 +225,12 @@ export function PlanPage() {
         </section>
 
         {/* CTA */}
-        <section className="bg-chocolate">
+        <section className="bg-mustard">
           <div className="mx-auto max-w-3xl px-6 py-20 text-center md:py-28">
-            <h2 className="display text-[clamp(1.9rem,4vw,3.1rem)] text-ivory">
-              Tell me where you're going.
+            <h2 className="poster text-[clamp(2rem,6vw,4rem)] text-chocolate">
+              Tell me where you're going
             </h2>
-            <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-ivory/75">
+            <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-chocolate/75">
               A short note with your dates, your cities and the ages of your kids is enough to start.
               I take a small number of trips each season so that every itinerary gets the same
               attention.
@@ -221,13 +238,13 @@ export function PlanPage() {
             <div className="mt-10 flex flex-col items-center gap-4">
               <a
                 href="mailto:justine.cook@fora.travel?subject=Trip%20planning%20enquiry"
-                className="border-b border-goldenrod pb-1 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:border-ivory hover:text-goldenrod"
+                className="bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
               >
                 justine.cook@fora.travel
               </a>
               <Link
                 to="/"
-                className="text-xs tracking-[0.22em] text-ivory/50 uppercase transition-colors hover:text-goldenrod"
+                className="text-xs tracking-[0.22em] text-chocolate/60 uppercase transition-colors hover:text-ember"
               >
                 Or browse the list
               </Link>
@@ -237,6 +254,6 @@ export function PlanPage() {
       </main>
 
       <SiteFooter />
-    </>
+    </div>
   );
 }
