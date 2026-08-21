@@ -62,7 +62,7 @@ function StaticWindow() {
       />
       <div className="absolute inset-0 bg-chocolate/45" />
       <div className="relative mx-auto flex min-h-[88vh] max-w-5xl flex-col justify-end px-6 pb-24 pt-40">
-        <p className="eyebrow text-goldenrod">A curated list for families of five</p>
+        <p className="eyebrow text-goldenrod">A curated list of trips for families of 5</p>
         <h1 className="display mt-6 max-w-3xl text-[clamp(2.75rem,8vw,6rem)] text-ivory">
           Beautiful hotels. Everyone fits.
         </h1>
@@ -153,7 +153,7 @@ export function WindowExperience() {
           style={{ opacity: heroOpacity, y: heroY, willChange: "opacity, transform" }}
           className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center bg-[radial-gradient(ellipse_at_50%_50%,rgba(47,41,42,0.34),transparent_62%)] px-6 text-center"
         >
-          <p className="eyebrow text-goldenrod">A curated list for families of five</p>
+          <p className="eyebrow text-goldenrod">A curated list of trips for families of 5</p>
           <h1 className="display mt-6 max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-ivory [text-shadow:0_2px_24px_rgba(47,41,42,0.55)]">
             Beautiful hotels.
             <br />
