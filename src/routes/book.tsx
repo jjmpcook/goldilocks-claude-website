@@ -41,7 +41,7 @@ function BookNow({ label = "Book now" }: { label?: string }) {
       >
         {label}
       </a>
-      <ClientPortalLink />
+      <ClientPortalLink comingSoonLabel="Client portal" />
     </div>
   );
 }
