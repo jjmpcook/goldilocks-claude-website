@@ -41,7 +41,16 @@ function BookNow({ label = "Book now" }: { label?: string }) {
       >
         {label}
       </a>
-      <ClientPortalLink />
+      <div className="flex items-center gap-3">
+        <ClientPortalLink />
+        <span className="text-xs text-chocolate/60">or</span>
+        <a
+          href="mailto:justine.cook@fora.travel?subject=Booking%20from%20the%20Goldilocks%20List"
+          className="inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
+        >
+          Contact me
+        </a>
+      </div>
     </div>
   );
 }
