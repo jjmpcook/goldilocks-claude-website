@@ -1,8 +1,8 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import { destinations } from "@/data/site";
-import { Logo } from "@/components/brand/Logo";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { SiteHeader } from "@/components/layout/SiteHeader";
 import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
 
 export const Route = createFileRoute("/destinations/$city")({
@@ -45,13 +45,7 @@ function DestinationPage() {
 
   return (
     <div className="wes">
-      <header className="absolute inset-x-0 top-0 z-50">
-        <div className="mx-auto max-w-6xl px-6 py-6">
-          <Link to="/" aria-label="Goldilocks List — home" className="block w-36 md:w-44">
-            <Logo />
-          </Link>
-        </div>
-      </header>
+      <SiteHeader />
 
       <main>
         {/* Split-screen poster hero */}

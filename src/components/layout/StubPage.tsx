@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 
-import { Logo } from "@/components/brand/Logo";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { SiteHeader } from "@/components/layout/SiteHeader";
 
 export function StubPage({
   eyebrow,
@@ -25,13 +25,7 @@ export function StubPage({
 }) {
   return (
     <>
-      <header className="absolute inset-x-0 top-0 z-50">
-        <div className="mx-auto max-w-6xl px-6 py-6">
-          <Link to="/" aria-label="Goldilocks List — home" className="block w-36 md:w-44">
-            {logo ?? <Logo />}
-          </Link>
-        </div>
-      </header>
+      <SiteHeader logo={logo} />
 
       <main>
         <section className="relative isolate min-h-[70vh] overflow-hidden bg-chocolate">
