@@ -49,31 +49,50 @@ function CityLayer({
   );
 }
 
-function StaticWindow() {
-  const first = destinations[0]!;
+function PosterHero() {
   return (
-    <section className="relative isolate min-h-[88vh] overflow-hidden bg-chocolate">
-      <img
-        src={first.image}
-        alt={`View over ${first.name}`}
-        width={1024}
-        height={1536}
-        className="absolute inset-0 h-full w-full object-cover opacity-90"
-      />
-      <div className="absolute inset-0 bg-chocolate/45" />
-      <div className="relative mx-auto flex min-h-[88vh] max-w-5xl flex-col justify-end px-6 pb-24 pt-40">
-        <p className="eyebrow text-goldenrod">A curated list of trips for families of 5</p>
-        <h1 className="poster mt-6 max-w-3xl text-[clamp(2.5rem,7.5vw,5.5rem)] text-ivory">
-          Beautiful hotels. Everyone fits.
+    <section className="relative isolate overflow-hidden bg-mint">
+      <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
+        <p className="eyebrow text-chocolate/70">A curated list of trips for families of 5</p>
+        <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] text-ember">
+          Beautiful hotels.
+          <br />
+          Everyone fits.
         </h1>
+        <p className="mx-auto mt-7 max-w-xl text-sm leading-relaxed text-chocolate/80">
+          Hotels I have checked against a family of five — connecting rooms, family suites and real
+          floor plans in Paris, New York, London, San Francisco and Tokyo.
+        </p>
         <a
           href="#destinations"
-          className="mt-10 w-fit border-b border-goldenrod pb-1 text-xs tracking-[0.22em] text-ivory uppercase"
+          className="mt-9 inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
         >
           Explore the List
         </a>
       </div>
     </section>
+  );
+}
+
+function StaticWindow() {
+  const first = destinations[0]!;
+  return (
+    <>
+      <PosterHero />
+      <section className="bg-mint">
+        <div className="mx-auto max-w-5xl px-6 pb-16 md:pb-20">
+          <div className="border-8 border-chocolate">
+            <img
+              src={first.image}
+              alt={`View over ${first.name}`}
+              width={1024}
+              height={1536}
+              className="h-[46vh] w-full object-cover md:h-[62vh]"
+            />
+          </div>
+        </div>
+      </section>
+    </>
   );
 }
 
