@@ -77,7 +77,7 @@ function HeroCopy() {
 
 
 function StaticWindow() {
-  const first = destinations[0]!;
+  const first = windowSequence[0]!;
   return (
     <section className="relative h-screen overflow-hidden bg-mint">
       <div className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16">
@@ -94,7 +94,6 @@ function StaticWindow() {
       </div>
       <HeroCopy />
     </section>
-
   );
 }
 
