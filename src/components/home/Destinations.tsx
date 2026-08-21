@@ -11,12 +11,12 @@ export function Destinations() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex flex-wrap items-end justify-between gap-6 border-b border-goldenrod/50 pb-6">
           <div>
-            <p className="eyebrow text-goldenrod">Browse by destination</p>
+            <p className="eyebrow text-goldenrod">Browse trips for families of 5 by destination</p>
             <h2 className="display mt-4 text-[clamp(2rem,4.6vw,3.5rem)]">Five cities, so far.</h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
-            Each one visited, measured and argued over. Added slowly, and only when a hotel earns
-            its place.
+            Each city visited, measured and argued over — with the family-of-five rooms noted hotel
+            by hotel. Added slowly, and only when a hotel earns its place.
           </p>
         </div>
 

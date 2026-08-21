@@ -23,9 +23,9 @@ export function Planning() {
             When you'd rather not do the reading.
           </h2>
           <p className="mt-6 max-w-md text-sm leading-relaxed text-ivory/80">
-            I plan a small number of trips each season for families who want the list applied to
-            their own dates, their own kids and their own tolerance for early flights. Hotels first,
-            then the shape of the days around them.
+            I plan a small number of trips for families of 5 each season — the list applied to your
+            own dates, your own kids and your own tolerance for early flights. Hotels first, then
+            the shape of the days around them.
           </p>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-ivory/80">
             It's consultative rather than concierge — you'll get opinions, floor plans and a plan
