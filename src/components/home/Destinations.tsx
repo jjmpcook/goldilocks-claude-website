@@ -41,9 +41,8 @@ export function Destinations() {
                 <div
                   className={[
                     "relative overflow-hidden border-4 border-chocolate",
-                    d.homeImage ? d.block.replace("bg-", "bg-") : "bg-muted",
+                    d.homeImage ? d.block : "bg-muted",
                   ].join(" ")}
-                  style={{ backgroundColor: d.homeImage ? undefined : undefined }}
                 >
                   <img
                     src={d.homeImage ?? d.image}
@@ -53,9 +52,7 @@ export function Destinations() {
                     height={1536}
                     className={[
                       "w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]",
-                      d.homeImage
-                        ? "h-[58vh] min-h-[380px] object-contain p-6 md:p-8"
-                        : "object-cover",
+                      d.homeImage ? "object-contain p-6 md:p-8" : "object-cover",
                       i === 0
                         ? "h-[58vh] min-h-[380px]"
                         : i === 4
