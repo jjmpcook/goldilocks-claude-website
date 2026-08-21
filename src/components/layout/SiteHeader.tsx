@@ -17,14 +17,15 @@ export function SiteHeader() {
               key={d.slug}
               to="/destinations/$city"
               params={{ city: d.slug }}
-              className="eyebrow text-ivory/80 transition-colors hover:text-goldenrod"
+              className="eyebrow text-chocolate/70 transition-colors hover:text-ember"
             >
               {d.name}
             </Link>
           ))}
-          <Link to="/plan" className="eyebrow text-ivory/80 transition-colors hover:text-goldenrod">
+          <Link to="/plan" className="eyebrow text-chocolate/70 transition-colors hover:text-ember">
             Plan a trip
           </Link>
+
         </nav>
       </div>
     </header>
