@@ -10,9 +10,9 @@ export function Pullback() {
   return (
     <section className="relative bg-chocolate py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="eyebrow text-goldenrod">The part nobody documents</p>
+        <p className="eyebrow text-goldenrod">The detail no one puts in the brochure</p>
         <h2 className="display mt-5 max-w-2xl text-[clamp(2rem,4.6vw,3.5rem)] text-ivory">
-          The view was never the hard part.
+          A beautiful view is easy. A room that fits everyone is not.
         </h2>
 
         <motion.div
@@ -61,7 +61,7 @@ export function Pullback() {
 
         <div className="mt-14 grid gap-10 border-t border-ivory/15 pt-10 md:grid-cols-[1.2fr_1fr]">
           <p className="display text-[clamp(1.75rem,3.6vw,2.75rem)] text-ivory">
-            Beautiful. Well located. And everyone fits.
+            Beautiful, well located and your family of 5+ fits.
           </p>
           <p className="max-w-md text-sm leading-relaxed text-ivory/70">
             Every hotel on the list is measured against the same quiet question: where does the
