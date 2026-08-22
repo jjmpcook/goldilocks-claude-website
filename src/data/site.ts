@@ -26,6 +26,7 @@ export type Destination = {
   image: string;
   homeImage?: string;
   icon?: string;
+  posterImage?: string;
   block: string;
   homeBlock?: string;
   note: string;
