@@ -13,6 +13,7 @@ import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png.asset.j
 import tokyoSketch from "@/assets/tokyo-sketch-plaque.png.asset.json";
 import tokyoIcon from "@/assets/tokyo-architectural-sketch-notext.png.asset.json";
 import sanFranciscoIcon from "@/assets/icon-sf-color.png.asset.json";
+import parisEditorial from "@/assets/paris-editorial-color.png.asset.json";
 import storyOneImg from "@/assets/story-one.jpg";
 import storyTwoImg from "@/assets/story-two.jpg";
 import storyThreeImg from "@/assets/story-three.jpg";
