@@ -42,6 +42,7 @@ export const destinations: Destination[] = [
     image: parisImg,
     homeImage: parisSketch.url,
     icon: parisIcon.url,
+    posterImage: parisEditorial.url,
     block: "bg-mint",
     homeBlock: "bg-mint",
     note: "Where the family rooms live behind the quietest courtyards.",
