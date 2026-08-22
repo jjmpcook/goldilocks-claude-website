@@ -13,6 +13,7 @@ import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png.asset.j
 import tokyoSketch from "@/assets/tokyo-sketch-plaque.png.asset.json";
 import tokyoIcon from "@/assets/tokyo-architectural-sketch-notext.png.asset.json";
 import sanFranciscoIcon from "@/assets/icon-sf-color.png.asset.json";
+import parisEditorial from "@/assets/paris-editorial-color.png.asset.json";
 import storyOneImg from "@/assets/story-one.jpg";
 import storyTwoImg from "@/assets/story-two.jpg";
 import storyThreeImg from "@/assets/story-three.jpg";
@@ -25,6 +26,7 @@ export type Destination = {
   image: string;
   homeImage?: string;
   icon?: string;
+  posterImage?: string;
   block: string;
   homeBlock?: string;
   note: string;
@@ -40,6 +42,7 @@ export const destinations: Destination[] = [
     image: parisImg,
     homeImage: parisSketch.url,
     icon: parisIcon.url,
+    posterImage: parisEditorial.url,
     block: "bg-mint",
     homeBlock: "bg-mint",
     note: "Where the family rooms live behind the quietest courtyards.",
