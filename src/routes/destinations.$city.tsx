@@ -50,32 +50,44 @@ function DestinationPage() {
       <main>
         {/* Split-screen poster hero */}
         <section className="grid pt-28 md:grid-cols-2 md:pt-40">
-          <div
-            className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
-          >
-            <p className="eyebrow text-chocolate/70">{destination.country}</p>
-            <h1 className="poster mt-5 text-[clamp(2.8rem,8vw,5.5rem)] leading-[1.08] text-ember">
-              {destination.name}
-            </h1>
-            <div className="mt-8 flex h-52 w-52 items-center justify-center md:h-64 md:w-64">
-              {destination.icon ? (
-                <img
-                  src={destination.icon}
-                  alt={`Hand-drawn sketch of a ${destination.name} hotel facade`}
-                  width={640}
-                  height={640}
-                  className="h-full w-full object-contain"
-                />
-              ) : (
-                <div className="flex h-full w-full items-center justify-center rounded-full border-2 border-dashed border-chocolate/20">
-                  <span className="eyebrow text-center text-chocolate/30">Icon coming soon</span>
-                </div>
-              )}
+          {destination.posterImage ? (
+            <div className="relative min-h-[55vh] md:min-h-[90vh]">
+              <img
+                src={destination.posterImage}
+                alt={`Illustrated poster of ${destination.name}`}
+                width={1280}
+                height={960}
+                className="absolute inset-0 h-full w-full object-cover"
+              />
             </div>
-            <p className="mt-8 max-w-md text-base leading-relaxed text-chocolate/80">
-              {destination.note}
-            </p>
-          </div>
+          ) : (
+            <div
+              className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
+            >
+              <p className="eyebrow text-chocolate/70">{destination.country}</p>
+              <h1 className="poster mt-5 text-[clamp(2.8rem,8vw,5.5rem)] leading-[1.08] text-ember">
+                {destination.name}
+              </h1>
+              <div className="mt-8 flex h-52 w-52 items-center justify-center md:h-64 md:w-64">
+                {destination.icon ? (
+                  <img
+                    src={destination.icon}
+                    alt={`Hand-drawn sketch of a ${destination.name} hotel facade`}
+                    width={640}
+                    height={640}
+                    className="h-full w-full object-contain"
+                  />
+                ) : (
+                  <div className="flex h-full w-full items-center justify-center rounded-full border-2 border-dashed border-chocolate/20">
+                    <span className="eyebrow text-center text-chocolate/30">Icon coming soon</span>
+                  </div>
+                )}
+              </div>
+              <p className="mt-8 max-w-md text-base leading-relaxed text-chocolate/80">
+                {destination.note}
+              </p>
+            </div>
+          )}
 
           <div className="relative min-h-[55vh] md:min-h-[90vh]">
             <img
