@@ -39,7 +39,7 @@ export const destinations: Destination[] = [
     slug: "paris",
     name: "Paris",
     country: "France",
-    image: parisImg,
+    image: parisImg.url,
     homeImage: parisSketch.url,
     icon: parisIcon.url,
     posterImage: parisEditorial.url,
