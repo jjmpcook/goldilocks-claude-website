@@ -166,7 +166,7 @@
   --mustard: oklch(0.833 0.129 88);
   --coral: oklch(0.772 0.128 30);
   --sky: oklch(0.869 0.052 220);
-  --cream: oklch(0.963 0.028 92);
+  --cream: #f3e5dc;
   --sand: #f3e5dc;
 }
 
