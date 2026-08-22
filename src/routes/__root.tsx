@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Beautiful, well-located hotels with rooms that actually fit a family of five.",
       },
-      { name: "theme-color", content: "#f6f3ee" },
+      { name: "theme-color", content: "#f3e5dc" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
