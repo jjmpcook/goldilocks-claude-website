@@ -167,6 +167,7 @@
   --coral: oklch(0.772 0.128 30);
   --sky: oklch(0.869 0.052 220);
   --cream: oklch(0.963 0.028 92);
+  --sand: #f3e5dc;
 }
 
 @utility poster {
@@ -195,6 +196,10 @@
 
 @utility bg-cream {
   background-color: var(--cream);
+}
+
+@utility bg-sand {
+  background-color: var(--sand);
 }
 
 @utility text-coral {
