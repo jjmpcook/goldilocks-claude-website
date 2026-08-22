@@ -48,19 +48,19 @@ function DestinationPage() {
       <SiteHeader />
 
       <main>
-        {/* Split-screen poster hero */}
-        <section className="grid pt-28 md:grid-cols-2 md:pt-40">
-          {destination.posterImage ? (
-            <div className="relative min-h-[55vh] md:min-h-[90vh]">
-              <img
-                src={destination.posterImage}
-                alt={`Illustrated poster of ${destination.name}`}
-                width={1280}
-                height={960}
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-            </div>
-          ) : (
+        {/* Poster hero: centered, full-bleed background, no city photo */}
+        {destination.posterImage ? (
+          <section className="bg-sand flex flex-col items-center justify-center px-6 pt-28 pb-20 md:pt-40 md:pb-28 min-h-[70vh] md:min-h-[90vh]">
+            <img
+              src={destination.posterImage}
+              alt={`Illustrated poster of ${destination.name}`}
+              width={1280}
+              height={960}
+              className="max-h-[60vh] w-auto max-w-full object-contain md:max-h-[70vh]"
+            />
+          </section>
+        ) : (
+          <section className="grid pt-28 md:grid-cols-2 md:pt-40">
             <div
               className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
             >
@@ -87,18 +87,18 @@ function DestinationPage() {
                 {destination.note}
               </p>
             </div>
-          )}
 
-          <div className="relative min-h-[55vh] md:min-h-[90vh]">
-            <img
-              src={destination.image}
-              alt={`A view over ${destination.name}`}
-              width={1280}
-              height={960}
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-          </div>
-        </section>
+            <div className="relative min-h-[55vh] md:min-h-[90vh]">
+              <img
+                src={destination.image}
+                alt={`A view over ${destination.name}`}
+                width={1280}
+                height={960}
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+            </div>
+          </section>
+        )}
 
         <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
           <p className="display text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
