@@ -1,4 +1,4 @@
-import parisImg from "@/assets/city-paris.jpg";
+import parisImg from "@/assets/city-paris.jpg.asset.json";
 import newYorkImg from "@/assets/city-newyork.jpg";
 import londonImg from "@/assets/city-london.jpg";
 import sanFranciscoImg from "@/assets/city-sanfrancisco.jpg";
@@ -39,7 +39,7 @@ export const destinations: Destination[] = [
     slug: "paris",
     name: "Paris",
     country: "France",
-    image: parisImg,
+    image: parisImg.url,
     homeImage: parisSketch.url,
     icon: parisIcon.url,
     posterImage: parisEditorial.url,
