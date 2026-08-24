@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-import familyPhoto from "@/assets/family-photo.png.asset.json";
+import familyPhoto from "@/assets/family-photo.jpg";
 
 export function Planning() {
   return (
@@ -8,7 +8,7 @@ export function Planning() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1fr_1.1fr] md:py-28">
         <div className="relative">
           <img
-            src={familyPhoto.url}
+            src={familyPhoto}
             alt="Justine Cook with her family of five by a lake in the French Alps"
             loading="lazy"
             width={1456}

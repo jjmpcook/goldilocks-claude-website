@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import familyPhoto from "@/assets/family-photo.png.asset.json";
+import familyPhoto from "@/assets/family-photo.jpg";
 import travelLogoUrl from "@/assets/Goldilocks_travel_logo_transparent.png";
 import planningImg from "@/assets/planning.jpg";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -173,7 +173,7 @@ export function PlanPage() {
           <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1.1fr_1fr] md:py-28">
             <div className="border-8 border-chocolate">
               <img
-                src={familyPhoto.url}
+                src={familyPhoto}
                 alt="Justine Cook with her family of five by a lake in the French Alps"
                 loading="lazy"
                 width={1456}

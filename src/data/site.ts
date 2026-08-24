@@ -3,7 +3,7 @@ import newYorkImg from "@/assets/city-newyork.jpg";
 import londonImg from "@/assets/city-london.jpg";
 import sanFranciscoImg from "@/assets/city-sanfrancisco.jpg";
 import tokyoImg from "@/assets/city-tokyo.jpg";
-import parisIcon from "@/assets/paris-architectural-sketch-notext.png.asset.json";
+import parisIcon from "@/assets/paris-architectural-sketch-notext.jpg";
 import newYorkIcon from "@/assets/icon-new-york-v2.png.asset.json";
 import londonIcon from "@/assets/icon-london-color-notext.png";
 import londonSketch from "@/assets/london-sketch-plaque.png.asset.json";
@@ -11,8 +11,8 @@ import parisSketch from "@/assets/paris-sketch-plaque.png.asset.json";
 import newYorkSketch from "@/assets/new-york-sketch-plaque.png.asset.json";
 import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png.asset.json";
 import tokyoSketch from "@/assets/tokyo-sketch-plaque.png.asset.json";
-import tokyoIcon from "@/assets/tokyo-architectural-sketch-notext.png.asset.json";
-import sanFranciscoIcon from "@/assets/icon-sf-color.png.asset.json";
+import tokyoIcon from "@/assets/tokyo-architectural-sketch-notext.jpg";
+import sanFranciscoIcon from "@/assets/icon-sf-color.jpg";
 import parisEditorial from "@/assets/paris-editorial-color.png.asset.json";
 import storyOneImg from "@/assets/story-one.jpg";
 import storyTwoImg from "@/assets/story-two.jpg";
@@ -41,7 +41,7 @@ export const destinations: Destination[] = [
     country: "France",
     image: parisImg.url,
     homeImage: parisSketch.url,
-    icon: parisIcon.url,
+    icon: parisIcon,
     posterImage: parisEditorial.url,
     block: "bg-mint",
     homeBlock: "bg-mint",
@@ -81,7 +81,7 @@ export const destinations: Destination[] = [
     country: "United States",
     image: sanFranciscoImg,
     homeImage: sanFranciscoSketch.url,
-    icon: sanFranciscoIcon.url,
+    icon: sanFranciscoIcon,
     block: "bg-blush",
     homeBlock: "bg-cream",
     note: "Hill-top suites with real living rooms, if you know where to look.",
@@ -94,7 +94,7 @@ export const destinations: Destination[] = [
     country: "Japan",
     image: tokyoImg,
     homeImage: tokyoSketch.url,
-    icon: tokyoIcon.url,
+    icon: tokyoIcon,
     block: "bg-cream",
     homeBlock: "bg-mint",
     note: "Small by design — which makes the ones that fit five extraordinary.",
