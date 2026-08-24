@@ -56,7 +56,7 @@ export function SiteHeader({ logo }: { logo?: ReactNode }) {
             </button>
 
             {openCities && (
-              <div className="absolute left-0 top-full min-w-52 border-2 border-chocolate bg-cream pt-1">
+              <div className="absolute left-0 top-full min-w-52 border-2 border-chocolate bg-ivory pt-1">
                 {destinations.map((d) => (
                   <Link
                     key={d.slug}
@@ -92,7 +92,7 @@ export function SiteHeader({ logo }: { logo?: ReactNode }) {
       </div>
 
       {openMenu && (
-        <div className="mx-6 border-2 border-chocolate bg-cream md:hidden">
+        <div className="mx-6 border-2 border-chocolate bg-ivory md:hidden">
           {destinations.map((d) => (
             <Link
               key={d.slug}

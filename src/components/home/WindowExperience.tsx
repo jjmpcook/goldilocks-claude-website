@@ -1,76 +1,9 @@
-import { useRef, type ReactNode } from "react";
-import { Link } from "@tanstack/react-router";
-import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from "motion/react";
+import type { ReactNode } from "react";
 
-import { destinations, type Destination } from "@/data/site";
-import heroRoom from "@/assets/hero-room.jpg";
+import { destinations } from "@/data/site";
 
-// Hero window order: Tokyo opens, then the sequence moves through the cities,
-// ending on Paris so Paris appears out the window as the camera pulls back.
-const windowSequence: Destination[] = [
-  destinations[4]!,
-  destinations[1]!,
-  destinations[2]!,
-  destinations[3]!,
-  destinations[0]!,
-];
-
-function CityLayer({
-  progress,
-  index,
-  total,
-  image,
-  name,
-}: {
-  progress: MotionValue<number>;
-  index: number;
-  total: number;
-  image: string;
-  name: string;
-}) {
-  // Cities occupy the middle of the scroll, cross-fading one into the next.
-  const start = 0.1;
-  const end = 0.9;
-  const span = (end - start) / total;
-  const a = start + span * index;
-  const b = a + span;
-  const fade = span * 0.45;
-
-  const opacity = useTransform(
-    progress,
-    [a - fade, a + fade * 0.35, b - fade * 0.35, b + fade],
-    index === 0 ? [1, 1, 1, 0] : [0, 1, 1, 0],
-  );
-  const scale = useTransform(progress, [a - fade, b + fade], [1.12, 1.0]);
-  // keep off-screen layers out of the compositor entirely
-  const visibility = useTransform(opacity, (v) => (v <= 0.001 ? "hidden" : "visible"));
-
-  return (
-    <motion.img
-      src={image}
-      alt={`View over ${name}`}
-      loading={index === 0 ? "eager" : "lazy"}
-      decoding="async"
-      width={1024}
-      height={1536}
-      style={{ opacity, scale, visibility, willChange: "opacity, transform", backfaceVisibility: "hidden" }}
-      className="absolute inset-0 h-full w-full object-cover"
-    />
-  );
-}
-
-function WindowFrame({
-  children,
-  className = "",
-}: {
-  children: ReactNode;
-  className?: string;
-}) {
-  return (
-    <div className={["relative h-full w-full overflow-hidden", className].join(" ")}>
-      {children}
-    </div>
-  );
+function WindowFrame({ children }: { children: ReactNode }) {
+  return <div className="relative h-full w-full overflow-hidden">{children}</div>;
 }
 
 function HeroCopy() {
@@ -83,7 +16,7 @@ function HeroCopy() {
         Everyone fits.
       </h1>
       <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">
-        Connecting rooms, family suites, and real floor plans — in the cities families love{"\u00a0"}most.
+        Connecting rooms, family suites, and real floor plans — in the cities families love{" "}most.
       </p>
       <a
         href="#destinations"
@@ -95,10 +28,11 @@ function HeroCopy() {
   );
 }
 
-function StaticWindow() {
-  const first = windowSequence[0]!;
+/** Static hero window — a single destination photo framed under the headline, no scroll-driven reveal. */
+export function WindowExperience() {
+  const first = destinations[4]!; // Tokyo, matching the previous sequence's opening city
   return (
-    <section className="relative h-screen overflow-hidden bg-mint">
+    <section className="relative h-screen overflow-hidden bg-teal">
       <div className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16">
         <WindowFrame>
           <img
@@ -112,125 +46,5 @@ function StaticWindow() {
       </div>
       <HeroCopy />
     </section>
-  );
-}
-
-export function WindowExperience() {
-  const ref = useRef<HTMLDivElement>(null);
-  const reduced = useReducedMotion() ?? false;
-
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start start", "end end"],
-  });
-
-  // The window itself: full-bleed at first, easing back into the room.
-  const frameScale = useTransform(scrollYProgress, [0, 0.12, 0.8, 1], [1.06, 1, 0.98, 0.72]);
-  const wallOpacity = useTransform(scrollYProgress, [0, 0.14, 0.55, 0.75], [0, 0.5, 0.2, 0]);
-  // camera pulls back: the room we are standing in closes over the window
-  const roomOpacity = useTransform(scrollYProgress, [0.78, 0.92, 1], [0, 1, 1]);
-  const roomScale = useTransform(scrollYProgress, [0.78, 1], [1.12, 1]);
-  const roomVisibility = useTransform(roomOpacity, (v) => (v <= 0.001 ? "hidden" : "visible"));
-
-  if (reduced) return <StaticWindow />;
-
-  return (
-    <>
-      <div ref={ref} className="relative h-[520vh] bg-mint">
-        <div className="sticky top-0 h-screen overflow-hidden bg-mint">
-          <div className="h-full">
-            <div className="relative h-full overflow-hidden bg-mint">
-              <motion.div
-                style={{ opacity: wallOpacity }}
-                className="absolute inset-0 bg-mint"
-              />
-
-
-              {/* the window we are looking out of */}
-              <motion.div
-                style={{ scale: frameScale, willChange: "transform" }}
-                className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16"
-              >
-                <WindowFrame>
-                  <div className="absolute inset-0 overflow-hidden">
-                    {windowSequence.map((d, i) => (
-                      <CityLayer
-                        key={d.slug}
-                        progress={scrollYProgress}
-                        index={i}
-                        total={windowSequence.length}
-                        image={d.image}
-                        name={d.name}
-                      />
-                    ))}
-                  </div>
-
-                  {/* destination captions */}
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10">
-                    {windowSequence.map((d, i) => (
-                      <CityCaption
-                        key={d.slug}
-                        progress={scrollYProgress}
-                        index={i}
-                        total={windowSequence.length}
-                        name={d.name}
-                      />
-                    ))}
-                  </div>
-                </WindowFrame>
-              </motion.div>
-
-              {/* the room we are standing in, revealed as the camera pulls back */}
-              <motion.img
-                src={heroRoom}
-                alt=""
-                aria-hidden="true"
-                width={1920}
-                height={1088}
-                loading="lazy"
-                decoding="async"
-                style={{
-                  opacity: roomOpacity,
-                  scale: roomScale,
-                  visibility: roomVisibility,
-                  willChange: "opacity, transform",
-                }}
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-
-              <HeroCopy />
-            </div>
-          </div>
-        </div>
-      </div>
-    </>
-  );
-}
-
-function CityCaption({
-  progress,
-  index,
-  total,
-  name,
-}: {
-  progress: MotionValue<number>;
-  index: number;
-  total: number;
-  name: string;
-}) {
-  const start = 0.1;
-  const end = 0.9;
-  const span = (end - start) / total;
-  const a = start + span * index;
-  const b = a + span;
-  const fade = span * 0.35;
-
-  const opacity = useTransform(progress, [a - fade, a + fade, b - fade, b + fade], [0, 1, 1, 0]);
-  const y = useTransform(progress, [a - fade, b + fade], [18, -18]);
-
-  return (
-    <motion.div style={{ opacity, y }} className="absolute bottom-6 left-6 md:bottom-10 md:left-10">
-      <p className="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">{name}</p>
-    </motion.div>
   );
 }

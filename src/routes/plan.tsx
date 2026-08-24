@@ -83,7 +83,7 @@ const process = [
 
 export function PlanPage() {
   return (
-    <div className="wes bg-cream">
+    <div>
       <SiteHeader
         logo={
           <img
@@ -98,7 +98,7 @@ export function PlanPage() {
 
       <main>
         {/* Hero — symmetrical poster */}
-        <section className="relative isolate overflow-hidden bg-mint">
+        <section className="relative isolate overflow-hidden bg-teal">
           <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
             <p className="eyebrow text-chocolate/70">Travel planning for families of 5</p>
             <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] leading-[1.08] text-ember">
@@ -132,9 +132,9 @@ export function PlanPage() {
         </section>
 
         {/* Value proposition */}
-        <section className="bg-cream">
+        <section className="bg-ivory">
           <div className="mx-auto max-w-6xl px-6 py-20 text-center md:py-28">
-            <p className="eyebrow text-coral">What comes with the room</p>
+            <p className="eyebrow text-ember">What comes with the room</p>
             <h2 className="poster mx-auto mt-5 max-w-3xl text-[clamp(1.9rem,5vw,3.6rem)] leading-[1.08] text-chocolate">
               Value you can count
             </h2>
@@ -152,11 +152,11 @@ export function PlanPage() {
                   key={perk.label}
                   className={`border-4 border-chocolate p-7 ${
                     [
-                      "bg-mustard",
-                      "bg-sky-pastel",
+                      "bg-goldenrod",
+                      "bg-steel",
                       "bg-blush",
-                      "bg-mint",
-                      "bg-coral",
+                      "bg-teal",
+                      "bg-ember",
                     ][i % 5]
                   }`}
                 >
@@ -169,7 +169,7 @@ export function PlanPage() {
         </section>
 
         {/* Personal */}
-        <section className="bg-sky-pastel">
+        <section className="bg-steel">
           <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1.1fr_1fr] md:py-28">
             <div className="border-8 border-chocolate">
               <img
@@ -182,7 +182,7 @@ export function PlanPage() {
               />
             </div>
             <div>
-              <p className="eyebrow text-coral">Who plans your trip</p>
+              <p className="eyebrow text-ember">Who plans your trip</p>
               <h2 className="poster mt-5 text-[clamp(1.9rem,4.4vw,3.2rem)] leading-[1.08] text-chocolate">
                 Built for families of five, from someone raising one.
               </h2>
@@ -205,9 +205,9 @@ export function PlanPage() {
         </section>
 
         {/* Process */}
-        <section className="bg-cream">
+        <section className="bg-ivory">
           <div className="mx-auto max-w-6xl px-6 py-20 text-center md:py-28">
-            <p className="eyebrow text-coral">How it works</p>
+            <p className="eyebrow text-ember">How it works</p>
             <h2 className="poster mx-auto mt-5 max-w-2xl text-[clamp(1.9rem,5vw,3.6rem)] leading-[1.08] text-chocolate">
               Three steps
             </h2>
@@ -224,7 +224,7 @@ export function PlanPage() {
         </section>
 
         {/* CTA */}
-        <section className="bg-mustard">
+        <section className="bg-goldenrod">
           <div className="mx-auto max-w-3xl px-6 py-20 text-center md:py-28">
             <h2 className="poster text-[clamp(2rem,6vw,4rem)] leading-[1.08] text-chocolate">
               Tell me where you're going

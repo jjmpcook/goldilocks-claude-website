@@ -45,7 +45,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="wes">
+    <div>
       <SiteHeader />
       <main>
         <WindowExperience />
@@ -53,10 +53,10 @@ function Index() {
         <Planning />
         <Destinations />
         <LatestFinds />
-        <section className="bg-mustard">
+        <section className="bg-goldenrod">
           <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 py-14 md:flex-row md:items-center">
             <div>
-              <p className="eyebrow text-coral">BOOK THROUGH ME</p>
+              <p className="eyebrow text-ember">BOOK THROUGH ME</p>
               <h2 className="poster mt-3 max-w-2xl text-[clamp(1.5rem,3vw,2.25rem)] text-chocolate">
                 Already found the room you want?
               </h2>

@@ -50,7 +50,7 @@ const viewBoxes: Record<string, string> = {
 export function CityIcon({
   slug,
   className,
-  color = "var(--ember)",
+  color = "var(--cobalt)",
   delay = 0,
 }: CityIconProps & { slug: string }) {
   const reduced = useReducedMotion() ?? false;
