@@ -48,16 +48,49 @@ function DestinationPage() {
       <SiteHeader />
 
       <main>
-        {/* Poster hero: centered, full-bleed background, no city photo */}
+        {/* Poster hero: poster one side, city copy the other. Fits one viewport on
+            desktop; stacks and scrolls on mobile. The poster carries the city name,
+            so there is no <h1> and no separate facade icon. */}
         {destination.posterImage ? (
-          <section className="bg-sand flex flex-col items-center justify-center px-6 pt-28 pb-20 md:pt-40 md:pb-28 min-h-[70vh] md:min-h-[90vh]">
-            <img
-              src={destination.posterImage}
-              alt={`Illustrated poster of ${destination.name}`}
-              width={1280}
-              height={960}
-              className="max-h-[60vh] w-auto max-w-full object-contain md:max-h-[70vh]"
-            />
+          <section
+            className={`${blockClasses[destination.block] ?? "bg-cream"} grid md:min-h-screen md:grid-cols-2`}
+          >
+            <div className="flex items-center justify-center px-6 pt-28 pb-10 md:px-10 md:pt-32 md:pb-12">
+              <img
+                src={destination.posterImage}
+                alt={`Illustrated poster of ${destination.name}`}
+                width={1023}
+                height={1537}
+                className="max-h-[65vh] w-auto max-w-full object-contain md:max-h-[calc(100vh-11rem)]"
+              />
+            </div>
+
+            <div className="flex flex-col justify-center px-6 py-16 md:px-12 md:py-20">
+              <p className="eyebrow text-chocolate/70">{destination.country}</p>
+              <p className="display mt-6 text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
+                {destination.hotels} hotels in {destination.name} are on the list.
+              </p>
+              <p className="mt-6 max-w-md text-base leading-relaxed text-chocolate/80">
+                {destination.note}
+              </p>
+              <p className="mt-6 max-w-md text-sm leading-relaxed text-chocolate/70">
+                The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth
+                the walk — is being written now.
+              </p>
+              <div className="mt-10">
+                <ClientPortalLink
+                  label="Book a hotel in this city"
+                  comingSoonLabel="Book a hotel in this city"
+                />
+              </div>
+              <div className="mt-10 h-px w-24 bg-goldenrod" />
+              <Link
+                to="/"
+                className="mt-10 inline-block self-start border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
+              >
+                Back to the list
+              </Link>
+            </div>
           </section>
         ) : (
           <section className="grid pt-28 md:grid-cols-2 md:pt-40">
@@ -100,28 +133,31 @@ function DestinationPage() {
           </section>
         )}
 
-        <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
-          <p className="display text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
-            {destination.hotels} hotels in {destination.name} are on the list.
-          </p>
-          <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
-            The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth the
-            walk — is being written now.
-          </p>
-          <div className="mt-10">
-            <ClientPortalLink
-              label="Book a hotel in this city"
-              comingSoonLabel="Book a hotel in this city"
-            />
-          </div>
-          <div className="mt-10 h-px w-24 bg-goldenrod" />
-          <Link
-            to="/"
-            className="mt-10 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
-          >
-            Back to the list
-          </Link>
-        </section>
+        {/* Poster cities carry this copy inside the hero, so it is not repeated here. */}
+        {!destination.posterImage && (
+          <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
+            <p className="display text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
+              {destination.hotels} hotels in {destination.name} are on the list.
+            </p>
+            <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
+              The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth
+              the walk — is being written now.
+            </p>
+            <div className="mt-10">
+              <ClientPortalLink
+                label="Book a hotel in this city"
+                comingSoonLabel="Book a hotel in this city"
+              />
+            </div>
+            <div className="mt-10 h-px w-24 bg-goldenrod" />
+            <Link
+              to="/"
+              className="mt-10 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
+            >
+              Back to the list
+            </Link>
+          </section>
+        )}
       </main>
 
       <SiteFooter />

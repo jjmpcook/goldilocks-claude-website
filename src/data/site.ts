@@ -6,7 +6,11 @@ import tokyoImg from "@/assets/city-tokyo.jpg";
 import parisIcon from "@/assets/paris-architectural-sketch-notext.jpg";
 import newYorkIcon from "@/assets/icon-new-york-v2.png";
 import londonIcon from "@/assets/icon-london-color-notext.png";
+import newYorkEditorial from "@/assets/new-york-editorial-color.jpg";
+import londonEditorial from "@/assets/london-editorial-color.jpg";
 import londonSketch from "@/assets/london-sketch-plaque.png";
+import sanFranciscoEditorial from "@/assets/san-francisco-editorial-color.jpg";
+import tokyoEditorial from "@/assets/tokyo-editorial-color.jpg";
 import parisSketch from "@/assets/paris-sketch-plaque.png";
 import newYorkSketch from "@/assets/new-york-sketch-plaque.png";
 import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png";
@@ -56,6 +60,7 @@ export const destinations: Destination[] = [
     image: newYorkImg,
     homeImage: newYorkSketch,
     icon: newYorkIcon,
+    posterImage: newYorkEditorial,
     block: "bg-mustard",
     homeBlock: "bg-blush",
     note: "Two bathrooms is the whole game here. A few places manage it.",
@@ -69,6 +74,7 @@ export const destinations: Destination[] = [
     image: londonImg,
     homeImage: londonSketch,
     icon: londonIcon,
+    posterImage: londonEditorial,
     block: "bg-sky-pastel",
     homeBlock: "bg-mustard",
     note: "Georgian proportions, and the rare fifth bed that isn't a cot.",
@@ -82,6 +88,7 @@ export const destinations: Destination[] = [
     image: sanFranciscoImg,
     homeImage: sanFranciscoSketch,
     icon: sanFranciscoIcon,
+    posterImage: sanFranciscoEditorial,
     block: "bg-blush",
     homeBlock: "bg-cream",
     note: "Hill-top suites with real living rooms, if you know where to look.",
@@ -95,6 +102,7 @@ export const destinations: Destination[] = [
     image: tokyoImg,
     homeImage: tokyoSketch,
     icon: tokyoIcon,
+    posterImage: tokyoEditorial,
     block: "bg-cream",
     homeBlock: "bg-mint",
     note: "Small by design — which makes the ones that fit five extraordinary.",
