@@ -13,7 +13,7 @@ import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png";
 import tokyoSketch from "@/assets/tokyo-sketch-plaque.png";
 import tokyoIcon from "@/assets/tokyo-architectural-sketch-notext.jpg";
 import sanFranciscoIcon from "@/assets/icon-sf-color.jpg";
-import parisEditorial from "@/assets/paris-editorial-color.png.asset.json";
+import parisEditorial from "@/assets/paris-editorial-color.jpg";
 import storyOneImg from "@/assets/story-one.jpg";
 import storyTwoImg from "@/assets/story-two.jpg";
 import storyThreeImg from "@/assets/story-three.jpg";
@@ -42,7 +42,7 @@ export const destinations: Destination[] = [
     image: parisImg.url,
     homeImage: parisSketch,
     icon: parisIcon,
-    posterImage: parisEditorial.url,
+    posterImage: parisEditorial,
     block: "bg-mint",
     homeBlock: "bg-mint",
     note: "Where the family rooms live behind the quietest courtyards.",
