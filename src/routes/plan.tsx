@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import familyPhoto from "@/assets/family-photo.png.asset.json";
-import travelLogoAsset from "@/assets/Goldilocks_travel_logo_transparent.png.asset.json";
+import travelLogoUrl from "@/assets/Goldilocks_travel_logo_transparent.png";
 import planningImg from "@/assets/planning.jpg";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -87,7 +87,7 @@ export function PlanPage() {
       <SiteHeader
         logo={
           <img
-            src={travelLogoAsset.url}
+            src={travelLogoUrl}
             alt="Goldilocks Travel"
             width={1000}
             height={1000}

@@ -1,4 +1,4 @@
-import logoAsset from "@/assets/goldilocks-logo.png.asset.json";
+import logoUrl from "@/assets/goldilocks-logo.png";
 import { cn } from "@/lib/utils";
 
 /**
@@ -15,7 +15,7 @@ export function Logo({
 }) {
   return (
     <img
-      src={logoAsset.url}
+      src={logoUrl}
       alt="Goldilocks List"
       width={1000}
       height={1000}

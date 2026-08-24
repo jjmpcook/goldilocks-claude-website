@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="/__l5e/assets-v1/da604baa-d033-43f2-b85d-90375e2f409e/goldilocks-logo.png"/><link rel="preload" as="image" href="/assets/city-tokyo-B3eOiBGR.jpg"/><link rel="stylesheet" href="/assets/styles-DODZoWY6.css" data-precedence="default"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Work+Sans:ital,wght@0,300..600;1,300..500&amp;family=Anton&amp;display=swap" data-precedence="default"/><title>Goldilocks List — Trips for Families of 5 in Beautiful Hotels</title><meta name="theme-color" content="#f6f3ee"/><meta name="description" content="A curated list of hotels and trips for families of 5 — real rooms that sleep five, from connecting rooms to family suites in Paris, New York, London, San Francisco and Tokyo."/><meta property="og:title" content="Goldilocks List — Trips for Families of 5 in Beautiful Hotels"/><meta property="og:description" content="A curated list of hotels and trips for families of 5 — real rooms that sleep five, from connecting rooms to family suites in Paris, New York, London, San Francisco and Tokyo."/><meta property="og:type" content="website"/><meta property="og:url" content="https://goldilockslist.com/"/><meta name="twitter:card" content="summary_large_image"/><link rel="modulepreload" href="/assets/index-BkmSlzwD.js"/><link rel="modulepreload" href="/assets/SiteHeader-BzASAn6X.js"/><link rel="modulepreload" href="/assets/routes-CGEDAAvO.js"/><link rel="modulepreload" href="/assets/ClientPortalLink-K9MwcUxk.js"/><link rel="icon" type="image/png" href="/favicon.png"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="canonical" href="https://goldilockslist.com/"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Goldilocks List","url":"https://goldilockslist.com/","description":"Curated family travel: hotels and trips for families of 5, with rooms that genuinely sleep five."}</script>
+<style>
+	@font-face {
+		font-family: 'CameraPlainVariable';
+		src: url('https://cdn.gpteng.co/mcp-widgets/v1/fonts/CameraPlainVariable.woff2') format('woff2');
+		font-weight: 100 900;
+		font-style: normal;
+		font-display: swap;
+	}
+
+	#lovable-badge {
+		--badge-bg: #1b1b1b;
+		--badge-text: #c5c1b9;
+		--badge-text-hover: #dcdad5;
+		--badge-radius: 6px;
+		--badge-padding: 8px;
+		--badge-gap: 6px;
+		--badge-shadow: 
+			0 0 0 1px rgba(0, 0, 0, 0.88),
+			0 1px 0 0 rgba(0, 0, 0, 0.04),
+			0 2px 2px -1px rgba(0, 0, 0, 0.08),
+			0 4px 4px -2px rgba(0, 0, 0, 0.08),
+			0 8px 8px -4px rgba(0, 0, 0, 0.08),
+			0 16px 16px -8px rgba(0, 0, 0, 0.08);
+		--badge-transition-duration: 0.2s;
+		--badge-transition-easing: cubic-bezier(0.16, 1, 0.32, 1);
+		--focus-color: #575ECF;
+		--focus-offset: 2px;
+		--focus-width: 2px;
+		
+		position: fixed;
+		bottom: 12px;
+		right: 12px;
+		height: 24px;
+		display: flex;
+		align-items: center;
+		z-index: 1000000;
+		background-color: var(--badge-bg) !important;
+		color: var(--badge-text) !important;
+		border-radius: var(--badge-radius);
+		box-shadow: var(--badge-shadow) !important;
+		font-size: 12px;
+		font-family: CameraPlainVariable, "CameraPlainVariable Fallback", -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+		font-weight: 400 !important;
+		text-transform: none !important;
+		font-feature-settings: normal !important;
+		transform: translateZ(0);
+		will-change: transform, opacity;
+	}
+
+	#lovable-badge-cta {
+		display: flex;
+		align-items: center;
+		gap: var(--badge-gap);
+		padding: 0 var(--badge-padding);
+		height: 100%;
+		color: inherit;
+		text-decoration: none;
+		white-space: nowrap;
+		border-radius: var(--badge-radius) 0 0 var(--badge-radius);
+		transition: 
+			background-color var(--badge-transition-duration) ease,
+			color var(--badge-transition-duration) ease,
+			transform 0.1s ease;
+	}
+
+	#lovable-badge-cta:hover {
+		background: rgba(255, 255, 255, 0.04);
+		color: var(--badge-text-hover);
+	}
+
+	#lovable-badge-cta:active {
+		transform: scale(0.98);
+	}
+
+	#lovable-badge-cta:focus {
+		outline: none;
+	}
+
+	#lovable-badge-cta:focus-visible {
+		outline: var(--focus-width) solid var(--focus-color);
+		outline-offset: var(--focus-offset);
+		z-index: 1;
+	}
+
+	#lovable-badge-text {
+		line-height: 1;
+	}
+
+	#lovable-badge-divider {
+		width: 1px;
+		height: 24px;
+		background-color: rgba(255, 255, 255, 0.04);
+		flex-shrink: 0;
+	}
+
+	#lovable-badge-close {
+		width: 24px;
+		height: 24px;
+		min-width: 24px;
+		min-height: 24px;
+		cursor: pointer;
+		background: none;
+		border: none;
+		padding: 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 0 var(--badge-radius) var(--badge-radius) 0;
+		flex-shrink: 0;
+		transition: 
+			background-color var(--badge-transition-duration) ease,
+			transform 0.1s ease;
+	}
+
+	#lovable-badge-close:hover {
+		background: rgba(255, 255, 255, 0.04);
+	}
+
+	#lovable-badge-close:active {
+		transform: scale(0.92);
+	}
+
+	#lovable-badge-close:focus {
+		outline: none;
+	}
+
+	#lovable-badge-close:focus-visible {
+		outline: var(--focus-width) solid var(--focus-color);
+		outline-offset: calc(var(--focus-offset) * -1);
+		z-index: 1;
+	}
+
+	#lovable-badge-close svg path {
+		fill: var(--badge-text);
+		transition: fill var(--badge-transition-duration) ease;
+	}
+
+	#lovable-badge-close:hover svg path {
+		fill: var(--badge-text-hover);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		#lovable-badge-cta,
+		#lovable-badge-close,
+		#lovable-badge-close svg path {
+			transition: none;
+		}
+		
+		#lovable-badge-cta:active,
+		#lovable-badge-close:active {
+			transform: none;
+		}
+	}
+
+	@media (prefers-contrast: high) {
+		#lovable-badge {
+			--badge-bg: #000;
+			--badge-text: #fff;
+			--badge-text-hover: #fff;
+			border: 2px solid currentColor;
+		}
+		
+		#lovable-badge-cta:focus-visible,
+		#lovable-badge-close:focus-visible {
+			outline-width: 3px;
+		}
+	}
+</style>
+<script defer src="/~flock.js" data-proxy-url="/~api/analytics"></script><meta name="twitter:title" content="Goldilocks List — Trips for Families of 5 in Beautiful Hotels"><meta name="twitter:description" content="A curated list of hotels and trips for families of 5 — real rooms that sleep five, from connecting rooms to family suites in Paris, New York, London, San Francisco and Tokyo."><meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/b8d55bdf965a5aa3a930387c96571eb1/id-preview-dd3ea0fa--2be3a6d6-6a76-4077-99bf-f21b30a23aa5.lovable.app-1787379280752.png"><meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/b8d55bdf965a5aa3a930387c96571eb1/id-preview-dd3ea0fa--2be3a6d6-6a76-4077-99bf-f21b30a23aa5.lovable.app-1787379280752.png"></head><body><!--$--><div class="wes"><header class="absolute inset-x-0 top-0 z-50"><div class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-6"><a aria-label="Goldilocks List — home" class="block w-36 md:w-44 active" href="/" data-status="active" aria-current="page"><img src="/__l5e/assets-v1/da604baa-d033-43f2-b85d-90375e2f409e/goldilocks-logo.png" alt="Goldilocks List" width="1000" height="1000" class="h-auto w-full object-contain"/></a><nav class="hidden items-center gap-8 md:flex"><div class="relative"><button type="button" aria-expanded="false" aria-haspopup="true" class="eyebrow text-chocolate transition-colors hover:text-ember inline-flex items-center gap-2">Destinations<span aria-hidden="true" class="text-[0.6rem]">▼</span></button></div><a href="/book" class="eyebrow text-chocolate transition-colors hover:text-ember">Book</a><a href="/plan" class="eyebrow text-chocolate transition-colors hover:text-ember">Plan</a></nav><button type="button" aria-expanded="false" aria-label="Menu" class="eyebrow text-chocolate md:hidden">Menu</button></div></header><main><div class="relative h-[520vh] bg-mint"><div class="sticky top-0 h-screen overflow-hidden bg-mint"><div class="h-full"><div class="relative h-full overflow-hidden bg-mint"><div class="absolute inset-0 bg-mint" style="opacity:0"></div><div class="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16" style="will-change:transform;transform:scale(1.06)"><div class="relative h-full w-full overflow-hidden "><div class="absolute inset-0 overflow-hidden"><img src="/assets/city-tokyo-B3eOiBGR.jpg" alt="View over Tokyo" loading="eager" decoding="async" width="1024" height="1536" class="absolute inset-0 h-full w-full object-cover" style="will-change:opacity, transform;backface-visibility:hidden;opacity:1;visibility:visible;transform:scale(1.12)"/><img src="/assets/city-newyork-DwoA40wh.jpg" alt="View over New York" loading="lazy" decoding="async" width="1024" height="1536" class="absolute inset-0 h-full w-full object-cover" style="will-change:opacity, transform;backface-visibility:hidden;opacity:0;visibility:hidden;transform:scale(1.12)"/><img src="/assets/city-london-C92qoxwu.jpg" alt="View over London" loading="lazy" decoding="async" width="1024" height="1536" class="absolute inset-0 h-full w-full object-cover" style="will-change:opacity, transform;backface-visibility:hidden;opacity:0;visibility:hidden;transform:scale(1.12)"/><img src="/assets/city-sanfrancisco-CQh5i8sv.jpg" alt="View over San Francisco" loading="lazy" decoding="async" width="1024" height="1536" class="absolute inset-0 h-full w-full object-cover" style="will-change:opacity, transform;backface-visibility:hidden;opacity:0;visibility:hidden;transform:scale(1.12)"/><img src="/assets/city-paris-CvyD6fod.jpg" alt="View over Paris" loading="lazy" decoding="async" width="1024" height="1536" class="absolute inset-0 h-full w-full object-cover" style="will-change:opacity, transform;backface-visibility:hidden;opacity:0;visibility:hidden;transform:scale(1.12)"/></div><div class="pointer-events-none absolute inset-x-0 bottom-0 p-6 md:p-10"><div class="absolute bottom-6 left-6 md:bottom-10 md:left-10" style="opacity:0;transform:translateY(18px)"><p class="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">Tokyo</p></div><div class="absolute bottom-6 left-6 md:bottom-10 md:left-10" style="opacity:0;transform:translateY(18px)"><p class="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">New York</p></div><div class="absolute bottom-6 left-6 md:bottom-10 md:left-10" style="opacity:0;transform:translateY(18px)"><p class="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">London</p></div><div class="absolute bottom-6 left-6 md:bottom-10 md:left-10" style="opacity:0;transform:translateY(18px)"><p class="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">San Francisco</p></div><div class="absolute bottom-6 left-6 md:bottom-10 md:left-10" style="opacity:0;transform:translateY(18px)"><p class="poster mt-2 text-[clamp(1.6rem,3.6vw,2.6rem)] text-ivory">Paris</p></div></div></div></div><img src="/assets/hero-room-Cigrr1Rq.jpg" alt="" aria-hidden="true" width="1920" height="1088" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover" style="will-change:opacity, transform;opacity:0;visibility:hidden;transform:scale(1.12)"/><div class="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-40 pb-16 text-center md:pt-52"><p class="eyebrow text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">A curated list of trips for families of 5</p><h1 class="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] leading-[1.08] text-ember">Beautiful hotels.<br/>Everyone fits.</h1><p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">Connecting rooms, family suites, and real floor plans — in the cities families love<!-- --> <!-- -->most.</p><a href="#destinations" class="pointer-events-auto mt-8 inline-block bg-ivory px-7 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-ember hover:text-ivory">Explore the List</a></div></div></div></div></div><section class="relative bg-cream py-20 md:py-28"><div class="mx-auto max-w-6xl px-6"><p class="eyebrow text-coral">The detail no one puts in the brochure</p><h2 class="poster mt-5 max-w-2xl text-[clamp(1.9rem,4.6vw,3.4rem)] leading-[1.08] text-chocolate">A beautiful view is easy. A room that fits everyone is not.</h2><div class="mt-12 grid gap-6 md:grid-cols-2" style="opacity:0;transform:translateY(24px)"><figure class="md:row-span-2"><img src="/__l5e/assets-v1/1a44b453-ffa1-4b8a-b961-5a45df13b1aa/floorplan-waterfront.png" alt="Floor plan of connecting waterfront rooms: a king room and a two-queen room" loading="lazy" class="w-full border-8 border-chocolate bg-ivory object-contain"/><figcaption class="mt-3 text-xs tracking-[0.18em] text-chocolate/60 uppercase">Connecting: king + two queens</figcaption></figure><figure><img src="/__l5e/assets-v1/cde22643-e3d8-4d72-9b6b-00d7f515e6a9/room-two-queens.png" alt="Hotel room with two queen beds and a bay view window" loading="lazy" class="w-full border-8 border-chocolate object-cover"/><figcaption class="mt-3 text-xs tracking-[0.18em] text-chocolate/60 uppercase">Two queens — the kids&#x27; side</figcaption></figure><figure><img src="/__l5e/assets-v1/4ec4fc5c-67d8-42f7-ad71-f4d9a412ab38/room-king.png" alt="Hotel room with a king bed and a window sofa" loading="lazy" class="w-full border-8 border-chocolate object-cover"/><figcaption class="mt-3 text-xs tracking-[0.18em] text-chocolate/60 uppercase">King, with a full-length window sofa</figcaption></figure></div><div class="mt-14 grid gap-10 border-t-4 border-chocolate pt-10 md:grid-cols-[1.2fr_1fr]"><p class="poster text-[clamp(1.6rem,3.4vw,2.5rem)] leading-[1.08] text-chocolate">Beautiful, well located, and built for your family of 5+.</p><p class="max-w-md text-sm leading-relaxed text-chocolate/70">Every hotel on the list is measured against the same quiet question: where does the fifth person actually sleep? Not a cot wedged by the bathroom door — a real bed, in a room you&#x27;d be glad to wake up in. Connecting rooms, family suites and true five-sleeper layouts, floor plan by floor plan.</p></div><a href="/book" class="mt-10 inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember">Explore the List</a></div></section><section class="bg-mint"><div class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1fr_1.1fr] md:py-28"><div class="relative"><img src="/__l5e/assets-v1/7461d021-3f3e-4abc-b84f-bfab4763eff6/family-photo.png" alt="Justine Cook with her family of five by a lake in the French Alps" loading="lazy" width="1456" height="1092" class="w-full border-8 border-chocolate object-cover"/><p class="mt-4 text-xs tracking-[0.18em] text-chocolate/60 uppercase">The Cooks, Family of Five, Annecy</p></div><div><p class="eyebrow text-coral">Travel planning</p><h2 class="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] leading-[1.08] text-chocolate">When you value the research, but your time is better spent elsewhere.</h2><p class="mt-6 max-w-md text-sm leading-relaxed text-chocolate/80">I plan a small number of trips for families of 5 each season — the list applied to your own dates, your own kids and your own tolerance for early flights. Hotels first, then the shape of the days around them.</p><p class="mt-4 max-w-md text-sm leading-relaxed text-chocolate/80">It&#x27;s consultative rather than concierge — and where a hotel is a preferred partner, the same room comes with daily breakfast, a hotel or food and beverage credit, and a category upgrade when it&#x27;s available.</p><a href="/plan" class="mt-8 inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember">Work with me</a></div></div></section><section id="destinations" class="scroll-mt-24 bg-sky-pastel py-20 md:py-28"><div class="mx-auto max-w-6xl px-6"><div class="flex flex-wrap items-end justify-between gap-6 border-b-4 border-chocolate pb-6"><div><p class="eyebrow text-coral">Browse trips for families of 5 by destination</p><h2 class="poster mt-4 text-[clamp(1.9rem,4.6vw,3.4rem)] leading-[1.08] text-chocolate">Five cities, so far.</h2></div><p class="max-w-sm text-sm leading-relaxed text-chocolate/70">Each city visited, measured and argued over — with the family-of-five rooms noted hotel by hotel. Added slowly, and only when a hotel earns its place.</p></div><div class="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 md:grid md:grid-cols-6 md:gap-6 md:overflow-visible md:pb-0"><article class="group w-[78vw] shrink-0 snap-start sm:w-[52vw] md:w-auto md:col-span-4" style="opacity:0;transform:translateY(28px)"><a href="/destinations/paris" class="block"><div class="relative overflow-hidden border-4 border-chocolate bg-mint"><img src="/__l5e/assets-v1/19823daa-3834-4f1b-a593-6fb30bf01e50/paris-sketch-plaque.png" alt="Paris, France" loading="lazy" width="1024" height="1536" class="w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04] object-contain p-6 md:p-8 h-[58vh] min-h-[380px]"/></div><p class="mt-4 max-w-xs text-sm leading-relaxed text-chocolate/70 transition-colors group-hover:text-chocolate">Where the family rooms live behind the quietest courtyards.</p></a></article><article class="group w-[78vw] shrink-0 snap-start sm:w-[52vw] md:w-auto md:col-span-2" style="opacity:0;transform:translateY(28px)"><a href="/destinations/new-york" class="block"><div class="relative overflow-hidden border-4 border-chocolate bg-blush"><img src="/__l5e/assets-v1/a55affc4-3487-46a0-9b4c-d47de5099985/new-york-sketch-plaque.png" alt="New York, United States" loading="lazy" width="1024" height="1536" class="w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04] object-contain p-6 md:p-8 h-[42vh] min-h-[300px]"/></div><p class="mt-4 max-w-xs text-sm leading-relaxed text-chocolate/70 transition-colors group-hover:text-chocolate">Two bathrooms is the whole game here. A few places manage it.</p></a></article><article class="group w-[78vw] shrink-0 snap-start sm:w-[52vw] md:w-auto md:col-span-3" style="opacity:0;transform:translateY(28px)"><a href="/destinations/london" class="block"><div class="relative overflow-hidden border-4 border-chocolate bg-mustard"><img src="/__l5e/assets-v1/48ac74c2-e311-4dd9-a6da-230342ce8ea4/london-sketch-plaque.png" alt="London, United Kingdom" loading="lazy" width="1024" height="1536" class="w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04] object-contain p-6 md:p-8 h-[42vh] min-h-[300px]"/></div><p class="mt-4 max-w-xs text-sm leading-relaxed text-chocolate/70 transition-colors group-hover:text-chocolate">Georgian proportions, and the rare fifth bed that isn&#x27;t a cot.</p></a></article><article class="group w-[78vw] shrink-0 snap-start sm:w-[52vw] md:w-auto md:col-span-3" style="opacity:0;transform:translateY(28px)"><a href="/destinations/san-francisco" class="block"><div class="relative overflow-hidden border-4 border-chocolate bg-cream"><img src="/__l5e/assets-v1/2eedd495-313c-47a7-bf87-cc970012087a/san-francisco-sketch-plaque.png" alt="San Francisco, United States" loading="lazy" width="1024" height="1536" class="w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04] object-contain p-6 md:p-8 h-[42vh] min-h-[300px]"/></div><p class="mt-4 max-w-xs text-sm leading-relaxed text-chocolate/70 transition-colors group-hover:text-chocolate">Hill-top suites with real living rooms, if you know where to look.</p></a></article><article class="group w-[78vw] shrink-0 snap-start sm:w-[52vw] md:w-auto md:col-span-6" style="opacity:0;transform:translateY(28px)"><a href="/destinations/tokyo" class="block"><div class="relative overflow-hidden border-4 border-chocolate bg-mint"><img src="/__l5e/assets-v1/4d6fbad3-c893-4092-b76d-69d15239028d/tokyo-sketch-plaque.png" alt="Tokyo, Japan" loading="lazy" width="1024" height="1536" class="w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04] object-contain p-6 md:p-8 h-[46vh] min-h-[320px]"/></div><p class="mt-4 max-w-xs text-sm leading-relaxed text-chocolate/70 transition-colors group-hover:text-chocolate">Small by design — which makes the ones that fit five extraordinary.</p></a></article></div><div class="mt-12"><a href="/book" class="inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember">Explore the List</a></div></div></section><section class="bg-cream pb-24 md:pb-32"><div class="border-y-4 border-chocolate bg-cream"><div class="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-2 md:py-24"><a href="/stories/the-suite-that-changed-my-mind" class="group block"><div class="overflow-hidden border-8 border-chocolate"><img src="/assets/story-featured-BNMQj_lc.jpg" alt="The suite that changed my mind about connecting rooms" loading="lazy" width="1920" height="1088" class="h-[46vh] min-h-[320px] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.03]"/></div></a><div><p class="eyebrow text-ember">Latest finds — featured</p><h2 class="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] leading-[1.08] text-chocolate">The suite that changed my mind about connecting rooms</h2><p class="mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">For years I booked two rooms and accepted the hallway shuffle. Then a small hotel in Marylebone showed me a floor plan that quietly solves it — one door, two rooms, and nobody sleeping beside a bathroom.</p><p class="hand mt-6 text-ember">Sleeps five without a rollaway</p><a href="/stories/the-suite-that-changed-my-mind" class="mt-8 inline-block border-b border-ember pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:text-ember">Read the find</a></div></div></div><div class="mx-auto max-w-6xl px-6 pt-16 md:pt-24"><div class="flex items-end justify-between border-b-4 border-chocolate pb-6"><h2 class="poster text-[clamp(1.6rem,3.4vw,2.6rem)] leading-[1.08] text-chocolate">More recent finds</h2><p class="eyebrow text-muted-foreground">Updated monthly</p></div><div class="mt-10 grid gap-10 md:grid-cols-3 md:gap-8"><article class="group" style="opacity:0;transform:translateY(28px)"><a href="/stories/a-daybed-worth-planning-around" class="block"><div class="overflow-hidden border-4 border-chocolate bg-muted"><img src="/assets/story-one-IfUVlDNG.jpg" alt="A daybed worth planning around" loading="lazy" width="1280" height="960" class="h-[34vh] min-h-[260px] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"/></div><p class="eyebrow mt-5 text-goldenrod">Paris</p><h3 class="poster mt-3 text-[clamp(1.25rem,2.2vw,1.6rem)] leading-[1.08] text-chocolate">A daybed worth planning around</h3><p class="mt-3 text-sm leading-relaxed text-muted-foreground">The room is small on paper. In practice, the window alcove does the work of an entire extra bedroom.</p><p class="hand mt-4 text-steel">Fifth sleeps by the window</p></a></article><article class="group" style="opacity:0;transform:translateY(28px)"><a href="/stories/the-honest-connecting-room" class="block"><div class="overflow-hidden border-4 border-chocolate bg-muted"><img src="/assets/story-two-Cy5vcUO1.jpg" alt="The honest connecting room" loading="lazy" width="1280" height="960" class="h-[34vh] min-h-[260px] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"/></div><p class="eyebrow mt-5 text-goldenrod">New York</p><h3 class="poster mt-3 text-[clamp(1.25rem,2.2vw,1.6rem)] leading-[1.08] text-chocolate">The honest connecting room</h3><p class="mt-3 text-sm leading-relaxed text-muted-foreground">Most hotels call anything with a shared wall a family suite. This one actually opens.</p><p class="hand mt-4 text-steel">Two baths, one door</p></a></article><article class="group" style="opacity:0;transform:translateY(28px)"><a href="/stories/breakfast-that-buys-you-an-hour" class="block"><div class="overflow-hidden border-4 border-chocolate bg-muted"><img src="/assets/story-three-Bi7YF0yE.jpg" alt="Breakfast that buys you an hour" loading="lazy" width="1280" height="960" class="h-[34vh] min-h-[260px] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"/></div><p class="eyebrow mt-5 text-goldenrod">Tokyo</p><h3 class="poster mt-3 text-[clamp(1.25rem,2.2vw,1.6rem)] leading-[1.08] text-chocolate">Breakfast that buys you an hour</h3><p class="mt-3 text-sm leading-relaxed text-muted-foreground">A small detail with an outsized effect on how the first morning of a trip actually goes.</p><p class="hand mt-4 text-steel">Included for five</p></a></article></div><div class="mt-12 flex justify-center"><a href="/book" class="inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember">Explore the List</a></div></div></section><section class="bg-mustard"><div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 py-14 md:flex-row md:items-center"><div><p class="eyebrow text-coral">BOOK THROUGH ME</p><h2 class="poster mt-3 max-w-2xl text-[clamp(1.5rem,3vw,2.25rem)] text-chocolate">Already found the room you want?</h2><p class="mt-3 max-w-xl text-sm leading-relaxed text-chocolate/80">Hotels booked through me come with the same preferred-partner perks at the same rate as booking direct.</p></div><div class="flex flex-wrap items-center gap-4"><span class="inline-flex items-center gap-2 text-xs tracking-[0.18em] text-chocolate/70 uppercase">Client portal<span class="rounded-full bg-chocolate px-2 py-0.5 text-[0.65rem] font-medium text-ivory">Coming soon</span></span><a href="https://secure.foratravel.com/intake/goldilocks-travel/288Mcmr5XY" class="inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember">Send an inquiry</a><a href="mailto:justine.cook@fora.travel" class="inline-block border-b border-chocolate/40 pb-1 text-xs tracking-[0.22em] text-chocolate/70 uppercase transition-colors hover:border-ember hover:text-ember">Email Me</a></div></div></section></main><footer class="bg-charcoal"><div class="mx-auto max-w-6xl px-6 py-16"><div class="h-px w-full bg-goldenrod/60"></div><div class="mt-10 flex flex-col gap-10 md:flex-row md:items-start md:justify-between"><div class="w-40"><img src="/__l5e/assets-v1/da604baa-d033-43f2-b85d-90375e2f409e/goldilocks-logo.png" alt="Goldilocks List" width="1000" height="1000" class="h-auto w-full object-contain brightness-0 invert opacity-90"/><p class="mt-5 text-xs leading-relaxed text-ivory/50">Hotels that are beautiful, well located, and big enough.</p></div><nav class="flex flex-wrap gap-x-8 gap-y-3"><a href="/destinations/paris" class="eyebrow text-ivory/60 transition-colors hover:text-goldenrod">Paris</a><a href="/destinations/new-york" class="eyebrow text-ivory/60 transition-colors hover:text-goldenrod">New York</a><a href="/destinations/london" class="eyebrow text-ivory/60 transition-colors hover:text-goldenrod">London</a><a href="/destinations/san-francisco" class="eyebrow text-ivory/60 transition-colors hover:text-goldenrod">San Francisco</a><a href="/destinations/tokyo" class="eyebrow text-ivory/60 transition-colors hover:text-goldenrod">Tokyo</a><a href="/plan" class="eyebrow text-ivory/60 transition-colors hover:text-goldenrod">Plan a trip</a></nav><p class="max-w-xs text-xs leading-relaxed text-ivory/50">A letter goes out when something new joins the list. No round-ups, no sponsored stays.</p></div><div class="mt-14 grid grid-cols-1 gap-3 border-t border-ivory/10 pt-8 text-sm text-ivory/70 md:grid-cols-3 md:items-center md:gap-6"><a href="https://www.foratravel.com/advisor/justine-cook" class="justify-self-start transition-colors hover:text-goldenrod" target="_blank" rel="noreferrer">www.foratravel.com/advisor/justine-cook</a><div class="justify-self-center text-center"><span class="font-medium text-ivory">Justine Cook</span><span class="mx-2 text-ivory/40">·</span><span>Travel Advisor</span></div><a href="mailto:justine.cook@fora.travel" class="justify-self-end transition-colors hover:text-goldenrod">justine.cook@fora.travel</a></div><p class="mt-8 text-[0.7rem] tracking-wide text-ivory/35">© <!-- -->2026<!-- --> Goldilocks List</p></div></footer></div><script>(function(a,f){let l;try{l=JSON.parse(sessionStorage.getItem(a)||"{}")}catch{return}const n=l?.[f||history.state?.__TSR_key];let c=!1;for(const t in n){const e=n[t],o=e?.scrollX,s=e?.scrollY;if(Number.isFinite(o)&&Number.isFinite(s)){if(t==="window")scrollTo(o,s),c=!0;else if(t)try{const r=document.querySelector(t);r&&(r.scrollLeft=o,r.scrollTop=s)}catch{}}}if(c)return;const i=location.hash.slice(1);if(i){const t=history.state?.__hashScrollIntoViewOptions??!0;if(t){const e=document.getElementById(i);e&&e.scrollIntoView(t)}return}scrollTo(0,0)})("tsr-scroll-restoration-v1_3");document.currentScript.remove()</script><!--/$--><script class="$tsr" id="$tsr-stream-barrier">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["/assets/index-BkmSlzwD.js","/assets/SiteHeader-BzASAn6X.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"/assets/index-BkmSlzwD.js"}}]},"/":$R[8]={preloads:$R[9]=["/assets/routes-CGEDAAvO.js","/assets/ClientPortalLink-K9MwcUxk.js"]}}},matches:$R[10]=[$R[11]={i:"__root__ ",u:1787533823327,s:"success",ssr:!0},$R[12]={i:"  ",u:1787533823327,s:"success",ssr:!0}],lastMatchId:"  "})($R["tsr"]);$_TSR.e();document.currentScript.remove()</script><script type="module" async="" src="/assets/index-BkmSlzwD.js"></script>
+<aside
+	id="lovable-badge"
+	role="complementary"
+	dir="ltr"
+	lang="en"
+	aria-label="Edit with Lovable">
+	<a
+		id="lovable-badge-cta" 
+		target="_blank" 
+		href="https://lovable.dev/projects/lovp_01e9thqjqs85jr2zb5ew2njr6k?utm_source=lovable-badge"
+		rel="noopener nofollow"
+		aria-label="Edit with Lovable">
+		<span id="lovable-badge-text">Edit with</span>
+		<svg xmlns="http://www.w3.org/2000/svg" width="52" height="16" fill="none" viewBox="0 0 52 16">
+  <path fill="#FCFBF8" fill-rule="evenodd" d="M20.318 5.25c.643 0 1.206.14 1.69.418a2.81 2.81 0 0 1 1.118 1.191c.266.513.4 1.115.4 1.807s-.134 1.296-.4 1.812a2.81 2.81 0 0 1-1.118 1.193c-.484.278-1.047.418-1.69.418s-1.208-.14-1.695-.418a2.85 2.85 0 0 1-1.125-1.193c-.262-.516-.393-1.12-.393-1.812s.131-1.294.393-1.807a2.848 2.848 0 0 1 1.125-1.191c.487-.279 1.052-.418 1.695-.418Zm0 1.425c-.27 0-.504.076-.7.228-.193.147-.34.37-.443.67-.102.295-.153.66-.153 1.093 0 .435.05.801.153 1.1.102.3.25.524.443.676.196.147.43.22.7.22.27 0 .502-.073.694-.22.193-.152.341-.375.443-.67.103-.299.153-.667.153-1.106 0-.65-.112-1.145-.337-1.481a1.08 1.08 0 0 0-.953-.51ZM32.7 5.25c.61 0 1.127.1 1.549.3.422.197.74.48.953.849.217.368.325.809.325 1.32v2.704c0 .29.02.562.062.812.044.245.108.4.19.466V12h-1.935a5.895 5.895 0 0 1-.105-.684 7.745 7.745 0 0 1-.02-.228 2.293 2.293 0 0 1-.151.203c-.205.242-.47.437-.793.584-.32.143-.685.215-1.094.215-.406 0-.77-.08-1.094-.24a1.845 1.845 0 0 1-.756-.682 1.984 1.984 0 0 1-.27-1.045c0-.606.178-1.069.535-1.388.356-.324.87-.534 1.542-.633l1.125-.16c.225-.032.403-.074.534-.123a.622.622 0 0 0 .288-.196.549.549 0 0 0 .093-.327.65.65 0 0 0-.11-.367.702.702 0 0 0-.32-.27c-.14-.07-.31-.105-.51-.105-.32 0-.576.083-.768.251-.193.164-.298.39-.314.676h-1.923c.016-.434.147-.82.393-1.155.25-.34.596-.604 1.039-.792.442-.189.954-.283 1.535-.283Zm.99 3.498a.98.98 0 0 1-.215.14 2.49 2.49 0 0 1-.584.178l-.473.092c-.315.061-.553.156-.713.283-.155.127-.233.305-.233.534 0 .23.084.412.252.547.168.135.383.203.645.203s.494-.058.694-.173c.201-.118.355-.282.461-.49.11-.21.166-.448.166-.714v-.6Zm4.526-2.375c.065-.125.138-.243.221-.349.197-.25.437-.44.719-.571.282-.135.6-.203.952-.203.528 0 .988.138 1.377.412.389.275.688.67.896 1.186.21.512.314 1.12.314 1.824 0 .7-.107 1.309-.32 1.825-.213.512-.518.906-.915 1.18-.393.275-.854.412-1.383.412-.352 0-.667-.062-.946-.184a1.832 1.832 0 0 1-.7-.554 2.2 2.2 0 0 1-.234-.383V12h-1.843V3h1.862v3.373Zm1.284.296c-.274 0-.51.085-.707.253-.192.163-.338.397-.436.7a3.376 3.376 0 0 0-.148 1.05c0 .406.05.759.148 1.058.098.299.243.53.436.694.197.164.433.246.707.246.279 0 .512-.082.7-.246.193-.164.336-.395.43-.694.099-.3.148-.652.148-1.058 0-.405-.05-.757-.147-1.056-.095-.299-.238-.53-.43-.694a1.015 1.015 0 0 0-.7-.253Zm9.416-1.419c.602 0 1.136.131 1.604.393.466.262.829.643 1.086 1.143.263.5.394 1.097.394 1.794 0 .25-.002.449-.006.596H47.51c.018.288.071.538.164.75a1.3 1.3 0 0 0 .491.596c.214.13.465.196.757.196.319 0 .583-.082.792-.246.209-.167.34-.403.393-.706h1.862a2.48 2.48 0 0 1-.485 1.235 2.54 2.54 0 0 1-1.051.805c-.439.188-.949.283-1.53.283-.655 0-1.225-.125-1.708-.375a2.672 2.672 0 0 1-1.13-1.143c-.267-.508-.4-1.137-.4-1.887 0-.712.14-1.327.418-1.843a2.86 2.86 0 0 1 1.155-1.186c.491-.27 1.051-.405 1.678-.405Zm-.044 1.345c-.274 0-.516.068-.725.203a1.29 1.29 0 0 0-.479.59 2.045 2.045 0 0 0-.132.498h2.562a1.873 1.873 0 0 0-.138-.602 1.061 1.061 0 0 0-.418-.516 1.243 1.243 0 0 0-.67-.173Z" clip-rule="evenodd"/>
+  <path fill="#FCFBF8" d="m26.605 9.995 1.342-4.566h1.924L27.628 12h-2.07l-2.33-6.57h1.98l1.397 4.565Zm-13.013.143h2.256c1.632 0 1.421 1.837 1.418 1.861h-5.603V3h1.93v7.138Zm31.516 1.861h-1.862V3h1.862v8.999Z"/>
+  <path fill="url(#a)" fill-rule="evenodd" d="M2.7 3c1.492 0 2.7 1.192 2.7 2.663v1.012h.9c1.49 0 2.7 1.192 2.7 2.662S7.791 12 6.3 12H0V5.663C0 4.193 1.209 3 2.7 3Z" clip-rule="evenodd"/>
+  <defs>
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="matrix(-1.54236 7.07838 -10.231 -2.15602 4.627 5.022)" gradientUnits="userSpaceOnUse">
+      <stop offset=".106" stop-color="#FE7B02"/>
+      <stop offset=".394" stop-color="#FE3F21"/>
+      <stop offset=".608" stop-color="#F858BC"/>
+      <stop offset=".929" stop-color="#575ECF"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+
+	</a>
+	
+	<span id="lovable-badge-divider" aria-hidden="true"></span>
+	
+	<button 
+		id="lovable-badge-close"
+		aria-label="Dismiss"
+		title="Dismiss"
+		type="button">
+		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" aria-hidden="true">
+			<path d="M10.646 4.646a.5.5 0 1 1 .707.708L8.707 8l2.646 2.646a.5.5 0 1 1-.707.707L8 8.707l-2.646 2.646a.5.5 0 1 1-.708-.707L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708L8 7.293l2.646-2.647Z"/>
+		</svg>
+	</button>
+</aside>
+<script>
+	// Don't show the lovable-badge if the page is in an iframe or if it's being rendered by puppeteer (screenshot service)
+	if (window.self !== window.top || navigator.userAgent.includes('puppeteer')) {
+		var badge = document.getElementById('lovable-badge');
+		if (badge) {
+			badge.style.display = 'none';
+		}
+	}
+
+	// Add click event listener to close button with animation
+	var closeButton = document.getElementById('lovable-badge-close');
+	if (closeButton) {
+		closeButton.addEventListener('click', function(event) {
+			event.preventDefault();
+			event.stopPropagation();
+			var badge = document.getElementById('lovable-badge');
+			if (badge) {
+				badge.classList.add('closing');
+				setTimeout(function() {
+					if (badge) {
+						badge.style.display = 'none';
+					}
+				}, 240);
+			}
+		});
+	}
+</script>
+</body></html>
