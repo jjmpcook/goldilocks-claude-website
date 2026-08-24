@@ -7,11 +7,11 @@ export function Destinations() {
   const reduced = useReducedMotion() ?? false;
 
   return (
-    <section id="destinations" className="scroll-mt-24 bg-steel py-20 md:py-28">
+    <section id="destinations" className="scroll-mt-24 bg-sky-pastel py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
         <div className="flex flex-wrap items-end justify-between gap-6 border-b-4 border-chocolate pb-6">
           <div>
-            <p className="eyebrow text-ember">Browse trips for families of 5 by destination</p>
+            <p className="eyebrow text-coral">Browse trips for families of 5 by destination</p>
             <h2 className="poster mt-4 text-[clamp(1.9rem,4.6vw,3.4rem)] leading-[1.08] text-chocolate">
               Five cities, so far.
             </h2>
@@ -40,7 +40,7 @@ export function Destinations() {
               <Link to="/destinations/$city" params={{ city: d.slug }} className="block">
                 <div
                   className={[
-                    "relative overflow-hidden border-4 border-chocolate transition-colors group-hover:border-teal",
+                    "relative overflow-hidden border-4 border-chocolate",
                     d.homeImage ? d.homeBlock ?? d.block : "bg-muted",
                   ].join(" ")}
                 >

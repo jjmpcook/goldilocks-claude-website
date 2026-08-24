@@ -8,14 +8,12 @@
  * Goldilocks List design system.
  *
  * Palette hierarchy (deliberate, never even):
- *   warm ivory (warm cream)   — dominant background
- *   chocolate / charcoal (dark brown) — authority, structure, text
- *   steel (powder blue)       — secondary authority, soft shadows
- *   goldenrod (mustard gold)  — warm editorial accent (dividers, labels)
- *   blush (soft blush)        — windows, pattern, occasional soft panel
- *   ember (coral)             — strong accents, city details
- *   cobalt (cobalt blue)      — editorial linework, borders, city lettering
- *   teal (deep teal-green)    — foliage, selected city details
+ *   warm ivory  — dominant background
+ *   chocolate / charcoal — authority, structure, text
+ *   steel       — secondary authority
+ *   goldenrod   — warm editorial accent (dividers, labels)
+ *   blush       — occasional soft panel
+ *   ember       — selective emphasis only
  */
 
 @theme inline {
@@ -59,26 +57,22 @@
   --color-goldenrod: var(--goldenrod);
   --color-blush: var(--blush);
   --color-ember: var(--ember);
-  --color-cobalt: var(--cobalt);
-  --color-teal: var(--teal);
 }
 
 :root {
   --radius: 0.125rem;
 
-  --ivory: #f3e5dc;
-  --chocolate: #332b1f;
-  --charcoal: var(--chocolate);
-  --steel: #a0accb;
-  --goldenrod: #e5b35b;
-  --blush: #efb1a7;
-  --ember: #e37c60;
-  --cobalt: #2c5ca8;
-  --teal: #357e7b;
+  --ivory: oklch(0.962 0.008 85);
+  --chocolate: oklch(0.263 0.023 70);
+  --charcoal: oklch(0.264 0.008 20);
+  --steel: oklch(0.362 0.037 235);
+  --goldenrod: oklch(0.727 0.144 78);
+  --blush: oklch(0.906 0.036 350);
+  --ember: oklch(0.63 0.243 33);
 
   --background: var(--ivory);
   --foreground: var(--charcoal);
-  --card: #faece3;
+  --card: oklch(0.982 0.005 85);
   --card-foreground: var(--charcoal);
   --popover: var(--ivory);
   --popover-foreground: var(--charcoal);
@@ -86,14 +80,14 @@
   --primary-foreground: var(--ivory);
   --secondary: var(--blush);
   --secondary-foreground: var(--chocolate);
-  --muted: #e4ddd8;
-  --muted-foreground: #7d786f;
+  --muted: oklch(0.93 0.008 85);
+  --muted-foreground: oklch(0.5 0.014 70);
   --accent: var(--goldenrod);
   --accent-foreground: var(--chocolate);
   --destructive: var(--ember);
   --destructive-foreground: var(--ivory);
-  --border: #d1c5bd;
-  --input: #d1c5bd;
+  --border: oklch(0.87 0.011 80);
+  --input: oklch(0.87 0.011 80);
   --ring: var(--goldenrod);
 }
 
@@ -162,12 +156,66 @@
   letter-spacing: 0.01em;
 }
 
+/*
+ * "Pastel Punch" test skin — Wes Anderson-inspired grading layered over the
+ * existing brand anchors. Scoped to .wes so it only affects the pages that
+ * opt in (currently /plan).
+ */
+.wes {
+  --mint: oklch(0.885 0.062 165);
+  --mustard: oklch(0.833 0.129 88);
+  --coral: oklch(0.772 0.128 30);
+  --sky: oklch(0.869 0.052 220);
+  --cream: #f3e5dc;
+  --sand: #f3e5dc;
+}
+
 @utility poster {
   font-family: "Anton", "Work Sans", ui-sans-serif, sans-serif;
   font-weight: 400;
   line-height: 0.88;
   letter-spacing: 0.005em;
   text-transform: uppercase;
+}
+
+@utility bg-mint {
+  background-color: var(--mint);
+}
+
+@utility bg-mustard {
+  background-color: var(--mustard);
+}
+
+@utility bg-coral {
+  background-color: var(--coral);
+}
+
+@utility bg-sky-pastel {
+  background-color: var(--sky);
+}
+
+@utility bg-cream {
+  background-color: var(--cream);
+}
+
+@utility bg-sand {
+  background-color: var(--sand);
+}
+
+@utility text-coral {
+  color: var(--coral);
+}
+
+@utility text-mint {
+  color: var(--mint);
+}
+
+@utility text-mustard {
+  color: var(--mustard);
+}
+
+@utility border-coral {
+  border-color: var(--coral);
 }
 
 @media (prefers-reduced-motion: reduce) {

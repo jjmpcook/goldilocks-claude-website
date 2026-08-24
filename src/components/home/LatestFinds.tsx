@@ -7,9 +7,9 @@ export function LatestFinds() {
   const reduced = useReducedMotion() ?? false;
 
   return (
-    <section className="bg-ivory pb-24 md:pb-32">
+    <section className="bg-cream pb-24 md:pb-32">
       {/* featured spread */}
-      <div className="border-y-4 border-chocolate bg-ivory">
+      <div className="border-y-4 border-chocolate bg-cream">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-2 md:py-24">
           <Link to="/stories/$slug" params={{ slug: featuredStory.slug }} className="group block">
             <div className="overflow-hidden border-8 border-chocolate">

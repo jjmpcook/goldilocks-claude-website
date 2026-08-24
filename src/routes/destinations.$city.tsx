@@ -33,24 +33,24 @@ export const Route = createFileRoute("/destinations/$city")({
 });
 
 const blockClasses: Record<string, string> = {
-  "bg-teal": "bg-teal",
-  "bg-goldenrod": "bg-goldenrod",
-  "bg-steel": "bg-steel",
+  "bg-mint": "bg-mint",
+  "bg-mustard": "bg-mustard",
+  "bg-sky-pastel": "bg-sky-pastel",
   "bg-blush": "bg-blush",
-  "bg-ivory": "bg-ivory",
+  "bg-cream": "bg-cream",
 };
 
 function DestinationPage() {
   const { destination } = Route.useLoaderData();
 
   return (
-    <div>
+    <div className="wes">
       <SiteHeader />
 
       <main>
         {/* Poster hero: centered, full-bleed background, no city photo */}
         {destination.posterImage ? (
-          <section className="bg-ivory flex flex-col items-center justify-center px-6 pt-28 pb-20 md:pt-40 md:pb-28 min-h-[70vh] md:min-h-[90vh]">
+          <section className="bg-sand flex flex-col items-center justify-center px-6 pt-28 pb-20 md:pt-40 md:pb-28 min-h-[70vh] md:min-h-[90vh]">
             <img
               src={destination.posterImage}
               alt={`Illustrated poster of ${destination.name}`}
@@ -62,7 +62,7 @@ function DestinationPage() {
         ) : (
           <section className="grid pt-28 md:grid-cols-2 md:pt-40">
             <div
-              className={`${blockClasses[destination.block] ?? "bg-ivory"} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
+              className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
             >
               <p className="eyebrow text-chocolate/70">{destination.country}</p>
               <h1 className="poster mt-5 text-[clamp(2.8rem,8vw,5.5rem)] leading-[1.08] text-ember">

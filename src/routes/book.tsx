@@ -25,11 +25,11 @@ export const Route = createFileRoute("/book")({
 });
 
 const blockClasses: Record<string, string> = {
-  "bg-teal": "bg-teal",
-  "bg-goldenrod": "bg-goldenrod",
-  "bg-steel": "bg-steel",
+  "bg-mint": "bg-mint",
+  "bg-mustard": "bg-mustard",
+  "bg-sky-pastel": "bg-sky-pastel",
   "bg-blush": "bg-blush",
-  "bg-ivory": "bg-ivory",
+  "bg-cream": "bg-cream",
 };
 
 function BookNow({ label = "Book now" }: { label?: string }) {
@@ -48,11 +48,11 @@ function BookNow({ label = "Book now" }: { label?: string }) {
 
 function BookPage() {
   return (
-    <div>
+    <div className="wes bg-cream">
       <SiteHeader />
 
       <main>
-        <section className="bg-teal">
+        <section className="bg-mint">
           <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
             <p className="eyebrow text-chocolate/70">Every hotel on the list</p>
             <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] leading-[1.08] text-ember">
@@ -78,7 +78,7 @@ function BookPage() {
           return (
             <section key={destination.slug} className="border-t-4 border-chocolate">
               <div
-                className={`${blockClasses[destination.block] ?? "bg-ivory"} px-6 py-10 md:py-12`}
+                className={`${blockClasses[destination.block] ?? "bg-cream"} px-6 py-10 md:py-12`}
               >
                 <div className="mx-auto flex max-w-5xl flex-wrap items-end justify-between gap-4">
                   <div>
@@ -111,7 +111,7 @@ function BookPage() {
                     </div>
                     <div className="text-right">
                       <p className="text-sm text-chocolate">{hotel.roomType}</p>
-                      <p className="eyebrow mt-1 text-ember">{hotel.fitNote}</p>
+                      <p className="eyebrow mt-1 text-coral">{hotel.fitNote}</p>
                     </div>
                   </li>
                 ))}
@@ -120,7 +120,7 @@ function BookPage() {
           );
         })}
 
-        <section className="mt-16 bg-goldenrod">
+        <section className="mt-16 bg-mustard">
           <div className="mx-auto max-w-3xl px-6 py-16 text-center md:py-20">
             <h2 className="poster text-[clamp(1.9rem,5vw,3.2rem)] leading-[1.08] text-chocolate">
               Ready to book?

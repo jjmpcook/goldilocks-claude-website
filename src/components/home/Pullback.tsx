@@ -9,9 +9,9 @@ export function Pullback() {
   const reduced = useReducedMotion() ?? false;
 
   return (
-    <section className="relative bg-ivory py-20 md:py-28">
+    <section className="relative bg-cream py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6">
-        <p className="eyebrow text-ember">The detail no one puts in the brochure</p>
+        <p className="eyebrow text-coral">The detail no one puts in the brochure</p>
         <h2 className="poster mt-5 max-w-2xl text-[clamp(1.9rem,4.6vw,3.4rem)] leading-[1.08] text-chocolate">
           A beautiful view is easy. A room that fits everyone is not.
         </h2>

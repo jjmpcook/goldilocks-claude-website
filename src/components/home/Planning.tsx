@@ -4,7 +4,7 @@ import familyPhoto from "@/assets/family-photo.png.asset.json";
 
 export function Planning() {
   return (
-    <section className="bg-teal">
+    <section className="bg-mint">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1fr_1.1fr] md:py-28">
         <div className="relative">
           <img
@@ -22,7 +22,7 @@ export function Planning() {
 
 
         <div>
-          <p className="eyebrow text-ember">Travel planning</p>
+          <p className="eyebrow text-coral">Travel planning</p>
           <h2 className="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] leading-[1.08] text-chocolate">
             When you value the research, but your time is better spent elsewhere.
           </h2>
