@@ -1,9 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion } from "motion/react";
 
-import floorplan from "@/assets/floorplan-waterfront.png.asset.json";
-import roomTwoQueens from "@/assets/room-two-queens.png.asset.json";
-import roomKing from "@/assets/room-king.png.asset.json";
+import floorplan from "@/assets/floorplan-waterfront.png";
+import roomTwoQueens from "@/assets/room-two-queens.jpg";
+import roomKing from "@/assets/room-king.jpg";
 
 export function Pullback() {
   const reduced = useReducedMotion() ?? false;
@@ -25,7 +25,7 @@ export function Pullback() {
         >
           <figure className="md:row-span-2">
             <img
-              src={floorplan.url}
+              src={floorplan}
               alt="Floor plan of connecting waterfront rooms: a king room and a two-queen room"
               loading="lazy"
               className="w-full border-8 border-chocolate bg-ivory object-contain"
@@ -37,7 +37,7 @@ export function Pullback() {
 
           <figure>
             <img
-              src={roomTwoQueens.url}
+              src={roomTwoQueens}
               alt="Hotel room with two queen beds and a bay view window"
               loading="lazy"
               className="w-full border-8 border-chocolate object-cover"
@@ -49,7 +49,7 @@ export function Pullback() {
 
           <figure>
             <img
-              src={roomKing.url}
+              src={roomKing}
               alt="Hotel room with a king bed and a window sofa"
               loading="lazy"
               className="w-full border-8 border-chocolate object-cover"

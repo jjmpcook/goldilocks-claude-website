@@ -4,13 +4,13 @@ import londonImg from "@/assets/city-london.jpg";
 import sanFranciscoImg from "@/assets/city-sanfrancisco.jpg";
 import tokyoImg from "@/assets/city-tokyo.jpg";
 import parisIcon from "@/assets/paris-architectural-sketch-notext.jpg";
-import newYorkIcon from "@/assets/icon-new-york-v2.png.asset.json";
+import newYorkIcon from "@/assets/icon-new-york-v2.png";
 import londonIcon from "@/assets/icon-london-color-notext.png";
-import londonSketch from "@/assets/london-sketch-plaque.png.asset.json";
-import parisSketch from "@/assets/paris-sketch-plaque.png.asset.json";
-import newYorkSketch from "@/assets/new-york-sketch-plaque.png.asset.json";
-import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png.asset.json";
-import tokyoSketch from "@/assets/tokyo-sketch-plaque.png.asset.json";
+import londonSketch from "@/assets/london-sketch-plaque.png";
+import parisSketch from "@/assets/paris-sketch-plaque.png";
+import newYorkSketch from "@/assets/new-york-sketch-plaque.png";
+import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png";
+import tokyoSketch from "@/assets/tokyo-sketch-plaque.png";
 import tokyoIcon from "@/assets/tokyo-architectural-sketch-notext.jpg";
 import sanFranciscoIcon from "@/assets/icon-sf-color.jpg";
 import parisEditorial from "@/assets/paris-editorial-color.png.asset.json";
@@ -40,7 +40,7 @@ export const destinations: Destination[] = [
     name: "Paris",
     country: "France",
     image: parisImg.url,
-    homeImage: parisSketch.url,
+    homeImage: parisSketch,
     icon: parisIcon,
     posterImage: parisEditorial.url,
     block: "bg-mint",
@@ -54,8 +54,8 @@ export const destinations: Destination[] = [
     name: "New York",
     country: "United States",
     image: newYorkImg,
-    homeImage: newYorkSketch.url,
-    icon: newYorkIcon.url,
+    homeImage: newYorkSketch,
+    icon: newYorkIcon,
     block: "bg-mustard",
     homeBlock: "bg-blush",
     note: "Two bathrooms is the whole game here. A few places manage it.",
@@ -67,7 +67,7 @@ export const destinations: Destination[] = [
     name: "London",
     country: "United Kingdom",
     image: londonImg,
-    homeImage: londonSketch.url,
+    homeImage: londonSketch,
     icon: londonIcon,
     block: "bg-sky-pastel",
     homeBlock: "bg-mustard",
@@ -80,7 +80,7 @@ export const destinations: Destination[] = [
     name: "San Francisco",
     country: "United States",
     image: sanFranciscoImg,
-    homeImage: sanFranciscoSketch.url,
+    homeImage: sanFranciscoSketch,
     icon: sanFranciscoIcon,
     block: "bg-blush",
     homeBlock: "bg-cream",
@@ -93,7 +93,7 @@ export const destinations: Destination[] = [
     name: "Tokyo",
     country: "Japan",
     image: tokyoImg,
-    homeImage: tokyoSketch.url,
+    homeImage: tokyoSketch,
     icon: tokyoIcon,
     block: "bg-cream",
     homeBlock: "bg-mint",
