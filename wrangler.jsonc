@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers deploy config. Nitro merges this into the generated
+  // .output/server/wrangler.json at build time, so only settings Nitro does
+  // NOT own belong here — `main`, `assets`, and `compatibility_flags` are
+  // written by the build and would be ignored (with a warning) if set here.
+  //
+  // Without a `name`, Nitro auto-generates one from the git remote. Pinning it
+  // keeps the workers.dev subdomain stable: goldilocks-list.<account>.workers.dev
+  "name": "goldilocks-list",
+  "observability": {
+    "enabled": true
+  }
+}
