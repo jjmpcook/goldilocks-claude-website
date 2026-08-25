@@ -1,4 +1,3 @@
-import parisImg from "@/assets/city-paris.jpg.asset.json";
 import newYorkImg from "@/assets/city-newyork.jpg";
 import londonImg from "@/assets/city-london.jpg";
 import sanFranciscoImg from "@/assets/city-sanfrancisco.jpg";
@@ -43,7 +42,10 @@ export const destinations: Destination[] = [
     slug: "paris",
     name: "Paris",
     country: "France",
-    image: parisImg.url,
+    // Placeholder: the real city-paris.jpg was never recovered from Lovable's CDN, and
+    // nothing currently renders `image` for Paris (the home card uses homeImage, the
+    // destination page uses posterImage). Swap in a real city photo when there is one.
+    image: parisEditorial,
     homeImage: parisSketch,
     icon: parisIcon,
     posterImage: parisEditorial,
