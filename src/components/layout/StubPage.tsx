@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import type { Destination } from "@/data/listing-types";
 
 export function StubPage({
   eyebrow,
@@ -10,6 +11,7 @@ export function StubPage({
   image,
   lede,
   body,
+  destinations,
   logo,
   contact,
   action,
@@ -19,13 +21,14 @@ export function StubPage({
   image: string;
   lede: string;
   body: string;
+  destinations: Destination[];
   logo?: ReactNode;
   contact?: ReactNode;
   action?: ReactNode;
 }) {
   return (
     <>
-      <SiteHeader logo={logo} />
+      <SiteHeader logo={logo} destinations={destinations} />
 
       <main>
         <section className="relative isolate min-h-[70vh] overflow-hidden bg-chocolate">
@@ -63,7 +66,7 @@ export function StubPage({
         </section>
       </main>
 
-      <SiteFooter />
+      <SiteFooter destinations={destinations} />
     </>
   );
 }

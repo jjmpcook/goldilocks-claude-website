@@ -1,5 +1,28 @@
 # Goldilocks List
 
+## Supabase listings
+
+The public destination and hotel pages are server-rendered from four Supabase tables:
+`destinations`, `hotels`, `room_options`, and `hotel_media`. The schema, seed data,
+Row Level Security policies, and private `listing-media` Storage bucket are defined in
+`supabase/migrations/20260906120000_create_listings.sql`.
+
+Apply the migration to the linked project, upload the bundled listing artwork, and
+regenerate database types:
+
+```sh
+supabase link --project-ref hpbsnobtutllumdibfek
+supabase db push
+node --env-file=.env scripts/upload-listing-media.mjs
+npm run supabase:types
+```
+
+Public reads use the publishable key and are limited by RLS to rows whose status is
+`published`. The Storage bucket is private; the server creates short-lived URLs only
+for published media. Keep `SUPABASE_SERVICE_ROLE_KEY` server-side and use it only for
+the one-time media upload or other trusted administrative scripts. Ongoing editing can
+be done in the Supabase Dashboard without a custom CMS.
+
 Design brief: Goldilocks List Homepage Concept
 
 Build a homepage for Goldilocks List, a premium travel brand focused on beautiful hotels with rooms that actually fit families of five.
@@ -564,6 +587,29 @@ npm run dev          # http://localhost:8080
 The stack is TanStack Start (React 19) on Vite 8, Tailwind v4, and Supabase for
 auth. Copy `.env` values into place before building — `VITE_SUPABASE_URL` and
 `VITE_SUPABASE_PUBLISHABLE_KEY` are inlined into the bundle at build time.
+
+### Destination listings in Supabase
+
+Published destinations, hotels, and verified room details are read from the existing
+Supabase Hotels catalog by the homepage, destination pages, and `/book`. The
+site-publishing fields and initial editorial selections live in
+`supabase/migrations/20260904090000_add_site_publishing_fields.sql`.
+
+Apply migrations to the configured project with:
+
+```sh
+npx supabase link --project-ref hpbsnobtutllumdibfek
+npx supabase db push
+```
+
+Use the Supabase Table Editor to add or revise rows in `destinations`, `hotels`, and
+`rooms`. Enable `published_on_site` only after a record is ready for the public site;
+use `site_sort_order` to control its position. Hotel and room records are joined by
+`place_id`, and hotels are assigned to a page with `destination_slug` (or
+`destination_id`). The initial migration publishes the five designed destination
+pages, 1 Hotel San Francisco, and hotels with room occupancy already verified for
+five or more guests. If Supabase is temporarily unreachable, the site uses the
+bundled content in `src/data/site.ts` so public pages continue to render.
 
 ## Deployment
 

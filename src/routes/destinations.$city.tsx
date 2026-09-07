@@ -1,15 +1,16 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, Outlet, useMatchRoute } from "@tanstack/react-router";
 
-import { destinations } from "@/data/site";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
+import { getPublishedDestination } from "@/data/listings";
+import type { Hotel } from "@/data/listing-types";
 
 export const Route = createFileRoute("/destinations/$city")({
-  loader: ({ params }) => {
-    const destination = destinations.find((d) => d.slug === params.city);
-    if (!destination) throw notFound();
-    return { destination };
+  loader: async ({ params }) => {
+    const result = await getPublishedDestination({ data: { slug: params.city } });
+    if (!result) throw notFound();
+    return result;
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
@@ -41,11 +42,20 @@ const blockClasses: Record<string, string> = {
 };
 
 function DestinationPage() {
-  const { destination } = Route.useLoaderData();
+  const destinationData = Route.useLoaderData();
+  const matchRoute = useMatchRoute();
+  const hotelRouteMatch = matchRoute({
+    to: "/destinations/$city/$hotel",
+    fuzzy: false,
+  });
+
+  if (hotelRouteMatch) return <Outlet />;
+
+  const { destination, navigationDestinations, hotels } = destinationData;
 
   return (
     <div className="wes">
-      <SiteHeader />
+      <SiteHeader destinations={navigationDestinations} />
 
       <main>
         {/* Poster hero: poster one side, city copy the other. Fits one viewport on
@@ -68,7 +78,9 @@ function DestinationPage() {
             <div className="flex flex-col justify-center px-6 py-16 md:px-12 md:py-20">
               <p className="eyebrow text-chocolate/70">{destination.country}</p>
               <p className="display mt-6 text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
-                {destination.hotels} hotels in {destination.name} are on the list.
+                {destination.hotels > 0
+                  ? `${destination.hotels} ${destination.hotels === 1 ? "hotel" : "hotels"} in ${destination.name} ${destination.hotels === 1 ? "is" : "are"} on the list.`
+                  : `The ${destination.name} hotel edit is in progress.`}
               </p>
               <p className="mt-6 max-w-md text-base leading-relaxed text-chocolate/80">
                 {destination.note}
@@ -78,10 +90,7 @@ function DestinationPage() {
                 the walk — is being written now.
               </p>
               <div className="mt-10">
-                <ClientPortalLink
-                  label="Book a hotel in this city"
-                  comingSoonLabel="Book a hotel in this city"
-                />
+                <ClientPortalLink />
               </div>
               <div className="mt-10 h-px w-24 bg-goldenrod" />
               <Link
@@ -121,14 +130,20 @@ function DestinationPage() {
               </p>
             </div>
 
-            <div className="relative min-h-[55vh] md:min-h-[90vh]">
-              <img
-                src={destination.image}
-                alt={`A view over ${destination.name}`}
-                width={1280}
-                height={960}
-                className="absolute inset-0 h-full w-full object-cover"
-              />
+            <div className="relative min-h-[55vh] bg-chocolate/5 md:min-h-[90vh]">
+              {destination.image ? (
+                <img
+                  src={destination.image}
+                  alt={`A view over ${destination.name}`}
+                  width={1280}
+                  height={960}
+                  className="absolute inset-0 h-full w-full object-cover"
+                />
+              ) : (
+                <div className="absolute inset-0 flex items-center justify-center p-8 text-center">
+                  <span className="poster text-4xl text-chocolate/35">{destination.name}</span>
+                </div>
+              )}
             </div>
           </section>
         )}
@@ -137,17 +152,16 @@ function DestinationPage() {
         {!destination.posterImage && (
           <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
             <p className="display text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
-              {destination.hotels} hotels in {destination.name} are on the list.
+              {destination.hotels > 0
+                ? `${destination.hotels} ${destination.hotels === 1 ? "hotel" : "hotels"} in ${destination.name} ${destination.hotels === 1 ? "is" : "are"} on the list.`
+                : `The ${destination.name} hotel edit is in progress.`}
             </p>
             <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
               The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth
               the walk — is being written now.
             </p>
             <div className="mt-10">
-              <ClientPortalLink
-                label="Book a hotel in this city"
-                comingSoonLabel="Book a hotel in this city"
-              />
+              <ClientPortalLink />
             </div>
             <div className="mt-10 h-px w-24 bg-goldenrod" />
             <Link
@@ -158,9 +172,55 @@ function DestinationPage() {
             </Link>
           </section>
         )}
+
+        <DestinationHotels cityName={destination.name} hotels={hotels} />
       </main>
 
-      <SiteFooter />
+      <SiteFooter destinations={navigationDestinations} />
     </div>
+  );
+}
+
+function DestinationHotels({ cityName, hotels }: { cityName: string; hotels: Hotel[] }) {
+  if (!hotels.length) return null;
+
+  return (
+    <section className="border-t-4 border-chocolate bg-ivory">
+      <div className="mx-auto max-w-5xl px-6 py-16 md:py-24">
+        <p className="eyebrow text-coral">Hotels on the list</p>
+        <h2 className="poster mt-4 text-[clamp(1.9rem,5vw,3.2rem)] leading-[1.08] text-chocolate">
+          Rooms that fit in {cityName}
+        </h2>
+
+        <ul className="mt-10 divide-y divide-chocolate/15 border-y border-chocolate/15">
+          {hotels.map((hotel) => (
+            <li
+              key={hotel.id}
+              className="grid gap-4 py-7 md:grid-cols-[1fr_auto] md:items-start md:gap-10"
+            >
+              <div>
+                <Link
+                  to="/destinations/$city/$hotel"
+                  params={{ city: hotel.city, hotel: hotel.slug }}
+                  className="display text-[clamp(1.2rem,2.8vw,1.75rem)] leading-[1.08] text-chocolate underline decoration-chocolate/30 underline-offset-4 transition-colors hover:text-ember"
+                >
+                  {hotel.name}
+                </Link>
+                <p className="mt-2 text-sm text-chocolate/65">{hotel.neighborhood}</p>
+                {hotel.summary && (
+                  <p className="mt-3 max-w-2xl text-sm leading-relaxed text-chocolate/70">
+                    {hotel.summary}
+                  </p>
+                )}
+              </div>
+              <div className="md:max-w-xs md:text-right">
+                <p className="text-sm text-chocolate">{hotel.roomType}</p>
+                <p className="eyebrow mt-2 text-coral">{hotel.fitNote}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
   );
 }

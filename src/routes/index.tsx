@@ -8,12 +8,14 @@ import { Planning } from "@/components/home/Planning";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
+import { getPublishedListings } from "@/data/listings";
 
 const title = "Goldilocks List — Trips for Families of 5 in Beautiful Hotels";
 const description =
   "A curated list of hotels and trips for families of 5 — real rooms that sleep five, from connecting rooms to family suites in Paris, New York, London, San Francisco and Tokyo.";
 
 export const Route = createFileRoute("/")({
+  loader: () => getPublishedListings(),
   head: () => ({
     meta: [
       { title },
@@ -42,16 +44,18 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-
 function Index() {
+  const { destinations, hotels } = Route.useLoaderData();
+  const featuredHotel = hotels.find((hotel) => hotel.featured) ?? null;
+
   return (
     <div className="wes">
-      <SiteHeader />
+      <SiteHeader destinations={destinations} />
       <main>
         <WindowExperience />
-        <Pullback />
+        <Pullback hotel={featuredHotel} />
         <Planning />
-        <Destinations />
+        <Destinations destinations={destinations} />
         <LatestFinds />
         <section className="bg-mustard">
           <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 py-14 md:flex-row md:items-center">
@@ -61,14 +65,15 @@ function Index() {
                 Already found the room you want?
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-chocolate/80">
-                Hotels booked through me come with the same preferred-partner perks at the same rate as booking direct.
+                Hotels booked through me come with the same preferred-partner perks at the same rate
+                as booking direct.
               </p>
             </div>
-            <ClientPortalLink label="Open the client portal" comingSoonLabel="Client portal" />
+            <ClientPortalLink />
           </div>
         </section>
       </main>
-      <SiteFooter />
+      <SiteFooter destinations={destinations} />
     </div>
   );
 }

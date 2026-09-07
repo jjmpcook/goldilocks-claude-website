@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 
 import { Logo } from "@/components/brand/Logo";
-import { destinations } from "@/data/site";
+import type { Destination } from "@/data/listing-types";
 
 const contact = {
   name: "Justine Cook",
@@ -10,7 +10,7 @@ const contact = {
   email: "mailto:justine.cook@fora.travel",
 };
 
-export function SiteFooter() {
+export function SiteFooter({ destinations }: { destinations: Destination[] }) {
   return (
     <footer className="bg-charcoal">
       <div className="mx-auto max-w-6xl px-6 py-16">
@@ -34,7 +34,10 @@ export function SiteFooter() {
                 {d.name}
               </Link>
             ))}
-            <Link to="/plan" className="eyebrow text-ivory/60 transition-colors hover:text-goldenrod">
+            <Link
+              to="/plan"
+              className="eyebrow text-ivory/60 transition-colors hover:text-goldenrod"
+            >
               Plan a trip
             </Link>
           </nav>
@@ -58,7 +61,10 @@ export function SiteFooter() {
             <span className="mx-2 text-ivory/40">·</span>
             <span>{contact.title}</span>
           </div>
-          <a href={contact.email} className="justify-self-end transition-colors hover:text-goldenrod">
+          <a
+            href={contact.email}
+            className="justify-self-end transition-colors hover:text-goldenrod"
+          >
             justine.cook@fora.travel
           </a>
         </div>

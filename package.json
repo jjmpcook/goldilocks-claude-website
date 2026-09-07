@@ -10,6 +10,8 @@
     "preview": "vite preview",
     "deploy": "vite build && wrangler deploy",
     "cf:preview": "vite build && wrangler dev",
+    "supabase:upload-media": "node scripts/upload-listing-media.mjs",
+    "supabase:types": "node scripts/generate-supabase-types.mjs",
     "lint": "eslint .",
     "format": "prettier --write ."
   },

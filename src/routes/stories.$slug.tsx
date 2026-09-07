@@ -2,12 +2,14 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 
 import { featuredStory, stories } from "@/data/site";
 import { StubPage } from "@/components/layout/StubPage";
+import { getPublishedDestinations } from "@/data/listings";
 
 export const Route = createFileRoute("/stories/$slug")({
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const story = [featuredStory, ...stories].find((s) => s.slug === params.slug);
     if (!story) throw notFound();
-    return { story };
+    const destinations = await getPublishedDestinations();
+    return { story, destinations };
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
@@ -30,7 +32,7 @@ export const Route = createFileRoute("/stories/$slug")({
 });
 
 function StoryPage() {
-  const { story } = Route.useLoaderData();
+  const { story, destinations } = Route.useLoaderData();
 
   return (
     <StubPage
@@ -39,6 +41,7 @@ function StoryPage() {
       image={story.image}
       lede={story.excerpt}
       body={`${story.fitNote}. The full write-up — room by room, with the details that decide it — is on its way.`}
+      destinations={destinations}
     />
   );
 }

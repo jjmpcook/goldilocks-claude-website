@@ -5,12 +5,14 @@ import travelLogoUrl from "@/assets/Goldilocks_travel_logo_transparent.png";
 import planningImg from "@/assets/planning.jpg";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { getPublishedDestinations } from "@/data/listings";
 
 const title = "Travel Planning for Families of 5 — Goldilocks Travel";
 const description =
   "Trip planning for families of five: well-appointed hotels booked with daily breakfast, hotel or food and beverage credits, and complimentary category upgrades when available.";
 
 export const Route = createFileRoute("/plan")({
+  loader: () => getPublishedDestinations(),
   head: () => ({
     meta: [
       { title },
@@ -82,9 +84,12 @@ const process = [
 ];
 
 export function PlanPage() {
+  const destinations = Route.useLoaderData();
+
   return (
     <div className="wes bg-cream">
       <SiteHeader
+        destinations={destinations}
         logo={
           <img
             src={travelLogoUrl}
@@ -151,13 +156,7 @@ export function PlanPage() {
                 <div
                   key={perk.label}
                   className={`border-4 border-chocolate p-7 ${
-                    [
-                      "bg-mustard",
-                      "bg-sky-pastel",
-                      "bg-blush",
-                      "bg-mint",
-                      "bg-coral",
-                    ][i % 5]
+                    ["bg-mustard", "bg-sky-pastel", "bg-blush", "bg-mint", "bg-coral"][i % 5]
                   }`}
                 >
                   <h3 className="poster text-2xl leading-[1.08] text-chocolate">{perk.label}</h3>
@@ -230,9 +229,9 @@ export function PlanPage() {
               Tell me where you're going
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-chocolate/75">
-              A short note with your dates, your cities and the ages of your kids is enough to start.
-              I take a small number of trips each season so that every itinerary gets the same
-              attention.
+              A short note with your dates, your cities and the ages of your kids is enough to
+              start. I take a small number of trips each season so that every itinerary gets the
+              same attention.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4">
               <a
@@ -252,7 +251,7 @@ export function PlanPage() {
         </section>
       </main>
 
-      <SiteFooter />
+      <SiteFooter destinations={destinations} />
     </div>
   );
 }

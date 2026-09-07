@@ -14,6 +14,7 @@ import { Route as BookRouteImport } from './routes/book'
 import { Route as PlanRouteImport } from './routes/plan'
 import { Route as DestinationsCityRouteImport } from './routes/destinations.$city'
 import { Route as StoriesSlugRouteImport } from './routes/stories.$slug'
+import { Route as DestinationsCityHotelRouteImport } from './routes/destinations.$city.$hotel'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -40,34 +41,54 @@ const StoriesSlugRoute = StoriesSlugRouteImport.update({
   path: '/stories/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DestinationsCityHotelRoute = DestinationsCityHotelRouteImport.update({
+  id: '/$hotel',
+  path: '/$hotel',
+  getParentRoute: () => DestinationsCityRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/book': typeof BookRoute
   '/plan': typeof PlanRoute
-  '/destinations/$city': typeof DestinationsCityRoute
+  '/destinations/$city': typeof DestinationsCityRouteWithChildren
   '/stories/$slug': typeof StoriesSlugRoute
+  '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/book': typeof BookRoute
   '/plan': typeof PlanRoute
-  '/destinations/$city': typeof DestinationsCityRoute
+  '/destinations/$city': typeof DestinationsCityRouteWithChildren
   '/stories/$slug': typeof StoriesSlugRoute
+  '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/book': typeof BookRoute
   '/plan': typeof PlanRoute
-  '/destinations/$city': typeof DestinationsCityRoute
+  '/destinations/$city': typeof DestinationsCityRouteWithChildren
   '/stories/$slug': typeof StoriesSlugRoute
+  '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/book' | '/plan' | '/destinations/$city' | '/stories/$slug'
+  fullPaths:
+    | '/'
+    | '/book'
+    | '/plan'
+    | '/destinations/$city'
+    | '/stories/$slug'
+    | '/destinations/$city/$hotel'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/book' | '/plan' | '/destinations/$city' | '/stories/$slug'
+  to:
+    | '/'
+    | '/book'
+    | '/plan'
+    | '/destinations/$city'
+    | '/stories/$slug'
+    | '/destinations/$city/$hotel'
   id:
     | '__root__'
     | '/'
@@ -75,13 +96,14 @@ export interface FileRouteTypes {
     | '/plan'
     | '/destinations/$city'
     | '/stories/$slug'
+    | '/destinations/$city/$hotel'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BookRoute: typeof BookRoute
   PlanRoute: typeof PlanRoute
-  DestinationsCityRoute: typeof DestinationsCityRoute
+  DestinationsCityRoute: typeof DestinationsCityRouteWithChildren
   StoriesSlugRoute: typeof StoriesSlugRoute
 }
 
@@ -122,14 +144,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StoriesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/destinations/$city/$hotel': {
+      id: '/destinations/$city/$hotel'
+      path: '/$hotel'
+      fullPath: '/destinations/$city/$hotel'
+      preLoaderRoute: typeof DestinationsCityHotelRouteImport
+      parentRoute: typeof DestinationsCityRoute
+    }
   }
 }
+
+interface DestinationsCityRouteChildren {
+  DestinationsCityHotelRoute: typeof DestinationsCityHotelRoute
+}
+
+const DestinationsCityRouteChildren: DestinationsCityRouteChildren = {
+  DestinationsCityHotelRoute: DestinationsCityHotelRoute,
+}
+
+const DestinationsCityRouteWithChildren =
+  DestinationsCityRoute._addFileChildren(DestinationsCityRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BookRoute: BookRoute,
   PlanRoute: PlanRoute,
-  DestinationsCityRoute: DestinationsCityRoute,
+  DestinationsCityRoute: DestinationsCityRouteWithChildren,
   StoriesSlugRoute: StoriesSlugRoute,
 }
 export const routeTree = rootRouteImport

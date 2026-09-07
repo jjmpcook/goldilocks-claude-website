@@ -7,6 +7,17 @@
   // Without a `name`, Nitro auto-generates one from the git remote. Pinning it
   // keeps the workers.dev subdomain stable: goldilocks-list.<account>.workers.dev
   "name": "goldilocks-list",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "goldilockslist.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.goldilockslist.com",
+      "custom_domain": true
+    }
+  ],
   "observability": {
     "enabled": true
   }

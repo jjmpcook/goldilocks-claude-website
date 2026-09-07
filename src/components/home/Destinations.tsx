@@ -1,9 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion } from "motion/react";
 
-import { destinations } from "@/data/site";
+import type { Destination } from "@/data/listing-types";
 
-export function Destinations() {
+export function Destinations({ destinations }: { destinations: Destination[] }) {
   const reduced = useReducedMotion() ?? false;
 
   return (
@@ -13,7 +13,7 @@ export function Destinations() {
           <div>
             <p className="eyebrow text-coral">Browse trips for families of 5 by destination</p>
             <h2 className="poster mt-4 text-[clamp(1.9rem,4.6vw,3.4rem)] leading-[1.08] text-chocolate">
-              Five cities, so far.
+              A growing list of cities.
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-chocolate/70">
@@ -32,35 +32,45 @@ export function Destinations() {
               transition={{ duration: reduced ? 0 : 0.8, delay: reduced ? 0 : i * 0.07 }}
               className={[
                 "group w-[78vw] shrink-0 snap-start sm:w-[52vw] md:w-auto",
-                ["md:col-span-4", "md:col-span-2", "md:col-span-3", "md:col-span-3", "md:col-span-6"][
-                  i
-                ],
+                [
+                  "md:col-span-4",
+                  "md:col-span-2",
+                  "md:col-span-3",
+                  "md:col-span-3",
+                  "md:col-span-6",
+                ][i],
               ].join(" ")}
             >
               <Link to="/destinations/$city" params={{ city: d.slug }} className="block">
                 <div
                   className={[
                     "relative overflow-hidden border-4 border-chocolate",
-                    d.homeImage ? d.homeBlock ?? d.block : "bg-muted",
+                    d.homeImage ? (d.homeBlock ?? d.block) : "bg-muted",
                   ].join(" ")}
                 >
-                  <img
-                    src={d.homeImage ?? d.image}
-                    alt={`${d.name}, ${d.country}`}
-                    loading="lazy"
-                    width={1024}
-                    height={1536}
-                    className={[
-                      "w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]",
-                      d.homeImage ? "object-contain p-6 md:p-8" : "object-cover",
-                      i === 0
-                        ? "h-[58vh] min-h-[380px]"
-                        : i === 4
-                          ? "h-[46vh] min-h-[320px]"
-                          : "h-[42vh] min-h-[300px]",
-                    ].join(" ")}
-                  />
-                  {!d.homeImage && (
+                  {d.homeImage || d.image ? (
+                    <img
+                      src={(d.homeImage ?? d.image)!}
+                      alt={`${d.name}, ${d.country}`}
+                      loading="lazy"
+                      width={1024}
+                      height={1536}
+                      className={[
+                        "w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]",
+                        d.homeImage ? "object-contain p-6 md:p-8" : "object-cover",
+                        i === 0
+                          ? "h-[58vh] min-h-[380px]"
+                          : i === 4
+                            ? "h-[46vh] min-h-[320px]"
+                            : "h-[42vh] min-h-[300px]",
+                      ].join(" ")}
+                    />
+                  ) : (
+                    <div className="flex h-[42vh] min-h-[300px] items-center justify-center p-8 text-center">
+                      <h3 className="poster text-4xl text-chocolate">{d.name}</h3>
+                    </div>
+                  )}
+                  {!d.homeImage && d.image && (
                     <>
                       <div className="absolute inset-0 bg-gradient-to-t from-chocolate/70 via-transparent to-transparent" />
                       <div className="absolute inset-x-0 bottom-0 p-5">

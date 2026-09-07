@@ -1,26 +1,15 @@
-import type { ReactNode } from "react";
-
-import { destinations } from "@/data/site";
-
-function WindowFrame({ children }: { children: ReactNode }) {
-  return <div className="relative h-full w-full overflow-hidden">{children}</div>;
-}
+import homepageCart from "@/assets/homepage-cart-drive.png";
+import homepageWordmark from "@/assets/goldilocks-wordmark-hero.png";
 
 function HeroCopy() {
   return (
-    <div className="pointer-events-none absolute inset-x-0 top-0 z-20 px-6 pt-40 pb-16 text-center md:pt-52">
-      <p className="eyebrow text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">A curated list of trips for families of 5</p>
-      <h1 className="poster mx-auto mt-5 max-w-4xl text-[clamp(2.4rem,8vw,5.5rem)] leading-[1.08] text-ember">
-        Beautiful hotels.
-        <br />
-        Everyone fits.
-      </h1>
-      <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-ivory [text-shadow:0_1px_8px_rgba(0,0,0,0.85)]">
-        Connecting rooms, family suites, and real floor plans — in the cities families love{" "}most.
+    <div className="hero-drive-copy mx-auto w-full max-w-3xl px-6 py-5 text-center md:px-10 md:py-6">
+      <p className="mx-auto max-w-2xl text-base leading-relaxed text-chocolate">
+        Connecting rooms, family suites, and real floor plans for families with 5+
       </p>
       <a
         href="#destinations"
-        className="pointer-events-auto mt-8 inline-block bg-ivory px-7 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-ember hover:text-ivory"
+        className="mt-6 inline-block bg-ivory px-7 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-ember hover:text-ivory"
       >
         Explore the List
       </a>
@@ -28,23 +17,30 @@ function HeroCopy() {
   );
 }
 
-/** Static hero window — a single destination photo framed under the headline, no scroll-driven reveal. */
+/** Homepage hero with a precise, artifact-free vehicle approach animation. */
 export function WindowExperience() {
-  const first = destinations[4]!; // Tokyo, matching the previous sequence's opening city
   return (
-    <section className="relative h-screen overflow-hidden bg-mint">
-      <div className="absolute inset-x-4 top-28 bottom-10 md:inset-x-16 md:top-36 md:bottom-16">
-        <WindowFrame>
-          <img
-            src={first.image}
-            alt={`View over ${first.name}`}
-            width={1024}
-            height={1536}
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-        </WindowFrame>
+    <section className="hero-drive-stage bg-mint" aria-label="Goldilocks Travel">
+      <div className="relative mx-auto flex min-h-[100svh] max-w-[120rem] items-end justify-center px-4 pt-24 pb-8 md:px-16 md:pt-28 md:pb-12">
+        <img
+          src={homepageWordmark}
+          alt="Goldilocks"
+          width={3840}
+          height={1175}
+          className="hero-drive-wordmark"
+        />
+        <img
+          src={homepageCart}
+          alt="Pink vintage luggage cart carrying two travelers"
+          width={3575}
+          height={2016}
+          fetchPriority="high"
+          className="hero-drive-vehicle"
+        />
+        <div className="relative z-10 w-full">
+          <HeroCopy />
+        </div>
       </div>
-      <HeroCopy />
     </section>
   );
 }

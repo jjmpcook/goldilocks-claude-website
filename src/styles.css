@@ -218,8 +218,104 @@
   border-color: var(--coral);
 }
 
+.hero-drive-stage {
+  position: relative;
+  min-height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-drive-wordmark {
+  position: absolute;
+  top: 43%;
+  left: 50%;
+  z-index: 0;
+  width: min(104vw, 122rem);
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  transform: translate3d(-50%, -50%, 0);
+}
+
+.hero-drive-vehicle {
+  --hero-drive-through-scale: 32;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: clamp(32rem, 62vw, 80rem);
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+  transform-origin: 70.2% 27.3%;
+  will-change: transform, opacity;
+  animation: hero-cart-drive 20s linear 0.15s infinite both;
+}
+
+.hero-drive-copy {
+  border: 1px solid color-mix(in oklab, white 42%, transparent);
+  background: color-mix(in oklab, var(--mint) 86%, transparent);
+  box-shadow: 0 16px 50px color-mix(in oklab, var(--chocolate) 8%, transparent);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+
+@keyframes hero-cart-drive {
+  0% {
+    opacity: 1;
+    transform: translate3d(calc(115vw - 70.2%), calc(-6vh - 27.3%), 0) scale(0.08)
+      rotate(-0.4deg);
+    animation-timing-function: linear;
+  }
+
+  45% {
+    opacity: 1;
+    transform: translate3d(calc(50vw - 70.2%), calc(50vh - 27.3%), 0) scale(1)
+      rotate(-1.2deg);
+    animation-timing-function: cubic-bezier(0.3, 0.35, 0.5, 1);
+  }
+
+  88% {
+    opacity: 1;
+    transform: translate3d(calc(50vw - 70.2%), calc(50vh - 27.3%), 0)
+      scale(var(--hero-drive-through-scale)) rotate(-1.2deg);
+    animation-timing-function: linear;
+  }
+
+  90%,
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(50vw - 70.2%), calc(50vh - 27.3%), 0)
+      scale(var(--hero-drive-through-scale)) rotate(-1.2deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-drive-wordmark {
+    top: 38%;
+    width: 112vw;
+  }
+
+  .hero-drive-vehicle {
+    --hero-drive-through-scale: 64;
+    width: 105vw;
+  }
+
+  .hero-drive-copy {
+    background: color-mix(in oklab, var(--mint) 91%, transparent);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .hero-drive-vehicle {
+    width: min(94vw, 70rem);
+    opacity: 1;
+    animation: none;
+    transform: translate3d(5vw, 13vh, 0) scale(0.88);
   }
 }

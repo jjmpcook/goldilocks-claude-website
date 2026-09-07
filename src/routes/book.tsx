@@ -3,13 +3,14 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { destinations, hotels } from "@/data/site";
+import { getPublishedListings } from "@/data/listings";
 
 const title = "Book the List — hotels that fit a family of 5 | Goldilocks List";
 const description =
   "Every hotel on the Goldilocks List, city by city — family suites, connecting rooms and real floor plans for families of five. Book directly with no planning fee.";
 
 export const Route = createFileRoute("/book")({
+  loader: () => getPublishedListings(),
   head: () => ({
     meta: [
       { title },
@@ -32,24 +33,12 @@ const blockClasses: Record<string, string> = {
   "bg-cream": "bg-cream",
 };
 
-function BookNow({ label = "Book now" }: { label?: string }) {
-  return (
-    <div className="flex flex-wrap items-center gap-6">
-      <a
-        href="mailto:justine.cook@fora.travel?subject=Booking%20from%20the%20Goldilocks%20List"
-        className="inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
-      >
-        {label}
-      </a>
-      <ClientPortalLink comingSoonLabel="Client portal" />
-    </div>
-  );
-}
-
 function BookPage() {
+  const { destinations, hotels } = Route.useLoaderData();
+
   return (
     <div className="wes bg-cream">
-      <SiteHeader />
+      <SiteHeader destinations={destinations} />
 
       <main>
         <section className="bg-mint">
@@ -66,7 +55,7 @@ function BookPage() {
               extra, and the amenities come with the room.
             </p>
             <div className="mt-9 flex justify-center">
-              <BookNow />
+              <ClientPortalLink />
             </div>
           </div>
         </section>
@@ -100,13 +89,17 @@ function BookPage() {
               <ul className="mx-auto max-w-5xl divide-y divide-chocolate/15 px-6">
                 {cityHotels.map((hotel) => (
                   <li
-                    key={hotel.name}
+                    key={hotel.id}
                     className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 py-6"
                   >
                     <div>
-                      <h3 className="display text-[clamp(1.15rem,2.4vw,1.6rem)] leading-[1.08] text-chocolate">
+                      <Link
+                        to="/destinations/$city/$hotel"
+                        params={{ city: hotel.city, hotel: hotel.slug }}
+                        className="display text-[clamp(1.15rem,2.4vw,1.6rem)] leading-[1.08] text-chocolate underline decoration-chocolate/30 underline-offset-4 transition-colors hover:text-ember"
+                      >
                         {hotel.name}
-                      </h3>
+                      </Link>
                       <p className="mt-1 text-sm text-chocolate/70">{hotel.neighborhood}</p>
                     </div>
                     <div className="text-right">
@@ -130,13 +123,13 @@ function BookPage() {
               hotel you have already chosen.
             </p>
             <div className="mt-8 flex justify-center">
-              <BookNow label="Book now" />
+              <ClientPortalLink />
             </div>
           </div>
         </section>
       </main>
 
-      <SiteFooter />
+      <SiteFooter destinations={destinations} />
     </div>
   );
 }
