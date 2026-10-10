@@ -1,8 +1,25 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
+import { PhotoCarousel } from "@/components/hotels/PhotoCarousel";
+import { ResearchBasis } from "@/components/hotels/ResearchBasis";
+import { CitySketch } from "@/components/cities/CitySketch";
+import { NextStepPanel } from "@/components/booking/NextStepPanel";
+import { HOTEL_PAGE_PRIMARY_LABEL } from "@/components/booking/service-links";
+import { FaqSection } from "@/components/faq/FaqSection";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { getFaqsForPage } from "@/content/faq";
 import { getPublishedHotel } from "@/data/listings";
+import { faqPageJsonLd } from "@/lib/faq";
+import {
+  HOME_SOCIAL_IMAGE,
+  SITE_ORIGIN,
+  siteUrl,
+  socialImageMeta,
+} from "@/lib/seo";
+
+const hotelFaqs = getFaqsForPage("hotel");
+const hotelFaqJsonLd = faqPageJsonLd(hotelFaqs);
 
 export const Route = createFileRoute("/destinations/$city/$hotel")({
   loader: async ({ params }) => {
@@ -14,20 +31,22 @@ export const Route = createFileRoute("/destinations/$city/$hotel")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Hotel not found" }, { name: "robots", content: "noindex" }] };
+      return {
+        meta: [
+          { title: "Hotel not found" },
+          { name: "robots", content: "noindex" },
+        ],
+      };
     }
 
     const { destination, hotel } = loaderData;
-    const title = `${hotel.name}, ${destination.name} — Goldilocks List`;
+    const title = `${hotel.name}, ${destination.name} | Goldilocks List`;
     const description =
-      hotel.summary ?? `${hotel.roomType} in ${hotel.neighborhood}, checked for a family of five.`;
-    const url = `https://goldilockslist.com/destinations/${destination.slug}/${hotel.slug}`;
-    const imageMeta = hotel.imageUrl
-      ? [
-          { property: "og:image", content: hotel.imageUrl },
-          { name: "twitter:image", content: hotel.imageUrl },
-        ]
-      : [];
+      hotel.summary ??
+      `Research notes for ${hotel.roomType} at ${hotel.name} in ${destination.name}, with room-fit details for families of five or more.`;
+    const url = siteUrl(
+      `/destinations/${encodeURIComponent(destination.slug)}/${encodeURIComponent(hotel.slug)}`,
+    );
 
     return {
       meta: [
@@ -35,10 +54,10 @@ export const Route = createFileRoute("/destinations/$city/$hotel")({
         { name: "description", content: description },
         { property: "og:title", content: title },
         { property: "og:description", content: description },
-        { property: "og:type", content: "article" },
+        { property: "og:type", content: "website" },
         { property: "og:url", content: url },
-        { name: "twitter:card", content: hotel.imageUrl ? "summary_large_image" : "summary" },
-        ...imageMeta,
+        { name: "twitter:card", content: "summary_large_image" },
+        ...socialImageMeta(HOME_SOCIAL_IMAGE),
       ],
       links: [{ rel: "canonical", href: url }],
       scripts: [
@@ -46,18 +65,64 @@ export const Route = createFileRoute("/destinations/$city/$hotel")({
           type: "application/ld+json",
           children: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "Hotel",
-            name: hotel.name,
-            description,
-            url,
-            image: hotel.media.map((item) => item.url),
-            address: {
-              "@type": "PostalAddress",
-              addressLocality: destination.name,
-              addressCountry: destination.country,
-            },
+            "@graph": [
+              {
+                "@type": "WebPage",
+                "@id": `${url}#webpage`,
+                url,
+                name: title,
+                description,
+                isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+                mainEntity: { "@id": `${url}#hotel` },
+              },
+              {
+                "@type": "Hotel",
+                "@id": `${url}#hotel`,
+                name: hotel.name,
+                url,
+                address: {
+                  "@type": "PostalAddress",
+                  addressLocality: destination.name,
+                  addressCountry: destination.country,
+                },
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": `${url}#breadcrumb`,
+                itemListElement: [
+                  {
+                    "@type": "ListItem",
+                    position: 1,
+                    name: "Hotels",
+                    item: siteUrl("/book"),
+                  },
+                  {
+                    "@type": "ListItem",
+                    position: 2,
+                    name: destination.name,
+                    item: siteUrl(
+                      `/destinations/${encodeURIComponent(destination.slug)}`,
+                    ),
+                  },
+                  {
+                    "@type": "ListItem",
+                    position: 3,
+                    name: hotel.name,
+                    item: url,
+                  },
+                ],
+              },
+            ],
           }),
         },
+        ...(hotelFaqJsonLd
+          ? [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify(hotelFaqJsonLd),
+              },
+            ]
+          : []),
       ],
     };
   },
@@ -72,16 +137,58 @@ const blockClasses: Record<string, string> = {
   "bg-cream": "bg-cream",
 };
 
-function formatVerifiedDate(value: string | null) {
+function formatReviewedDate(value: string | null) {
   if (!value) return null;
-  return new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric" }).format(
-    new Date(value),
+  return new Intl.DateTimeFormat("en-US", {
+    month: "long",
+    year: "numeric",
+  }).format(new Date(value));
+}
+
+function hasRealValue(value: string | null | undefined) {
+  if (!value?.trim()) return false;
+  return !/^(tbd|not yet confirmed|unknown|n\/?a|confirm with hotel)$/i.test(
+    value.trim(),
+  );
+}
+
+const CONNECTION_LABELS: Record<string, string> = {
+  connecting: "Connecting rooms",
+  adjoining: "Adjoining rooms",
+  not_connecting: "Not connecting",
+  single_unit: "Whole family in one room or suite",
+};
+
+function connectionLabel(value: string) {
+  return CONNECTION_LABELS[value] ?? value.replaceAll("_", " ");
+}
+
+function hasUsefulFifthBedAnswer(value: string) {
+  if (!hasRealValue(value)) return false;
+  if (
+    /^(sleeps five|floor plan verified|connecting doors|true connecting|one door|two full bathrooms|kitchenette|museums|separate living room|adjoining rooms|rare five-person occupancy)/i.test(
+      value,
+    )
+  ) {
+    return false;
+  }
+  return /(sofa bed|daybed|bunk|queen|king|twin|double|window alcove)/i.test(
+    value,
   );
 }
 
 function HotelPage() {
   const { destination, hotel, navigationDestinations } = Route.useLoaderData();
-  const verifiedDate = formatVerifiedDate(hotel.lastVerifiedAt);
+  const reviewedDate = formatReviewedDate(hotel.lastVerifiedAt);
+  const hotelPhotos = hotel.media.filter((item) => item.kind === "hotel_photo");
+  const roomPhotos = hotel.media.filter((item) => item.kind === "room_photo");
+  const heroPhotos = hotelPhotos.length > 0 ? hotelPhotos : roomPhotos;
+  const floorPlans = hotel.media.filter((item) => item.kind === "floor_plan");
+  const isOneHotelSanFrancisco = hotel.slug === "1-hotel-san-francisco";
+  const visibleLayoutMedia = isOneHotelSanFrancisco
+    ? [...floorPlans, ...roomPhotos.slice(0, 2)]
+    : floorPlans;
+  const showHeroMedia = hotel.slug !== "1-hotel-san-francisco";
 
   return (
     <div className="wes bg-cream">
@@ -89,152 +196,243 @@ function HotelPage() {
 
       <main>
         <section
-          className={`${blockClasses[destination.block] ?? "bg-cream"} grid min-h-[70vh] pt-24 md:grid-cols-2 md:pt-0`}
+          className={`${blockClasses[destination.block] ?? "bg-cream"} min-h-[70vh] pt-24 md:pt-0 ${showHeroMedia ? "grid md:grid-cols-2" : ""}`}
         >
-          <div className="flex flex-col justify-end px-6 py-14 md:px-12 md:py-20">
-            <p className="eyebrow text-chocolate/70">
+          <div
+            className={`flex flex-col px-6 py-14 md:px-12 md:py-20 ${showHeroMedia ? "justify-end" : "mx-auto min-h-[70vh] w-full max-w-6xl justify-center"}`}
+          >
+            <ResearchBasis basis={hotel.researchBasis} link />
+            <p className="eyebrow text-muted-foreground">
               {destination.name} · {hotel.neighborhood}
             </p>
-            <h1 className="poster mt-6 max-w-2xl text-[clamp(2.6rem,7vw,5.6rem)] leading-[1.02] text-chocolate">
+            <h1 className="poster mt-6 max-w-2xl text-chocolate">
               {hotel.name}
             </h1>
-            <p className="display mt-8 max-w-xl text-[clamp(1.25rem,2.7vw,1.8rem)] leading-[1.15] text-chocolate/85">
+            <p className="display mt-8 max-w-xl text-[clamp(1.25rem,2.7vw,1.8rem)] leading-[1.15] text-muted-foreground">
               {hotel.fitNote}
             </p>
             {hotel.summary && (
-              <p className="mt-6 max-w-lg text-base leading-relaxed text-chocolate/75">
+              <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
                 {hotel.summary}
               </p>
             )}
-            <div className="mt-10 flex flex-wrap items-center gap-6">
-              {hotel.bookingUrl ? (
-                <a
-                  href={hotel.bookingUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
+            <div className="mt-10 flex flex-wrap items-start gap-6">
+              <div className="inline-flex flex-col items-start gap-2">
+                <Link
+                  to="/hotel-request"
+                  search={{ hotels: hotel.slug }}
+                  className="primary-cta"
                 >
-                  Check availability
-                </a>
-              ) : (
-                <a
-                  href={`mailto:justine.cook@fora.travel?subject=${encodeURIComponent(`Booking ${hotel.name}`)}`}
-                  className="bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
-                >
-                  Ask about this hotel
-                </a>
-              )}
+                  {HOTEL_PAGE_PRIMARY_LABEL}
+                </Link>
+                <span className="gl-caption text-muted-foreground">
+                  Opens a short form
+                </span>
+              </div>
+              <Link
+                to="/plan"
+                className="gl-caption mt-4 border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
+              >
+                Or plan the whole trip →
+              </Link>
               <Link
                 to="/destinations/$city"
                 params={{ city: destination.slug }}
-                className="border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
+                className="gl-caption mt-4 border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
               >
-                Back to {destination.name}
+                Back to {destination.name} →
               </Link>
             </div>
           </div>
 
-          <div className="relative min-h-[48vh] bg-chocolate/10 md:min-h-[70vh]">
-            {hotel.imageUrl ? (
-              <img
-                src={hotel.imageUrl}
-                alt={`${hotel.name} in ${destination.name}`}
-                width={1600}
-                height={1200}
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-            ) : (
-              <div className="absolute inset-0 flex items-center justify-center p-10 text-center">
-                <span className="display text-4xl text-chocolate/35">{hotel.neighborhood}</span>
-              </div>
-            )}
-          </div>
-        </section>
-
-        <section className="border-t-4 border-chocolate bg-ivory">
-          <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
-            <div className="grid gap-10 md:grid-cols-[0.7fr_1.3fr]">
-              <div>
-                <p className="eyebrow text-coral">Rooms that fit</p>
-                <h2 className="poster mt-4 text-[clamp(1.9rem,5vw,3.2rem)] leading-[1.08] text-chocolate">
-                  The practical details
-                </h2>
-                {verifiedDate && (
-                  <p className="mt-5 text-sm text-chocolate/60">Last verified {verifiedDate}</p>
-                )}
-              </div>
-
-              <div className="space-y-6">
-                {hotel.roomOptions.map((room) => (
-                  <article key={room.id} className="border-4 border-chocolate bg-cream p-6 md:p-8">
-                    <p className="eyebrow text-goldenrod">Sleeps {room.maxOccupancy}</p>
-                    <h3 className="display mt-3 text-[clamp(1.35rem,3vw,2rem)] leading-[1.1] text-chocolate">
-                      {room.roomType}
-                    </h3>
-                    <dl className="mt-6 grid gap-5 text-sm sm:grid-cols-2">
-                      <div>
-                        <dt className="eyebrow text-chocolate/55">Beds</dt>
-                        <dd className="mt-2 text-chocolate">{room.beds}</dd>
-                      </div>
-                      <div>
-                        <dt className="eyebrow text-chocolate/55">Bathrooms</dt>
-                        <dd className="mt-2 text-chocolate">
-                          {room.bathrooms ?? "Confirm with hotel"}
-                        </dd>
-                      </div>
-                      <div>
-                        <dt className="eyebrow text-chocolate/55">Room connection</dt>
-                        <dd className="mt-2 capitalize text-chocolate">
-                          {room.connectingStatus.replace("_", " ")}
-                        </dd>
-                      </div>
-                      <div>
-                        <dt className="eyebrow text-chocolate/55">The fifth bed</dt>
-                        <dd className="mt-2 text-chocolate">{room.fifthBedDetails}</dd>
-                      </div>
-                    </dl>
-                    {room.description && (
-                      <p className="mt-6 text-sm leading-relaxed text-chocolate/70">
-                        {room.description}
-                      </p>
-                    )}
-                  </article>
-                ))}
-              </div>
+          {showHeroMedia && (
+            <div className="relative min-h-[48vh] bg-cream md:min-h-[70vh]">
+              {heroPhotos.length > 0 ? (
+                <PhotoCarousel
+                  photos={heroPhotos}
+                  priority
+                  className="absolute inset-0 h-full"
+                />
+              ) : (
+                <div className="absolute inset-0 flex flex-col items-center justify-center gap-5 bg-cream p-10 text-center">
+                  <CitySketch
+                    src={destination.homeImage ?? destination.icon}
+                    label={`${destination.name} line sketch`}
+                    className="h-64 w-52 max-w-full"
+                  />
+                  <span className="gl-caption text-muted-foreground">
+                    Photos coming soon
+                  </span>
+                </div>
+              )}
             </div>
-          </div>
+          )}
         </section>
 
-        {hotel.media.length > 0 && (
-          <section className="border-t-4 border-chocolate bg-cream">
-            <div className="mx-auto max-w-6xl px-6 py-16 md:py-24">
-              <p className="eyebrow text-coral">Photography & floor plans</p>
-              <h2 className="poster mt-4 text-[clamp(1.9rem,5vw,3.2rem)] leading-[1.08] text-chocolate">
+        {floorPlans.length > 0 && (
+          <section className="border-t border-chocolate bg-cream">
+            <div className="section-pad mx-auto max-w-6xl px-6">
+              <p className="gl-section-label text-coral">Room layout</p>
+              <h2 className="gl-heading mt-4 text-chocolate">
                 See how the rooms work
               </h2>
               <div className="mt-10 grid gap-8 md:grid-cols-2">
-                {hotel.media.map((item) => (
-                  <figure
-                    key={item.id}
-                    className={item.kind === "floor_plan" ? "md:col-span-2" : undefined}
-                  >
-                    <img
-                      src={item.url}
-                      alt={item.altText}
-                      loading="lazy"
-                      className={`w-full border-8 border-chocolate ${item.kind === "floor_plan" ? "max-h-[48rem] bg-ivory object-contain" : "aspect-[4/3] object-cover"}`}
-                    />
-                    {item.caption && (
-                      <figcaption className="mt-3 text-xs tracking-[0.18em] text-chocolate/60 uppercase">
-                        {item.caption}
-                      </figcaption>
-                    )}
-                  </figure>
-                ))}
+                {visibleLayoutMedia.map((item) => {
+                  const roomPhotoIndex = visibleLayoutMedia
+                    .filter((entry) => entry.kind === "room_photo")
+                    .findIndex((entry) => entry.id === item.id);
+                  const caption =
+                    hotel.slug === "1-hotel-san-francisco" &&
+                    item.kind === "room_photo"
+                      ? roomPhotoIndex === 0
+                        ? "Two queens: the kids' side"
+                        : "King: the parents' side"
+                      : item.caption;
+
+                  return (
+                    <figure
+                      key={item.id}
+                      className={
+                        item.kind === "floor_plan" ? "md:col-span-2" : undefined
+                      }
+                    >
+                      <div className="relative">
+                        <img
+                          src={item.url}
+                          alt={item.altText}
+                          loading="lazy"
+                          decoding="async"
+                          className={`w-full ${item.kind === "floor_plan" ? "gl-floor-plan max-h-[48rem] object-contain" : "gl-photo aspect-[4/3] object-cover"}`}
+                        />
+                        {item.kind === "room_photo" && item.credit && (
+                          <span className="pointer-events-none absolute right-0 bottom-0 z-10 max-w-[85%] bg-gradient-to-l from-chocolate/80 to-transparent px-3 py-2 text-right font-sans text-[10px] leading-tight font-medium tracking-[0.08em] text-white/80">
+                            {item.credit}
+                          </span>
+                        )}
+                      </div>
+                      {caption && (
+                        <figcaption className="gl-caption mt-3 text-muted-foreground">
+                          {caption}
+                        </figcaption>
+                      )}
+                    </figure>
+                  );
+                })}
               </div>
             </div>
           </section>
         )}
+
+        <section className="border-t-4 border-chocolate bg-ivory">
+          <div className="section-pad mx-auto max-w-6xl px-6">
+            <div className="grid gap-10 md:grid-cols-[0.7fr_1.3fr]">
+              <div>
+                <p className="eyebrow text-coral">Rooms that fit</p>
+                <h2 className="poster mt-4 text-chocolate">
+                  The practical details
+                </h2>
+                {reviewedDate && (
+                  <p className="mt-5 text-sm text-muted-foreground">
+                    Room details reviewed {reviewedDate}
+                  </p>
+                )}
+                <Link
+                  to="/about"
+                  className="mt-5 inline-block border-b border-chocolate/40 pb-0.5 text-xs tracking-[0.18em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
+                >
+                  How room details are researched →
+                </Link>
+              </div>
+
+              <div className="space-y-6">
+                {hotel.roomOptions.map((room) => {
+                  const photosForRoom = roomPhotos.filter(
+                    (photo) => photo.roomOptionId === room.id,
+                  );
+
+                  return (
+                    <article
+                      key={room.id}
+                      className="border-4 border-chocolate bg-cream p-6 md:p-8"
+                    >
+                      {!isOneHotelSanFrancisco && photosForRoom.length > 0 && (
+                        <PhotoCarousel
+                          photos={photosForRoom}
+                          aspect="3/2"
+                          className="mb-6"
+                        />
+                      )}
+                      <p className="eyebrow text-goldenrod-ink">
+                        Sleeps {room.maxOccupancy}
+                      </p>
+                      <h3 className="display mt-3 text-chocolate">
+                        {room.roomType}
+                      </h3>
+                      <dl className="mt-6 grid gap-5 text-sm sm:grid-cols-2">
+                        {hasRealValue(room.beds) && (
+                          <div>
+                            <dt className="eyebrow text-muted-foreground">
+                              Beds
+                            </dt>
+                            <dd className="mt-2 text-chocolate">{room.beds}</dd>
+                          </div>
+                        )}
+                        {room.bathrooms !== null && (
+                          <div>
+                            <dt className="eyebrow text-muted-foreground">
+                              Bathrooms
+                            </dt>
+                            <dd className="mt-2 text-chocolate">
+                              {room.bathrooms}
+                            </dd>
+                          </div>
+                        )}
+                        {hasRealValue(room.connectingStatus) &&
+                          !/not_confirmed|unknown|tbd/i.test(
+                            room.connectingStatus,
+                          ) && (
+                            <div>
+                              <dt className="eyebrow text-muted-foreground">
+                                Room connection
+                              </dt>
+                              <dd className="mt-2 text-chocolate">
+                                {connectionLabel(room.connectingStatus)}
+                              </dd>
+                            </div>
+                          )}
+                        {hasUsefulFifthBedAnswer(room.fifthBedDetails) && (
+                          <div>
+                            <dt className="eyebrow text-muted-foreground">
+                              The fifth bed
+                            </dt>
+                            <dd className="mt-2 text-chocolate">
+                              {room.fifthBedDetails}
+                            </dd>
+                          </div>
+                        )}
+                      </dl>
+                      {room.description && (
+                        <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
+                          {room.description}
+                        </p>
+                      )}
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
+            <div className="mt-12 border-t border-chocolate/20 pt-8 text-sm leading-relaxed text-muted-foreground">
+              <p className="max-w-3xl">
+                Room names, occupancy rules, bed setup, and connecting-room
+                policies can change. Reconfirm the exact category for your
+                dates, guest ages, and party size before booking.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <FaqSection page="hotel" />
+        <NextStepPanel hotelName={hotel.name} hotelSlug={hotel.slug} />
       </main>
 
       <SiteFooter destinations={navigationDestinations} />

@@ -1,32 +1,122 @@
-import { createFileRoute, Link, notFound, Outlet, useMatchRoute } from "@tanstack/react-router";
+import {
+  createFileRoute,
+  Link,
+  notFound,
+  Outlet,
+  useMatchRoute,
+} from "@tanstack/react-router";
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
+import { CitySketch } from "@/components/cities/CitySketch";
+import { NextStepPanel } from "@/components/booking/NextStepPanel";
+import { INTAKE_FORM_URL } from "@/components/booking/service-links";
+import { HotelListRow } from "@/components/hotels/HotelListRow";
+import { JournalCard } from "@/components/journal/JournalCard";
+import {
+  JOURNAL_CITIES,
+  getJournalPostsForCity,
+  type JournalCity,
+} from "@/data/journal";
 import { getPublishedDestination } from "@/data/listings";
-import type { Hotel } from "@/data/listing-types";
+import type { Destination, Hotel } from "@/data/listing-types";
+import {
+  HOME_SOCIAL_IMAGE,
+  SITE_ORIGIN,
+  siteUrl,
+  socialImageMeta,
+} from "@/lib/seo";
 
 export const Route = createFileRoute("/destinations/$city")({
   loader: async ({ params }) => {
-    const result = await getPublishedDestination({ data: { slug: params.city } });
+    const result = await getPublishedDestination({
+      data: { slug: params.city },
+    });
     if (!result) throw notFound();
     return result;
   },
-  head: ({ loaderData }) => {
+  head: ({ loaderData, matches }) => {
+    if (
+      matches.some(
+        (match) => String(match.routeId) === "/destinations/$city/$hotel",
+      )
+    )
+      return {};
     if (!loaderData) {
-      return { meta: [{ title: "Destination not found" }, { name: "robots", content: "noindex" }] };
+      return {
+        meta: [
+          { title: "Destination not found" },
+          { name: "robots", content: "noindex" },
+        ],
+      };
     }
-    const { destination } = loaderData;
-    const title = `${destination.name} hotels for families of five — Goldilocks List`;
-    const description = `${destination.note} ${destination.hotels} hotels in ${destination.name} on the Goldilocks List.`;
+    const { destination, hotels } = loaderData;
+    const title = `${destination.name} Hotels for Families of 5+ | Goldilocks List`;
+    const description = `Browse ${hotels.length} ${hotels.length === 1 ? "hotel" : "hotels"} in ${destination.name} with room configurations that may fit families of five or more.`;
+    const url = siteUrl(
+      `/destinations/${encodeURIComponent(destination.slug)}`,
+    );
     return {
       meta: [
         { title },
         { name: "description", content: description },
         { property: "og:title", content: title },
         { property: "og:description", content: description },
-        { property: "og:type", content: "article" },
+        { property: "og:type", content: "website" },
+        { property: "og:url", content: url },
         { name: "twitter:card", content: "summary_large_image" },
+        ...socialImageMeta(HOME_SOCIAL_IMAGE),
+      ],
+      links: [{ rel: "canonical", href: url }],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "CollectionPage",
+                "@id": `${url}#webpage`,
+                url,
+                name: title,
+                description,
+                isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+                mainEntity: { "@id": `${url}#hotel-list` },
+              },
+              {
+                "@type": "ItemList",
+                "@id": `${url}#hotel-list`,
+                numberOfItems: hotels.length,
+                itemListElement: hotels.map((hotel, index) => ({
+                  "@type": "ListItem",
+                  position: index + 1,
+                  name: hotel.name,
+                  url: siteUrl(
+                    `/destinations/${encodeURIComponent(destination.slug)}/${encodeURIComponent(hotel.slug)}`,
+                  ),
+                })),
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": `${url}#breadcrumb`,
+                itemListElement: [
+                  {
+                    "@type": "ListItem",
+                    position: 1,
+                    name: "Hotels",
+                    item: siteUrl("/book"),
+                  },
+                  {
+                    "@type": "ListItem",
+                    position: 2,
+                    name: destination.name,
+                    item: url,
+                  },
+                ],
+              },
+            ],
+          }),
+        },
       ],
     };
   },
@@ -52,6 +142,9 @@ function DestinationPage() {
   if (hotelRouteMatch) return <Outlet />;
 
   const { destination, navigationDestinations, hotels } = destinationData;
+  const journalPosts = JOURNAL_CITIES.includes(destination.slug as JournalCity)
+    ? getJournalPostsForCity(destination.slug as JournalCity).slice(0, 3)
+    : [];
 
   return (
     <div className="wes">
@@ -59,8 +152,7 @@ function DestinationPage() {
 
       <main>
         {/* Poster hero: poster one side, city copy the other. Fits one viewport on
-            desktop; stacks and scrolls on mobile. The poster carries the city name,
-            so there is no <h1> and no separate facade icon. */}
+            desktop and stacks on mobile. */}
         {destination.posterImage ? (
           <section
             className={`${blockClasses[destination.block] ?? "bg-cream"} grid md:min-h-screen md:grid-cols-2`}
@@ -71,34 +163,46 @@ function DestinationPage() {
                 alt={`Illustrated poster of ${destination.name}`}
                 width={1023}
                 height={1537}
-                className="max-h-[65vh] w-auto max-w-full object-contain md:max-h-[calc(100vh-11rem)]"
+                className="gl-city-poster max-h-[65vh] w-auto max-w-full object-contain md:max-h-[calc(100vh-11rem)]"
               />
             </div>
 
             <div className="flex flex-col justify-center px-6 py-16 md:px-12 md:py-20">
-              <p className="eyebrow text-chocolate/70">{destination.country}</p>
-              <p className="display mt-6 text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
-                {destination.hotels > 0
-                  ? `${destination.hotels} ${destination.hotels === 1 ? "hotel" : "hotels"} in ${destination.name} ${destination.hotels === 1 ? "is" : "are"} on the list.`
-                  : `The ${destination.name} hotel edit is in progress.`}
+              <p className="eyebrow text-muted-foreground">
+                {destination.country}
               </p>
-              <p className="mt-6 max-w-md text-base leading-relaxed text-chocolate/80">
+              <h1 className="poster mt-5 max-w-xl text-chocolate">
+                {destination.name} hotels for families of five
+              </h1>
+              <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground">
                 {destination.note}
               </p>
-              <p className="mt-6 max-w-md text-sm leading-relaxed text-chocolate/70">
-                The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth
-                the walk — is being written now.
+              <p className="mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">
+                Each listing focuses on the room category, sleeping arrangement,
+                occupancy, and connection details that matter for a family of
+                five or more.
               </p>
-              <div className="mt-10">
-                <ClientPortalLink />
+              <div className="mt-9 flex flex-wrap items-center gap-5">
+                <div className="inline-flex flex-col items-center gap-2">
+                  <a
+                    href={INTAKE_FORM_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="primary-cta [text-wrap:balance] sm:whitespace-nowrap"
+                  >
+                    Explore {destination.name} with Justine
+                  </a>
+                  <span className="gl-caption text-muted-foreground">
+                    Opens a short form
+                  </span>
+                </div>
+                <a
+                  href="#hotel-list"
+                  className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
+                >
+                  Browse the hotels below →
+                </a>
               </div>
-              <div className="mt-10 h-px w-24 bg-goldenrod" />
-              <Link
-                to="/"
-                className="mt-10 inline-block self-start border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
-              >
-                Back to the list
-              </Link>
             </div>
           </section>
         ) : (
@@ -106,10 +210,10 @@ function DestinationPage() {
             <div
               className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
             >
-              <p className="eyebrow text-chocolate/70">{destination.country}</p>
-              <h1 className="poster mt-5 text-[clamp(2.8rem,8vw,5.5rem)] leading-[1.08] text-ember">
-                {destination.name}
-              </h1>
+              <p className="eyebrow text-muted-foreground">
+                {destination.country}
+              </p>
+              <h1 className="poster mt-5 text-ember">{destination.name}</h1>
               <div className="mt-8 flex h-52 w-52 items-center justify-center md:h-64 md:w-64">
                 {destination.icon ? (
                   <img
@@ -117,15 +221,17 @@ function DestinationPage() {
                     alt={`Hand-drawn sketch of a ${destination.name} hotel facade`}
                     width={640}
                     height={640}
-                    className="h-full w-full object-contain"
+                    className="gl-city-poster h-full w-full object-contain"
                   />
                 ) : (
                   <div className="flex h-full w-full items-center justify-center rounded-full border-2 border-dashed border-chocolate/20">
-                    <span className="eyebrow text-center text-chocolate/30">Icon coming soon</span>
+                    <span className="eyebrow text-center text-muted-foreground">
+                      Icon coming soon
+                    </span>
                   </div>
                 )}
               </div>
-              <p className="mt-8 max-w-md text-base leading-relaxed text-chocolate/80">
+              <p className="mt-8 max-w-md text-base leading-relaxed text-muted-foreground">
                 {destination.note}
               </p>
             </div>
@@ -137,11 +243,13 @@ function DestinationPage() {
                   alt={`A view over ${destination.name}`}
                   width={1280}
                   height={960}
-                  className="absolute inset-0 h-full w-full object-cover"
+                  className="gl-photo absolute inset-0 h-full w-full object-cover"
                 />
               ) : (
                 <div className="absolute inset-0 flex items-center justify-center p-8 text-center">
-                  <span className="poster text-4xl text-chocolate/35">{destination.name}</span>
+                  <span className="poster text-4xl text-muted-foreground">
+                    {destination.name}
+                  </span>
                 </div>
               )}
             </div>
@@ -150,30 +258,55 @@ function DestinationPage() {
 
         {/* Poster cities carry this copy inside the hero, so it is not repeated here. */}
         {!destination.posterImage && (
-          <section className="mx-auto max-w-3xl px-6 py-20 md:py-28">
-            <p className="display text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.08]">
-              {destination.hotels > 0
-                ? `${destination.hotels} ${destination.hotels === 1 ? "hotel" : "hotels"} in ${destination.name} ${destination.hotels === 1 ? "is" : "are"} on the list.`
-                : `The ${destination.name} hotel edit is in progress.`}
-            </p>
+          <section className="section-pad mx-auto max-w-3xl px-6">
             <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
-              The full city edit — floor plans, sleeping arrangements and the neighbourhoods worth
-              the walk — is being written now.
+              Each listing focuses on the room category, sleeping arrangement,
+              occupancy, and connection details that matter for a family of five
+              or more.
             </p>
-            <div className="mt-10">
-              <ClientPortalLink />
+            <div className="mt-9 flex flex-wrap items-center gap-5">
+              <div className="inline-flex flex-col items-center gap-2">
+                <a
+                  href={INTAKE_FORM_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="primary-cta [text-wrap:balance] sm:whitespace-nowrap"
+                >
+                  Explore {destination.name} with Justine
+                </a>
+                <span className="gl-caption text-muted-foreground">
+                  Opens a short form
+                </span>
+              </div>
+              <a
+                href="#hotel-list"
+                className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
+              >
+                Browse the hotels below →
+              </a>
             </div>
-            <div className="mt-10 h-px w-24 bg-goldenrod" />
-            <Link
-              to="/"
-              className="mt-10 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] uppercase transition-colors hover:border-ember hover:text-ember"
-            >
-              Back to the list
-            </Link>
           </section>
         )}
 
-        <DestinationHotels cityName={destination.name} hotels={hotels} />
+        <DestinationHotels destination={destination} hotels={hotels} />
+        {journalPosts.length > 0 && (
+          <section className="section-pad border-t border-border bg-cream px-6">
+            <div className="mx-auto max-w-6xl">
+              <p className="gl-section-label text-muted-foreground">
+                From the journal
+              </p>
+              <h2 className="gl-heading mt-4 text-foreground">
+                Notes from {destination.name}
+              </h2>
+              <div className="mt-10 grid gap-7 md:grid-cols-3">
+                {journalPosts.map((post) => (
+                  <JournalCard key={post.slug} post={post} compact />
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+        <NextStepPanel />
       </main>
 
       <SiteFooter destinations={navigationDestinations} />
@@ -181,43 +314,38 @@ function DestinationPage() {
   );
 }
 
-function DestinationHotels({ cityName, hotels }: { cityName: string; hotels: Hotel[] }) {
-  if (!hotels.length) return null;
-
+function DestinationHotels({
+  destination,
+  hotels,
+}: {
+  destination: Destination;
+  hotels: Hotel[];
+}) {
   return (
-    <section className="border-t-4 border-chocolate bg-ivory">
-      <div className="mx-auto max-w-5xl px-6 py-16 md:py-24">
+    <section
+      id="hotel-list"
+      className="scroll-mt-24 border-t-4 border-chocolate bg-ivory"
+    >
+      <div className="section-pad mx-auto max-w-5xl px-6">
         <p className="eyebrow text-coral">Hotels on the list</p>
-        <h2 className="poster mt-4 text-[clamp(1.9rem,5vw,3.2rem)] leading-[1.08] text-chocolate">
-          Rooms that fit in {cityName}
+        <h2 className="poster mt-4 text-chocolate">
+          Rooms that fit in {destination.name}
         </h2>
 
+        {!hotels.length && (
+          <p className="gl-body mt-8 max-w-2xl text-muted-foreground">
+            The published hotel edit for {destination.name} is still being
+            prepared. You can plan the full trip with Justine now, or browse
+            another city.
+          </p>
+        )}
         <ul className="mt-10 divide-y divide-chocolate/15 border-y border-chocolate/15">
           {hotels.map((hotel) => (
-            <li
+            <HotelListRow
               key={hotel.id}
-              className="grid gap-4 py-7 md:grid-cols-[1fr_auto] md:items-start md:gap-10"
-            >
-              <div>
-                <Link
-                  to="/destinations/$city/$hotel"
-                  params={{ city: hotel.city, hotel: hotel.slug }}
-                  className="display text-[clamp(1.2rem,2.8vw,1.75rem)] leading-[1.08] text-chocolate underline decoration-chocolate/30 underline-offset-4 transition-colors hover:text-ember"
-                >
-                  {hotel.name}
-                </Link>
-                <p className="mt-2 text-sm text-chocolate/65">{hotel.neighborhood}</p>
-                {hotel.summary && (
-                  <p className="mt-3 max-w-2xl text-sm leading-relaxed text-chocolate/70">
-                    {hotel.summary}
-                  </p>
-                )}
-              </div>
-              <div className="md:max-w-xs md:text-right">
-                <p className="text-sm text-chocolate">{hotel.roomType}</p>
-                <p className="eyebrow mt-2 text-coral">{hotel.fitNote}</p>
-              </div>
-            </li>
+              hotel={hotel}
+              destination={destination}
+            />
           ))}
         </ul>
       </div>
