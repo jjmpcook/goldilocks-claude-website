@@ -1,0 +1,17 @@
+# Goldilocks List
+
+Goldilocks List combines a directory of researched hotel rooms for families of five or more with trip planning from Justine Cook, a Fora travel advisor who also works with couples and families of every size.
+
+## Key pages
+
+- [Home](https://goldilockslist.com/) — Choose between researching hotel rooms or planning a trip with Justine.
+- [Browse hotels](https://goldilockslist.com/book) — Browse the published hotel collection by destination.
+- [Paris](https://goldilockslist.com/destinations/paris) — Find Paris hotels with family-room and connecting-room research.
+- [London](https://goldilockslist.com/destinations/london) — Find London hotels with room configurations for larger families.
+- [Tokyo](https://goldilockslist.com/destinations/tokyo) — Find Tokyo hotels with occupancy and bedding details for families.
+- [San Francisco](https://goldilockslist.com/destinations/san-francisco) — Find San Francisco hotels with researched room layouts.
+- [New York](https://goldilockslist.com/destinations/new-york) — Find New York hotels with family-fit room details.
+- [Plan my trip](https://goldilockslist.com/plan) — Learn how Justine plans trips for larger families, couples and families of every size.
+- [About](https://goldilockslist.com/about) — Meet Justine and read how hotel-room details are researched.
+- [FAQ](https://goldilockslist.com/faq) — Read answers about booking, connecting rooms and occupancy limits.
+- [Journal](https://goldilockslist.com/journal) — Read practical notes about hotels and travel for larger families.

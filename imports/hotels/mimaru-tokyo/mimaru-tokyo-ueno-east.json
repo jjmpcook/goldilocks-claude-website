@@ -1,0 +1,53 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-ueno-east",
+    "name": "MIMARU Tokyo Ueno East",
+    "neighborhood": "Ueno",
+    "description": "Three minutes from Ueno Station, close to Ueno Park, the zoo and the museums. Connecting Japanese apartments sleep eight across two rooms, each with its own bathroom.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/ueno-east",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "4-26-3 Higashiueno, Taito-ku, Tokyo 110-0015"
+  },
+  "roomOptions": [
+    {
+      "slug": "connecting-japanese-apartment",
+      "roomType": "Connecting Japanese Apartment",
+      "maxOccupancy": 8,
+      "beds": "6 single beds + 2 futons",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "6 single beds + 2 futons",
+      "description": "About 78 m² (840 sq ft). Full kitchen and dining area. Two Japanese-style apartments joined by a connecting door; 2 bathrooms. Also fits up to 4 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-east/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/hotel.jpg",
+      "altText": "MIMARU Tokyo Ueno East: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment.jpg",
+      "altText": "MIMARU Tokyo Ueno East: the Connecting Japanese Apartment",
+      "caption": "Connecting Japanese Apartment: 6 single beds plus 2 futons",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

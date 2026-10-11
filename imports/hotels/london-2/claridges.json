@@ -1,0 +1,111 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "claridges",
+    "name": "Claridge's",
+    "neighborhood": "Mayfair",
+    "description": "The Art Deco grande dame of Mayfair, run by Maybourne, with several two-bedroom suites that sleep a family of five.",
+    "bookingUrl": "https://www.maybourne.com/en/hotels/claridges",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 4,
+    "lastVerifiedAt": "2026-10-11"
+  },
+  "roomOptions": [
+    {
+      "slug": "royal-suite",
+      "roomType": "Royal Suite",
+      "maxOccupancy": 5,
+      "beds": "2 Emperor beds (twins available) plus an extra bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 Emperor beds (twins available) plus an extra bed",
+      "description": "Two bedrooms and two bathrooms, about 225 m² (2,422 sq ft). Sleeps 5 with the extra bed.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    },
+    {
+      "slug": "the-octagon",
+      "roomType": "The Octagon",
+      "maxOccupancy": 5,
+      "beds": "2 Emperor beds (twins available) plus an extra bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 Emperor beds (twins available) plus an extra bed",
+      "description": "Two bedrooms and two bathrooms, about 225 m² (2,422 sq ft). Sleeps 5 with the extra bed.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 20
+    },
+    {
+      "slug": "georgian-suite",
+      "roomType": "Georgian Suite",
+      "maxOccupancy": 5,
+      "beds": "2 Emperor beds (twins available) plus an extra bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 Emperor beds (twins available) plus an extra bed",
+      "description": "Two bedrooms and two bathrooms, about 210 m² (2,260 sq ft). Sleeps 5 with the extra bed.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 30
+    },
+    {
+      "slug": "the-mews-terrace",
+      "roomType": "The Mews Terrace",
+      "maxOccupancy": 5,
+      "beds": "2 Emperor beds (twins available) plus an extra bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 Emperor beds (twins available) plus an extra bed",
+      "description": "Two bedrooms and two bathrooms with a terrace, about 185 m² (1,991 sq ft). Sleeps 5 with the extra bed.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 40
+    },
+    {
+      "slug": "two-bedroom-claridge-s-suite",
+      "roomType": "Two Bedroom Claridge's Suite",
+      "maxOccupancy": 5,
+      "beds": "2 king beds plus an extra bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 king beds plus an extra bed",
+      "description": "Two bedrooms and two bathrooms, about 145 m² (1,561 sq ft). Sleeps 5 with the extra bed.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 50
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/claridges/hotel.jpg",
+      "storagePath": "hotels/claridges/hotel.jpg",
+      "altText": "Claridge's: the hotel",
+      "caption": "Claridge's on Brook Street",
+      "credit": "Photo courtesy of Claridge's",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/claridges/hotel-2.jpg",
+      "storagePath": "hotels/claridges/hotel-2.jpg",
+      "altText": "Claridge's: the hotel",
+      "caption": "The black-and-white lobby",
+      "credit": "Photo courtesy of Claridge's",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/claridges/hotel-3.jpg",
+      "storagePath": "hotels/claridges/hotel-3.jpg",
+      "altText": "Claridge's: the hotel",
+      "caption": "A Mayfair Suite sitting room",
+      "credit": "Photo courtesy of Claridge's",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ]
+}

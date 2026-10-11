@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "hotel-riu-plaza-manhattan-times-square",
+    "name": "Hotel Riu Plaza Manhattan Times Square",
+    "neighborhood": "Times Square / Midtown Manhattan",
+    "description": null,
+    "bookingUrl": "https://vacations.aircanada.com/en/accommodation-details/NYCMAN/hotel-riu-plaza-manhattan-times-square",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-family-twin",
+      "roomType": "Deluxe Family Twin",
+      "maxOccupancy": 5,
+      "beds": "2 Queen beds + 1 sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 Queen beds + 1 sofa bed",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

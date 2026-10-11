@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-savoy",
+    "name": "The Savoy",
+    "neighborhood": "Strand / Covent Garden",
+    "description": null,
+    "bookingUrl": "https://thesavoylondon.com/rooms-and-suites/two-bedroom-family-room",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-family-room",
+      "roomType": "Two Bedroom Family Room",
+      "maxOccupancy": 5,
+      "beds": "1 king (bedroom 1) + 2 doubles (bedroom 2)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "1 king (bedroom 1) + 2 doubles (bedroom 2)",
+      "description": "About 548 sq ft (51 m²). Kitchen: Mini-bar (complimentary soft drinks).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

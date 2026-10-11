@@ -1,0 +1,42 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-akasaka",
+    "name": "MIMARU Tokyo Akasaka",
+    "neighborhood": "Akasaka",
+    "description": "A quiet base in Akasaka with easy reach of Roppongi and central Tokyo. Its connecting Japanese apartments join two rooms with a door between them, so up to eight people share space without sharing beds.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/akasaka",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "7-9-6 Akasaka, Minato-ku, Tokyo 107-0052"
+  },
+  "roomOptions": [
+    {
+      "slug": "connecting-japanese-apartment",
+      "roomType": "Connecting Japanese Apartment",
+      "maxOccupancy": 8,
+      "beds": "4 single beds + 2 futons + 2 sofa beds",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "4 single beds + 2 futons + 2 sofa beds",
+      "description": "About 80 m² (861 sq ft). Full kitchen and dining area. Two Japanese-style apartments joined by a connecting door; 2 bathrooms. Also fits up to 4 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel.jpg",
+      "altText": "MIMARU Tokyo Akasaka: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

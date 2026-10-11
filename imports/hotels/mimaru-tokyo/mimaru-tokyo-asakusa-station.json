@@ -1,0 +1,99 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-asakusa-station",
+    "name": "MIMARU Tokyo Asakusa Station",
+    "neighborhood": "Asakusa",
+    "description": "A minute from Asakusa Station on the Sumida River, five minutes from Senso-ji, with a rooftop looking out to the Tokyo Skytree. The Deluxe Two-Bedroom Suite sleeps eight; the river-view one-bedrooms sleep six.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/asakusa-station",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "2-20-4 Kaminarimon, Taito-ku, Tokyo 111-0034"
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-two-bedroom-suite",
+      "roomType": "Deluxe Two-Bedroom Suite",
+      "maxOccupancy": 8,
+      "beds": "4 single beds + 2 bunk beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 2 bunk beds",
+      "description": "About 71 m² (764 sq ft). 2 bedrooms. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "one-bedroom-apartment",
+      "roomType": "One-Bedroom Apartment",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 52 m² (560 sq ft). 1 bedroom. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "river-view-one-bedroom-apartment",
+      "roomType": "River View One-Bedroom Apartment",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 53 m² (570 sq ft). 1 bedroom. Full kitchen and dining area. River view. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/hotel.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: the hotel",
+      "caption": "The rooftop view across the Sumida River to Tokyo Skytree",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/hotel-2.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: the hotel",
+      "caption": "The street entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: the Deluxe Two-Bedroom Suite",
+      "caption": "Deluxe Two-Bedroom Suite: 4 single beds plus 2 bunk beds",
+      "roomOptionSlug": "deluxe-two-bedroom-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-river-view-one-bedroom-apartment.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-river-view-one-bedroom-apartment.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: the River View One-Bedroom Apartment",
+      "caption": "River View One-Bedroom Apartment: 4 single beds plus 1 bunk bed",
+      "roomOptionSlug": "river-view-one-bedroom-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

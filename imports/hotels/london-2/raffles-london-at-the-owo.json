@@ -1,0 +1,96 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "raffles-london-at-the-owo",
+    "name": "Raffles London at The OWO",
+    "neighborhood": "Whitehall (Westminster)",
+    "description": "The restored Old War Office on Whitehall, now Raffles' first London hotel, with a spa and pool and a wing that sleeps a whole extended family.",
+    "bookingUrl": "https://www.raffles.com/london/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 4,
+    "lastVerifiedAt": "2026-10-11"
+  },
+  "roomOptions": [
+    {
+      "slug": "whitehall-wing",
+      "roomType": "Whitehall Wing",
+      "maxOccupancy": 12,
+      "beds": "6 king beds",
+      "bathrooms": 6,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "6 king beds",
+      "description": "Six connecting rooms across the second-floor west wing: the Haldane Suite, two Corner Suites, a Junior Suite and two Deluxe Rooms. About 500 m² (5,382 sq ft) with six bathrooms.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/raffles-london-at-the-owo/hotel.jpg",
+      "storagePath": "hotels/raffles-london-at-the-owo/hotel.jpg",
+      "altText": "Raffles London at The OWO: the hotel",
+      "caption": "The Old War Office on Whitehall",
+      "credit": "Photo courtesy of Raffles London at The OWO",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/raffles-london-at-the-owo/hotel-2.jpg",
+      "storagePath": "hotels/raffles-london-at-the-owo/hotel-2.jpg",
+      "altText": "Raffles London at The OWO: the hotel",
+      "caption": "The grand staircase",
+      "credit": "Photo courtesy of Raffles London at The OWO",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/raffles-london-at-the-owo/hotel-3.jpg",
+      "storagePath": "hotels/raffles-london-at-the-owo/hotel-3.jpg",
+      "altText": "Raffles London at The OWO: the hotel",
+      "caption": "The spa pool",
+      "credit": "Photo courtesy of Raffles London at The OWO",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/raffles-london-at-the-owo/room-whitehall-wing.jpg",
+      "storagePath": "hotels/raffles-london-at-the-owo/room-whitehall-wing.jpg",
+      "altText": "Raffles London at The OWO: the Whitehall Wing",
+      "caption": "Whitehall Wing: the Haldane Suite lounge",
+      "credit": "Photo courtesy of Raffles London at The OWO",
+      "roomOptionSlug": "whitehall-wing",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/raffles-london-at-the-owo/room-whitehall-wing-2.jpg",
+      "storagePath": "hotels/raffles-london-at-the-owo/room-whitehall-wing-2.jpg",
+      "altText": "Raffles London at The OWO: the Whitehall Wing",
+      "caption": "Whitehall Wing: the Haldane Suite bedroom",
+      "credit": "Photo courtesy of Raffles London at The OWO",
+      "roomOptionSlug": "whitehall-wing",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/raffles-london-at-the-owo/room-whitehall-wing-3.jpg",
+      "storagePath": "hotels/raffles-london-at-the-owo/room-whitehall-wing-3.jpg",
+      "altText": "Raffles London at The OWO: the Whitehall Wing",
+      "caption": "Whitehall Wing: one of the Corner Suites",
+      "credit": "Photo courtesy of Raffles London at The OWO",
+      "roomOptionSlug": "whitehall-wing",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ]
+}

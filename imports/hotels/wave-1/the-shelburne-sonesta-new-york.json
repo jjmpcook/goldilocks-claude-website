@@ -1,0 +1,58 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "the-shelburne-sonesta-new-york",
+    "name": "The Shelburne Sonesta New York",
+    "neighborhood": "Murray Hill",
+    "description": null,
+    "bookingUrl": "https://www.sonesta.com/sonesta-hotels-resorts/ny/new-york/shelburne-sonesta-new-york",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJCdj3vAZZwokRC6_23bTOr5s",
+    "address": "303 Lexington Ave, New York, NY 10016, United States",
+    "lat": 40.7484444,
+    "lng": -73.978038,
+    "phoneNumber": "(212) 689-5200"
+  },
+  "roomOptions": [
+    {
+      "slug": "1-bedroom-apartment",
+      "roomType": "1 Bedroom Apartment",
+      "maxOccupancy": 6,
+      "beds": "2 beds, 1 sofabed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 beds, 1 sofabed",
+      "description": "About 450 sq ft (42 m²). Kitchen: kitchen, kitchenette, coffee.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "2-bedroom-suite",
+      "roomType": "2 Bedroom Suite",
+      "maxOccupancy": 6,
+      "beds": "1 queen bedroom, 1 Q bedroom, 1 sofabed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "1 queen bedroom, 1 Q bedroom, 1 sofabed",
+      "description": "About 700 sq ft (65 m²). Kitchen: kitchen, kitchenette, coffee.",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "2-bedroom-terrace-apartment",
+      "roomType": "2 Bedroom Terrace Apartment",
+      "maxOccupancy": 6,
+      "beds": "2 beds, 1 sofabed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 beds, 1 sofabed",
+      "description": "About 700 sq ft (65 m²). Kitchen: kitchen, kitchenette, coffee.",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

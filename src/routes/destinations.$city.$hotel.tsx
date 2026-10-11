@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import { PhotoCarousel } from "@/components/hotels/PhotoCarousel";
+import { PriceLevel } from "@/components/hotels/PriceLevel";
 import { ResearchBasis } from "@/components/hotels/ResearchBasis";
 import { CitySketch } from "@/components/cities/CitySketch";
 import { NextStepPanel } from "@/components/booking/NextStepPanel";
@@ -204,6 +205,12 @@ function HotelPage() {
             <ResearchBasis basis={hotel.researchBasis} link />
             <p className="eyebrow text-muted-foreground">
               {destination.name} · {hotel.neighborhood}
+              {hotel.priceLevel && (
+                <>
+                  <span aria-hidden="true"> · </span>
+                  <PriceLevel level={hotel.priceLevel} />
+                </>
+              )}
             </p>
             <h1 className="poster mt-6 max-w-2xl text-chocolate">
               {hotel.name}

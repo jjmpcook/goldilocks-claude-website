@@ -1,27 +1,68 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
+import { NextStepPanel } from "@/components/booking/NextStepPanel";
+import { HotelListRow } from "@/components/hotels/HotelListRow";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { getPublishedListings } from "@/data/listings";
+import { HOME_SOCIAL_IMAGE, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
 
-const title = "Book the List — hotels that fit a family of 5 | Goldilocks List";
+const title = "Hotels for Families of 5+ | Goldilocks List";
 const description =
-  "Every hotel on the Goldilocks List, city by city — family suites, connecting rooms and real floor plans for families of five. Book directly with no planning fee.";
+  "Browse premium and luxury hotels with room configurations for families of five or more. Compare sleeping arrangements, fit notes, and research status.";
 
 export const Route = createFileRoute("/book")({
   loader: () => getPublishedListings(),
-  head: () => ({
-    meta: [
-      { title },
-      { name: "description", content: description },
-      { property: "og:title", content: title },
-      { property: "og:description", content: description },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "https://goldilockslist.com/book" }],
-  }),
+  head: ({ loaderData }) => {
+    const url = siteUrl("/book");
+    return {
+      meta: [
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: description },
+        { property: "og:type", content: "website" },
+        { property: "og:url", content: url },
+        { name: "twitter:card", content: "summary_large_image" },
+        ...socialImageMeta(HOME_SOCIAL_IMAGE),
+      ],
+      links: [{ rel: "canonical", href: url }],
+      scripts: loaderData
+        ? [
+            {
+              type: "application/ld+json",
+              children: JSON.stringify({
+                "@context": "https://schema.org",
+                "@graph": [
+                  {
+                    "@type": "CollectionPage",
+                    "@id": `${url}#webpage`,
+                    url,
+                    name: title,
+                    description,
+                    isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+                    mainEntity: { "@id": `${url}#hotel-list` },
+                  },
+                  {
+                    "@type": "ItemList",
+                    "@id": `${url}#hotel-list`,
+                    numberOfItems: loaderData.hotels.length,
+                    itemListElement: loaderData.hotels.map((hotel, index) => ({
+                      "@type": "ListItem",
+                      position: index + 1,
+                      name: hotel.name,
+                      url: siteUrl(
+                        `/destinations/${encodeURIComponent(hotel.city)}/${encodeURIComponent(hotel.slug)}`,
+                      ),
+                    })),
+                  },
+                ],
+              }),
+            },
+          ]
+        : [],
+    };
+  },
   component: BookPage,
 });
 
@@ -43,19 +84,22 @@ function BookPage() {
       <main>
         <section className="bg-mint">
           <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
-            <p className="eyebrow text-chocolate/70">Every hotel on the list</p>
-            <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] leading-[1.08] text-ember">
-              Book the
-              <br />
-              list
+            <p className="eyebrow text-muted-foreground">Premium hotels for families of 5+</p>
+            <h1 className="poster mx-auto mt-6 max-w-4xl text-ember">
+              Find the room that fits
             </h1>
-            <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-chocolate/80">
-              Hotels I have checked against a family of five — the room type, the layout, and
-              whether the fifth bed is a real bed. Booking a hotel from this list costs you nothing
-              extra, and the amenities come with the room.
+            <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground">
+              Browse hotel options by city. Each listing focuses on the room category, sleeping
+              arrangement, connection details, and current research status. Always reconfirm the
+              exact setup for your dates and children's ages before booking.
             </p>
-            <div className="mt-9 flex justify-center">
-              <ClientPortalLink />
+            <div className="mt-9 flex flex-wrap items-center justify-center gap-5">
+              <Link
+                to="/about"
+                className="inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
+              >
+                How the list is researched →
+              </Link>
             </div>
           </div>
         </section>
@@ -71,8 +115,8 @@ function BookPage() {
               >
                 <div className="mx-auto flex max-w-5xl flex-wrap items-end justify-between gap-4">
                   <div>
-                    <p className="eyebrow text-chocolate/70">{destination.country}</p>
-                    <h2 className="poster mt-3 text-[clamp(1.9rem,5vw,3.2rem)] leading-[1.08] text-chocolate">
+                    <p className="eyebrow text-muted-foreground">{destination.country}</p>
+                    <h2 className="poster mt-3 text-chocolate">
                       {destination.name}
                     </h2>
                   </div>
@@ -81,52 +125,23 @@ function BookPage() {
                     params={{ city: destination.slug }}
                     className="border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
                   >
-                    City guide
+                    View destination
                   </Link>
                 </div>
               </div>
 
               <ul className="mx-auto max-w-5xl divide-y divide-chocolate/15 px-6">
                 {cityHotels.map((hotel) => (
-                  <li
-                    key={hotel.id}
-                    className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 py-6"
-                  >
-                    <div>
-                      <Link
-                        to="/destinations/$city/$hotel"
-                        params={{ city: hotel.city, hotel: hotel.slug }}
-                        className="display text-[clamp(1.15rem,2.4vw,1.6rem)] leading-[1.08] text-chocolate underline decoration-chocolate/30 underline-offset-4 transition-colors hover:text-ember"
-                      >
-                        {hotel.name}
-                      </Link>
-                      <p className="mt-1 text-sm text-chocolate/70">{hotel.neighborhood}</p>
-                    </div>
-                    <div className="text-right">
-                      <p className="text-sm text-chocolate">{hotel.roomType}</p>
-                      <p className="eyebrow mt-1 text-coral">{hotel.fitNote}</p>
-                    </div>
-                  </li>
+                  // Same row as the destination pages: hotel photo thumbnail
+                  // (falls back to a room photo, then the city sketch).
+                  <HotelListRow key={hotel.id} hotel={hotel} destination={destination} />
                 ))}
               </ul>
             </section>
           );
         })}
 
-        <section className="mt-16 bg-mustard">
-          <div className="mx-auto max-w-3xl px-6 py-16 text-center md:py-20">
-            <h2 className="poster text-[clamp(1.9rem,5vw,3.2rem)] leading-[1.08] text-chocolate">
-              Ready to book?
-            </h2>
-            <p className="mt-5 text-base leading-relaxed text-chocolate/80">
-              Send me the hotel and your dates and I will take it from there — no fee for booking a
-              hotel you have already chosen.
-            </p>
-            <div className="mt-8 flex justify-center">
-              <ClientPortalLink />
-            </div>
-          </div>
-        </section>
+        <NextStepPanel />
       </main>
 
       <SiteFooter destinations={destinations} />

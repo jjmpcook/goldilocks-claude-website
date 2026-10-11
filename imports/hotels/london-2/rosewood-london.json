@@ -1,0 +1,109 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "rosewood-london",
+    "name": "Rosewood London",
+    "neighborhood": "Holborn",
+    "description": "An Edwardian palace on High Holborn entered through a grand carriage courtyard, with whole house wings for big families.",
+    "bookingUrl": "https://www.rosewoodhotels.com/en/london",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-11"
+  },
+  "roomOptions": [
+    {
+      "slug": "grand-manor-house-wing",
+      "roomType": "Grand Manor House Wing",
+      "maxOccupancy": 12,
+      "beds": "5 king beds and 2 double beds",
+      "bathrooms": 6.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "5 king beds and 2 double beds",
+      "description": "Five bedrooms, about 585 m² (6,295 sq ft), 6.5 bathrooms.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    },
+    {
+      "slug": "garden-house-wing",
+      "roomType": "Garden House Wing",
+      "maxOccupancy": 10,
+      "beds": "5 king beds",
+      "bathrooms": 5.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "5 king beds",
+      "description": "Five bedrooms, about 347 m² (3,735 sq ft), 5.5 bathrooms.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 20
+    },
+    {
+      "slug": "two-bedroom-suite",
+      "roomType": "Two-Bedroom Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed (full setup not stated)",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "King bed (full setup not stated)",
+      "description": "Two bedrooms and two bathrooms, from about 100 m². For bigger groups it can connect to up to six more rooms to form the Lincoln House Wing. Sleeps up to 6.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 30
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/rosewood-london/hotel.jpg",
+      "storagePath": "hotels/rosewood-london/hotel.jpg",
+      "altText": "Rosewood London: the hotel",
+      "caption": "The carriage courtyard gates on High Holborn",
+      "credit": "Photo courtesy of Rosewood London",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/rosewood-london/hotel-2.jpg",
+      "storagePath": "hotels/rosewood-london/hotel-2.jpg",
+      "altText": "Rosewood London: the hotel",
+      "caption": "The Edwardian facade",
+      "credit": "Photo courtesy of Rosewood London",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/rosewood-london/hotel-3.jpg",
+      "storagePath": "hotels/rosewood-london/hotel-3.jpg",
+      "altText": "Rosewood London: the hotel",
+      "caption": "The grand marble staircase",
+      "credit": "Photo courtesy of Rosewood London",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/rosewood-london/room-garden-house-wing.jpg",
+      "storagePath": "hotels/rosewood-london/room-garden-house-wing.jpg",
+      "altText": "Rosewood London: the Garden House Wing",
+      "caption": "Garden House Wing: the terrace",
+      "credit": "Photo courtesy of Rosewood London",
+      "roomOptionSlug": "garden-house-wing",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/rosewood-london/room-grand-manor-house-wing.jpg",
+      "storagePath": "hotels/rosewood-london/room-grand-manor-house-wing.jpg",
+      "altText": "Rosewood London: the Grand Manor House Wing",
+      "caption": "The Manor House Suite living room",
+      "credit": "Photo courtesy of Rosewood London",
+      "roomOptionSlug": "grand-manor-house-wing",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ]
+}

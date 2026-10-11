@@ -1,0 +1,63 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "broadwick-soho",
+    "name": "Broadwick Soho",
+    "neighborhood": "Soho",
+    "description": "A colourful, maximalist hotel on Broadwick Street in the heart of Soho, opened in 2023, with a rooftop bar.",
+    "bookingUrl": "https://broadwicksoho.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-11"
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite",
+      "roomType": "Two-Bedroom Family Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed and queen bed; rollaway on request",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Rollaway on request",
+      "description": "A Junior Suite and a Luxury Room joined into a two-bedroom suite with a generous living area, about 64 m² (689 sq ft). Sleeps 6: 4 adults and 2 children, or 3 adults and 3 children (no more than 3 children, aged 12 and under). Cots, a baby bath, bottle warmer and steriliser, changing mat, baby monitor and highchairs are available on request.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/broadwick-soho/hotel.jpg",
+      "storagePath": "hotels/broadwick-soho/hotel.jpg",
+      "altText": "Broadwick Soho: the hotel",
+      "caption": "The hotel on Broadwick Street",
+      "credit": "Photo courtesy of Broadwick Soho",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/broadwick-soho/hotel-2.jpg",
+      "storagePath": "hotels/broadwick-soho/hotel-2.jpg",
+      "altText": "Broadwick Soho: the hotel",
+      "caption": "One of the lounges",
+      "credit": "Photo courtesy of Broadwick Soho",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/broadwick-soho/hotel-3.jpg",
+      "storagePath": "hotels/broadwick-soho/hotel-3.jpg",
+      "altText": "Broadwick Soho: the hotel",
+      "caption": "A suite",
+      "credit": "Photo courtesy of Broadwick Soho",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ]
+}

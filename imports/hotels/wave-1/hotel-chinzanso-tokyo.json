@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "hotel-chinzanso-tokyo",
+    "name": "Hotel Chinzanso Tokyo",
+    "neighborhood": "Mejiro / Sekiguchi (Bunkyo)",
+    "description": null,
+    "bookingUrl": "https://hotel-chinzanso-tokyo.com/garden/topic/large-rooms/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "prime-premier-garden-suite",
+      "roomType": "Prime Premier Garden Suite",
+      "maxOccupancy": 6,
+      "beds": "1 king + 2 twins in two separate bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "1 king + 2 twins in two separate bedrooms",
+      "description": "About 1,485 sq ft (138 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

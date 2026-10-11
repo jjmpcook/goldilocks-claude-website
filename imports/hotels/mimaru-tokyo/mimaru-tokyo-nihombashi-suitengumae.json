@@ -1,0 +1,66 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-nihombashi-suitengumae",
+    "name": "MIMARU Tokyo Nihombashi Suitengumae",
+    "neighborhood": "Nihonbashi (Suitengumae)",
+    "description": "A short walk from Tokyo City Air Terminal, where limousine buses leave for Narita and Haneda, so arrival day is easy. Its connecting Japanese apartments sleep nine, among the largest options in the MIMARU portfolio.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/suitengumae",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "17-6 Nihombashi Hakozaki-cho, Chuo-ku, Tokyo 103-0015"
+  },
+  "roomOptions": [
+    {
+      "slug": "connecting-japanese-apartment-for-9",
+      "roomType": "Connecting Japanese Apartment for 9",
+      "maxOccupancy": 9,
+      "beds": "4 single beds + 3 futons + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "4 single beds + 3 futons + 1 bunk bed",
+      "description": "About 79 m² (850 sq ft). Full kitchen and dining area. Two Japanese-style apartments joined by a connecting door. Also fits up to 4 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "japanese-apartment-for-5",
+      "roomType": "Japanese Apartment for 5",
+      "maxOccupancy": 5,
+      "beds": "2 single beds + 3 futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 3 futons",
+      "description": "About 39 m² (420 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "family-apartment-sofa-bed-for-5",
+      "roomType": "Family Apartment (Sofa-Bed) for 5",
+      "maxOccupancy": 5,
+      "beds": "2 single beds + 1 bunk bed + 1 sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 1 bunk bed + 1 sofa bed",
+      "description": "About 35 m² (377 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/hotel.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

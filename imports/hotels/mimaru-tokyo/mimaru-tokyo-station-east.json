@@ -1,0 +1,77 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-station-east",
+    "name": "MIMARU Tokyo Station East",
+    "neighborhood": "Hatchobori (Tokyo Station East)",
+    "description": "Near Hatchobori Station, one stop from Tokyo Station and about 15 minutes by train to Tokyo Disney Resort. It has some of MIMARU's best two-bedroom layouts, plus connecting apartments with eight single beds.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/tokyo-station-east",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "1-12-8 Hatchobori, Chuo-ku, Tokyo 104-0032"
+  },
+  "roomOptions": [
+    {
+      "slug": "connecting-two-bedroom-apartment-8-single-beds",
+      "roomType": "Connecting Two-Bedroom Apartment (8 Single-Beds)",
+      "maxOccupancy": 8,
+      "beds": "8 single beds across two rooms",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "8 single beds across two rooms",
+      "description": "About 82 m² (883 sq ft). 2 bedrooms. Full kitchen and dining area. Two apartments joined by a connecting door. Also fits up to 4 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "two-bedroom-family-suite",
+      "roomType": "Two-Bedroom Family Suite",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 53 m² (570 sq ft). 2 bedrooms. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "two-bedroom-family-apartment",
+      "roomType": "Two-Bedroom Family Apartment",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 47 m² (506 sq ft). 2 bedrooms. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-station-east/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-station-east/hotel.jpg",
+      "altText": "MIMARU Tokyo Station East: the hotel",
+      "caption": "The building on a quiet Hatchobori street",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-station-east/room-two-bedroom-family-suite.jpg",
+      "storagePath": "hotels/mimaru-tokyo-station-east/room-two-bedroom-family-suite.jpg",
+      "altText": "MIMARU Tokyo Station East: the Two-Bedroom Family Suite",
+      "caption": "Two-Bedroom Family Suite: 4 single beds plus 1 bunk bed",
+      "roomOptionSlug": "two-bedroom-family-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

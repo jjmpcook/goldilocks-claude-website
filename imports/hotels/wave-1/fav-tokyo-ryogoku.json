@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "fav-tokyo-ryogoku",
+    "name": "fav TOKYO RYOGOKU",
+    "neighborhood": "Ryogoku (Sumida)",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "studio-queen-studio-bunk-bed",
+      "roomType": "Studio Queen / Studio Bunk Bed",
+      "maxOccupancy": 6,
+      "beds": "Studio Queen: 2 queens + 2 sofa beds; Studio Bunk Bed: 2 queens + 2 single bunks",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Studio Queen: 2 queens + 2 sofa beds; Studio Bunk Bed: 2 queens + 2 single bunks",
+      "description": "About 431 sq ft (40 m²). Kitchen: Kitchenette: refrigerator, microwave.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

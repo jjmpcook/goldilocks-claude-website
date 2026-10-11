@@ -1,15 +1,20 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import familyPhoto from "@/assets/family-photo.jpg";
-import travelLogoUrl from "@/assets/Goldilocks_travel_logo_transparent.png";
-import planningImg from "@/assets/planning.jpg";
+import { INTAKE_FORM_URL } from "@/components/booking/service-links";
+import { FaqSection } from "@/components/faq/FaqSection";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { getFaqsForPage } from "@/content/faq";
 import { getPublishedDestinations } from "@/data/listings";
+import { faqPageJsonLd } from "@/lib/faq";
+import { ABOUT_SOCIAL_IMAGE, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
 
-const title = "Travel Planning for Families of 5 — Goldilocks Travel";
+const title = "Family Travel Planning | Justine Cook, Fora Travel Advisor";
 const description =
-  "Trip planning for families of five: well-appointed hotels booked with daily breakfast, hotel or food and beverage credits, and complimentary category upgrades when available.";
+  "Plan a trip with Justine Cook, a Fora travel advisor specializing in larger families and working with couples and families of every size.";
+const planFaqs = getFaqsForPage("plan");
+const planFaqJsonLd = faqPageJsonLd(planFaqs);
 
 export const Route = createFileRoute("/plan")({
   loader: () => getPublishedDestinations(),
@@ -20,23 +25,46 @@ export const Route = createFileRoute("/plan")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: siteUrl("/plan") },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
+      ...socialImageMeta(ABOUT_SOCIAL_IMAGE),
     ],
-    links: [{ rel: "canonical", href: "https://goldilockslist.com/plan" }],
+    links: [{ rel: "canonical", href: siteUrl("/plan") }],
     scripts: [
       {
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "TravelAgency",
-          name: "Goldilocks Travel — Justine Cook",
+          "@type": "Service",
+          "@id": `${SITE_ORIGIN}/plan#service`,
+          name: "Trip planning and hotel booking with Justine Cook",
+          serviceType: "Travel planning and hotel booking assistance",
           description,
-          url: "https://goldilockslist.com/plan",
-          areaServed: ["Paris", "New York", "London", "San Francisco", "Tokyo"],
-          founder: { "@type": "Person", name: "Justine Cook", jobTitle: "Travel Advisor" },
-          email: "justine.cook@fora.travel",
+          url: siteUrl("/plan"),
+          provider: {
+            "@type": "Person",
+            "@id": `${SITE_ORIGIN}/about#justine-cook`,
+            name: "Justine Cook",
+            jobTitle: "Travel Advisor",
+            worksFor: {
+              "@type": "Organization",
+              name: "Fora Travel",
+              url: "https://www.foratravel.com/",
+            },
+            sameAs: ["https://www.foratravel.com/advisor/justine-cook"],
+          },
         }),
       },
+      ...(planFaqJsonLd
+        ? [
+            {
+              type: "application/ld+json",
+              children: JSON.stringify(planFaqJsonLd),
+            },
+          ]
+        : []),
     ],
   }),
   component: PlanPage,
@@ -73,13 +101,13 @@ const process = [
   },
   {
     step: "02",
-    title: "A shortlist with floor plans",
-    body: "Two or three hotels per city, each one checked against a family of five: which room type, which layout, what it costs, and what is included.",
+    title: "A shortlist",
+    body: "Two or three hotels per city, each one checked against your family's exact needs: which room type, which layout, what it costs, and what is included.",
   },
   {
     step: "03",
     title: "Booked and looked after",
-    body: "I book the rooms, register the amenities, note the arrival details with the hotel, and stay reachable while you are on the ground.",
+    body: "I book the rooms, verify amenities and any perks, note the arrival details with the hotel and stay reachable while you are on the ground.",
   },
 ];
 
@@ -88,67 +116,97 @@ export function PlanPage() {
 
   return (
     <div className="wes bg-cream">
-      <SiteHeader
-        destinations={destinations}
-        logo={
-          <img
-            src={travelLogoUrl}
-            alt="Goldilocks Travel"
-            width={1000}
-            height={1000}
-            className="h-auto w-full object-contain"
-          />
-        }
-      />
+      <SiteHeader destinations={destinations} />
 
       <main>
-        {/* Hero — symmetrical poster */}
-        <section className="relative isolate overflow-hidden bg-mint">
-          <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
-            <p className="eyebrow text-chocolate/70">Travel planning for families of 5</p>
-            <h1 className="poster mx-auto mt-6 max-w-4xl text-[clamp(2.6rem,9vw,6rem)] leading-[1.08] text-ember">
-              Everyone
-              <br />
-              fits
+        {/* Personal hero */}
+        <section className="bg-cream">
+          <div className="section-pad mx-auto max-w-6xl px-6">
+            <p className="eyebrow text-coral">Who plans your trip</p>
+            <h1 className="poster mt-5 max-w-3xl text-chocolate">
+              Trips built for families of five, from someone raising one.
             </h1>
-            <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-chocolate/80">
-              I plan trips for families of five into well-appointed, amenity-rich hotels — and book
-              them through preferred partner programs so that breakfast, credits and upgrades come
-              with the room rather than the invoice.
-            </p>
-            <a
-              href="mailto:justine.cook@fora.travel?subject=Trip%20planning%20enquiry"
-              className="mt-9 inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
-            >
-              Start a trip
-            </a>
-          </div>
-          <div className="mx-auto max-w-5xl px-6 pb-16 md:pb-20">
-            <div className="border-8 border-chocolate">
+
+            <div className="mt-12 grid gap-10 md:grid-cols-[1.15fr_0.85fr] md:items-start">
               <img
-                src={planningImg}
-                alt="A travel notebook, pen and folded map on a linen surface"
-                width={1280}
-                height={1280}
-                className="h-[38vh] w-full object-cover md:h-[46vh]"
+                src={familyPhoto}
+                alt="Justine Cook with her family of five by a lake in the French Alps"
+                width={1456}
+                height={1092}
+                className="gl-photo aspect-[4/3] w-full object-cover"
               />
+              <div>
+                <p className="gl-body-sm text-muted-foreground">
+                  As a mother of three, I know how much changes once your group reaches five. The
+                  rooms, transportation, itinerary and budget all take more research, and that's
+                  where I come in.
+                </p>
+                <p className="gl-body-sm mt-4 text-muted-foreground">
+                  Larger families are my specialty, but I also plan travel for couples and families
+                  of every size—from simple work trips and weekend getaways to milestone vacations
+                  and multigenerational journeys.
+                </p>
+                <p className="gl-body-sm mt-4 text-muted-foreground">
+                  Already found a hotel on the list? I can{" "}
+                  <Link
+                    to="/hotel-request"
+                    className="text-gold-deep underline decoration-gold-deep underline-offset-4 transition-colors hover:text-ember"
+                  >
+                    book just that hotel
+                  </Link>
+                  , or plan the whole trip around it.
+                </p>
+                <p className="gl-body-sm mt-5 italic text-muted-foreground">
+                  Justine Cook, Fora travel advisor
+                </p>
+                <p className="mt-8 text-xl leading-relaxed text-foreground">
+                  Not sure yet what you need? I can help with that too.
+                </p>
+                <div className="mt-4 inline-flex flex-col items-start gap-2">
+                  <a
+                    href={INTAKE_FORM_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="primary-cta"
+                  >
+                    Explore my options
+                  </a>
+                  <span className="gl-caption text-muted-foreground">
+                    A short form. No commitment.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Process */}
+        <section className="bg-cream">
+          <div className="section-pad mx-auto max-w-6xl px-6 text-center">
+            <p className="eyebrow text-coral">How it works</p>
+            <h2 className="poster mx-auto mt-5 max-w-2xl text-chocolate">Three steps</h2>
+            <div className="mt-14 grid gap-10 text-left md:grid-cols-3">
+              {process.map((s) => (
+                <div key={s.step} className="border-t-4 border-chocolate pt-6">
+                  <p className="poster text-4xl text-ember">{s.step}</p>
+                  <h3 className="poster mt-3 text-chocolate">{s.title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.body}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
 
         {/* Value proposition */}
         <section className="bg-cream">
-          <div className="mx-auto max-w-6xl px-6 py-20 text-center md:py-28">
+          <div className="section-pad mx-auto max-w-6xl px-6 text-center">
             <p className="eyebrow text-coral">What comes with the room</p>
-            <h2 className="poster mx-auto mt-5 max-w-3xl text-[clamp(1.9rem,5vw,3.6rem)] leading-[1.08] text-chocolate">
-              Value you can count
-            </h2>
-            <p className="mx-auto mt-6 max-w-2xl text-sm leading-relaxed text-chocolate/70">
-              Most of the hotels I can use in an itinerary sit in preferred partner programs. When
-              they do, the same room booked through me comes with added benefits at no extra cost —
-              usually daily breakfast, a hotel or food and beverage credit, and a complimentary
-              category upgrade when the hotel has availability. Benefits vary by property and I will
-              always tell you exactly which ones apply before you book.
+            <h2 className="poster mx-auto mt-5 max-w-3xl text-chocolate">Value you can count</h2>
+            <p className="mx-auto mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+              Most premium and luxury hotels booked through me come with added benefits at no extra
+              cost to you. These usually include daily breakfast, food and beverage or hotel stay
+              credit and a complimentary category upgrade when available. Benefits vary by property
+              and I will always tell you exactly which ones apply before you book.
             </p>
 
             <div className="mt-14 grid gap-6 text-left md:grid-cols-2 lg:grid-cols-3">
@@ -156,97 +214,68 @@ export function PlanPage() {
                 <div
                   key={perk.label}
                   className={`border-4 border-chocolate p-7 ${
-                    ["bg-mustard", "bg-sky-pastel", "bg-blush", "bg-mint", "bg-coral"][i % 5]
+                    ["bg-blush", "bg-sky-pastel", "bg-blush", "bg-mint", "bg-blush"][i % 5]
                   }`}
                 >
-                  <h3 className="poster text-2xl leading-[1.08] text-chocolate">{perk.label}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-chocolate/80">{perk.body}</p>
+                  <h3 className="poster text-chocolate">{perk.label}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{perk.body}</p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        {/* Personal */}
-        <section className="bg-sky-pastel">
-          <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1.1fr_1fr] md:py-28">
-            <div className="border-8 border-chocolate">
-              <img
-                src={familyPhoto}
-                alt="Justine Cook with her family of five by a lake in the French Alps"
-                loading="lazy"
-                width={1456}
-                height={1092}
-                className="w-full object-cover"
-              />
-            </div>
-            <div>
-              <p className="eyebrow text-coral">Who plans your trip</p>
-              <h2 className="poster mt-5 text-[clamp(1.9rem,4.4vw,3.2rem)] leading-[1.08] text-chocolate">
-                Built for families of five, from someone raising one.
-              </h2>
-              <p className="mt-6 max-w-md text-sm leading-relaxed text-chocolate/80">
-                We're a family of five. I know what happens when the "family room" turns out to be a
-                double with a rollaway wedged beside the bathroom door, and I know how much a second
-                bathroom is worth on the fourth morning of a trip.
-              </p>
-              <p className="mt-4 max-w-md text-sm leading-relaxed text-chocolate/80">
-                So I plan the way I book for us: the hotel first, the layout verified, the value
-                stacked — then the days built around it.
-              </p>
-              <p className="mt-6 text-sm text-chocolate">
-                <span className="font-medium">Justine Cook</span>
-                <span className="mx-2 text-chocolate/40">·</span>
-                <span className="text-chocolate/70">Travel Advisor</span>
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Process */}
-        <section className="bg-cream">
-          <div className="mx-auto max-w-6xl px-6 py-20 text-center md:py-28">
-            <p className="eyebrow text-coral">How it works</p>
-            <h2 className="poster mx-auto mt-5 max-w-2xl text-[clamp(1.9rem,5vw,3.6rem)] leading-[1.08] text-chocolate">
-              Three steps
-            </h2>
-            <div className="mt-14 grid gap-10 text-left md:grid-cols-3">
-              {process.map((s) => (
-                <div key={s.step} className="border-t-4 border-chocolate pt-6">
-                  <p className="poster text-4xl text-ember">{s.step}</p>
-                  <h3 className="poster mt-3 text-xl leading-[1.08] text-chocolate">{s.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-chocolate/70">{s.body}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <FaqSection page="plan" />
 
         {/* CTA */}
         <section className="bg-mustard">
-          <div className="mx-auto max-w-3xl px-6 py-20 text-center md:py-28">
-            <h2 className="poster text-[clamp(2rem,6vw,4rem)] leading-[1.08] text-chocolate">
-              Tell me where you're going
-            </h2>
-            <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-chocolate/75">
+          <div className="section-pad mx-auto max-w-3xl px-6 text-center">
+            <h2 className="poster text-chocolate">Tell me where you're going</h2>
+            <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-muted-foreground">
               A short note with your dates, your cities and the ages of your kids is enough to
-              start. I take a small number of trips each season so that every itinerary gets the
-              same attention.
+              start.
             </p>
             <div className="mt-10 flex flex-col items-center gap-4">
+              <div className="inline-flex flex-col items-center gap-2">
+                <a href={INTAKE_FORM_URL} target="_blank" rel="noreferrer" className="primary-cta">
+                  Explore my options
+                </a>
+                <span className="gl-caption text-muted-foreground">
+                  A short form. No commitment.
+                </span>
+              </div>
               <a
                 href="mailto:justine.cook@fora.travel?subject=Trip%20planning%20enquiry"
-                className="bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
+                className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
               >
-                justine.cook@fora.travel
+                Email me →
               </a>
               <Link
-                to="/"
-                className="text-xs tracking-[0.22em] text-chocolate/60 uppercase transition-colors hover:text-ember"
+                to="/book"
+                className="text-xs tracking-[0.22em] text-muted-foreground uppercase transition-colors hover:text-ember"
               >
-                Or browse the list
+                Browse the hotel directory →
               </Link>
             </div>
+
+            <nav
+              aria-label="Browse hotel research by destination"
+              className="mt-10 border-t border-chocolate/20 pt-7"
+            >
+              <p className="gl-caption text-muted-foreground">Hotel research by city</p>
+              <div className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-3">
+                {destinations.map((destination) => (
+                  <Link
+                    key={destination.slug}
+                    to="/destinations/$city"
+                    params={{ city: destination.slug }}
+                    className="gl-caption border-b border-current pb-1 text-chocolate transition-colors hover:text-ember"
+                  >
+                    {destination.name}
+                  </Link>
+                ))}
+              </div>
+            </nav>
           </div>
         </section>
       </main>

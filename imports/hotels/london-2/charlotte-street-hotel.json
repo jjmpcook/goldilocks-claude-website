@@ -1,0 +1,65 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "charlotte-street-hotel",
+    "name": "Charlotte Street Hotel",
+    "neighborhood": "Fitzrovia",
+    "description": "A Firmdale hotel in Fitzrovia, close to Oxford Street and the British Museum, with its own screening room.",
+    "bookingUrl": "https://www.firmdalehotels.com/hotels/london/charlotte-street-hotel",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-11",
+    "placeId": "ChIJZWQtdiwbdkgRDtcPz5yALlU",
+    "address": "15-17 Charlotte St., London W1T 1RJ, United Kingdom"
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-suite",
+      "roomType": "Two Bedroom Virginia Woolf Suite",
+      "maxOccupancy": 6,
+      "beds": "2 king beds (or twins); sofa beds in the drawing room and bedrooms",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Pull-out sofa beds in the drawing room and bedrooms",
+      "description": "Two king bedrooms, a drawing room, two bathrooms with tubs, walk-in showers and double basins, plus a powder room. About 94 m² (1,012 sq ft). Sleeps 6: 4 adults and 2 children.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/charlotte-street-hotel/hotel.jpg",
+      "storagePath": "hotels/charlotte-street-hotel/hotel.jpg",
+      "altText": "Charlotte Street Hotel: the hotel",
+      "caption": "The hotel on Charlotte Street",
+      "credit": "Photo courtesy of Charlotte Street Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/charlotte-street-hotel/hotel-2.jpg",
+      "storagePath": "hotels/charlotte-street-hotel/hotel-2.jpg",
+      "altText": "Charlotte Street Hotel: the hotel",
+      "caption": "The drawing room",
+      "credit": "Photo courtesy of Charlotte Street Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/charlotte-street-hotel/hotel-3.jpg",
+      "storagePath": "hotels/charlotte-street-hotel/hotel-3.jpg",
+      "altText": "Charlotte Street Hotel: the hotel",
+      "caption": "A guest bedroom",
+      "credit": "Photo courtesy of Charlotte Street Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ]
+}

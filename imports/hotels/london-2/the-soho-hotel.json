@@ -1,0 +1,64 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-soho-hotel",
+    "name": "The Soho Hotel",
+    "neighborhood": "Soho",
+    "description": "A Firmdale hotel on a quiet mews off Dean Street in the heart of Soho, with its own screening rooms and the Refuel bar and restaurant.",
+    "bookingUrl": "https://www.firmdalehotels.com/hotels/london/the-soho-hotel",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-11",
+    "address": "4 Richmond Mews, London W1D 3DH"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-richmond-suite",
+      "roomType": "Three Bedroom Richmond Suite",
+      "maxOccupancy": 7,
+      "beds": "3 king beds (twin beds on request)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "3 king beds (twin beds on request)",
+      "description": "Three bedrooms, about 1,400 sq ft. Sleeps 7.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-11"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-soho-hotel/hotel.jpg",
+      "storagePath": "hotels/the-soho-hotel/hotel.jpg",
+      "altText": "The Soho Hotel: the hotel",
+      "caption": "A guest room",
+      "credit": "Photo courtesy of The Soho Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-soho-hotel/hotel-2.jpg",
+      "storagePath": "hotels/the-soho-hotel/hotel-2.jpg",
+      "altText": "The Soho Hotel: the hotel",
+      "caption": "The drawing room",
+      "credit": "Photo courtesy of The Soho Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-soho-hotel/hotel-3.jpg",
+      "storagePath": "hotels/the-soho-hotel/hotel-3.jpg",
+      "altText": "The Soho Hotel: the hotel",
+      "caption": "Refuel bar and restaurant",
+      "credit": "Photo courtesy of The Soho Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ]
+}

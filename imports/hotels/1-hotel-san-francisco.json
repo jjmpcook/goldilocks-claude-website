@@ -1,0 +1,80 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "1-hotel-san-francisco",
+    "name": "1 Hotel San Francisco",
+    "neighborhood": "Embarcadero",
+    "description": "The reference layout shown on the Goldilocks List homepage.",
+    "bookingUrl": null,
+    "featured": true,
+    "sortOrder": 10,
+    "priceLevel": 2,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "connecting-king-two-queens",
+      "roomType": "Connecting king + two queens",
+      "maxOccupancy": 6,
+      "beds": "1 king + 2 queen beds",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Floor plan verified for a family of 5+",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "../../src/assets/hero-room.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/hotel/hero-room.jpg",
+      "altText": "A room at 1 Hotel San Francisco overlooking the bay",
+      "caption": "The waterfront rooms",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "../../src/assets/room-two-queens.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/two-queens.jpg",
+      "altText": "Hotel room with two queen beds and a bay view window",
+      "caption": "Two queens — the kids’ side",
+      "roomOptionSlug": "connecting-king-two-queens",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "../../src/assets/room-king.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/king.jpg",
+      "altText": "Hotel room with a king bed and a window sofa",
+      "caption": "King — the parents’ side",
+      "roomOptionSlug": "connecting-king-two-queens",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "../../src/assets/room-pullback.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/pullback.jpg",
+      "altText": "A wide view of the connecting-room layout",
+      "caption": "The connected rooms together",
+      "roomOptionSlug": "connecting-king-two-queens",
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "floor_plan",
+      "file": "../../src/assets/floorplan-waterfront.png",
+      "storagePath": "hotels/1-hotel-san-francisco/floor-plans/waterfront.png",
+      "altText": "Floor plan of connecting waterfront rooms with a king room and a two-queen room",
+      "caption": "Connecting king + two queens",
+      "roomOptionSlug": "connecting-king-two-queens",
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    }
+  ]
+}

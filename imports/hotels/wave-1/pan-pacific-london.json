@@ -1,0 +1,85 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "pan-pacific-london",
+    "name": "Pan Pacific London",
+    "neighborhood": "City of London (Bishopsgate)",
+    "description": null,
+    "bookingUrl": "https://www.panpacific.com/en/hotels-and-resorts/pp-london/rooms/pan-pacific-two-bedroom-suite.html",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "pan-pacific-two-bedroom-suite",
+      "roomType": "Pan Pacific Two Bedroom Suite",
+      "maxOccupancy": 6,
+      "beds": "Two bedrooms (exact bed mix not listed)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Two bedrooms (exact bed mix not listed)",
+      "description": "About 1,657 sq ft (154 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/pan-pacific-london/hotel.jpg",
+      "storagePath": "hotels/pan-pacific-london/hotel.jpg",
+      "altText": "Pan Pacific London: the hotel",
+      "caption": "The hotel and its plaza by Liverpool Street",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/pan-pacific-london/hotel-2.jpg",
+      "storagePath": "hotels/pan-pacific-london/hotel-2.jpg",
+      "altText": "Pan Pacific London: the hotel",
+      "caption": "The lobby staircase",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/pan-pacific-london/hotel-3.jpg",
+      "storagePath": "hotels/pan-pacific-london/hotel-3.jpg",
+      "altText": "Pan Pacific London: the hotel",
+      "caption": "City views toward the Gherkin",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/pan-pacific-london/room-pan-pacific-two-bedroom-suite.jpg",
+      "storagePath": "hotels/pan-pacific-london/room-pan-pacific-two-bedroom-suite.jpg",
+      "altText": "Pan Pacific London: the Pan Pacific Two Bedroom Suite",
+      "caption": "The suite's living and dining room",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": "pan-pacific-two-bedroom-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/pan-pacific-london/room-pan-pacific-two-bedroom-suite-2.jpg",
+      "storagePath": "hotels/pan-pacific-london/room-pan-pacific-two-bedroom-suite-2.jpg",
+      "altText": "Pan Pacific London: the Pan Pacific Two Bedroom Suite",
+      "caption": "The suite's king bedroom",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": "pan-pacific-two-bedroom-suite",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ]
+}

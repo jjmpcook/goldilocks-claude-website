@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "st-ermins-hotel-autograph-collection",
+    "name": "St. Ermin's Hotel, Autograph Collection",
+    "neighborhood": "Westminster (St James's Park)",
+    "description": null,
+    "bookingUrl": "https://www.sterminshotel.co.uk/rooms-suites/family-suite/53-6/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJ_RmXqN4EdkgRzKAQ29aPpfo",
+    "address": "2 Caxton Street, Westminster, London SW1H 0QW",
+    "phoneNumber": "020 7222 7888"
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite",
+      "roomType": "Family Suite",
+      "maxOccupancy": 6,
+      "beds": "2 queen beds/baths & sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 queen beds/baths & sofa bed",
+      "description": "About 484 sq ft (45 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

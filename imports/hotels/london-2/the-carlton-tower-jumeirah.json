@@ -1,0 +1,109 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-carlton-tower-jumeirah",
+    "name": "The Carlton Tower Jumeirah",
+    "neighborhood": "Knightsbridge (Cadogan Place)",
+    "description": "A Knightsbridge landmark on Cadogan Place gardens with a glass-roofed indoor pool, and family suites sold with a guaranteed connecting room.",
+    "bookingUrl": "https://www.jumeirah.com/en/stay/london/jumeirah-carlton-tower",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-11"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-royal-suite",
+      "roomType": "Three Bedroom Royal Suite",
+      "maxOccupancy": 6,
+      "beds": "King and/or twin beds across three bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "King and/or twin beds across three bedrooms",
+      "description": "The Royal Suite, a Junior Suite and a Balcony Room, guaranteed to connect. About 225 m². Up to 6 adults.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    },
+    {
+      "slug": "family-junior-suite",
+      "roomType": "Family Junior Suite",
+      "maxOccupancy": 6,
+      "beds": "Two king beds, or one king and two twins; sofa bed available",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two king beds, or one king and two twins; sofa bed available",
+      "description": "A junior suite with a guaranteed connecting room, about 73 m². 4 adults + 2 children.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 20
+    },
+    {
+      "slug": "deluxe-family-suite",
+      "roomType": "Deluxe Family Suite",
+      "maxOccupancy": 6,
+      "beds": "Two king beds and a sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two king beds and a sofa bed",
+      "description": "A suite with a guaranteed connecting room, about 71 m². 4 adults + 2 children.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 30
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-carlton-tower-jumeirah/hotel.jpg",
+      "storagePath": "hotels/the-carlton-tower-jumeirah/hotel.jpg",
+      "altText": "The Carlton Tower Jumeirah: the hotel",
+      "caption": "The lobby",
+      "credit": "Photo courtesy of The Carlton Tower Jumeirah",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-carlton-tower-jumeirah/hotel-2.jpg",
+      "storagePath": "hotels/the-carlton-tower-jumeirah/hotel-2.jpg",
+      "altText": "The Carlton Tower Jumeirah: the hotel",
+      "caption": "The Peak's glass-roofed indoor pool",
+      "credit": "Photo courtesy of The Carlton Tower Jumeirah",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-carlton-tower-jumeirah/hotel-3.jpg",
+      "storagePath": "hotels/the-carlton-tower-jumeirah/hotel-3.jpg",
+      "altText": "The Carlton Tower Jumeirah: the hotel",
+      "caption": "Al Mare, the hotel's Italian restaurant",
+      "credit": "Photo courtesy of The Carlton Tower Jumeirah",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-carlton-tower-jumeirah/room-three-bedroom-royal-suite.jpg",
+      "storagePath": "hotels/the-carlton-tower-jumeirah/room-three-bedroom-royal-suite.jpg",
+      "altText": "The Carlton Tower Jumeirah: the Three Bedroom Royal Suite",
+      "caption": "Three Bedroom Royal Suite: the living room",
+      "credit": "Photo courtesy of The Carlton Tower Jumeirah",
+      "roomOptionSlug": "three-bedroom-royal-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-carlton-tower-jumeirah/room-three-bedroom-royal-suite-2.jpg",
+      "storagePath": "hotels/the-carlton-tower-jumeirah/room-three-bedroom-royal-suite-2.jpg",
+      "altText": "The Carlton Tower Jumeirah: the Three Bedroom Royal Suite",
+      "caption": "Three Bedroom Royal Suite: the dining room",
+      "credit": "Photo courtesy of The Carlton Tower Jumeirah",
+      "roomOptionSlug": "three-bedroom-royal-suite",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ]
+}

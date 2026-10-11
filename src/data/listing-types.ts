@@ -35,6 +35,8 @@ export type HotelMedia = {
   url: string;
   altText: string;
   caption: string | null;
+  /** Photo credit, e.g. "Photo courtesy of Pavillon de la Reine". Show small, apart from the caption. */
+  credit: string | null;
 };
 
 export type Hotel = {
@@ -50,9 +52,12 @@ export type Hotel = {
   roomType: string;
   fitNote: string;
   imageUrl: string | null;
+  /** 1–5, shown as $–$$$$$. Based on the hotel's standard room rate per night (USD): $ under 400, $$ 400–700, $$$ 700–1,200, $$$$ 1,200–2,000, $$$$$ 2,000+. */
+  priceLevel: number | null;
   roomOptions: RoomOption[];
   media: HotelMedia[];
   lastVerifiedAt: string | null;
+  researchBasis: "research_in_progress" | "researched" | "personally_visited";
 };
 
 export type ListingsPayload = {

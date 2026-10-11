@@ -1,18 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { WindowExperience } from "@/components/home/WindowExperience";
-import { Pullback } from "@/components/home/Pullback";
 import { Destinations } from "@/components/home/Destinations";
-import { LatestFinds } from "@/components/home/LatestFinds";
 import { Planning } from "@/components/home/Planning";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
-import { ClientPortalLink } from "@/components/booking/ClientPortalLink";
+import { NextStepPanel } from "@/components/booking/NextStepPanel";
 import { getPublishedListings } from "@/data/listings";
+import { HOME_SOCIAL_IMAGE, SITE_NAME, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
 
-const title = "Goldilocks List — Trips for Families of 5 in Beautiful Hotels";
+const title = "Family Hotels & Trip Planning | Goldilocks List";
 const description =
-  "A curated list of hotels and trips for families of 5 — real rooms that sleep five, from connecting rooms to family suites in Paris, New York, London, San Francisco and Tokyo.";
+  "Browse researched hotel rooms for families of five or more, or plan a trip with Fora travel advisor Justine Cook for couples and families of every size.";
 
 export const Route = createFileRoute("/")({
   loader: () => getPublishedListings(),
@@ -23,20 +22,56 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://goldilockslist.com/" },
+      { property: "og:url", content: siteUrl() },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
+      ...socialImageMeta(HOME_SOCIAL_IMAGE),
     ],
-    links: [{ rel: "canonical", href: "https://goldilockslist.com/" }],
+    links: [{ rel: "canonical", href: siteUrl() }],
     scripts: [
       {
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "WebSite",
-          name: "Goldilocks List",
-          url: "https://goldilockslist.com/",
-          description:
-            "Curated family travel: hotels and trips for families of 5, with rooms that genuinely sleep five.",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": `${SITE_ORIGIN}/#website`,
+              name: SITE_NAME,
+              url: siteUrl(),
+              description,
+              publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+            },
+            {
+              "@type": "WebPage",
+              "@id": `${SITE_ORIGIN}/#webpage`,
+              url: siteUrl(),
+              name: title,
+              description,
+              isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+              about: [
+                { "@id": `${SITE_ORIGIN}/book#webpage` },
+                { "@id": `${SITE_ORIGIN}/plan#service` },
+              ],
+            },
+            {
+              "@type": "Person",
+              "@id": `${SITE_ORIGIN}/about#justine-cook`,
+              name: "Justine Cook",
+              jobTitle: "Travel Advisor",
+              url: siteUrl("/about"),
+              sameAs: ["https://www.foratravel.com/advisor/justine-cook"],
+            },
+            {
+              "@type": "Service",
+              "@id": `${SITE_ORIGIN}/plan#service`,
+              name: "Trip planning and hotel booking with Justine Cook",
+              serviceType: "Travel planning and hotel booking assistance",
+              url: siteUrl("/plan"),
+              provider: { "@id": `${SITE_ORIGIN}/about#justine-cook` },
+            },
+          ],
         }),
       },
     ],
@@ -52,26 +87,10 @@ function Index() {
     <div className="wes">
       <SiteHeader destinations={destinations} />
       <main>
-        <WindowExperience />
-        <Pullback hotel={featuredHotel} />
+        <WindowExperience hotel={featuredHotel} />
         <Planning />
         <Destinations destinations={destinations} />
-        <LatestFinds />
-        <section className="bg-mustard">
-          <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-6 py-14 md:flex-row md:items-center">
-            <div>
-              <p className="eyebrow text-coral">BOOK THROUGH ME</p>
-              <h2 className="poster mt-3 max-w-2xl text-[clamp(1.5rem,3vw,2.25rem)] text-chocolate">
-                Already found the room you want?
-              </h2>
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-chocolate/80">
-                Hotels booked through me come with the same preferred-partner perks at the same rate
-                as booking direct.
-              </p>
-            </div>
-            <ClientPortalLink />
-          </div>
-        </section>
+        <NextStepPanel />
       </main>
       <SiteFooter destinations={destinations} />
     </div>

@@ -12,14 +12,14 @@ const contact = {
 
 export function SiteFooter({ destinations }: { destinations: Destination[] }) {
   return (
-    <footer className="bg-charcoal">
-      <div className="mx-auto max-w-6xl px-6 py-16">
+    <footer className="site-footer bg-charcoal">
+      <div className="section-pad mx-auto max-w-6xl px-6">
         <div className="h-px w-full bg-goldenrod/60" />
         <div className="mt-10 flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div className="w-40">
             <Logo tone="ivory" />
-            <p className="mt-5 text-xs leading-relaxed text-ivory/50">
-              Hotels that are beautiful, well located, and big enough.
+            <p className="mt-5 gl-body-sm">
+              Hotel room research for larger families, plus trip planning with Justine Cook.
             </p>
           </div>
 
@@ -29,25 +29,35 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
                 key={d.slug}
                 to="/destinations/$city"
                 params={{ city: d.slug }}
-                className="eyebrow text-ivory/60 transition-colors hover:text-goldenrod"
+                className="eyebrow transition-colors hover:text-goldenrod"
               >
                 {d.name}
               </Link>
             ))}
-            <Link
-              to="/plan"
-              className="eyebrow text-ivory/60 transition-colors hover:text-goldenrod"
-            >
-              Plan a trip
+            <Link to="/book" className="eyebrow transition-colors hover:text-goldenrod">
+              Hotels
+            </Link>
+            <Link to="/journal" className="eyebrow transition-colors hover:text-goldenrod">
+              Journal
+            </Link>
+            <Link to="/about" className="eyebrow transition-colors hover:text-goldenrod">
+              About
+            </Link>
+            <Link to="/faq" className="eyebrow transition-colors hover:text-goldenrod">
+              FAQ
+            </Link>
+            <Link to="/plan" className="eyebrow transition-colors hover:text-goldenrod">
+              Plan my trip
             </Link>
           </nav>
 
-          <p className="max-w-xs text-xs leading-relaxed text-ivory/50">
-            A letter goes out when something new joins the list. No round-ups, no sponsored stays.
+          <p className="gl-body-sm max-w-xs">
+            Browse the hotel directory or plan a trip with Justine, a Fora travel advisor and mother
+            of three.
           </p>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-3 border-t border-ivory/10 pt-8 text-sm text-ivory/70 md:grid-cols-3 md:items-center md:gap-6">
+        <div className="mt-14 grid grid-cols-1 gap-3 border-t border-ivory/10 pt-8 text-base md:grid-cols-3 md:items-center md:gap-6">
           <a
             href={contact.url}
             className="justify-self-start transition-colors hover:text-goldenrod"
@@ -58,7 +68,7 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
           </a>
           <div className="justify-self-center text-center">
             <span className="font-medium text-ivory">{contact.name}</span>
-            <span className="mx-2 text-ivory/40">·</span>
+            <span className="mx-2 text-ivory">·</span>
             <span>{contact.title}</span>
           </div>
           <a
@@ -69,9 +79,7 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
           </a>
         </div>
 
-        <p className="mt-8 text-[0.7rem] tracking-wide text-ivory/35">
-          © {new Date().getFullYear()} Goldilocks List
-        </p>
+        <p className="mt-8 text-base tracking-wide">© {new Date().getFullYear()} Goldilocks List</p>
       </div>
     </footer>
   );

@@ -1,0 +1,89 @@
+{
+  "onHold": "Justine 2026-10-11: suites sleep 5 only with a sofa bed at an extra fee; undecided whether to list.",
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "ham-yard-hotel",
+    "name": "Ham Yard Hotel",
+    "neighborhood": "Soho",
+    "description": "A Firmdale hotel tucked into its own tree-filled courtyard just off Piccadilly Circus, with a bowling alley, a cinema and a rooftop garden.",
+    "bookingUrl": "https://www.firmdalehotels.com/hotels/london/ham-yard-hotel",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-11",
+    "address": "1 Ham Yard, London W1D 7DT"
+  },
+  "roomOptions": [
+    {
+      "slug": "terrace-suite",
+      "roomType": "Terrace Suite",
+      "maxOccupancy": 6,
+      "beds": "Confirm with the hotel: listed as two king beds on one booking site and one king on another",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Confirm with the hotel: listed as two king beds on one booking site and one king on another",
+      "description": "About 1,561 sq ft, with a private terrace. Occupancy from booking sites; confirm the bed setup when booking.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    },
+    {
+      "slug": "deluxe-two-bedroom-suite",
+      "roomType": "Deluxe Two Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "2 king beds in two bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 king beds in two bedrooms",
+      "description": "About 1,528 sq ft. Occupancy from a booking site.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 20
+    },
+    {
+      "slug": "luxury-two-bedroom-suite",
+      "roomType": "Luxury Two Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "2 king beds in two bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 king beds in two bedrooms",
+      "description": "About 1,066 sq ft. Occupancy from a booking site.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 30
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/ham-yard-hotel/hotel.jpg",
+      "storagePath": "hotels/ham-yard-hotel/hotel.jpg",
+      "altText": "Ham Yard Hotel: the hotel",
+      "caption": "The library",
+      "credit": "Photo courtesy of Ham Yard Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/ham-yard-hotel/hotel-2.jpg",
+      "storagePath": "hotels/ham-yard-hotel/hotel-2.jpg",
+      "altText": "Ham Yard Hotel: the hotel",
+      "caption": "A Deluxe Room",
+      "credit": "Photo courtesy of Ham Yard Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/ham-yard-hotel/hotel-3.jpg",
+      "storagePath": "hotels/ham-yard-hotel/hotel-3.jpg",
+      "altText": "Ham Yard Hotel: the hotel",
+      "caption": "Afternoon tea",
+      "credit": "Photo courtesy of Ham Yard Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ]
+}

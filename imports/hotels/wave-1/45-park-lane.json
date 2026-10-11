@@ -1,0 +1,54 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "45-park-lane",
+    "name": "45 Park Lane",
+    "neighborhood": "Mayfair",
+    "description": null,
+    "bookingUrl": "https://www.dorchestercollection.com/london/45-park-lane/rooms-suites",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJbfQO0y8FdkgRGS0AlYkrIsc"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-park-lane-suite",
+      "roomType": "Three-Bedroom Park Lane Suite",
+      "maxOccupancy": 8,
+      "beds": "Three bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Three bedrooms",
+      "description": "About 1,803 sq ft.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "two-bedroom-park-lane-suite",
+      "roomType": "Two-Bedroom Park Lane Suite",
+      "maxOccupancy": 6,
+      "beds": "Two bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Two bedrooms",
+      "description": "About 1,453 sq ft.",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "two-bedroom-hyde-park-balcony-suite",
+      "roomType": "Two-Bedroom Hyde Park Balcony Suite",
+      "maxOccupancy": 6,
+      "beds": "Two bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Two bedrooms",
+      "description": "About 1,534 sq ft.",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

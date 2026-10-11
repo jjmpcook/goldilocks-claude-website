@@ -1,0 +1,46 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "the-wall-street-hotel-new-york-city",
+    "name": "The Wall Street Hotel New York City",
+    "neighborhood": "Financial District",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJgdS9yu1bwokRQqyymeQoiyU",
+    "address": "88 Wall St, New York, NY 10005, United States",
+    "lat": 40.7055706,
+    "lng": -74.007662,
+    "phoneNumber": "(212) 688-9255"
+  },
+  "roomOptions": [
+    {
+      "slug": "edison-suite-and-2-queen-deluxe",
+      "roomType": "Edison Suite and 2 Queen Deluxe",
+      "maxOccupancy": 6,
+      "beds": "1 king bedroom, 2 queen bedroom",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "1 king bedroom, 2 queen bedroom",
+      "description": "About 795 sq ft (74 m²). Kitchen: Nespresso.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "nesbitt-suite-harbor-king-carnegie-suite",
+      "roomType": "Nesbitt Suite, Harbor King & Carnegie Suite",
+      "maxOccupancy": 6,
+      "beds": "3 bedroom connecting",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "3 bedroom connecting",
+      "description": "About 1,265 sq ft (118 m²). Kitchen: Nespresso.",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

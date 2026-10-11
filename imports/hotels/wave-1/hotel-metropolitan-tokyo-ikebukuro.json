@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "hotel-metropolitan-tokyo-ikebukuro",
+    "name": "Hotel Metropolitan Tokyo Ikebukuro",
+    "neighborhood": "Nishi-Ikebukuro, Toshima",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "japanese-suite",
+      "roomType": "Japanese Suite",
+      "maxOccupancy": 5,
+      "beds": "2 large Twin beds + 2 Twin futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 large Twin beds + 2 Twin futons",
+      "description": "About 538 sq ft (50 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

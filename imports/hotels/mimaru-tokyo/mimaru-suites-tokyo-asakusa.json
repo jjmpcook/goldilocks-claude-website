@@ -1,0 +1,53 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-suites-tokyo-asakusa",
+    "name": "MIMARU SUITES Tokyo Asakusa",
+    "neighborhood": "Asakusa",
+    "description": "Every room here is a two-bedroom suite, three minutes on foot from Asakusa Station and Senso-ji. The Japanese Suite adds a tatami room for futons, so a family of six gets two real bedrooms, a full kitchen and a washer-dryer.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/suites-tokyo-asakusa",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "1-10-13 Hanakawado, Taito-ku, Tokyo 111-0033"
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-japanese-suite",
+      "roomType": "Two-Bedroom Japanese Suite",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 2 futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 2 futons",
+      "description": "About 74 m² (797 sq ft). 2 bedrooms. Full kitchen and dining area. Two bedrooms plus a Japanese-style room; 3 washbasins, 2 toilets; washer-dryer. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-tokyo-asakusa/hotel.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-asakusa/hotel.jpg",
+      "altText": "MIMARU SUITES Tokyo Asakusa: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-suites-tokyo-asakusa/room-two-bedroom-japanese-suite.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-asakusa/room-two-bedroom-japanese-suite.jpg",
+      "altText": "MIMARU SUITES Tokyo Asakusa: the Two-Bedroom Japanese Suite",
+      "caption": "Two-Bedroom Japanese Suite: 4 single beds plus 2 futons",
+      "roomOptionSlug": "two-bedroom-japanese-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

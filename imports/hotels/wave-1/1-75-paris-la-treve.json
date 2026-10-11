@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "1-75-paris-la-treve",
+    "name": "1.75 Paris La Trêve",
+    "neighborhood": "7th arrondissement (Invalides / Rue Cler)",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-apartment",
+      "roomType": "Deluxe Apartment",
+      "maxOccupancy": 8,
+      "beds": "3 King + 1 Single",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "3 King + 1 Single",
+      "description": "About 1,292 sq ft (120 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

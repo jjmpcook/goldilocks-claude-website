@@ -10,10 +10,15 @@
     "preview": "vite preview",
     "deploy": "vite build && wrangler deploy",
     "cf:preview": "vite build && wrangler dev",
+    "supabase:check-hotel": "node scripts/import-hotel.mjs",
+    "supabase:import-hotel": "node scripts/import-hotel.mjs --commit",
+    "supabase:check-wave": "node scripts/import-wave.mjs",
+    "supabase:import-wave": "node scripts/import-wave.mjs --commit",
     "supabase:upload-media": "node scripts/upload-listing-media.mjs",
     "supabase:types": "node scripts/generate-supabase-types.mjs",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "photos:attach": "node scripts/attach-wave-photos.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
@@ -54,6 +59,7 @@
     "cmdk": "^1.1.1",
     "date-fns": "^4.1.0",
     "embla-carousel-react": "^8.6.0",
+    "front-matter": "^4.0.2",
     "input-otp": "^1.4.2",
     "lucide-react": "^0.575.0",
     "motion": "^13.1.0",
@@ -61,8 +67,10 @@
     "react-day-picker": "^9.14.0",
     "react-dom": "^19.2.0",
     "react-hook-form": "^7.71.2",
+    "react-markdown": "^10.1.0",
     "react-resizable-panels": "^4.6.5",
     "recharts": "^2.15.4",
+    "remark-gfm": "^4.0.1",
     "sonner": "^2.0.7",
     "tailwind-merge": "^3.5.0",
     "tailwindcss": "^4.2.1",
@@ -88,6 +96,6 @@
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.56.1",
     "vite": "^8.2.0",
-    "wrangler": "^4.125.0"
+    "wrangler": "^4.137.0"
   }
 }

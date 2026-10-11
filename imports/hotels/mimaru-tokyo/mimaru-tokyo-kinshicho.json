@@ -1,0 +1,76 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-kinshicho",
+    "name": "MIMARU Tokyo Kinshicho",
+    "neighborhood": "Kinshicho (Sumida)",
+    "description": "Three minutes from Kinshicho Station in east Tokyo, with quick trains across the city. Two 58 m² one-bedroom apartments sleep six, one with loft beds and one Japanese style.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/kinshicho",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "4-11-5 Kotobashi, Sumida-ku, Tokyo 130-0022"
+  },
+  "roomOptions": [
+    {
+      "slug": "superior-one-bedroom-apartment-for-6",
+      "roomType": "Superior One-Bedroom Apartment for 6",
+      "maxOccupancy": 6,
+      "beds": "2 single beds + 2 loft beds + 2 futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 2 loft beds + 2 futons",
+      "description": "About 58 m² (624 sq ft). 1 bedroom. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "superior-one-bedroom-japanese-apartment-for-6",
+      "roomType": "Superior One-Bedroom Japanese Apartment for 6",
+      "maxOccupancy": 6,
+      "beds": "2 single beds + 1 bunk bed + 2 futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 1 bunk bed + 2 futons",
+      "description": "About 58 m² (624 sq ft). 1 bedroom. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-kinshicho/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/hotel.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: the Superior One-Bedroom Apartment for 6",
+      "caption": "Superior One-Bedroom Apartment for 6: 2 single beds plus 2 loft beds plus 2 futons",
+      "roomOptionSlug": "superior-one-bedroom-apartment-for-6",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: the Superior One-Bedroom Apartment for 6",
+      "caption": "Superior One-Bedroom Apartment for 6: 2 single beds plus 2 loft beds plus 2 futons",
+      "roomOptionSlug": "superior-one-bedroom-apartment-for-6",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

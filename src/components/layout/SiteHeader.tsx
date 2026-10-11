@@ -3,16 +3,19 @@ import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 
 import { Logo } from "@/components/brand/Logo";
+import { CitySketch } from "@/components/cities/CitySketch";
 import type { Destination } from "@/data/listing-types";
 
-const linkClass = "eyebrow text-chocolate transition-colors hover:text-ember";
+const linkClass = "eyebrow text-chocolate transition-colors hover:text-coral";
 
 export function SiteHeader({
   logo,
   destinations,
+  planCtaVariant = "primary",
 }: {
   logo?: ReactNode;
   destinations: Destination[];
+  planCtaVariant?: "primary" | "secondary";
 }) {
   const [openCities, setOpenCities] = useState(false);
   const [openMenu, setOpenMenu] = useState(false);
@@ -29,7 +32,8 @@ export function SiteHeader({
   useEffect(() => {
     if (!openCities) return;
     const onClick = (event: MouseEvent) => {
-      if (!dropdownRef.current?.contains(event.target as Node)) setOpenCities(false);
+      if (!dropdownRef.current?.contains(event.target as Node))
+        setOpenCities(false);
     };
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") setOpenCities(false);
@@ -46,21 +50,17 @@ export function SiteHeader({
     <header className="pointer-events-none sticky inset-x-0 top-0 z-[100] h-0">
       <div
         className={[
-          "pointer-events-auto w-full overflow-visible border-y border-white/45 backdrop-blur-xl backdrop-saturate-150 transition-[background-color,border-color,box-shadow] duration-300",
-          scrolled
-            ? "bg-[rgba(255,244,235,0.7)] shadow-[0_14px_34px_rgba(71,46,31,0.11)]"
-            : "bg-[rgba(255,244,235,0.56)] shadow-[0_10px_30px_rgba(71,46,31,0.07)]",
+          "site-header-panel pointer-events-auto w-full overflow-visible border-y backdrop-blur-xl backdrop-saturate-150 transition-[background-color,border-color,box-shadow] duration-300",
+          scrolled ? "site-header-panel-scrolled" : "",
         ].join(" ")}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-2 md:px-8">
           <Link
             to="/"
-            aria-label="Goldilocks List — home"
-            className="relative block h-10 w-32 overflow-hidden md:h-12 md:w-40"
+            aria-label="Goldilocks List home"
+            className="block w-28 md:w-36"
           >
-            {logo ?? (
-              <Logo className="absolute left-0 top-1/2 w-full -translate-y-[43%] transform" />
-            )}
+            {logo ?? <Logo />}
           </Link>
 
           <nav className="hidden items-center gap-8 md:flex">
@@ -84,15 +84,20 @@ export function SiteHeader({
               </button>
 
               {openCities && (
-                <div className="absolute left-0 top-full min-w-52 rounded-md border border-white/70 bg-[rgba(255,247,237,0.95)] p-1 shadow-[0_14px_30px_rgba(71,46,31,0.14)] backdrop-blur-xl">
+                <div className="site-header-menu absolute left-0 top-full min-w-52 rounded-md border p-1 backdrop-blur-xl">
                   {destinations.map((d) => (
                     <Link
                       key={d.slug}
                       to="/destinations/$city"
                       params={{ city: d.slug }}
                       onClick={() => setOpenCities(false)}
-                      className="block rounded-sm px-5 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-chocolate hover:text-ivory"
+                      className="flex items-center gap-3 rounded-sm px-4 py-2 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:text-ember"
                     >
+                      <CitySketch
+                        src={d.homeImage ?? d.icon}
+                        label={`${d.name} line sketch`}
+                        className="h-10 w-9 shrink-0"
+                      />
                       {d.name}
                     </Link>
                   ))}
@@ -101,22 +106,39 @@ export function SiteHeader({
             </div>
 
             <Link to="/book" className={linkClass}>
-              Search
+              Browse Hotels
             </Link>
-            <Link to="/plan" className={linkClass}>
-              Plan Your Trip
+            <Link to="/journal" className={linkClass}>
+              Journal
+            </Link>
+            <Link to="/about" className={linkClass}>
+              About
+            </Link>
+            <Link
+              to="/plan"
+              className={`${planCtaVariant === "secondary" ? "secondary-cta" : "primary-cta"} !px-5 !py-3`}
+            >
+              Plan my trip
             </Link>
           </nav>
 
-          <button
-            type="button"
-            aria-expanded={openMenu}
-            aria-label="Menu"
-            onClick={() => setOpenMenu((v) => !v)}
-            className="eyebrow text-chocolate md:hidden"
-          >
-            {openMenu ? "Close" : "Menu"}
-          </button>
+          <div className="flex items-center gap-3 md:hidden">
+            <Link
+              to="/plan"
+              className={`${planCtaVariant === "secondary" ? "secondary-cta" : "primary-cta"} !px-3 !py-2`}
+            >
+              Plan my trip
+            </Link>
+            <button
+              type="button"
+              aria-expanded={openMenu}
+              aria-label="Menu"
+              onClick={() => setOpenMenu((v) => !v)}
+              className="eyebrow text-chocolate"
+            >
+              {openMenu ? "Close" : "Menu"}
+            </button>
+          </div>
         </div>
 
         {openMenu && (
@@ -127,8 +149,13 @@ export function SiteHeader({
                 to="/destinations/$city"
                 params={{ city: d.slug }}
                 onClick={() => setOpenMenu(false)}
-                className="block rounded-sm px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-chocolate/5"
+                className="flex items-center gap-3 rounded-sm px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:text-ember"
               >
+                <CitySketch
+                  src={d.homeImage ?? d.icon}
+                  label={`${d.name} line sketch`}
+                  className="h-10 w-9 shrink-0"
+                />
                 {d.name}
               </Link>
             ))}
@@ -137,14 +164,28 @@ export function SiteHeader({
               onClick={() => setOpenMenu(false)}
               className="block rounded-sm border-t border-chocolate/10 px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-chocolate/5"
             >
-              Search
+              Browse Hotels
+            </Link>
+            <Link
+              to="/journal"
+              onClick={() => setOpenMenu(false)}
+              className="block rounded-sm border-t border-chocolate/10 px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:text-ember"
+            >
+              Journal
+            </Link>
+            <Link
+              to="/about"
+              onClick={() => setOpenMenu(false)}
+              className="block rounded-sm border-t border-chocolate/10 px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:text-ember"
+            >
+              About
             </Link>
             <Link
               to="/plan"
               onClick={() => setOpenMenu(false)}
-              className="block rounded-sm border-t border-chocolate/10 px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-chocolate/5"
+              className={`${planCtaVariant === "secondary" ? "secondary-cta" : "primary-cta"} mx-4 my-3 !px-4 !py-3`}
             >
-              Plan Your Trip
+              Plan my trip
             </Link>
           </nav>
         )}

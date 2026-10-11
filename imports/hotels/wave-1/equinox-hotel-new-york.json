@@ -1,0 +1,85 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "equinox-hotel-new-york",
+    "name": "Equinox Hotel New York",
+    "neighborhood": "Hudson Yards",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-suite-largest-configuration-up-to-1-066-sq-ft",
+      "roomType": "Deluxe Suite (largest configuration, up to 1,066 sq ft)",
+      "maxOccupancy": 7,
+      "beds": "Combination of King and Double beds (multi-room suite)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Combination of King and Double beds (multi-room suite)",
+      "description": "About 1,066 sq ft (99 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/equinox-hotel-new-york/hotel.jpg",
+      "storagePath": "hotels/equinox-hotel-new-york/hotel.jpg",
+      "altText": "Equinox Hotel New York: the hotel",
+      "caption": "The Electric Lemon terrace at dusk",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Equinox Hotels"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/equinox-hotel-new-york/hotel-2.jpg",
+      "storagePath": "hotels/equinox-hotel-new-york/hotel-2.jpg",
+      "altText": "Equinox Hotel New York: the hotel",
+      "caption": "The ground-floor lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Equinox Hotels"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/equinox-hotel-new-york/hotel-3.jpg",
+      "storagePath": "hotels/equinox-hotel-new-york/hotel-3.jpg",
+      "altText": "Equinox Hotel New York: the hotel",
+      "caption": "Looking down on the rooftop pool at Hudson Yards",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Equinox Hotels"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/equinox-hotel-new-york/room-deluxe-suite-largest-configuration-up-to-1-066-sq-ft.jpg",
+      "storagePath": "hotels/equinox-hotel-new-york/room-deluxe-suite-largest-configuration-up-to-1-066-sq-ft.jpg",
+      "altText": "Equinox Hotel New York: the Deluxe Suite (largest configuration, up to 1,066 sq ft)",
+      "caption": "Deluxe Suite: the living room, with city views",
+      "roomOptionSlug": "deluxe-suite-largest-configuration-up-to-1-066-sq-ft",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Equinox Hotels"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/equinox-hotel-new-york/room-deluxe-suite-largest-configuration-up-to-1-066-sq-ft-2.jpg",
+      "storagePath": "hotels/equinox-hotel-new-york/room-deluxe-suite-largest-configuration-up-to-1-066-sq-ft-2.jpg",
+      "altText": "Equinox Hotel New York: the Deluxe Suite (largest configuration, up to 1,066 sq ft)",
+      "caption": "Deluxe Suite: the king bedroom",
+      "roomOptionSlug": "deluxe-suite-largest-configuration-up-to-1-066-sq-ft",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Equinox Hotels"
+    }
+  ]
+}

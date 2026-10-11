@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-kensington-hotel-doyle-collection",
+    "name": "The Kensington Hotel (Doyle Collection)",
+    "neighborhood": "South Kensington",
+    "description": null,
+    "bookingUrl": "https://www.doylecollection.com/hotels/the-kensington-hotel/rooms/luxury-suite",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "luxury-suite-interconnected-with-cosy-room",
+      "roomType": "Luxury Suite (interconnected with Cosy Room)",
+      "maxOccupancy": 5,
+      "beds": "1 bed in separate bedroom; rollaways available (free under 12, GBP 70/night 13+); connects to Cosy Room",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "1 bed in separate bedroom; rollaways available (free under 12, GBP 70/night 13+); connects to Cosy Room",
+      "description": "About 452 sq ft (42 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

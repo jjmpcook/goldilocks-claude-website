@@ -1,0 +1,85 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "kimpton-fitzroy-london",
+    "name": "Kimpton Fitzroy London",
+    "neighborhood": "Bloomsbury (Russell Square)",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite-1-bedroom",
+      "roomType": "Family Suite, 1 Bedroom",
+      "maxOccupancy": 5,
+      "beds": "1 King + 1 Queen",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "1 King + 1 Queen",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/kimpton-fitzroy-london/hotel.jpg",
+      "storagePath": "hotels/kimpton-fitzroy-london/hotel.jpg",
+      "altText": "Kimpton Fitzroy London: the hotel",
+      "caption": "The Victorian facade on Russell Square",
+      "credit": "Photo courtesy of Kimpton Fitzroy London",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/kimpton-fitzroy-london/hotel-2.jpg",
+      "storagePath": "hotels/kimpton-fitzroy-london/hotel-2.jpg",
+      "altText": "Kimpton Fitzroy London: the hotel",
+      "caption": "The Palm Court, under a glass roof",
+      "credit": "Photo courtesy of Kimpton Fitzroy London",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/kimpton-fitzroy-london/hotel-3.jpg",
+      "storagePath": "hotels/kimpton-fitzroy-london/hotel-3.jpg",
+      "altText": "Kimpton Fitzroy London: the hotel",
+      "caption": "The marble lobby",
+      "credit": "Photo courtesy of Kimpton Fitzroy London",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/kimpton-fitzroy-london/hotel-4.jpg",
+      "storagePath": "hotels/kimpton-fitzroy-london/hotel-4.jpg",
+      "altText": "Kimpton Fitzroy London: the hotel",
+      "caption": "A one-bedroom suite: the sitting room",
+      "credit": "Photo courtesy of Kimpton Fitzroy London",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/kimpton-fitzroy-london/hotel-5.jpg",
+      "storagePath": "hotels/kimpton-fitzroy-london/hotel-5.jpg",
+      "altText": "Kimpton Fitzroy London: the hotel",
+      "caption": "A one-bedroom suite: the bedroom",
+      "credit": "Photo courtesy of Kimpton Fitzroy London",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    }
+  ]
+}

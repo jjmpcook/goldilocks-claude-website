@@ -1,0 +1,86 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "flemings-mayfair",
+    "name": "Flemings Mayfair",
+    "neighborhood": "Mayfair",
+    "description": "A Georgian townhouse hotel on Half Moon Street, a short walk from Green Park, with family suites in its Townhouse, which connects to the hotel but has its own private street entrance.",
+    "bookingUrl": "https://www.slh.com/hotels/flemings-hotel-mayfair/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": "2026-10-11"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-suite",
+      "roomType": "Three Bedroom Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed and two queen beds, each bedroom with its own ensuite",
+      "bathrooms": 3,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Three separate bedrooms: king, queen and queen",
+      "description": "Spread over two floors of the Townhouse, about 115 m² (1,241 sq ft). The first floor has the original Georgian sitting room with 3-metre ceilings and floor-to-ceiling windows, plus a queen bedroom; upstairs are the king master bedroom with a walk-in wardrobe and a second queen bedroom. Every bedroom has its own bathroom. Sleeps 6.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    },
+    {
+      "slug": "two-bedroom-garden-apartment",
+      "roomType": "Two Bedroom Garden Apartment",
+      "maxOccupancy": 5,
+      "beds": "Main bedroom: king bed plus two trundle beds; second bedroom: king bed (can be twins)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Two trundle beds in the main bedroom",
+      "description": "A two-floor apartment of about 155 m² (1,670 sq ft) with its own patio garden and BBQ area. Upstairs: a lounge and dining area and a fully fitted kitchen with dishwasher and washer/dryer. Downstairs: both bedrooms. Sleeps 5, including up to 4 children. In the hotel's Townhouse, with its own street entrance.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 20
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel.jpg",
+      "altText": "Flemings Mayfair: the hotel",
+      "caption": "The lobby lounge",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-2.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-2.jpg",
+      "altText": "Flemings Mayfair: the hotel",
+      "caption": "The drawing room",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-3.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-3.jpg",
+      "altText": "Flemings Mayfair: the hotel",
+      "caption": "Manetta's Bar",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/flemings-mayfair/room-two-bedroom-garden-apartment.jpg",
+      "storagePath": "hotels/flemings-mayfair/room-two-bedroom-garden-apartment.jpg",
+      "altText": "Flemings Mayfair: the Two Bedroom Garden Apartment",
+      "caption": "Two Bedroom Garden Apartment: the living room",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": "two-bedroom-garden-apartment",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ]
+}

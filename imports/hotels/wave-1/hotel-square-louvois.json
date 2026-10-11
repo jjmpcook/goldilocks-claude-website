@@ -1,0 +1,31 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "hotel-square-louvois",
+    "name": "Hôtel Square Louvois",
+    "neighborhood": "2nd Arrondissement (Opéra / Bourse)",
+    "description": null,
+    "bookingUrl": "https://www.hotel-louvois-paris.com/en/rooms",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJb-ch_Tpu5kcRW5GyuHL1OnI",
+    "address": "12 rue de Louvois 75002 Paris"
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite",
+      "roomType": "Family Suite",
+      "maxOccupancy": 5,
+      "beds": "two bedrooms 5 single beds configured as needed with en suite bathrooms.",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "two bedrooms 5 single beds configured as needed with en suite bathrooms.",
+      "description": "About 506 sq ft (47 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

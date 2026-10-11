@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-berkeley",
+    "name": "The Berkeley",
+    "neighborhood": "Knightsbridge",
+    "description": null,
+    "bookingUrl": "https://www.maybourne.com/en/hotels/the-berkeley/suites-rooms/the-apartment",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "the-apartment",
+      "roomType": "The Apartment",
+      "maxOccupancy": 5,
+      "beds": "2 king bedrooms (twins available) + extra bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 king bedrooms (twins available) + extra bed",
+      "description": "About 2,799 sq ft (260 m²). Kitchen: Compact kitchenette with integrated appliances.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -5,7 +5,7 @@ import familyPhoto from "@/assets/family-photo.jpg";
 export function Planning() {
   return (
     <section className="bg-mint">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-[1fr_1.1fr] md:py-28">
+      <div className="section-pad mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-[1fr_1.1fr]">
         <div className="relative">
           <img
             src={familyPhoto}
@@ -13,36 +13,36 @@ export function Planning() {
             loading="lazy"
             width={1456}
             height={1092}
-            className="w-full border-8 border-chocolate object-cover"
+            className="gl-photo w-full object-cover"
           />
-          <p className="mt-4 text-xs tracking-[0.18em] text-chocolate/60 uppercase">
+          <p className="mt-4 text-xs tracking-[0.18em] text-muted-foreground uppercase">
             The Cooks, Family of Five, Annecy
           </p>
         </div>
 
-
         <div>
-          <p className="eyebrow text-coral">Travel planning</p>
-          <h2 className="poster mt-5 text-[clamp(1.8rem,4vw,3rem)] leading-[1.08] text-chocolate">
-            When you value the research, but your time is better spent elsewhere.
-          </h2>
-          <p className="mt-6 max-w-md text-sm leading-relaxed text-chocolate/80">
-            I plan a small number of trips for families of 5 each season — the list applied to your
-            own dates, your own kids and your own tolerance for early flights. Hotels first, then
-            the shape of the days around them.
-          </p>
-          <p className="mt-4 max-w-md text-sm leading-relaxed text-chocolate/80">
-            It's consultative rather than concierge — and where a hotel is a preferred partner, the
-            same room comes with daily breakfast, a hotel or food and beverage credit, and a
-            category upgrade when it's available.
+          <p className="gl-section-label text-coral">Trip planning with Justine</p>
+          <h2 className="poster mt-5 text-chocolate">Trips planned around what matters to you.</h2>
+          <p className="gl-body mt-6 max-w-md text-muted-foreground">
+            Larger families are my specialty, but I also plan travel for couples and families of
+            every size—from simple work trips and weekend getaways to milestone vacations and
+            multigenerational journeys.
           </p>
 
-          <Link
-            to="/plan"
-            className="mt-8 inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
-          >
-            Work with me
-          </Link>
+          <div className="mt-8 flex flex-wrap items-center gap-5">
+            <Link
+              to="/plan"
+              className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
+            >
+              Plan a trip with Justine →
+            </Link>
+            <Link
+              to="/about"
+              className="inline-block border-b border-chocolate/40 pb-1 text-xs tracking-[0.18em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
+            >
+              Meet Justine →
+            </Link>
+          </div>
         </div>
       </div>
     </section>

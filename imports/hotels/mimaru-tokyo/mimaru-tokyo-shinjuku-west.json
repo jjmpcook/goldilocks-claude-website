@@ -1,0 +1,65 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-shinjuku-west",
+    "name": "MIMARU Tokyo Shinjuku West",
+    "neighborhood": "Nishi-Shinjuku",
+    "description": "A ten-minute walk from Shinjuku Station's South Exit, on the calmer west side near the Tokyo Metropolitan Government Building. Two large room types sleep six in real beds, each with a full kitchen and dining table.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/shinjuku-west",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "3-3-11 Nishishinjuku, Shinjuku-ku, Tokyo 160-0023"
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-japanese-apartment",
+      "roomType": "Deluxe Japanese Apartment",
+      "maxOccupancy": 6,
+      "beds": "2 single beds + 2 futons + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 2 futons + 1 bunk bed",
+      "description": "About 60 m² (646 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "superior-one-bedroom-apartment-6-single-beds",
+      "roomType": "Superior One-Bedroom Apartment (6 Single-Beds)",
+      "maxOccupancy": 6,
+      "beds": "6 single beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "6 single beds",
+      "description": "About 58 m² (624 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-shinjuku-west/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-shinjuku-west/hotel.jpg",
+      "altText": "MIMARU Tokyo Shinjuku West: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-shinjuku-west/room-superior-one-bedroom-apartment-6-single-beds.jpg",
+      "storagePath": "hotels/mimaru-tokyo-shinjuku-west/room-superior-one-bedroom-apartment-6-single-beds.jpg",
+      "altText": "MIMARU Tokyo Shinjuku West: the Superior One-Bedroom Apartment (6 Single-Beds)",
+      "caption": "Superior One-Bedroom Apartment (6 Single-Beds): 6 single beds",
+      "roomOptionSlug": "superior-one-bedroom-apartment-6-single-beds",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

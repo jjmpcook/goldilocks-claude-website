@@ -1,28 +1,50 @@
+import { Link } from "@tanstack/react-router";
+
 import { clientBookingPortalUrl } from "@/data/site";
 
-export function ClientPortalLink({ label = "Book now" }: { label?: string }) {
+export function ClientPortalLink({
+  label = "Book now",
+  inquiryLabel = "Have me book it",
+  showUnavailablePortal = true,
+}: {
+  label?: string;
+  inquiryLabel?: string;
+  showUnavailablePortal?: boolean;
+}) {
   if (!clientBookingPortalUrl) {
     return (
       <div className="flex flex-wrap items-center gap-4">
-        <button
-          type="button"
-          disabled
-          className="inline-flex cursor-not-allowed items-baseline gap-2 bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase"
-        >
-          <span>Book now</span>
-          <span className="text-[0.7rem] font-medium tracking-[0.08em] text-ivory/70 normal-case">
-            Coming soon
+        {showUnavailablePortal && (
+          <button
+            type="button"
+            disabled
+            className="secondary-cta cursor-not-allowed gap-2"
+          >
+            <span>{label}</span>
+            <span className="text-base font-medium tracking-normal normal-case">
+              Coming soon
+            </span>
+          </button>
+        )}
+        <span className="inline-flex flex-col items-start gap-2">
+          <Link
+            to="/hotel-request"
+            search={{}}
+            className={
+              showUnavailablePortal
+                ? "inline-block border-b border-chocolate pb-1 font-sans text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
+                : "primary-cta"
+            }
+          >
+            {inquiryLabel}
+          </Link>
+          <span className="gl-caption text-muted-foreground">
+            Opens a short form
           </span>
-        </button>
-        <a
-          href="https://secure.foratravel.com/intake/goldilocks-travel/288Mcmr5XY"
-          className="inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
-        >
-          Send an inquiry
-        </a>
+        </span>
         <a
           href="mailto:justine.cook@fora.travel"
-          className="inline-block border-b border-chocolate/40 pb-1 text-xs tracking-[0.22em] text-chocolate/70 uppercase transition-colors hover:border-ember hover:text-ember"
+          className="inline-block border-b border-chocolate pb-1 font-sans text-xs tracking-[0.22em] text-muted-foreground uppercase transition-colors hover:border-ember hover:text-ember"
         >
           Email Me
         </a>
@@ -33,7 +55,7 @@ export function ClientPortalLink({ label = "Book now" }: { label?: string }) {
   return (
     <a
       href={clientBookingPortalUrl}
-      className="inline-block bg-chocolate px-7 py-3 text-xs tracking-[0.22em] text-ivory uppercase transition-colors hover:bg-ember"
+      className="primary-cta"
       target="_blank"
       rel="noreferrer"
     >

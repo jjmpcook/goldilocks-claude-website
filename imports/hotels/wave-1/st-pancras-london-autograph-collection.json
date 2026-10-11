@@ -1,0 +1,53 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "st-pancras-london-autograph-collection",
+    "name": "St. Pancras London, Autograph Collection",
+    "neighborhood": "King's Cross",
+    "description": null,
+    "bookingUrl": "https://stpancraslondon.com/room-suite/the-queen-victoria-suite/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "queen-victoria-suite",
+      "roomType": "Queen Victoria Suite",
+      "maxOccupancy": 5,
+      "beds": "2 king bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 king bedrooms",
+      "description": "Kitchen: Pantry with refrigerator, oven, dishes.",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-09"
+    },
+    {
+      "slug": "superior-family-bedroom-barlow-wing",
+      "roomType": "Superior Family Bedroom - Barlow Wing",
+      "maxOccupancy": 5,
+      "beds": "2 Queen",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 Queen",
+      "description": "About 290 sq ft (27 m²).",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "the-royal-suite",
+      "roomType": "The Royal Suite",
+      "maxOccupancy": 5,
+      "beds": "2 king bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 king bedrooms",
+      "description": "Kitchen: Pantry with refrigerator, oven, dishes.",
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

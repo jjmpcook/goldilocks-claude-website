@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "omo5-tokyo-gotanda-by-hoshino-resorts",
+    "name": "OMO5 Tokyo Gotanda by Hoshino Resorts",
+    "neighborhood": "Nishi-Gotanda, Shinagawa",
+    "description": null,
+    "bookingUrl": "https://hoshinoresorts.com/en/news/04/2024/110198/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "omo-house-with-kitchen",
+      "roomType": "OMO House With Kitchen",
+      "maxOccupancy": 6,
+      "beds": "3 Single beds + 3 Sofa beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "3 Single beds + 3 Sofa beds",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

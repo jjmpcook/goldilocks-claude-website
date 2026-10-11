@@ -1,0 +1,88 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-ginza-east",
+    "name": "MIMARU Tokyo Ginza East",
+    "neighborhood": "Ginza (Shintomicho)",
+    "description": "Just east of Ginza, an easy walk to the Tsukiji Outer Market. Three large apartments sleep six, including a Premium Japanese Apartment painted with a sweeping pine mural.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/ginza-east",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "1-4-4 Shintomi, Chuo-ku, Tokyo 104-0041"
+  },
+  "roomOptions": [
+    {
+      "slug": "premium-japanese-apartment",
+      "roomType": "Premium Japanese Apartment",
+      "maxOccupancy": 6,
+      "beds": "2 single beds + 2 futons + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 2 futons + 1 bunk bed",
+      "description": "About 63 m² (678 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "premium-family-apartment",
+      "roomType": "Premium Family Apartment",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 58 m² (624 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "superior-family-apartment-for-6",
+      "roomType": "Superior Family Apartment for 6",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 55 m² (592 sq ft). Full kitchen and dining area. Studio layout. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ginza-east/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/hotel.jpg",
+      "altText": "MIMARU Tokyo Ginza East: the hotel",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ginza-east/room-premium-family-apartment.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/room-premium-family-apartment.jpg",
+      "altText": "MIMARU Tokyo Ginza East: the Premium Family Apartment",
+      "caption": "Premium Family Apartment: 4 single beds plus 1 bunk bed",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ginza-east/room-premium-japanese-apartment.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/room-premium-japanese-apartment.jpg",
+      "altText": "MIMARU Tokyo Ginza East: the Premium Japanese Apartment",
+      "caption": "Premium Japanese Apartment: 2 single beds plus 2 futons plus 1 bunk bed",
+      "roomOptionSlug": "premium-japanese-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

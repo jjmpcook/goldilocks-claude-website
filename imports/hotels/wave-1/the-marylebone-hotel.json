@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-marylebone-hotel",
+    "name": "The Marylebone Hotel",
+    "neighborhood": "Marylebone",
+    "description": null,
+    "bookingUrl": "https://www.doylecollection.com/hotels/the-marylebone-hotel/rooms/two-bedroom-suite",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-suite",
+      "roomType": "Two Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "Luxury Suite (King) combined with Deluxe King Room, plus sofa in living area; rollaway for 1 child under 15 (£50/night); cot on request",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Luxury Suite (King) combined with Deluxe King Room, plus sofa in living area; rollaway for 1 child under 15 (£50/night); cot on request",
+      "description": "About 732 sq ft (68 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

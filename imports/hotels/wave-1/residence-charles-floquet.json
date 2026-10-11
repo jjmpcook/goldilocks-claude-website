@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "residence-charles-floquet",
+    "name": "Résidence Charles Floquet",
+    "neighborhood": "7th arrondissement (Champ de Mars)",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "penthouse-4-bedrooms-eiffel-tower-view",
+      "roomType": "Penthouse, 4 Bedrooms (Eiffel Tower view)",
+      "maxOccupancy": 8,
+      "beds": "1 King + 1 Double + 4 Twin beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "1 King + 1 Double + 4 Twin beds",
+      "description": "About 1,615 sq ft (150 m²). Kitchen: Full kitchen: refrigerator, stovetop, microwave, dishwasher, coffee maker, toaster, cookware, kettle.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

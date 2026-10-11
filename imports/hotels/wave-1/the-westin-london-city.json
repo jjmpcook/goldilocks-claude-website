@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-westin-london-city",
+    "name": "The Westin London City",
+    "neighborhood": "City of London, Thames riverfront (Upper Thames Street)",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "the-grosvenor-residence-3-bedrooms-balcony",
+      "roomType": "The Grosvenor Residence (3 Bedrooms, Balcony)",
+      "maxOccupancy": 6,
+      "beds": "3 king beds in 3 separate bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "3 king beds in 3 separate bedrooms",
+      "description": "About 1,770 sq ft (164 m²). Kitchen: Kitchen, microwave, mini-fridge.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

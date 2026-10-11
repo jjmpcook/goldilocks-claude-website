@@ -1,0 +1,99 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-ueno-north",
+    "name": "MIMARU Tokyo Ueno North",
+    "neighborhood": "Ueno",
+    "description": "The first MIMARU, opened in 2018, a short walk from Ueno Station. The lobby is roomy enough for a big group to regroup, and three family apartments sleep six in real beds.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/ueno-north",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "7-14-4 Ueno, Taito-ku, Tokyo 110-0005"
+  },
+  "roomOptions": [
+    {
+      "slug": "superior-family-apartment-for-6",
+      "roomType": "Superior Family Apartment for 6",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 52 m² (560 sq ft). Full kitchen and dining area. Studio layout. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "premium-family-apartment",
+      "roomType": "Premium Family Apartment",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 50 m² (538 sq ft). Full kitchen and dining area. Counter kitchen. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "premium-japanese-apartment",
+      "roomType": "Premium Japanese Apartment",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 51 m² (549 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-north/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/hotel.jpg",
+      "altText": "MIMARU Tokyo Ueno North: the hotel",
+      "caption": "The lobby, the first MIMARU in Tokyo",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-family-apartment.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-family-apartment.jpg",
+      "altText": "MIMARU Tokyo Ueno North: the Premium Family Apartment",
+      "caption": "Premium Family Apartment: 4 single beds plus 1 bunk bed",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-japanese-apartment.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-japanese-apartment.jpg",
+      "altText": "MIMARU Tokyo Ueno North: the Premium Japanese Apartment",
+      "caption": "Premium Japanese Apartment: 4 single beds plus 1 bunk bed",
+      "roomOptionSlug": "premium-japanese-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-superior-family-apartment-for-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-superior-family-apartment-for-6.jpg",
+      "altText": "MIMARU Tokyo Ueno North: the Superior Family Apartment for 6",
+      "caption": "Superior Family Apartment for 6: 4 single beds plus 1 bunk bed",
+      "roomOptionSlug": "superior-family-apartment-for-6",
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

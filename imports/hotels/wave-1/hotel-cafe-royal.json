@@ -1,0 +1,96 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "hotel-cafe-royal",
+    "name": "Hotel Café Royal",
+    "neighborhood": "Piccadilly / Regent Street (Mayfair-Soho)",
+    "description": null,
+    "bookingUrl": "https://www.hotelcaferoyal.com/accommodation/three-bedroom-dome-penthouse/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-dome-penthouse",
+      "roomType": "Three Bedroom Dome Penthouse",
+      "maxOccupancy": 8,
+      "beds": "3 bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "3 bedrooms",
+      "description": "About 3,143 sq ft (292 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-cafe-royal/hotel.jpg",
+      "storagePath": "hotels/hotel-cafe-royal/hotel.jpg",
+      "altText": "Hotel Café Royal: the hotel",
+      "caption": "The curved Regent Street facade at Piccadilly Circus",
+      "credit": "Photo courtesy of Hotel Café Royal",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-cafe-royal/hotel-2.jpg",
+      "storagePath": "hotels/hotel-cafe-royal/hotel-2.jpg",
+      "altText": "Hotel Café Royal: the hotel",
+      "caption": "The Akasha spa pool",
+      "credit": "Photo courtesy of Hotel Café Royal",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-cafe-royal/hotel-3.jpg",
+      "storagePath": "hotels/hotel-cafe-royal/hotel-3.jpg",
+      "altText": "Hotel Café Royal: the hotel",
+      "caption": "The lobby",
+      "credit": "Photo courtesy of Hotel Café Royal",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-cafe-royal/room-three-bedroom-dome-penthouse.jpg",
+      "storagePath": "hotels/hotel-cafe-royal/room-three-bedroom-dome-penthouse.jpg",
+      "altText": "Hotel Café Royal: the Three Bedroom Dome Penthouse",
+      "caption": "Dome Penthouse: the living and dining room",
+      "credit": "Photo courtesy of Hotel Café Royal",
+      "roomOptionSlug": "three-bedroom-dome-penthouse",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-cafe-royal/room-three-bedroom-dome-penthouse-2.jpg",
+      "storagePath": "hotels/hotel-cafe-royal/room-three-bedroom-dome-penthouse-2.jpg",
+      "altText": "Hotel Café Royal: the Three Bedroom Dome Penthouse",
+      "caption": "Dome Penthouse: the private roof terrace",
+      "credit": "Photo courtesy of Hotel Café Royal",
+      "roomOptionSlug": "three-bedroom-dome-penthouse",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-cafe-royal/room-three-bedroom-dome-penthouse-3.jpg",
+      "storagePath": "hotels/hotel-cafe-royal/room-three-bedroom-dome-penthouse-3.jpg",
+      "altText": "Hotel Café Royal: the Three Bedroom Dome Penthouse",
+      "caption": "Dome Penthouse: one of the three bedrooms",
+      "credit": "Photo courtesy of Hotel Café Royal",
+      "roomOptionSlug": "three-bedroom-dome-penthouse",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ]
+}

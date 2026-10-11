@@ -1,0 +1,88 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-hatchobori",
+    "name": "MIMARU Tokyo Hatchobori",
+    "neighborhood": "Hatchobori",
+    "description": "Steps from Hatchobori Station, with the same easy train ride to Tokyo Disney Resort. Choose a six-person apartment, Western or Japanese style, or connecting apartments for eight.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/hatchobori",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "3-8-8 Nihombashi Kayaba-cho, Chuo-ku, Tokyo 103-0025"
+  },
+  "roomOptions": [
+    {
+      "slug": "connecting-family-apartment",
+      "roomType": "Connecting Family Apartment",
+      "maxOccupancy": 8,
+      "beds": "4 single beds + 2 bunk beds",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "4 single beds + 2 bunk beds",
+      "description": "About 76 m² (818 sq ft). Full kitchen and dining area. Two apartments joined by a connecting door. Also fits up to 4 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "superior-apartment-for-6",
+      "roomType": "Superior Apartment for 6",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 58 m² (624 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "superior-japanese-apartment-for-6",
+      "roomType": "Superior Japanese Apartment for 6",
+      "maxOccupancy": 6,
+      "beds": "2 single beds + 2 futons + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 2 futons + 1 bunk bed",
+      "description": "About 54 m² (581 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-hatchobori/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-hatchobori/hotel.jpg",
+      "altText": "MIMARU Tokyo Hatchobori: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-hatchobori/room-superior-apartment-for-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-hatchobori/room-superior-apartment-for-6.jpg",
+      "altText": "MIMARU Tokyo Hatchobori: the Connecting Family Apartment",
+      "caption": "Connecting Family Apartment: 4 single beds plus 2 bunk beds",
+      "roomOptionSlug": "connecting-family-apartment",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-hatchobori/room-superior-japanese-apartment-for-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-hatchobori/room-superior-japanese-apartment-for-6.jpg",
+      "altText": "MIMARU Tokyo Hatchobori: the Connecting Family Apartment",
+      "caption": "Connecting Family Apartment: 4 single beds plus 2 bunk beds",
+      "roomOptionSlug": "connecting-family-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

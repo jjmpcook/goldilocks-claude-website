@@ -1,0 +1,53 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-suites-tokyo-nihombashi",
+    "name": "MIMARU SUITES Tokyo Nihombashi",
+    "neighborhood": "Nihonbashi (Ningyocho)",
+    "description": "An all-suite MIMARU two minutes from Ningyocho Station, in a quiet, old-Tokyo pocket of Nihonbashi. The Family Suite's king-size bunk sleeps four in one bedroom, which kids love, with a full kitchen and laundry in the room.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/suites-tokyo-nihombashi",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "2-10-9 Nihombashi Horidome-cho, Chuo-ku, Tokyo 103-0012"
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-family-suite",
+      "roomType": "Two-Bedroom Family Suite",
+      "maxOccupancy": 6,
+      "beds": "2 single beds + 2 loft beds + 2 futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 2 loft beds + 2 futons",
+      "description": "About 58 m² (624 sq ft). 2 bedrooms. Full kitchen and dining area. One bedroom has a king-size bunk for 4; 2 toilets; washer-dryer. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-tokyo-nihombashi/hotel.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-nihombashi/hotel.jpg",
+      "altText": "MIMARU SUITES Tokyo Nihombashi: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-suites-tokyo-nihombashi/room-two-bedroom-family-suite.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-nihombashi/room-two-bedroom-family-suite.jpg",
+      "altText": "MIMARU SUITES Tokyo Nihombashi: the Two-Bedroom Family Suite",
+      "caption": "Two-Bedroom Family Suite: 2 single beds plus 2 loft beds plus 2 futons",
+      "roomOptionSlug": "two-bedroom-family-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

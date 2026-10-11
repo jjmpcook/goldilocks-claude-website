@@ -1,0 +1,88 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "pavillon-de-la-reine",
+    "name": "Pavillon de la Reine",
+    "neighborhood": "Le Marais (Place des Vosges)",
+    "description": null,
+    "bookingUrl": "https://en.pavillon-de-la-reine.com/chambres/appartement-familial",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJowDQ3_9x5kcRTtwZxXwH_kQ",
+    "address": "28, place des Vosges, 75003 Paris - FRANCE",
+    "phoneNumber": "01 40 29 19 19"
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suites",
+      "roomType": "Family Suites",
+      "maxOccupancy": 5,
+      "beds": "Two connecting bedrooms with double beds (exact setup varies by suite)",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two connecting bedrooms with double beds (exact setup varies by suite)",
+      "description": "Inter-connecting rooms and suites for families, 55 to 60 m² (about 590 to 650 sq ft). The hotel has three of them.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/pavillon-de-la-reine/hotel.jpg",
+      "storagePath": "hotels/pavillon-de-la-reine/hotel.jpg",
+      "altText": "Pavillon de la Reine: the hotel",
+      "caption": "The ivy-covered courtyard, set back from Place des Vosges",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Pavillon de la Reine"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/pavillon-de-la-reine/hotel-2.jpg",
+      "storagePath": "hotels/pavillon-de-la-reine/hotel-2.jpg",
+      "altText": "Pavillon de la Reine: the hotel",
+      "caption": "The gated entrance from the arcades of Place des Vosges",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Pavillon de la Reine"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/pavillon-de-la-reine/room-family-suites.jpg",
+      "storagePath": "hotels/pavillon-de-la-reine/room-family-suites.jpg",
+      "altText": "Pavillon de la Reine: the Family Suites",
+      "caption": "Family suite: the sitting room, with a bedroom through the door",
+      "roomOptionSlug": "family-suites",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Pavillon de la Reine"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/pavillon-de-la-reine/room-family-suites-2.jpg",
+      "storagePath": "hotels/pavillon-de-la-reine/room-family-suites-2.jpg",
+      "altText": "Pavillon de la Reine: the Family Suites",
+      "caption": "One of the bedrooms, with a double bed",
+      "roomOptionSlug": "family-suites",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Pavillon de la Reine"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/pavillon-de-la-reine/room-family-suites-3.jpg",
+      "storagePath": "hotels/pavillon-de-la-reine/room-family-suites-3.jpg",
+      "altText": "Pavillon de la Reine: the Family Suites",
+      "caption": "Room to spread out: the lounge corner",
+      "roomOptionSlug": "family-suites",
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Pavillon de la Reine"
+    }
+  ]
+}

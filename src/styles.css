@@ -1,32 +1,30 @@
 @import "tailwindcss" source(none);
-@source "../src";
 @import "tw-animate-css";
+@import "./styles/tokens.css";
+@source "../src";
 
 @custom-variant dark (&:is(.dark *));
 
 /*
  * Goldilocks List design system.
  *
- * Palette hierarchy (deliberate, never even):
- *   warm ivory  — dominant background
- *   chocolate / charcoal — authority, structure, text
- *   steel       — secondary authority
- *   goldenrod   — warm editorial accent (dividers, labels)
- *   blush       — occasional soft panel
- *   ember       — selective emphasis only
+ * The canonical brand values live in ./styles/tokens.css. The aliases below
+ * keep the existing Tailwind component vocabulary working while the site uses
+ * the new Fraunces / EB Garamond / Montserrat system.
  */
 
 @theme inline {
-  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
-  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: Fraunces, Georgia, serif;
+  --font-serif: "EB Garamond", Garamond, Georgia, serif;
+  --font-sans: Montserrat, system-ui, sans-serif;
 
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
-  --radius-3xl: calc(var(--radius) + 12px);
-  --radius-4xl: calc(var(--radius) + 16px);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 20px;
+  --radius-xl: 20px;
+  --radius-2xl: 20px;
+  --radius-3xl: 20px;
+  --radius-4xl: 20px;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -60,55 +58,55 @@
 }
 
 :root {
-  --radius: 0.125rem;
+  --radius: var(--radius-md);
 
-  --ivory: oklch(0.962 0.008 85);
-  --chocolate: oklch(0.263 0.023 70);
-  --charcoal: oklch(0.264 0.008 20);
-  --steel: oklch(0.362 0.037 235);
-  --goldenrod: oklch(0.727 0.144 78);
-  --blush: oklch(0.906 0.036 350);
-  --ember: oklch(0.63 0.243 33);
+  --ivory: var(--surface);
+  --chocolate: var(--espresso);
+  --charcoal: var(--ink);
+  --steel: var(--ink-muted);
+  --goldenrod: var(--gold);
+  --ember: var(--orange);
 
-  --background: var(--ivory);
-  --foreground: var(--charcoal);
-  --card: oklch(0.982 0.005 85);
-  --card-foreground: var(--charcoal);
-  --popover: var(--ivory);
-  --popover-foreground: var(--charcoal);
-  --primary: var(--chocolate);
-  --primary-foreground: var(--ivory);
+  --background: var(--surface);
+  --foreground: var(--ink);
+  --card: var(--surface-raised);
+  --card-foreground: var(--ink);
+  --popover: var(--surface-raised);
+  --popover-foreground: var(--ink);
+  --primary: var(--espresso);
+  --primary-foreground: var(--surface);
   --secondary: var(--blush);
-  --secondary-foreground: var(--chocolate);
-  --muted: oklch(0.93 0.008 85);
-  --muted-foreground: oklch(0.5 0.014 70);
-  --accent: var(--goldenrod);
-  --accent-foreground: var(--chocolate);
-  --destructive: var(--ember);
-  --destructive-foreground: var(--ivory);
-  --border: oklch(0.87 0.011 80);
-  --input: oklch(0.87 0.011 80);
-  --ring: var(--goldenrod);
+  --secondary-foreground: var(--ink);
+  --muted: color-mix(in oklab, var(--surface) 84%, var(--line));
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--gold);
+  --accent-foreground: var(--espresso);
+  --destructive: var(--orange-deep);
+  --destructive-foreground: var(--on-orange);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--gold-deep);
 }
 
-.dark {
-  --background: var(--chocolate);
-  --foreground: var(--ivory);
-  --card: oklch(0.22 0.02 70);
-  --card-foreground: var(--ivory);
-  --popover: oklch(0.22 0.02 70);
-  --popover-foreground: var(--ivory);
-  --primary: var(--ivory);
-  --primary-foreground: var(--chocolate);
-  --secondary: oklch(0.32 0.024 70);
-  --secondary-foreground: var(--ivory);
-  --muted: oklch(0.32 0.024 70);
-  --muted-foreground: oklch(0.74 0.014 80);
-  --accent: var(--goldenrod);
-  --accent-foreground: var(--chocolate);
-  --border: oklch(1 0 0 / 12%);
-  --input: oklch(1 0 0 / 16%);
-  --ring: var(--goldenrod);
+.dark,
+[data-theme="dark"] {
+  --background: var(--surface);
+  --foreground: var(--ink);
+  --card: var(--surface-raised);
+  --card-foreground: var(--ink);
+  --popover: var(--surface-raised);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--surface);
+  --secondary: var(--blush);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-raised);
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--gold);
+  --accent-foreground: var(--surface);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--gold);
 }
 
 @layer base {
@@ -118,33 +116,105 @@
 
   html {
     -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
   }
 
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
-    font-family: var(--font-sans);
+    font-family: var(--font-serif);
     font-feature-settings: "kern", "liga";
+    font-size: var(--font-size-body);
+    line-height: 1.6;
   }
 
   h1,
   h2,
   h3 {
-    font-family: var(--font-serif);
+    font-family: var(--font-display);
     font-weight: 400;
   }
 }
 
+.wes h1,
+.wes h2,
+.wes h3 {
+  color: var(--ink);
+  text-transform: none;
+  text-wrap: balance;
+}
+
+.wes h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  line-height: 1.08;
+  font-weight: 400;
+}
+
+.wes h2 {
+  font-size: clamp(2rem, 3.5vw, 2.5rem);
+  line-height: 1.12;
+  font-weight: 400;
+}
+
+.wes h3 {
+  font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.wes p:not(.eyebrow):not(.gl-caption) {
+  font-size: var(--font-size-body);
+  line-height: 1.6;
+}
+
+.wes p.text-sm,
+.wes p.text-xs,
+.wes figcaption,
+.wes small {
+  font-size: var(--font-size-secondary);
+  line-height: 1.6;
+}
+
+p.text-sm,
+p.text-xs,
+figcaption,
+small {
+  font-size: var(--font-size-secondary);
+  line-height: 1.6;
+}
+
+.wes .text-sm:not(.uppercase):not(.eyebrow),
+.wes .text-xs:not(.uppercase):not(.eyebrow) {
+  font-size: var(--font-size-secondary);
+}
+
+.wes .eyebrow,
+.wes .gl-section-label,
+.wes .gl-caption {
+  color: var(--gold-deep);
+}
+
+.wes .eyebrow,
+.wes .gl-section-label {
+  font-size: var(--font-size-eyebrow);
+}
+
+.wes .eyebrow.text-ivory,
+.wes .gl-caption.text-ivory {
+  color: var(--surface);
+}
+
 @utility eyebrow {
   font-family: var(--font-sans);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
+  font-size: var(--font-size-eyebrow);
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
 }
 
 @utility display {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-weight: 400;
   line-height: 0.95;
   letter-spacing: -0.015em;
@@ -162,20 +232,148 @@
  * opt in (currently /plan).
  */
 .wes {
-  --mint: oklch(0.885 0.062 165);
-  --mustard: oklch(0.833 0.129 88);
-  --coral: oklch(0.772 0.128 30);
-  --sky: oklch(0.869 0.052 220);
-  --cream: #f3e5dc;
-  --sand: #f3e5dc;
+  --mint: var(--surface);
+  --mustard: var(--gold);
+  --coral: var(--orange);
+  --coral-ink: var(--gold-deep);
+  --goldenrod-ink: var(--gold-deep);
+  --sky: var(--surface);
+  --cream: var(--surface);
+  --sand: var(--surface);
+}
+
+.section-pad {
+  padding-block: var(--section-space-mobile);
+}
+
+.primary-cta,
+.secondary-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  padding: var(--space-4) var(--space-8);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.primary-cta {
+  background-color: var(--orange-deep);
+  color: var(--on-orange);
+}
+
+.primary-cta:hover {
+  background-color: color-mix(in oklab, var(--orange-deep) 88%, var(--ink));
+  transform: translateY(-1px);
+}
+
+.secondary-cta {
+  border: 1px solid var(--espresso);
+  background-color: transparent;
+  color: var(--espresso);
+}
+
+.secondary-cta:hover {
+  background-color: var(--espresso);
+  color: var(--surface);
+}
+
+.gl-pullquote,
+.gl-pullquote .gl-body {
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: clamp(1.375rem, 2.5vw, 1.75rem);
+  font-style: italic;
+  line-height: 1.4;
+}
+
+/*
+ * Shared editorial image treatments. Keep the artwork itself square and
+ * shadow-free; only technical floor plans receive a quiet document edge.
+ */
+.gl-photo,
+.gl-floor-plan,
+.gl-city-poster {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.gl-photo,
+.gl-city-poster {
+  border: 0;
+}
+
+.gl-floor-plan {
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  background: var(--surface-raised);
+}
+
+.home-hero-image {
+  object-position: 0% 50%;
+}
+
+.home-hero-overlay {
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgba(31, 31, 31, 0.7) 0%,
+    transparent 65%
+  );
+}
+
+.home-hero-copy {
+  color: var(--surface);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 767px) {
+  .home-hero-title {
+    font-size: clamp(2rem, 9vw, 2.25rem);
+  }
+}
+
+@media (min-width: 768px) {
+  .home-hero-image {
+    object-position: 0% 50%;
+  }
+
+  .home-hero-overlay {
+    background: linear-gradient(
+      to right,
+      rgba(31, 31, 31, 0.6) 0%,
+      rgba(31, 31, 31, 0.35) 40%,
+      transparent 70%
+    );
+  }
+}
+
+@media (min-width: 1024px) {
+  .home-hero-image {
+    object-position: 18% 50%;
+  }
+}
+
+.site-footer,
+.site-footer p,
+.site-footer .eyebrow,
+.site-footer .gl-caption {
+  color: var(--surface);
 }
 
 @utility poster {
-  font-family: "Anton", "Work Sans", ui-sans-serif, sans-serif;
+  font-family: var(--font-display);
   font-weight: 400;
-  line-height: 0.88;
-  letter-spacing: 0.005em;
-  text-transform: uppercase;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
 }
 
 @utility bg-mint {
@@ -203,7 +401,7 @@
 }
 
 @utility text-coral {
-  color: var(--coral);
+  color: var(--coral-ink);
 }
 
 @utility text-mint {
@@ -212,6 +410,10 @@
 
 @utility text-mustard {
   color: var(--mustard);
+}
+
+@utility text-goldenrod-ink {
+  color: var(--goldenrod-ink);
 }
 
 @utility border-coral {
@@ -225,85 +427,71 @@
   isolation: isolate;
 }
 
-.hero-drive-wordmark {
-  position: absolute;
-  top: 43%;
-  left: 50%;
-  z-index: 0;
-  width: min(104vw, 122rem);
-  max-width: none;
-  height: auto;
-  pointer-events: none;
-  user-select: none;
-  transform: translate3d(-50%, -50%, 0);
-}
-
-.hero-drive-vehicle {
-  --hero-drive-through-scale: 32;
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 1;
-  width: clamp(32rem, 62vw, 80rem);
-  max-width: none;
-  height: auto;
-  pointer-events: none;
-  transform-origin: 70.2% 27.3%;
-  will-change: transform, opacity;
-  animation: hero-cart-drive 20s linear 0.15s infinite both;
-}
-
 .hero-drive-copy {
-  border: 1px solid color-mix(in oklab, white 42%, transparent);
-  background: color-mix(in oklab, var(--mint) 86%, transparent);
-  box-shadow: 0 16px 50px color-mix(in oklab, var(--chocolate) 8%, transparent);
+  border: 1px solid color-mix(in oklab, var(--line) 82%, transparent);
+  border-radius: var(--radius-lg);
+  background: color-mix(in oklab, var(--blush) 86%, transparent);
+  box-shadow: 0 16px 50px color-mix(in oklab, var(--espresso) 8%, transparent);
   backdrop-filter: blur(7px);
   -webkit-backdrop-filter: blur(7px);
 }
 
-@keyframes hero-cart-drive {
-  0% {
-    opacity: 1;
-    transform: translate3d(calc(115vw - 70.2%), calc(-6vh - 27.3%), 0) scale(0.08)
-      rotate(-0.4deg);
-    animation-timing-function: linear;
-  }
+.site-header-panel {
+  border-color: color-mix(in oklab, var(--line) 72%, transparent);
+  background: color-mix(in oklab, var(--surface) 82%, transparent);
+  box-shadow: 0 10px 30px color-mix(in oklab, var(--espresso) 7%, transparent);
+}
 
-  45% {
-    opacity: 1;
-    transform: translate3d(calc(50vw - 70.2%), calc(50vh - 27.3%), 0) scale(1)
-      rotate(-1.2deg);
-    animation-timing-function: cubic-bezier(0.3, 0.35, 0.5, 1);
-  }
+.site-header-panel-scrolled {
+  background: color-mix(in oklab, var(--surface) 91%, transparent);
+  box-shadow: 0 14px 34px color-mix(in oklab, var(--espresso) 11%, transparent);
+}
 
-  88% {
-    opacity: 1;
-    transform: translate3d(calc(50vw - 70.2%), calc(50vh - 27.3%), 0)
-      scale(var(--hero-drive-through-scale)) rotate(-1.2deg);
-    animation-timing-function: linear;
-  }
+.site-header-menu {
+  border-color: var(--line);
+  background: color-mix(in oklab, var(--surface-raised) 95%, transparent);
+  box-shadow: 0 14px 30px color-mix(in oklab, var(--espresso) 14%, transparent);
+}
 
-  90%,
-  100% {
-    opacity: 0;
-    transform: translate3d(calc(50vw - 70.2%), calc(50vh - 27.3%), 0)
-      scale(var(--hero-drive-through-scale)) rotate(-1.2deg);
-  }
+.city-sketch {
+  display: block;
+  background-color: var(--espresso);
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.uppercase {
+  font-family: var(--font-sans);
 }
 
 @media (max-width: 640px) {
-  .hero-drive-wordmark {
-    top: 38%;
-    width: 112vw;
+  body {
+    font-size: var(--font-size-body-mobile);
   }
 
-  .hero-drive-vehicle {
-    --hero-drive-through-scale: 64;
-    width: 105vw;
+  .wes p:not(.eyebrow):not(.gl-caption) {
+    font-size: var(--font-size-body-mobile);
+  }
+
+  .wes p.text-sm,
+  .wes p.text-xs,
+  .wes figcaption,
+  .wes small {
+    font-size: var(--font-size-secondary);
   }
 
   .hero-drive-copy {
-    background: color-mix(in oklab, var(--mint) 91%, transparent);
+    background: color-mix(in oklab, var(--blush) 91%, transparent);
+  }
+}
+
+@media (min-width: 768px) {
+  .section-pad {
+    padding-block: var(--section-space-desktop);
   }
 }
 
@@ -312,10 +500,12 @@
     scroll-behavior: auto;
   }
 
-  .hero-drive-vehicle {
-    width: min(94vw, 70rem);
-    opacity: 1;
-    animation: none;
-    transform: translate3d(5vw, 13vh, 0) scale(0.88);
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }

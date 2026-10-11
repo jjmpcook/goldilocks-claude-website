@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "maison-delano-paris",
+    "name": "Maison Delano Paris",
+    "neighborhood": "8th arrondissement",
+    "description": null,
+    "bookingUrl": "https://delanohotels.com/paris/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "presidential-suite",
+      "roomType": "Presidential Suite",
+      "maxOccupancy": 6,
+      "beds": "2 bedrooms, double or twin beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 bedrooms, double or twin beds",
+      "description": "About 2,044 sq ft (190 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

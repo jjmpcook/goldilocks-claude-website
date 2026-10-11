@@ -1,0 +1,74 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-milestone-hotel-and-residences",
+    "name": "The Milestone Hotel and Residences",
+    "neighborhood": "Kensington",
+    "description": null,
+    "bookingUrl": "https://milestonehotel.com/residences/kensington-palace",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "kensington-palace-residence-3-bedroom",
+      "roomType": "Kensington Palace Residence (3-bedroom)",
+      "maxOccupancy": 6,
+      "beds": "2 master bedrooms with ensuites + self-contained downstairs studio bedroom with own bathroom; lounge has room for rollaway beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 master bedrooms with ensuites + self-contained downstairs studio bedroom with own bathroom; lounge has room for rollaway beds",
+      "description": "About 1,179 sq ft (110 m²). Kitchen: Fully equipped kitchen: dishwasher, microwave, oven, electric stove; 2 kitchenettes.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel.jpg",
+      "altText": "The Milestone Hotel and Residences: the hotel",
+      "caption": "The Milestone, across from Kensington Gardens",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-2.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-2.jpg",
+      "altText": "The Milestone Hotel and Residences: the hotel",
+      "caption": "The Park Lounge",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-3.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-3.jpg",
+      "altText": "The Milestone Hotel and Residences: the hotel",
+      "caption": "The Stables Bar",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-milestone-hotel-and-residences/room-kensington-palace-residence-3-bedroom.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/room-kensington-palace-residence-3-bedroom.jpg",
+      "altText": "The Milestone Hotel and Residences: the Kensington Palace Residence (3-bedroom)",
+      "caption": "Kensington Palace Residence: the living room",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": "kensington-palace-residence-3-bedroom",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ]
+}

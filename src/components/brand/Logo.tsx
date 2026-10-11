@@ -1,4 +1,4 @@
-import logoUrl from "@/assets/goldilocks-logo.png";
+import logoUrl from "@/assets/Goldilocks_travel_logo_transparent.png";
 import { cn } from "@/lib/utils";
 
 /**
@@ -14,16 +14,17 @@ export function Logo({
   tone?: "color" | "ivory";
 }) {
   return (
-    <img
-      src={logoUrl}
-      alt="Goldilocks List"
-      width={1000}
-      height={1000}
-      className={cn(
-        "h-auto w-full object-contain",
-        tone === "ivory" && "brightness-0 invert opacity-90",
-        className,
-      )}
-    />
+    <span className={cn("relative block aspect-[2.5/1] w-full overflow-hidden", className)}>
+      <img
+        src={logoUrl}
+        alt="Goldilocks List"
+        width={1050}
+        height={600}
+        className={cn(
+          "absolute top-[-8%] left-[-32.7%] h-auto w-[170%] max-w-none",
+          tone === "ivory" && "brightness-0 invert opacity-90",
+        )}
+      />
+    </span>
   );
 }

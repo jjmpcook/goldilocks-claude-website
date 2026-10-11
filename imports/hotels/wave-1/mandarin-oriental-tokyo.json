@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mandarin-oriental-tokyo",
+    "name": "Mandarin Oriental Tokyo",
+    "neighborhood": "Nihonbashi",
+    "description": null,
+    "bookingUrl": "https://www.mandarinoriental.com/en/tokyo/nihonbashi/stay/two-bedroom-mandarin-corner-suite",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJ281VfFWJGGARYaR_hmZuo0I",
+    "address": "2-1-1 Nihonbashi Muromachi, Chuo-ku , Tokyo, 103-8328, Japan",
+    "phoneNumber": "03-3270-8800"
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-mandarin-corner-suite",
+      "roomType": "Two-Bedroom Mandarin Corner Suite",
+      "maxOccupancy": 5,
+      "beds": "King/Twins",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "King/Twins",
+      "description": "About 1,615 sq ft (150 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

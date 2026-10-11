@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "daiwa-roynet-hotel-ginza-premier",
+    "name": "Daiwa Roynet Hotel Ginza PREMIER",
+    "neighborhood": "Ginza 1-chome (Chuo-ku)",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "fourth-room-5-person-use",
+      "roomType": "Fourth Room (5-person use)",
+      "maxOccupancy": 5,
+      "beds": "2 Double + 2 Single",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 Double + 2 Single",
+      "description": "About 775 sq ft (72 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

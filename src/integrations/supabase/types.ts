@@ -149,6 +149,7 @@ export type Database = {
         Row: {
           alt_text: string;
           caption: string | null;
+          credit: string | null;
           created_at: string;
           hotel_id: string;
           id: string;
@@ -163,6 +164,7 @@ export type Database = {
         Insert: {
           alt_text: string;
           caption?: string | null;
+          credit?: string | null;
           created_at?: string;
           hotel_id: string;
           id?: string;
@@ -177,6 +179,7 @@ export type Database = {
         Update: {
           alt_text?: string;
           caption?: string | null;
+          credit?: string | null;
           created_at?: string;
           hotel_id?: string;
           id?: string;
@@ -230,6 +233,7 @@ export type Database = {
           neighborhood: string;
           phone_number: string | null;
           place_id: string | null;
+          price_level: number | null;
           price_max: number | null;
           price_min: number | null;
           property_name: string;
@@ -271,6 +275,7 @@ export type Database = {
           neighborhood: string;
           phone_number?: string | null;
           place_id?: string | null;
+          price_level?: number | null;
           price_max?: number | null;
           price_min?: number | null;
           property_name: string;
@@ -312,6 +317,7 @@ export type Database = {
           neighborhood?: string;
           phone_number?: string | null;
           place_id?: string | null;
+          price_level?: number | null;
           price_max?: number | null;
           price_min?: number | null;
           property_name?: string;

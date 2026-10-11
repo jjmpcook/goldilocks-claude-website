@@ -1,0 +1,74 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "browns-hotel",
+    "name": "Brown's Hotel",
+    "neighborhood": "Mayfair",
+    "description": "London's oldest hotel, opened in 1837 on Albemarle Street, now run by Rocco Forte and steps from Green Park.",
+    "bookingUrl": "https://www.roccofortehotels.com/hotels-and-resorts/brown-s-hotel/accommodation/sir-paul-smith-suite/",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-11"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-paul-smith-grand-suite",
+      "roomType": "Three-Bedroom Paul Smith Grand Suite",
+      "maxOccupancy": 6,
+      "beds": "3 king beds (each can be twinned)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "3 king beds (each can be twinned)",
+      "description": "Three bedrooms designed by Sir Paul Smith, about 155 m² (1,668 sq ft). An extra bed is available for a child under 16.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/browns-hotel/hotel.jpg",
+      "storagePath": "hotels/browns-hotel/hotel.jpg",
+      "altText": "Brown's Hotel: the hotel",
+      "caption": "The Albemarle Street entrance",
+      "credit": "Photo courtesy of Brown's Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/browns-hotel/hotel-2.jpg",
+      "storagePath": "hotels/browns-hotel/hotel-2.jpg",
+      "altText": "Brown's Hotel: the hotel",
+      "caption": "The front hall",
+      "credit": "Photo courtesy of Brown's Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/browns-hotel/hotel-3.jpg",
+      "storagePath": "hotels/browns-hotel/hotel-3.jpg",
+      "altText": "Brown's Hotel: the hotel",
+      "caption": "The Donovan Bar",
+      "credit": "Photo courtesy of Brown's Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/browns-hotel/hotel-4.jpg",
+      "storagePath": "hotels/browns-hotel/hotel-4.jpg",
+      "altText": "Brown's Hotel: the hotel",
+      "caption": "The Kipling Suite",
+      "credit": "Photo courtesy of Brown's Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    }
+  ]
+}

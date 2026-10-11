@@ -1,0 +1,132 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "the-chancery-rosewood",
+    "name": "The Chancery Rosewood",
+    "neighborhood": "Mayfair",
+    "description": null,
+    "bookingUrl": "https://www.rosewoodhotels.com/en/the-chancery-rosewood",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 4,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-grand-premier-mews-suite",
+      "roomType": "Three-Bedroom Grand Premier Mews Suite",
+      "maxOccupancy": 7,
+      "beds": "2 king beds + 2 twin beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 king beds + 2 twin beds",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    },
+    {
+      "slug": "two-bedroom-london-suite",
+      "roomType": "Two-Bedroom London Suite",
+      "maxOccupancy": 6,
+      "beds": "1 king bed + 2 twin beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "1 king bed + 2 twin beds",
+      "description": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-09"
+    },
+    {
+      "slug": "two-bedroom-chancery-suite",
+      "roomType": "Two-Bedroom Chancery Suite",
+      "maxOccupancy": 6,
+      "beds": "2 twin beds + 1 king bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 twin beds + 1 king bed",
+      "description": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-09"
+    },
+    {
+      "slug": "elizabeth-house",
+      "roomType": "Elizabeth House",
+      "maxOccupancy": 5,
+      "beds": "2 twin beds + 1 king bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 twin beds + 1 king bed",
+      "description": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel.jpg",
+      "altText": "The Chancery Rosewood: the hotel",
+      "caption": "The landmark Eero Saarinen building on Grosvenor Square",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel-2.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel-2.jpg",
+      "altText": "The Chancery Rosewood: the hotel",
+      "caption": "The garden terrace",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel-3.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel-3.jpg",
+      "altText": "The Chancery Rosewood: the hotel",
+      "caption": "Serra restaurant",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel-4.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel-4.jpg",
+      "altText": "The Chancery Rosewood: the hotel",
+      "caption": "A suite living room with a balcony",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel-5.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel-5.jpg",
+      "altText": "The Chancery Rosewood: the hotel",
+      "caption": "A suite sitting area",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel-6.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel-6.jpg",
+      "altText": "The Chancery Rosewood: the hotel",
+      "caption": "A suite bedroom",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null
+    }
+  ]
+}

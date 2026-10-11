@@ -10,9 +10,16 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as BookRouteImport } from './routes/book'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as HotelRequestRouteImport } from './routes/hotel-request'
+import { Route as JournalRouteImport } from './routes/journal'
 import { Route as PlanRouteImport } from './routes/plan'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as DestinationsCityRouteImport } from './routes/destinations.$city'
+import { Route as JournalIndexRouteImport } from './routes/journal.index'
+import { Route as JournalSlugRouteImport } from './routes/journal.$slug'
 import { Route as StoriesSlugRouteImport } from './routes/stories.$slug'
 import { Route as DestinationsCityHotelRouteImport } from './routes/destinations.$city.$hotel'
 
@@ -21,9 +28,29 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BookRoute = BookRouteImport.update({
   id: '/book',
   path: '/book',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HotelRequestRoute = HotelRequestRouteImport.update({
+  id: '/hotel-request',
+  path: '/hotel-request',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JournalRoute = JournalRouteImport.update({
+  id: '/journal',
+  path: '/journal',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlanRoute = PlanRouteImport.update({
@@ -31,10 +58,25 @@ const PlanRoute = PlanRouteImport.update({
   path: '/plan',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DestinationsCityRoute = DestinationsCityRouteImport.update({
   id: '/destinations/$city',
   path: '/destinations/$city',
   getParentRoute: () => rootRouteImport,
+} as any)
+const JournalIndexRoute = JournalIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => JournalRoute,
+} as any)
+const JournalSlugRoute = JournalSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => JournalRoute,
 } as any)
 const StoriesSlugRoute = StoriesSlugRouteImport.update({
   id: '/stories/$slug',
@@ -49,60 +91,105 @@ const DestinationsCityHotelRoute = DestinationsCityHotelRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/book': typeof BookRoute
+  '/faq': typeof FaqRoute
+  '/hotel-request': typeof HotelRequestRoute
+  '/journal': typeof JournalRouteWithChildren
   '/plan': typeof PlanRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
+  '/journal/$slug': typeof JournalSlugRoute
   '/stories/$slug': typeof StoriesSlugRoute
+  '/journal/': typeof JournalIndexRoute
   '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/book': typeof BookRoute
+  '/faq': typeof FaqRoute
+  '/hotel-request': typeof HotelRequestRoute
   '/plan': typeof PlanRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
+  '/journal/$slug': typeof JournalSlugRoute
   '/stories/$slug': typeof StoriesSlugRoute
+  '/journal': typeof JournalIndexRoute
   '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/book': typeof BookRoute
+  '/faq': typeof FaqRoute
+  '/hotel-request': typeof HotelRequestRoute
+  '/journal': typeof JournalRouteWithChildren
   '/plan': typeof PlanRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
+  '/journal/$slug': typeof JournalSlugRoute
   '/stories/$slug': typeof StoriesSlugRoute
+  '/journal/': typeof JournalIndexRoute
   '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/about'
     | '/book'
+    | '/faq'
+    | '/hotel-request'
+    | '/journal'
     | '/plan'
+    | '/sitemap.xml'
     | '/destinations/$city'
+    | '/journal/$slug'
     | '/stories/$slug'
+    | '/journal/'
     | '/destinations/$city/$hotel'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/about'
     | '/book'
+    | '/faq'
+    | '/hotel-request'
     | '/plan'
+    | '/sitemap.xml'
     | '/destinations/$city'
+    | '/journal/$slug'
     | '/stories/$slug'
+    | '/journal'
     | '/destinations/$city/$hotel'
   id:
     | '__root__'
     | '/'
+    | '/about'
     | '/book'
+    | '/faq'
+    | '/hotel-request'
+    | '/journal'
     | '/plan'
+    | '/sitemap.xml'
     | '/destinations/$city'
+    | '/journal/$slug'
     | '/stories/$slug'
+    | '/journal/'
     | '/destinations/$city/$hotel'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
   BookRoute: typeof BookRoute
+  FaqRoute: typeof FaqRoute
+  HotelRequestRoute: typeof HotelRequestRoute
+  JournalRoute: typeof JournalRouteWithChildren
   PlanRoute: typeof PlanRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   DestinationsCityRoute: typeof DestinationsCityRouteWithChildren
   StoriesSlugRoute: typeof StoriesSlugRoute
 }
@@ -116,11 +203,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/book': {
       id: '/book'
       path: '/book'
       fullPath: '/book'
       preLoaderRoute: typeof BookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hotel-request': {
+      id: '/hotel-request'
+      path: '/hotel-request'
+      fullPath: '/hotel-request'
+      preLoaderRoute: typeof HotelRequestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journal': {
+      id: '/journal'
+      path: '/journal'
+      fullPath: '/journal'
+      preLoaderRoute: typeof JournalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/plan': {
@@ -130,12 +245,33 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlanRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/destinations/$city': {
       id: '/destinations/$city'
       path: '/destinations/$city'
       fullPath: '/destinations/$city'
       preLoaderRoute: typeof DestinationsCityRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/journal/': {
+      id: '/journal/'
+      path: '/'
+      fullPath: '/journal/'
+      preLoaderRoute: typeof JournalIndexRouteImport
+      parentRoute: typeof JournalRoute
+    }
+    '/journal/$slug': {
+      id: '/journal/$slug'
+      path: '/$slug'
+      fullPath: '/journal/$slug'
+      preLoaderRoute: typeof JournalSlugRouteImport
+      parentRoute: typeof JournalRoute
     }
     '/stories/$slug': {
       id: '/stories/$slug'
@@ -154,6 +290,19 @@ declare module '@tanstack/react-router' {
   }
 }
 
+interface JournalRouteChildren {
+  JournalSlugRoute: typeof JournalSlugRoute
+  JournalIndexRoute: typeof JournalIndexRoute
+}
+
+const JournalRouteChildren: JournalRouteChildren = {
+  JournalSlugRoute: JournalSlugRoute,
+  JournalIndexRoute: JournalIndexRoute,
+}
+
+const JournalRouteWithChildren =
+  JournalRoute._addFileChildren(JournalRouteChildren)
+
 interface DestinationsCityRouteChildren {
   DestinationsCityHotelRoute: typeof DestinationsCityHotelRoute
 }
@@ -167,8 +316,13 @@ const DestinationsCityRouteWithChildren =
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
   BookRoute: BookRoute,
+  FaqRoute: FaqRoute,
+  HotelRequestRoute: HotelRequestRoute,
+  JournalRoute: JournalRouteWithChildren,
   PlanRoute: PlanRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   DestinationsCityRoute: DestinationsCityRouteWithChildren,
   StoriesSlugRoute: StoriesSlugRoute,
 }

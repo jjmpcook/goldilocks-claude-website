@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "the-centurion-hotel-classic-akasaka",
+    "name": "The Centurion Hotel Classic Akasaka",
+    "neighborhood": "Akasaka, Minato-ku",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "penthouse-maisonette",
+      "roomType": "Penthouse Maisonette",
+      "maxOccupancy": 9,
+      "beds": "2 large twin beds, 1 twin bunk bed, 3 twin sofa beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 large twin beds, 1 twin bunk bed, 3 twin sofa beds",
+      "description": "About 731 sq ft (68 m²). Kitchen: Microwave, refrigerator, kitchenette in premium suites; in-room washing machine.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

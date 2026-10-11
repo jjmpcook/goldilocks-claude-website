@@ -1,0 +1,100 @@
+{
+  "hotel": {
+    "destinationSlug": "tokyo",
+    "slug": "mimaru-tokyo-ueno-okachimachi",
+    "name": "MIMARU Tokyo Ueno Okachimachi",
+    "neighborhood": "Ueno (Okachimachi)",
+    "description": "A four-minute walk from Okachimachi Station and the Ameyoko market street. Two 75 m² apartments sleep eight: a sushi-counter Premium Family Apartment and a Ninja Room designed with the Japan Ninja Council.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/ueno-okachimachi",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 1,
+    "lastVerifiedAt": "2026-10-10",
+    "address": "1-17-1 Ueno, Taito-ku, Tokyo 110-0005"
+  },
+  "roomOptions": [
+    {
+      "slug": "premium-family-apartment",
+      "roomType": "Premium Family Apartment",
+      "maxOccupancy": 8,
+      "beds": "6 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "6 single beds + 1 bunk bed",
+      "description": "About 75 m² (807 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "ninja-room",
+      "roomType": "Ninja Room",
+      "maxOccupancy": 8,
+      "beds": "6 single beds + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "6 single beds + 1 bunk bed",
+      "description": "About 75 m² (807 sq ft). Full kitchen and dining area. Ninja-themed concept room. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "one-bedroom-apartment",
+      "roomType": "One-Bedroom Apartment",
+      "maxOccupancy": 6,
+      "beds": "6 single beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "6 single beds",
+      "description": "About 64 m² (689 sq ft). 1 bedroom. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-10"
+    },
+    {
+      "slug": "japanese-apartment",
+      "roomType": "Japanese Apartment",
+      "maxOccupancy": 6,
+      "beds": "2 single beds + 2 futons + 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 2 futons + 1 bunk bed",
+      "description": "About 49 m² (527 sq ft). Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-10"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-okachimachi/hotel.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-okachimachi/hotel.jpg",
+      "altText": "MIMARU Tokyo Ueno Okachimachi: the hotel",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-okachimachi/room-ninja-room.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-okachimachi/room-ninja-room.jpg",
+      "altText": "MIMARU Tokyo Ueno Okachimachi: the Ninja Room",
+      "caption": "Ninja Room: 6 single beds plus 1 bunk bed",
+      "roomOptionSlug": "ninja-room",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-okachimachi/room-premium-family-apartment.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-okachimachi/room-premium-family-apartment.jpg",
+      "altText": "MIMARU Tokyo Ueno Okachimachi: the Premium Family Apartment",
+      "caption": "Premium Family Apartment: 6 single beds plus 1 bunk bed",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "hotel": {
+    "destinationSlug": "london",
+    "slug": "haymarket-hotel",
+    "name": "Haymarket Hotel",
+    "neighborhood": "St James's (Haymarket)",
+    "description": "A Firmdale hotel by Trafalgar Square and Theatreland, with an indoor pool. Its townhouse, in a landmark John Nash building designed by Kit Kemp, has its own private entrance and two to five bedrooms.",
+    "bookingUrl": "https://firmdalehotels.com/hotels/london/haymarket-hotel/townhouse",
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 3,
+    "lastVerifiedAt": "2026-10-11",
+    "address": "1 Suffolk Place, London SW1Y 4HX"
+  },
+  "roomOptions": [
+    {
+      "slug": "five-bedroom-townhouse",
+      "roomType": "Five Bedroom Townhouse",
+      "maxOccupancy": 10,
+      "beds": "5 bedrooms, each with a king bed or twin beds",
+      "bathrooms": 5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "5 bedrooms, each with a king bed or twin beds",
+      "description": "About 300 m² (3,229 sq ft), each bedroom with its own bathroom. The townhouse has its own private entrance, a drawing room, a dining room and a fully equipped kitchen, and can interconnect with other rooms for bigger groups. Sleeps two per bedroom.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    },
+    {
+      "slug": "four-bedroom-townhouse",
+      "roomType": "Four Bedroom Townhouse",
+      "maxOccupancy": 8,
+      "beds": "4 bedrooms, each with a king bed or twin beds",
+      "bathrooms": 4,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 bedrooms, each with a king bed or twin beds",
+      "description": "About 250 m² (2,691 sq ft), each bedroom with its own bathroom. The townhouse has its own private entrance, a drawing room, a dining room and a fully equipped kitchen, and can interconnect with other rooms for bigger groups. Sleeps two per bedroom.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 20
+    },
+    {
+      "slug": "three-bedroom-townhouse",
+      "roomType": "Three Bedroom Townhouse",
+      "maxOccupancy": 6,
+      "beds": "3 bedrooms, each with a king bed or twin beds",
+      "bathrooms": 3,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "3 bedrooms, each with a king bed or twin beds",
+      "description": "About 198 m² (2,131 sq ft), each bedroom with its own bathroom. The townhouse has its own private entrance, a drawing room, a dining room and a fully equipped kitchen, and can interconnect with other rooms for bigger groups. Sleeps two per bedroom.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 30
+    },
+    {
+      "slug": "two-bedroom-suffolk-suite",
+      "roomType": "Two Bedroom Suffolk Suite",
+      "maxOccupancy": 6,
+      "beds": "2 king beds (either can be made up as twins), plus a sofa bed in the drawing room",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the drawing room",
+      "description": "About 145 m² (1,555 sq ft), with a drawing room, kitchenette, dressing room and two bathrooms. The drawing room can be set up as a third bedroom with a sofa bed, and the suite can interconnect with other rooms for bigger groups. Sleeps up to 6: 4 adults and 2 children.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 40
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/haymarket-hotel/hotel.jpg",
+      "storagePath": "hotels/haymarket-hotel/hotel.jpg",
+      "altText": "Haymarket Hotel: the hotel",
+      "caption": "A drawing room",
+      "credit": "Photo courtesy of Haymarket Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/haymarket-hotel/hotel-2.jpg",
+      "storagePath": "hotels/haymarket-hotel/hotel-2.jpg",
+      "altText": "Haymarket Hotel: the hotel",
+      "caption": "The lounge",
+      "credit": "Photo courtesy of Haymarket Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/haymarket-hotel/hotel-3.jpg",
+      "storagePath": "hotels/haymarket-hotel/hotel-3.jpg",
+      "altText": "Haymarket Hotel: the hotel",
+      "caption": "A guest bedroom",
+      "credit": "Photo courtesy of Haymarket Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ]
+}

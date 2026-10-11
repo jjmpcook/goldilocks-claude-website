@@ -9,6 +9,29 @@ type ServerEntry = {
 
 let serverEntryPromise: Promise<ServerEntry> | undefined;
 
+function canonicalRedirect(request: Request): Response | null {
+  const url = new URL(request.url);
+  const hostname = url.hostname.toLowerCase();
+  const isPublicHostname =
+    hostname === "goldilockslist.com" || hostname === "www.goldilockslist.com";
+
+  if (!isPublicHostname || (url.protocol === "https:" && hostname === "goldilockslist.com")) {
+    return null;
+  }
+
+  url.protocol = "https:";
+  url.hostname = "goldilockslist.com";
+  url.port = "";
+
+  return new Response(null, {
+    status: 308,
+    headers: {
+      location: url.toString(),
+      "cache-control": "public, max-age=3600",
+    },
+  });
+}
+
 async function getServerEntry(): Promise<ServerEntry> {
   if (!serverEntryPromise) {
     serverEntryPromise = import("@tanstack/react-start/server-entry").then(
@@ -47,6 +70,9 @@ function isH3SwallowedErrorBody(body: string): boolean {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const redirect = canonicalRedirect(request);
+      if (redirect) return redirect;
+
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);

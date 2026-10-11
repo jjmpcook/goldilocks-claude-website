@@ -7,12 +7,24 @@ The public destination and hotel pages are server-rendered from four Supabase ta
 Row Level Security policies, and private `listing-media` Storage bucket are defined in
 `supabase/migrations/20260906120000_create_listings.sql`.
 
-Apply the migration to the linked project, upload the bundled listing artwork, and
-regenerate database types:
+The linked project already contains production data and the September 2026 security
+lockdown. Do not run `supabase db push` until the local and remote migration histories
+have been reconciled. In particular, confirm whether the changes represented by the
+two older local migrations are already present remotely before marking either version
+as applied. Never rerun their schema or seed statements just to make the history match.
+
+Before a future database change:
+
+1. Link the exact project and compare local migration versions with the remote history.
+2. Inspect the live schema and policies to confirm which older changes are already present.
+3. Repair history only for a version whose full effect is already present remotely.
+4. Put any real difference in a new forward-only migration.
+5. Review a dry run, preserve the `20260923090000` restrictions, and only then push.
+
+Media upload and type generation remain separate, deliberate steps:
 
 ```sh
 supabase link --project-ref hpbsnobtutllumdibfek
-supabase db push
 node --env-file=.env scripts/upload-listing-media.mjs
 npm run supabase:types
 ```
@@ -595,12 +607,9 @@ Supabase Hotels catalog by the homepage, destination pages, and `/book`. The
 site-publishing fields and initial editorial selections live in
 `supabase/migrations/20260904090000_add_site_publishing_fields.sql`.
 
-Apply migrations to the configured project with:
-
-```sh
-npx supabase link --project-ref hpbsnobtutllumdibfek
-npx supabase db push
-```
+Follow the migration-history reconciliation checklist at the top of this README before
+any future database push. The older local migrations must not be rerun blindly against
+the production project.
 
 Use the Supabase Table Editor to add or revise rows in `destinations`, `hotels`, and
 `rooms`. Enable `published_on_site` only after a record is ready for the public site;

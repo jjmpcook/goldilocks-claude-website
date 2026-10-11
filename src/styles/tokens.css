@@ -1,0 +1,148 @@
+/* Goldilocks List design tokens, exported from the Goldilocks List design system.
+   Import once at the app root (main.tsx: import "./styles/tokens.css").
+   Fraunces, EB Garamond and Montserrat load from Google Fonts (free, web-licensed).
+   Arastin is NOT loaded here: it is licensed for desktop use only. Use the logo and any Arastin accents as PNG images. */
+:root,
+[data-theme="light"] {
+  --surface: #f6f3ee;
+  --surface-raised: #ffffff;
+  --line: #e4ddd2;
+  --ink: #1f1f1f;
+  --ink-muted: #6b6257;
+  --espresso: #332b1f;
+  --gold: #d69b19;
+  --gold-deep: #8a6210;
+  --blush: #f4dae6;
+  --orange: #f53d00;
+  --orange-deep: #c43100;
+  --on-orange: #ffffff;
+}
+
+[data-theme="dark"] {
+  --surface: #1f1f1f;
+  --surface-raised: #332b1f;
+  --line: #4a4033;
+  --ink: #f6f3ee;
+  --ink-muted: #b8ac9c;
+  --espresso: #332b1f;
+  --gold: #d69b19;
+  --gold-deep: #d69b19;
+  --blush: #4a3340;
+  --orange: #f53d00;
+  --orange-deep: #ff6a33;
+  --on-orange: #1f1f1f;
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --section-space-mobile: calc(var(--space-12) + var(--space-4));
+  --section-space-desktop: calc(var(--space-12) * 2);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --font-display: Fraunces, Georgia, serif;
+  --font-serif: "EB Garamond", Garamond, Georgia, serif;
+  --font-sans: Montserrat, system-ui, sans-serif;
+  --font-size-body: 18px;
+  --font-size-body-mobile: 17px;
+  --font-size-secondary: 16px;
+  --font-size-eyebrow: 13px;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-serif);
+}
+
+/* Fraunces. Page titles and hero lines. */
+.gl-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  line-height: 1.08;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Fraunces. Section headings and hotel names on detail pages. */
+.gl-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.5rem);
+  line-height: 1.12;
+  font-weight: 400;
+}
+
+/* Fraunces Medium. Hotel names on cards. */
+.gl-heading-sm {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+/* Garamond Italic. Subtitles and subheads under a Fraunces heading. */
+.gl-subhead {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Garamond. All reading text. */
+.gl-body {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-body);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Garamond. Card descriptions and secondary text. */
+.gl-body-sm {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-secondary);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Garamond Italic, larger. Pull quotes from family stays. */
+.gl-quote {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  line-height: 1.35;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Montserrat, set in UPPERCASE with wide tracking. Section headers and eyebrows above headings. */
+.gl-section-label {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-eyebrow);
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Montserrat, uppercase. Captions, locations, metadata, badges. */
+.gl-caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .gl-body {
+    font-size: var(--font-size-body-mobile);
+  }
+}

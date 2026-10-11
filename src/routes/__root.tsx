@@ -9,14 +9,25 @@ import {
 } from "@tanstack/react-router";
 import { type ReactNode } from "react";
 
+import { BRAND_FONT_STYLESHEET } from "@/lib/fonts";
+import {
+  BRAND_LOGO_URL,
+  HOME_SOCIAL_IMAGE,
+  ORGANIZATION_DESCRIPTION,
+  SITE_NAME,
+  SITE_ORIGIN,
+  siteUrl,
+  socialImageMeta,
+} from "@/lib/seo";
+
 import appCss from "../styles.css?url";
 
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
+        <h1 className="gl-title text-foreground">404</h1>
+        <h2 className="gl-heading mt-4 text-foreground">Page not found</h2>
         <p className="mt-2 text-sm text-muted-foreground">
           The page you're looking for doesn't exist or has been moved.
         </p>
@@ -40,9 +51,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
-        </h1>
+        <h1 className="gl-title tracking-tight text-foreground">This page didn't load</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Something went wrong on our end. You can try refreshing or head back home.
         </p>
@@ -76,19 +85,35 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Goldilocks List" },
       {
         name: "description",
-        content:
-          "Beautiful, well-located hotels with rooms that actually fit a family of five.",
+        content: "Premium and luxury hotels with room configurations for families of five or more.",
       },
-      { name: "theme-color", content: "#f3e5dc" },
+      { property: "og:site_name", content: "Goldilocks List" },
+      { name: "twitter:card", content: "summary_large_image" },
+      ...socialImageMeta(HOME_SOCIAL_IMAGE),
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", type: "image/png", href: "/favicon.png" },
+      { rel: "icon", type: "image/png", href: "/brand/goldilocks-travel-logo.png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:ital,wght@0,300..600;1,300..500&family=Anton&display=swap",
+        href: BRAND_FONT_STYLESHEET,
+      },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "@id": `${SITE_ORIGIN}/#organization`,
+          name: SITE_NAME,
+          url: siteUrl(),
+          logo: BRAND_LOGO_URL,
+          description: ORGANIZATION_DESCRIPTION,
+          email: "justine.cook@fora.travel",
+        }),
       },
     ],
   }),

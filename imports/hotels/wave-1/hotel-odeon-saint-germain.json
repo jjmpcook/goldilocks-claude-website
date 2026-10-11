@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "hotel-odeon-saint-germain",
+    "name": "Hôtel Odéon Saint-Germain",
+    "neighborhood": "6th arrondissement (Saint-Germain-des-Prés)",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "priceLevel": 2,
+    "lastVerifiedAt": "2026-10-09"
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite",
+      "roomType": "Family Suite",
+      "maxOccupancy": 6,
+      "beds": "For 6: 2 Queens + 2 Singles, or 1 Queen + 4 Singles",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "For 6: 2 Queens + 2 Singles, or 1 Queen + 4 Singles",
+      "description": "About 377 sq ft (35 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-09"
+    }
+  ],
+  "media": []
+}

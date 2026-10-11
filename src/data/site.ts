@@ -5,18 +5,18 @@ import tokyoImg from "@/assets/city-tokyo.jpg";
 import parisIcon from "@/assets/paris-architectural-sketch-notext.jpg";
 import newYorkIcon from "@/assets/icon-new-york-v2.png";
 import londonIcon from "@/assets/icon-london-color-notext.png";
-import newYorkEditorial from "@/assets/new-york-editorial-color.jpg";
-import londonEditorial from "@/assets/london-editorial-color.jpg";
 import londonSketch from "@/assets/london-sketch-plaque.png";
-import sanFranciscoEditorial from "@/assets/san-francisco-editorial-color.jpg";
-import tokyoEditorial from "@/assets/tokyo-editorial-color.jpg";
 import parisSketch from "@/assets/paris-sketch-plaque.png";
 import newYorkSketch from "@/assets/new-york-sketch-plaque.png";
 import sanFranciscoSketch from "@/assets/san-francisco-sketch-plaque.png";
 import tokyoSketch from "@/assets/tokyo-sketch-plaque.png";
 import tokyoIcon from "@/assets/tokyo-architectural-sketch-notext.jpg";
 import sanFranciscoIcon from "@/assets/icon-sf-color.jpg";
-import parisEditorial from "@/assets/paris-editorial-color.jpg";
+import parisEditorial from "@/assets/paris-poster-brand.jpg";
+import newYorkPoster from "@/assets/new-york-poster-brand.jpg";
+import londonPoster from "@/assets/london-poster-brand.jpg";
+import sanFranciscoPoster from "@/assets/san-francisco-poster-brand.jpg";
+import tokyoPoster from "@/assets/tokyo-poster-brand.jpg";
 import storyOneImg from "@/assets/story-one.jpg";
 import storyTwoImg from "@/assets/story-two.jpg";
 import storyThreeImg from "@/assets/story-three.jpg";
@@ -62,7 +62,7 @@ export const destinations: Destination[] = [
     image: newYorkImg,
     homeImage: newYorkSketch,
     icon: newYorkIcon,
-    posterImage: newYorkEditorial,
+    posterImage: newYorkPoster,
     block: "bg-mustard",
     homeBlock: "bg-blush",
     note: "Two bathrooms is the whole game here. A few places manage it.",
@@ -76,7 +76,7 @@ export const destinations: Destination[] = [
     image: londonImg,
     homeImage: londonSketch,
     icon: londonIcon,
-    posterImage: londonEditorial,
+    posterImage: londonPoster,
     block: "bg-sky-pastel",
     homeBlock: "bg-mustard",
     note: "Georgian proportions, and the rare fifth bed that isn't a cot.",
@@ -90,7 +90,7 @@ export const destinations: Destination[] = [
     image: sanFranciscoImg,
     homeImage: sanFranciscoSketch,
     icon: sanFranciscoIcon,
-    posterImage: sanFranciscoEditorial,
+    posterImage: sanFranciscoPoster,
     block: "bg-blush",
     homeBlock: "bg-cream",
     note: "Hill-top suites with real living rooms, if you know where to look.",
@@ -104,7 +104,7 @@ export const destinations: Destination[] = [
     image: tokyoImg,
     homeImage: tokyoSketch,
     icon: tokyoIcon,
-    posterImage: tokyoEditorial,
+    posterImage: tokyoPoster,
     block: "bg-cream",
     homeBlock: "bg-mint",
     note: "Small by design — which makes the ones that fit five extraordinary.",
@@ -124,12 +124,12 @@ export type Story = {
 
 export const featuredStory: Story = {
   slug: "the-suite-that-changed-my-mind",
-  title: "The suite that changed my mind about connecting rooms",
+  title: "How a connecting suite can work for five",
   city: "London",
   fitNote: "Sleeps five without a rollaway",
   image: storyFeaturedImg,
   excerpt:
-    "For years I booked two rooms and accepted the hallway shuffle. Then a small hotel in Marylebone showed me a floor plan that quietly solves it — one door, two rooms, and nobody sleeping beside a bathroom.",
+    "A closer look at the doors, beds, and bathroom access that can make a connecting setup practical for five.",
 };
 
 export const stories: Story[] = [
@@ -140,7 +140,7 @@ export const stories: Story[] = [
     fitNote: "Fifth sleeps by the window",
     image: storyOneImg,
     excerpt:
-      "The room is small on paper. In practice, the window alcove does the work of an entire extra bedroom.",
+      "What to check when a daybed is the fifth sleeping place, from dimensions to setup rules.",
   },
   {
     slug: "the-honest-connecting-room",
@@ -149,7 +149,7 @@ export const stories: Story[] = [
     fitNote: "Two baths, one door",
     image: storyTwoImg,
     excerpt:
-      "Most hotels call anything with a shared wall a family suite. This one actually opens.",
+      "The difference between connecting, adjoining, and nearby rooms, and which wording needs confirmation.",
   },
   {
     slug: "breakfast-that-buys-you-an-hour",
@@ -158,7 +158,7 @@ export const stories: Story[] = [
     fitNote: "Included for five",
     image: storyThreeImg,
     excerpt:
-      "A small detail with an outsized effect on how the first morning of a trip actually goes.",
+      "What an included breakfast rate covers for a family of five, and what to reconfirm before booking.",
   },
 ];
 
