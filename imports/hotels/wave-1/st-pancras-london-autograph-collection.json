@@ -8,8 +8,8 @@
     "bookingUrl": "https://stpancraslondon.com/room-suite/the-queen-victoria-suite/",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 2,
-    "lastVerifiedAt": "2026-10-09"
+    "lastVerifiedAt": "2026-10-09",
+    "priceLevel": 3
   },
   "roomOptions": [
     {
@@ -22,7 +22,7 @@
       "fifthBedDetails": "2 king bedrooms",
       "description": "Kitchen: Pantry with refrigerator, oven, dishes.",
       "sortOrder": 20,
-      "lastVerifiedAt": "2026-10-09"
+      "lastVerifiedAt": "2026-10-11"
     },
     {
       "slug": "superior-family-bedroom-barlow-wing",
@@ -39,14 +39,14 @@
     {
       "slug": "the-royal-suite",
       "roomType": "The Royal Suite",
-      "maxOccupancy": 5,
-      "beds": "2 king bedrooms",
-      "bathrooms": null,
+      "maxOccupancy": 7,
+      "beds": "Master bedroom with a four-poster bed, plus further bedrooms (up to 2 rollaway beds available)",
+      "bathrooms": 4,
       "connectingStatus": "single_unit",
-      "fifthBedDetails": "2 king bedrooms",
-      "description": "Kitchen: Pantry with refrigerator, oven, dishes.",
+      "fifthBedDetails": "Several bedrooms; up to 2 rollaway beds at £80 a night",
+      "description": "The hotel's former Venetian Ballroom, about 248 m² (2,668 sq ft) on the second floor, with a master bedroom with four-poster bed and four bathrooms including a marble bathroom. Sleeps up to 7. Up to 2 rollaway beds (£80 a night each) and cots are available, up to 3 in total. Pantry with refrigerator, oven and dishes.",
       "sortOrder": 40,
-      "lastVerifiedAt": null
+      "lastVerifiedAt": "2026-10-11"
     }
   ],
   "media": []

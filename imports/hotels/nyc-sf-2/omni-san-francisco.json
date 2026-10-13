@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "omni-san-francisco",
+    "name": "Omni San Francisco",
+    "neighborhood": "Financial District",
+    "description": null,
+    "bookingUrl": "https://www.omnihotels.com/hotels/san-francisco",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJDzxeQ4qAhYARgfW57Tq2YeY",
+    "address": "500 California St, San Francisco, CA 94104"
+  },
+  "roomOptions": [
+    {
+      "slug": "california-suite-and-premier-two-doubles",
+      "roomType": "California Suite connecting to a Premier Room with Two Doubles",
+      "maxOccupancy": 8,
+      "beds": "King and sofa bed in the suite; two full beds in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two full beds in the connecting room, plus a sofa bed",
+      "description": "Two connecting rooms, booked together. About 985 sq ft in total.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

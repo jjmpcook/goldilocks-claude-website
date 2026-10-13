@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "intercontinental-mark-hopkins-san-francisco",
+    "name": "InterContinental Mark Hopkins San Francisco",
+    "neighborhood": "Nob Hill",
+    "description": null,
+    "bookingUrl": "https://www.ihg.com/intercontinental/hotels/us/en/san-francisco/sfoha/hoteldetail",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJGYvZq42AhYAR0W1s4P4V9c8",
+    "address": "999 California St, San Francisco, CA 94108"
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-suite",
+      "roomType": "Two Bedroom Suite",
+      "maxOccupancy": 6,
+      "beds": "One king bed and two double beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Second bedroom has two double beds",
+      "description": "Top floor. About 2,240 sq ft. Sleeps 6 in beds; the hotel doesn't publish a maximum.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

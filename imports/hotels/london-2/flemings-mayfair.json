@@ -8,8 +8,8 @@
     "bookingUrl": "https://www.slh.com/hotels/flemings-hotel-mayfair/",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 2,
-    "lastVerifiedAt": "2026-10-11"
+    "lastVerifiedAt": "2026-10-11",
+    "priceLevel": 3
   },
   "roomOptions": [
     {

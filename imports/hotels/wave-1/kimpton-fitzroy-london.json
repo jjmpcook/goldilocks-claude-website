@@ -1,4 +1,5 @@
 {
+  "onHold": "Justine 2026-10-11: removed. No evidence of a room that sleeps 5; the Family Suite and family rooms are listed for 4 (Expedia). Add back only if the hotel confirms a 5-person option.",
   "hotel": {
     "destinationSlug": "london",
     "slug": "kimpton-fitzroy-london",
@@ -8,7 +9,6 @@
     "bookingUrl": null,
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 2,
     "lastVerifiedAt": "2026-10-09"
   },
   "roomOptions": [

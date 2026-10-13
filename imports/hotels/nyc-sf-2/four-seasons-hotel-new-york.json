@@ -1,0 +1,54 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "four-seasons-hotel-new-york",
+    "name": "Four Seasons Hotel New York",
+    "neighborhood": "Midtown East (57th Street)",
+    "description": null,
+    "bookingUrl": "https://www.fourseasons.com/newyork/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJ68J3tfpYwokR2HaRoBcB4xg",
+    "address": "57 E 57th St, New York, NY 10022"
+  },
+  "roomOptions": [
+    {
+      "slug": "manhattan-two-bedroom-suite",
+      "roomType": "Manhattan Two-Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "Two king beds, or one king and two twin beds; one rollaway or crib",
+      "bathrooms": 2.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Second bedroom has two twins (or a king); a rollaway or crib is available",
+      "description": "Sleeps 5 adults, or 3 adults and 2 children. Marble main bathroom with deep soaking tub and separate shower, a full bath with shower in the second bedroom, and a powder room. About 1,500 sq ft (140 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    },
+    {
+      "slug": "royal-suite",
+      "roomType": "Royal Suite",
+      "maxOccupancy": 6,
+      "beds": "Two king beds and a double sofa bed; one rollaway or crib per bedroom",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Double sofa bed in the living room, plus a rollaway or crib per bedroom",
+      "description": "Sleeps 6, including up to 4 children. About 2,150 sq ft (200 m²).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-13"
+    },
+    {
+      "slug": "gotham-suite",
+      "roomType": "Gotham Suite",
+      "maxOccupancy": 8,
+      "beds": "Three king beds; two rollaways or cribs",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Three bedrooms with king beds; rollaways or cribs available",
+      "description": "Sleeps 8 adults, or 6 adults and 2 children. About 4,300 sq ft (399 m²).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

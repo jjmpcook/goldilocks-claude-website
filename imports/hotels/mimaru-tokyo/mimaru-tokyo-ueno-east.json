@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/ueno-east",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "4-26-3 Higashiueno, Taito-ku, Tokyo 110-0015"
+    "address": "4-26-3 Higashiueno, Taito-ku, Tokyo 110-0015",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

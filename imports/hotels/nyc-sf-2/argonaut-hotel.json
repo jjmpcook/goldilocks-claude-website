@@ -1,0 +1,35 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "argonaut-hotel",
+    "name": "Argonaut Hotel",
+    "neighborhood": "Fisherman's Wharf",
+    "description": null,
+    "bookingUrl": "https://www.argonauthotel.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJJ__3qOGAhYAR1YzR-QVD4WY",
+    "address": "495 Jefferson St, San Francisco, CA 94109",
+    "familyHighlights": [
+      "Treasure chests of toys for young guests",
+      "Scavenger hunts",
+      "Board games to borrow"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "king-suite-and-deluxe-two-queen-room",
+      "roomType": "King Suite connecting to a Two Queen room",
+      "maxOccupancy": 6,
+      "beds": "King and sofa bed in the suite; two queen beds in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two queen beds in the connecting room, plus a sofa bed",
+      "description": "Book the two rooms as separate reservations and ask for them to be connected. About 950 sq ft in total.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

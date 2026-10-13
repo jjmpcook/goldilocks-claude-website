@@ -8,10 +8,10 @@
     "bookingUrl": "https://www.hotel-louvois-paris.com/en/rooms",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": null,
     "placeId": "ChIJb-ch_Tpu5kcRW5GyuHL1OnI",
-    "address": "12 rue de Louvois 75002 Paris"
+    "address": "12 rue de Louvois 75002 Paris",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

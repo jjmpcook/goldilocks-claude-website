@@ -8,10 +8,22 @@
     "bookingUrl": "https://www.jumeirah.com/en/stay/london/jumeirah-carlton-tower",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": "2026-10-11"
+    "lastVerifiedAt": "2026-10-11",
+    "priceLevel": 3
   },
   "roomOptions": [
+    {
+      "slug": "family-garden-suite",
+      "roomType": "Family Garden Suite",
+      "maxOccupancy": 6,
+      "beds": "1 king, 1 queen and a sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sofa bed, plus a guaranteed connecting Standard Room",
+      "description": "A suite of about 58 m² with leafy views over Cadogan Gardens, guaranteed to connect to a Standard Room. Sleeps up to 4 adults and 2 children, with a king, a queen and a sofa bed between them. A kids' set-up is available on request.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 5
+    },
     {
       "slug": "three-bedroom-royal-suite",
       "roomType": "Three Bedroom Royal Suite",
@@ -20,7 +32,7 @@
       "bathrooms": null,
       "connectingStatus": "connecting",
       "fifthBedDetails": "King and/or twin beds across three bedrooms",
-      "description": "The Royal Suite, a Junior Suite and a Balcony Room, guaranteed to connect. About 225 m². Up to 6 adults.",
+      "description": "Three bedrooms on an exclusive 10th floor: the Royal Suite, a Junior Suite and a Balcony Room, guaranteed to connect. About 225 m², with two living areas, a private dining room, a marble bathroom with walk-in shower and bath, and a guest powder room, plus views across Knightsbridge from the balconies. Up to 6 adults.",
       "lastVerifiedAt": "2026-10-11",
       "sortOrder": 10
     },
@@ -44,7 +56,7 @@
       "bathrooms": null,
       "connectingStatus": "connecting",
       "fifthBedDetails": "Two king beds and a sofa bed",
-      "description": "A suite with a guaranteed connecting room, about 71 m². 4 adults + 2 children.",
+      "description": "A Deluxe Balcony Garden Suite and a Superior Room, guaranteed to connect, about 71 m² with garden views. Sleeps up to 4 adults and 2 children, with two king beds and a sofa bed. A kids' set-up is available on request.",
       "lastVerifiedAt": "2026-10-11",
       "sortOrder": 30
     }

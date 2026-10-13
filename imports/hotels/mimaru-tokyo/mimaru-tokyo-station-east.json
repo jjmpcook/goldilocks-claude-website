@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/tokyo-station-east",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "1-12-8 Hatchobori, Chuo-ku, Tokyo 104-0032"
+    "address": "1-12-8 Hatchobori, Chuo-ku, Tokyo 104-0032",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

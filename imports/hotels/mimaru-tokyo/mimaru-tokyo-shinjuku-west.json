@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/shinjuku-west",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "3-3-11 Nishishinjuku, Shinjuku-ku, Tokyo 160-0023"
+    "address": "3-3-11 Nishishinjuku, Shinjuku-ku, Tokyo 160-0023",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

@@ -8,8 +8,14 @@
     "bookingUrl": "https://www.maybourne.com/en/hotels/claridges",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 4,
-    "lastVerifiedAt": "2026-10-11"
+    "lastVerifiedAt": "2026-10-11",
+    "familyHighlights": [
+      "Connecting or nearby rooms for children",
+      "Personalised activity cases for children, unpacked before arrival",
+      "Family swim times in the Claridge's Spa pool",
+      "Films and game consoles for an in-room sleepover"
+    ],
+    "priceLevel": 3
   },
   "roomOptions": [
     {

@@ -1,7 +1,10 @@
+import { Link } from "@tanstack/react-router";
 import { cn } from "@/lib/utils";
 
 // Nightly rate for the family setup (the most affordable room or connecting rooms
 // that sleep five or more), refundable rate before tax, in USD.
+// The dollar ranges are only spelled out in the FAQ ("price-levels"); on cards and
+// in the key we use relative wording so lower-budget families aren't put off.
 export const PRICE_BANDS = [
   "Under $1,000 a night",
   "$1,000–2,000 a night",
@@ -9,22 +12,24 @@ export const PRICE_BANDS = [
   "$3,500–6,000 a night",
   "Over $6,000 a night",
 ];
-const BANDS = PRICE_BANDS;
+
+// Relative wording shown on hover and to screen readers.
+export const PRICE_WORDS = [
+  "the lightest on the wallet on our list",
+  "lighter on the wallet",
+  "mid-range for our list",
+  "higher end",
+  "top-end suites",
+];
 
 /** Shows a hotel's price level as $–$$$$$, with the unused signs faded. */
-export function PriceLevel({
-  level,
-  className,
-}: {
-  level: number | null;
-  className?: string;
-}) {
+export function PriceLevel({ level, className }: { level: number | null; className?: string }) {
   if (!level || level < 1 || level > 5) return null;
-  const label = `Price level ${level} of 5: family setup ${BANDS[level - 1].toLowerCase()}`;
+  const label = `Price level ${level} of 5 for the family setup: ${PRICE_WORDS[level - 1]}`;
   return (
     <span
       className={cn("whitespace-nowrap tracking-wide", className)}
-      title={`Family setup: ${BANDS[level - 1]}`}
+      title={label}
       aria-label={label}
       role="img"
     >
@@ -38,18 +43,24 @@ export function PriceLevel({
   );
 }
 
-/** A one-line key explaining the $ levels, for under hotel lists. */
+/** A short key explaining the $ levels, plus a budget invitation, for under hotel lists. */
 export function PriceLevelKey({ className }: { className?: string }) {
   return (
-    <p className={cn("gl-caption text-muted-foreground", className)}>
-      Price guide, per night for the family setup (before tax):{" "}
-      {PRICE_BANDS.map((band, i) => (
-        <span key={band} className="whitespace-nowrap">
-          <span className="text-chocolate">{"$".repeat(i + 1)}</span>{" "}
-          {band.replace(" a night", "").toLowerCase()}
-          {i < PRICE_BANDS.length - 1 ? " · " : ""}
-        </span>
-      ))}
-    </p>
+    <div className={cn("gl-caption text-muted-foreground", className)}>
+      <p>
+        Price guide for the family setup: <span className="text-chocolate">$</span> is the lightest
+        on the wallet, <span className="text-chocolate">$$$$$</span> is top-end suites.
+      </p>
+      <p className="mt-2">
+        Have a budget in mind? Tell me what you'd like to spend and I'll find the best family setup
+        within it.{" "}
+        <Link
+          to="/plan"
+          className="whitespace-nowrap border-b border-chocolate pb-0.5 text-chocolate transition-colors hover:border-ember hover:text-ember"
+        >
+          Share your budget →
+        </Link>
+      </p>
+    </div>
   );
 }

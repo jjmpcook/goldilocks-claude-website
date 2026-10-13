@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/ikebukuro",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "2-61-1 Ikebukuro, Toshima-ku, Tokyo 171-0014"
+    "address": "2-61-1 Ikebukuro, Toshima-ku, Tokyo 171-0014",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

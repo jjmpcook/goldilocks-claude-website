@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/suitengumae",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "17-6 Nihombashi Hakozaki-cho, Chuo-ku, Tokyo 103-0015"
+    "address": "17-6 Nihombashi Hakozaki-cho, Chuo-ku, Tokyo 103-0015",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

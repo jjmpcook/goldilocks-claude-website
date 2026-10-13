@@ -1,4 +1,5 @@
 {
+  "onHold": "Justine 2026-10-11: removed. Could not validate a room or connecting setup for 5. Add back only if the hotel confirms one.",
   "hotel": {
     "destinationSlug": "london",
     "slug": "raffles-london-at-the-owo",
@@ -8,7 +9,6 @@
     "bookingUrl": "https://www.raffles.com/london/",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 4,
     "lastVerifiedAt": "2026-10-11"
   },
   "roomOptions": [

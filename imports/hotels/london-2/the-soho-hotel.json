@@ -8,11 +8,47 @@
     "bookingUrl": "https://www.firmdalehotels.com/hotels/london/the-soho-hotel",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
     "lastVerifiedAt": "2026-10-11",
-    "address": "4 Richmond Mews, London W1D 3DH"
+    "address": "4 Richmond Mews, London W1D 3DH",
+    "priceLevel": 3
   },
   "roomOptions": [
+    {
+      "slug": "two-bedroom-richmond-suite",
+      "roomType": "Two Bedroom Richmond Suite",
+      "maxOccupancy": 5,
+      "beds": "2 king beds (twins on request), plus an extra bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Extra bed in the suite",
+      "description": "A two-bedroom suite of about 100 m² (1,076 sq ft) with high ceilings, floor-to-ceiling windows and an open-plan living and dining room, designed by Kit Kemp. Both bedrooms have a king bed (twins on request) and their own desk and seating, and an extra bed makes room for a fifth guest. Marble bathrooms with walk-in shower, deep bath and double basins. Interconnecting options are available for bigger groups.",
+      "lastVerifiedAt": "2026-10-12",
+      "sortOrder": 5
+    },
+    {
+      "slug": "two-bedroom-soho-suite",
+      "roomType": "Two Bedroom Soho Suite",
+      "maxOccupancy": 5,
+      "beds": "2 king beds (twins on request), plus a sofa bed in the master bedroom",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the master bedroom, for 1 adult or 2 children",
+      "description": "An apartment-style top-floor suite of about 170 m² (1,829 sq ft) with two private terraces looking over the city from both sides of the hotel, high ceilings and floor-to-ceiling windows, designed by Kit Kemp. Two king bedrooms (twins on request), each with a desk and seating, an open-plan living and dining area and a powder room. A sofa bed in the master bedroom sleeps 1 adult or 2 children. Marble bathrooms with walk-in rainfall shower, bath and double basins.",
+      "lastVerifiedAt": "2026-10-12",
+      "sortOrder": 6
+    },
+    {
+      "slug": "two-bedroom-penthouse-suite",
+      "roomType": "Two Bedroom Penthouse Suite",
+      "maxOccupancy": 6,
+      "beds": "2 king beds (twins on request), plus a sofa bed on request for 1 adult or 2 children",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed on request, for 1 adult or 2 children",
+      "description": "A top-floor suite of about 145 m² (1,559 sq ft) with warehouse-style doors opening onto a large private terrace with London skyline views, designed by Kit Kemp. Two king bedrooms (twins on request), each with a desk and seating, an open-plan seating area and a powder room. A sofa bed for 1 adult or 2 children is available on request. Bathrooms in granite and oak with walk-in shower, bath and double basins.",
+      "lastVerifiedAt": "2026-10-12",
+      "sortOrder": 7
+    },
     {
       "slug": "three-bedroom-richmond-suite",
       "roomType": "Three Bedroom Richmond Suite",

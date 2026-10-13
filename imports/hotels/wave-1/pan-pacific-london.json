@@ -8,8 +8,8 @@
     "bookingUrl": "https://www.panpacific.com/en/hotels-and-resorts/pp-london/rooms/pan-pacific-two-bedroom-suite.html",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": null
+    "lastVerifiedAt": null,
+    "priceLevel": 3
   },
   "roomOptions": [
     {
@@ -80,6 +80,21 @@
       "roomOptionSlug": "pan-pacific-two-bedroom-suite",
       "sortOrder": 20,
       "lastVerifiedAt": null
+    }
+  ],
+  "pendingRoomOptions": [
+    {
+      "pendingReason": "Justine 2026-10-11: confirm with the hotel where the fifth guest sleeps and the maximum occupancy before publishing. Not imported while it sits here.",
+      "slug": "bishopsgate-two-bedroom-suite",
+      "roomType": "Bishopsgate Two Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "Two bedrooms (bed mix to confirm)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "To confirm with the hotel",
+      "description": "Over 100 m², looking out over the historic St Botolph's Church. Designed with families in mind: games and books, a Singa's Den adventure tepee for children, and a flexible living area with dining table and a third TV.",
+      "lastVerifiedAt": null,
+      "sortOrder": 5
     }
   ]
 }

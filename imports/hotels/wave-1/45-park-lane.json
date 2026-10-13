@@ -8,9 +8,9 @@
     "bookingUrl": "https://www.dorchestercollection.com/london/45-park-lane/rooms-suites",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
     "lastVerifiedAt": null,
-    "placeId": "ChIJbfQO0y8FdkgRGS0AlYkrIsc"
+    "placeId": "ChIJbfQO0y8FdkgRGS0AlYkrIsc",
+    "priceLevel": 5
   },
   "roomOptions": [
     {

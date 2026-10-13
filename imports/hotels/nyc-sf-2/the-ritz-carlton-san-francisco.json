@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "the-ritz-carlton-san-francisco",
+    "name": "The Ritz-Carlton, San Francisco",
+    "neighborhood": "Nob Hill",
+    "description": null,
+    "bookingUrl": "https://www.ritzcarlton.com/en/hotels/sforz-the-ritz-carlton-san-francisco/overview/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJf17NcIyAhYARmPyoC3oxN-4",
+    "address": "600 Stockton St, San Francisco, CA 94108"
+  },
+  "roomOptions": [
+    {
+      "slug": "san-francisco-suite-connector",
+      "roomType": "San Francisco Suite Connector (Club Level)",
+      "maxOccupancy": 5,
+      "beds": "King bed in each of two bedrooms; sofa in the living room; one rollaway allowed",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Rollaway bed (one allowed, extra nightly charge) or crib",
+      "description": "Club Level two-bedroom connecting suite with Club Lounge access, a separate living room and two marble bathrooms with separate tub and shower. The hotel allows up to 8 guests.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

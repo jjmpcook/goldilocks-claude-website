@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/hatchobori",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "3-8-8 Nihombashi Kayaba-cho, Chuo-ku, Tokyo 103-0025"
+    "address": "3-8-8 Nihombashi Kayaba-cho, Chuo-ku, Tokyo 103-0025",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

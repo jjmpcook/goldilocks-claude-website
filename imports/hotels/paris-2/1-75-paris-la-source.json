@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "1-75-paris-la-source",
+    "name": "1.75 Paris La Source",
+    "neighborhood": "8th arrondissement (Golden Triangle / Faubourg Saint-Honoré)",
+    "description": "A private Haussmann building in the Golden Triangle with just two 220 m² apartments, each made up of three independent suites around a private lobby with an open kitchen for guests on that floor. Breakfast can be served in the lobby, kitchen or suite, with room service by 1.75 x MAM (Stéphanie Le Quellec), concierge and butler service, daily housekeeping and a café on the ground floor.",
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-12",
+    "address": "7 Rue de Penthièvre, 75008 Paris"
+  },
+  "roomOptions": [
+    {
+      "slug": "mondrian-three-bedroom-apartment",
+      "roomType": "Mondrian Three-Bedroom Apartment",
+      "maxOccupancy": 6,
+      "beds": "3 bedrooms, each with a 180 cm king bed; cots available",
+      "bathrooms": 3,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Third bedroom with a king bed, plus a cot available in each bedroom",
+      "description": "An apartment of about 200 m² (2,153 sq ft) with a spacious living room and kitchen, a master suite and two further suites. All three bedrooms have a 180 cm king bed and their own ensuite (one with a bathtub, two with showers), and a cot is available in each. Sleeps up to 6. A butler looks after breakfast and can arrange experiences such as a private dinner by Michelin-starred chef Stéphanie Le Quellec.",
+      "lastVerifiedAt": "2026-10-12",
+      "sortOrder": 10
+    }
+  ],
+  "media": []
+}

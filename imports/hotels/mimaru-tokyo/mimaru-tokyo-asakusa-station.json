@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/asakusa-station",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "2-20-4 Kaminarimon, Taito-ku, Tokyo 111-0034"
+    "address": "2-20-4 Kaminarimon, Taito-ku, Tokyo 111-0034",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

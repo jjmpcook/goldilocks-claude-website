@@ -8,21 +8,45 @@
     "bookingUrl": null,
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
-    "lastVerifiedAt": "2026-10-09"
+    "lastVerifiedAt": "2026-10-09",
+    "priceLevel": 2
   },
   "roomOptions": [
     {
       "slug": "deluxe-apartment",
-      "roomType": "Deluxe Apartment",
-      "maxOccupancy": 8,
-      "beds": "3 King + 1 Single",
+      "roomType": "Three-Bedroom Apartment",
+      "maxOccupancy": 7,
+      "beds": "3 bedrooms, each with a 180 cm king/double bed; sofa bed in the Deluxe Suite bedroom; cots available",
       "bathrooms": null,
       "connectingStatus": "single_unit",
-      "fifthBedDetails": "3 King + 1 Single",
-      "description": "About 1,292 sq ft (120 m²).",
+      "fifthBedDetails": "Sofa bed in the Deluxe Suite bedroom, plus a cot available in each bedroom",
+      "description": "A three-bedroom apartment of about 120 m² (1,292 sq ft), with an open-plan living room and fully equipped kitchen. Two 18 m² bedrooms, one with city views and one quieter over the courtyard, each have a 180 cm bed; the 32 m² Deluxe Suite bedroom has a 180 cm double bed plus a sofa bed and sleeps up to 3. Sleeps up to 7, and a baby cot is available in each bedroom.",
       "sortOrder": 10,
-      "lastVerifiedAt": "2026-10-09"
+      "lastVerifiedAt": "2026-10-12"
+    },
+    {
+      "slug": "three-bedroom-penthouse",
+      "roomType": "Three-Bedroom Penthouse",
+      "maxOccupancy": 6,
+      "beds": "3 bedrooms, each with a double bed; cots available",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Third bedroom with a double bed, plus a cot available in each bedroom",
+      "description": "A fifth-floor penthouse of about 120 m² (1,292 sq ft) with views over Paris, an open-plan living room and fully equipped kitchen opening onto a private balcony. Three bedrooms with double beds; one has its own balcony with city views. Sleeps up to 6, a baby cot is available in each bedroom.",
+      "lastVerifiedAt": "2026-10-12",
+      "sortOrder": 20
+    },
+    {
+      "slug": "four-bedroom-apartment",
+      "roomType": "Four-Bedroom Apartment",
+      "maxOccupancy": 8,
+      "beds": "3 bedrooms with 180 cm king beds, plus a fourth bedroom with a single bed; cots available",
+      "bathrooms": 3,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Four bedrooms, plus a cot available in each",
+      "description": "A four-bedroom apartment of about 120 m² (1,292 sq ft), with an open-plan living room and fully equipped kitchen. Four 18 m² bedrooms, one with city views and three overlooking the quiet courtyard; three have 180 cm king beds and one a single bed. Three bathrooms. Sleeps up to 8, and a baby cot is available in each bedroom.",
+      "lastVerifiedAt": "2026-10-12",
+      "sortOrder": 30
     }
   ],
   "media": []

@@ -31,11 +31,7 @@ function PhotoCredit({ credit }: { credit: string | null }) {
 function PhotoCaption({ caption }: { caption: string | null }) {
   if (!caption) return null;
 
-  return (
-    <p className="gl-caption bg-cream px-3 py-2 !text-muted-foreground">
-      {caption}
-    </p>
-  );
+  return <p className="gl-caption bg-cream px-3 py-2 !text-muted-foreground">{caption}</p>;
 }
 
 export function PhotoCarousel({
@@ -61,10 +57,12 @@ export function PhotoCarousel({
     };
   }, [api]);
 
-  if (photos.length === 0) return null;
+  const [firstPhoto] = photos;
+
+  if (!firstPhoto) return null;
 
   if (photos.length === 1) {
-    const photo = photos[0];
+    const photo = firstPhoto;
 
     return (
       <figure className={cn("flex w-full flex-col bg-cream", className)}>
@@ -86,7 +84,7 @@ export function PhotoCarousel({
     );
   }
 
-  const activePhoto = photos[current - 1] ?? photos[0];
+  const activePhoto = photos[current - 1] ?? firstPhoto;
 
   return (
     <div className={cn("flex w-full flex-col bg-cream", className)}>

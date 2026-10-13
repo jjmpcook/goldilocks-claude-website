@@ -8,8 +8,16 @@
     "bookingUrl": "https://www.rosewoodhotels.com/en/london",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": "2026-10-11"
+    "lastVerifiedAt": "2026-10-11",
+    "familyHighlights": [
+      "Connected rooms and suites for families",
+      "A check-in kit for young guests, child-size robes and slippers, and games on arrival",
+      "Cot, baby monitor, baby-proofing, baby bath, bed rails and bottle warmer on request",
+      "Kids' Art Afternoon Tea for ages 4 to 11, and a pastry masterclass at The Pie Room for ages 7 to 13",
+      "Spa treatments designed for younger guests",
+      "Family itineraries from the hotel"
+    ],
+    "priceLevel": 3
   },
   "roomOptions": [
     {

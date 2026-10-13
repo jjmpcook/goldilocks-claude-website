@@ -8,11 +8,18 @@
     "bookingUrl": "https://www.sterminshotel.co.uk/rooms-suites/family-suite/53-6/",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 2,
     "lastVerifiedAt": null,
     "placeId": "ChIJ_RmXqN4EdkgRzKAQ29aPpfo",
     "address": "2 Caxton Street, Westminster, London SW1H 0QW",
-    "phoneNumber": "020 7222 7888"
+    "phoneNumber": "020 7222 7888",
+    "familyHighlights": [
+      "A Kids Concierge service",
+      "Family Suites with a teepee and children's books",
+      "High chairs and other baby and toddler essentials to pre-order at no charge",
+      "A 'spy for the day' trail around the hotel, and a glass-fronted beehive to watch",
+      "Pets welcome"
+    ],
+    "priceLevel": 1
   },
   "roomOptions": [
     {

@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "lotte-new-york-palace",
+    "name": "Lotte New York Palace",
+    "neighborhood": "Midtown East (Madison Avenue)",
+    "description": null,
+    "bookingUrl": "https://www.lottenypalace.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJu6kY43RawokRnmczCmSH-_s",
+    "address": "455 Madison Ave, New York, NY 10022"
+  },
+  "roomOptions": [
+    {
+      "slug": "palace-family-suite-king-king",
+      "roomType": "Palace Family Suite (King + King)",
+      "maxOccupancy": 6,
+      "beds": "Two king beds and a double sofa bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Double sofa bed",
+      "description": "About 765 sq ft.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

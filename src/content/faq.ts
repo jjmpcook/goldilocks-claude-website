@@ -98,7 +98,7 @@ export const faqEntries: FaqEntry[] = [
     id: "price-levels",
     group: "rooms",
     q: "What do the $ signs on each hotel mean?",
-    a: "They're a guide to what a family of five or more will pay per night, based on the most affordable family setup we list at that hotel (one room or suite, or connecting rooms together), at a refundable rate before tax. $ is under $1,000 a night, $$ is $1,000–2,000, $$$ is $2,000–3,500, $$$$ is $3,500–6,000, and $$$$$ is over $6,000. Rates change with dates and availability, so I confirm the exact price for your stay before you book.",
+    a: "They're a guide to what a family of five or more will pay per night, based on the most affordable family setup we list at that hotel (one room or suite, or connecting rooms together), at a refundable rate before tax. $ is under $1,000 a night, $$ is $1,000–2,000, $$$ is $2,000–3,500, $$$$ is $3,500–6,000, and $$$$$ is over $6,000. Rates change with dates and availability, so I confirm the exact price for your stay before you book. If you have a budget in mind, tell me what you'd like to spend and I'll find the best family setup within it.",
     pages: ["hotel"],
   },
 ];

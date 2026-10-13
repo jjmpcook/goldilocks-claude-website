@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "the-st-regis-san-francisco",
+    "name": "The St. Regis San Francisco",
+    "neighborhood": "SoMa (Yerba Buena)",
+    "description": null,
+    "bookingUrl": "https://www.marriott.com/en-us/hotels/sfoxr-the-st-regis-san-francisco/overview/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJFzmL9IeAhYARH75pRwnV0sk",
+    "address": "125 3rd St, San Francisco, CA 94103"
+  },
+  "roomOptions": [
+    {
+      "slug": "signature-suite-two-bedrooms",
+      "roomType": "Signature Suite, Two Bedrooms",
+      "maxOccupancy": 6,
+      "beds": "Listed as two double beds; confirm the bed in each bedroom with the hotel",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Two double beds plus the second bedroom's bedding",
+      "description": "About 1,430 sq ft.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

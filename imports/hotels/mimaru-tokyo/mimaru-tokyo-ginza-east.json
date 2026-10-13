@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/ginza-east",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "1-4-4 Shintomi, Chuo-ku, Tokyo 104-0041"
+    "address": "1-4-4 Shintomi, Chuo-ku, Tokyo 104-0041",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

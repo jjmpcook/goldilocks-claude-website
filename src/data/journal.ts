@@ -22,6 +22,7 @@ export type JournalPost = {
   date: string;
   heroImage: string;
   heroAlt: string;
+  heroCredit?: string;
   city?: JournalCity;
   hotels: string[];
   draft: boolean;
@@ -132,6 +133,7 @@ function parsePost(path: string, source: string): JournalPost {
   const date = dateValue(attributes["date"]);
   const heroImage = stringValue(attributes["heroImage"]);
   const heroAlt = stringValue(attributes["heroAlt"]);
+  const heroCredit = stringValue(attributes["heroCredit"]);
   const rawCity = stringValue(attributes["city"]);
   const city = JOURNAL_CITIES.includes(rawCity as JournalCity)
     ? (rawCity as JournalCity)
@@ -167,6 +169,7 @@ function parsePost(path: string, source: string): JournalPost {
     date,
     heroImage,
     heroAlt,
+    ...(heroCredit ? { heroCredit } : {}),
     ...(city ? { city } : {}),
     hotels,
     draft: attributes["draft"] === true,

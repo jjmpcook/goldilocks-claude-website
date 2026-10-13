@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "taj-campton-place",
+    "name": "Taj Campton Place",
+    "neighborhood": "Union Square",
+    "description": null,
+    "bookingUrl": "https://www.tajhotels.com/en-in/hotels/taj-campton-place-san-francisco",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJO-bVSYmAhYAR6pCDvKXVsn8",
+    "address": "340 Stockton St, San Francisco, CA 94108"
+  },
+  "roomOptions": [
+    {
+      "slug": "campton-suite-and-california-king",
+      "roomType": "Campton Suite connecting to a California King room",
+      "maxOccupancy": 5,
+      "beds": "King and sofa bed in the suite; king in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sofa bed in the suite",
+      "description": "Two connecting rooms, booked together. About 700 sq ft in total.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

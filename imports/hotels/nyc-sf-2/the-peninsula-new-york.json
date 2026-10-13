@@ -1,0 +1,54 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "the-peninsula-new-york",
+    "name": "The Peninsula New York",
+    "neighborhood": "Midtown (Fifth Avenue)",
+    "description": null,
+    "bookingUrl": "https://www.peninsula.com/en/new-york/5-star-luxury-hotel-midtown-nyc",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJ57WmTfpYwokRZAuLuP6R_E0",
+    "address": "700 Fifth Avenue at 55th Street, New York, NY 10019"
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-superior-suite",
+      "roomType": "Two Bedroom Superior Suite",
+      "maxOccupancy": 6,
+      "beds": "King and sofa bed in the Superior Suite; king in the connecting Superior Room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sofa bed in the Superior Suite",
+      "description": "A Superior Suite plus a connecting Superior Room, both renovated by Bill Rooney Studio. Quiet interior suite on floors 6 to 9, with a separate bedroom and a four-fixture marble bathroom; the 440 sq ft Superior Room has a king bed and a three-fixture marble bathroom. About 990 sq ft (92 m²) in total.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    },
+    {
+      "slug": "two-bedroom-junior-suite",
+      "roomType": "Two Bedroom Junior Suite",
+      "maxOccupancy": 6,
+      "beds": "King and sofa in the Junior Suite; king in the connecting Deluxe Room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sofa bed in the Junior Suite (the hotel lists this suite for 6)",
+      "description": "A Junior Suite plus a connecting Deluxe Room, both renovated by Bill Rooney Studio, forming a corner suite. The Junior Suite overlooks Fifth Avenue, with a king bed, a seating area and a four-fixture marble bathroom; the 440 sq ft Deluxe Room has interior views, a king bed and a four-fixture marble bathroom. About 1,015 sq ft (94 m²) in total.",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-13"
+    },
+    {
+      "slug": "two-bedroom-premier-junior-suite",
+      "roomType": "Two Bedroom Premier Junior Suite",
+      "maxOccupancy": 6,
+      "beds": "King and sofa in the Premier Junior Suite; king in the connecting Grand Premier Room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sofa bed in the Premier Junior Suite (the hotel lists this suite for 6)",
+      "description": "A Premier Junior Suite plus a connecting Grand Premier Room, both renovated by Bill Rooney Studio, forming a corner suite. The Premier Junior Suite overlooks Fifth Avenue, with a king bed, a seating area and a four-fixture marble bathroom; the 480 sq ft Grand Premier Room has city views, oversized windows, a king bed and a four-fixture marble bathroom. About 1,055 sq ft (98 m²) in total.",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

@@ -8,22 +8,51 @@
     "bookingUrl": "https://www.doylecollection.com/hotels/the-marylebone-hotel/rooms/two-bedroom-suite",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 2,
-    "lastVerifiedAt": null
+    "lastVerifiedAt": null,
+    "familyHighlights": [
+      "Adjoining rooms for families",
+      "A teddy bear, colouring book and crayons, and baby toiletries for young guests",
+      "The concierge can plan a family itinerary, from London Zoo in Regent's Park to Marylebone Village"
+    ],
+    "priceLevel": 2
   },
   "roomOptions": [
     {
       "slug": "two-bedroom-suite",
       "roomType": "Two Bedroom Suite",
       "maxOccupancy": 5,
-      "beds": "Luxury Suite (King) combined with Deluxe King Room, plus sofa in living area; rollaway for 1 child under 15 (£50/night); cot on request",
-      "bathrooms": null,
+      "beds": "2 king beds (Luxury Suite and Deluxe King Room), plus a rollaway for a child",
+      "bathrooms": 2,
       "connectingStatus": "connecting",
-      "fifthBedDetails": "Luxury Suite (King) combined with Deluxe King Room, plus sofa in living area; rollaway for 1 child under 15 (£50/night); cot on request",
-      "description": "About 732 sq ft (68 m²).",
-      "sortOrder": 10,
-      "lastVerifiedAt": null
+      "fifthBedDetails": "Rollaway bed for one child under 15 (£50 a night)",
+      "description": "A Luxury Suite and a Deluxe King Room joined as one two-bedroom suite, about 68 m² (732 sq ft), overlooking Marylebone Lane. Two king bedrooms, two bathrooms (one with a freestanding bath) and a living area with a large sofa, dining table and work desk. Sleeps up to 4 adults and 1 child; a rollaway for a child under 15 is £50 a night, and cots are free.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 10
+    },
+    {
+      "slug": "interconnecting-studio-suite-and-deluxe-king",
+      "roomType": "Interconnecting Studio Suite King and Deluxe King",
+      "maxOccupancy": 6,
+      "beds": "2 king beds (each can be split into twins)",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Each room sleeps up to 3",
+      "description": "A Studio Suite King and a Deluxe King that interconnect. Each has a king bed that can be split into twins and sleeps up to 3, so together they sleep up to 6: 4 adults and 2 children.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 20
     }
   ],
-  "media": []
+  "media": [
+    {
+      "kind": "floor_plan",
+      "file": "media/the-marylebone-hotel/floorplan-two-bedroom-suite.jpg",
+      "storagePath": "hotels/the-marylebone-hotel/floorplan-two-bedroom-suite.jpg",
+      "altText": "The Marylebone Hotel: floor plan of the Two Bedroom Suite",
+      "caption": "Two Bedroom Suite: two king bedrooms, each with its own bathroom, and a living area with sofa, dining table and desk",
+      "credit": "Floor plan courtesy of The Marylebone Hotel",
+      "roomOptionSlug": "two-bedroom-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-11"
+    }
+  ]
 }

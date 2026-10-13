@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/suites-tokyo-asakusa",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "1-10-13 Hanakawado, Taito-ku, Tokyo 111-0033"
+    "address": "1-10-13 Hanakawado, Taito-ku, Tokyo 111-0033",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

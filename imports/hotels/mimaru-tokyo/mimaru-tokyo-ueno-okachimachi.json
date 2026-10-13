@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/ueno-okachimachi",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "1-17-1 Ueno, Taito-ku, Tokyo 110-0005"
+    "address": "1-17-1 Ueno, Taito-ku, Tokyo 110-0005",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

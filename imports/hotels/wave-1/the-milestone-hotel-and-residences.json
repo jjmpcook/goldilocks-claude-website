@@ -8,10 +8,65 @@
     "bookingUrl": "https://milestonehotel.com/residences/kensington-palace",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": "2026-10-09"
+    "familyHighlights": [
+      "The Family Suite has a children's room with bespoke bunk beds, toys, board games, books and a reading nook",
+      "Baby bath, baby monitor and a children's play tent on request",
+      "Teddy bear turndown and children's menus",
+      "Breakfast is free for children dining with a paying adult",
+      "Families can use the health club and its pool"
+    ],
+    "lastVerifiedAt": "2026-10-09",
+    "priceLevel": 2
   },
   "roomOptions": [
+    {
+      "slug": "family-suite",
+      "roomType": "Family Suite",
+      "maxOccupancy": 5,
+      "beds": "Parents' bedroom, plus a children's room with bespoke wooden bunk beds; cot for an infant",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Cot for an infant (0–2)",
+      "description": "A parents' bedroom connected to a children's room with bespoke wooden bunk beds behind carved arched doors, each with its own bathroom (the parents' has a freestanding rolltop bath and walk-in shower). Sleeps 2 adults and 2 children (one aged 3–11 and one up to 17), plus an infant in a cot. Toys, games, books and a window-seat reading nook are set up for the children.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 5
+    },
+    {
+      "slug": "victoria-and-albert-residences",
+      "roomType": "The Victoria & Albert Residences",
+      "maxOccupancy": 5,
+      "beds": "2 bedrooms, each with a king bed (or twins), plus a sofa bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the lounge",
+      "description": "A second-floor, two-bedroom residence of about 81 m² (867 sq ft), with a separate lounge with fireplace, an open-plan kitchen and two bathrooms (walk-in shower and bathtub). Both bedrooms (about 11 and 13 m²) have a king bed that can be made up as twins, and a sofa bed sleeps the fifth guest. Decorated with antique furniture and artwork, looking onto the street. Families with children under 12 get a children's welcome basket and a complimentary minibar. Pets are welcome.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 6
+    },
+    {
+      "slug": "william-and-kate-residence",
+      "roomType": "The William & Kate Residence",
+      "maxOccupancy": 5,
+      "beds": "2 bedrooms, each with a king bed (or twins), plus a day bed / sofa bed in the lounge",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Day bed / sofa bed in the lounge",
+      "description": "A private two-bedroom residence of about 85 m² (910 sq ft) with high Victorian features, a fully equipped kitchen, a lounge with working fireplace and two full bathrooms (walk-in shower in at least one). Both bedrooms (about 11 and 9 m²) have a king bed that can be made up as twins, and a day bed or sofa bed in the lounge sleeps the fifth guest. Families with children under 12 get a children's welcome basket and a complimentary minibar. Pets are welcome.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 6
+    },
+    {
+      "slug": "family-suite-with-interleading-bedroom",
+      "roomType": "Family Suite with interleading bedroom",
+      "maxOccupancy": 7,
+      "beds": "Family Suite (parents' bedroom and children's bunk room) plus an interleading bedroom for 2",
+      "bathrooms": 3,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Interleading bedroom sleeps 2",
+      "description": "The Family Suite with an extra interleading bedroom added, creating a three-room residence with its own entrance. The extra room sleeps 2, suiting grandparents, teenagers or a nanny, so the residence sleeps up to 7 including an infant in a cot.",
+      "lastVerifiedAt": "2026-10-11",
+      "sortOrder": 7
+    },
     {
       "slug": "kensington-palace-residence-3-bedroom",
       "roomType": "Kensington Palace Residence (3-bedroom)",
@@ -69,6 +124,43 @@
       "roomOptionSlug": "kensington-palace-residence-3-bedroom",
       "sortOrder": 10,
       "lastVerifiedAt": null
+    }
+  ],
+  "pendingRoomOptions": [
+    {
+      "pendingReason": "Justine 2026-10-11: occupancy, beds and extra-bed policy not published (hotel page and floor plan give none). Confirm with the hotel before moving into roomOptions. Floor plan and photo are ready in pendingMedia.",
+      "slug": "royal-kensington-suite",
+      "roomType": "Royal Kensington Suite",
+      "maxOccupancy": null,
+      "beds": "Hermès Suite four-poster bed plus a mezzanine bedroom in the Kensington Garden Suite (bed sizes to confirm)",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "To confirm with the hotel",
+      "description": "The Hermès Suite and the two-level Kensington Garden Suite joined as one, about 116 m² (1,249 sq ft) by the floor plan, with three balconies overlooking Kensington Gardens and Kensington Palace and four-metre coffered ceilings. The Kensington Garden Suite has a living room below and a mezzanine bedroom and bathroom above; the Hermès Suite has a four-poster bed and its own bathroom with bath and separate shower.",
+      "lastVerifiedAt": null,
+      "sortOrder": 20
+    }
+  ],
+  "pendingMedia": [
+    {
+      "kind": "floor_plan",
+      "file": "media/the-milestone-hotel-and-residences/pending-floorplan-royal-kensington-suite.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/floorplan-royal-kensington-suite.jpg",
+      "altText": "The Milestone: floor plan of the Royal Kensington Suite",
+      "caption": "Royal Kensington Suite: the Hermès Suite (right) connects to the two-level Kensington Garden Suite, with its living room below and mezzanine bedroom above",
+      "credit": "Floor plan courtesy of The Milestone Hotel",
+      "roomOptionSlug": "royal-kensington-suite",
+      "sortOrder": 10
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-milestone-hotel-and-residences/pending-room-royal-kensington-suite.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/room-royal-kensington-suite.jpg",
+      "altText": "The Milestone: the Hermès Suite",
+      "caption": "The Hermès Suite, part of the Royal Kensington Suite, with its four-poster bed and windows onto Kensington Gardens",
+      "credit": "Photo courtesy of The Milestone Hotel",
+      "roomOptionSlug": "royal-kensington-suite",
+      "sortOrder": 20
     }
   ]
 }

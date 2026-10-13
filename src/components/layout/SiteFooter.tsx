@@ -15,15 +15,15 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
     <footer className="site-footer bg-charcoal">
       <div className="section-pad mx-auto max-w-6xl px-6">
         <div className="h-px w-full bg-goldenrod/60" />
-        <div className="mt-10 flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
-          <div className="w-40">
+        <div className="mt-10 flex flex-col gap-10 xl:flex-row xl:items-start xl:justify-between">
+          <div className="w-full max-w-sm xl:w-64 xl:shrink-0">
             <Logo tone="ivory" />
             <p className="mt-5 gl-body-sm">
               Hotel room research for larger families, plus trip planning with Justine Cook.
             </p>
           </div>
 
-          <nav className="flex flex-wrap gap-x-8 gap-y-3">
+          <nav className="flex max-w-xl flex-wrap gap-x-8 gap-y-3">
             {destinations.map((d) => (
               <Link
                 key={d.slug}
@@ -51,7 +51,7 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
             </Link>
           </nav>
 
-          <p className="gl-body-sm max-w-xs">
+          <p className="gl-body-sm max-w-sm xl:shrink-0">
             Browse the hotel directory or plan a trip with Justine, a Fora travel advisor and mother
             of three.
           </p>

@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/akasaka",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "7-9-6 Akasaka, Minato-ku, Tokyo 107-0052"
+    "address": "7-9-6 Akasaka, Minato-ku, Tokyo 107-0052",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

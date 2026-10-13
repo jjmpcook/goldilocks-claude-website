@@ -1,0 +1,54 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "fairmont-san-francisco",
+    "name": "Fairmont San Francisco",
+    "neighborhood": "Nob Hill",
+    "description": null,
+    "bookingUrl": "https://www.fairmont.com/san-francisco/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJN2S4EI2AhYAR9J4Qeh1U8Aw",
+    "address": "950 Mason St, San Francisco, CA 94108"
+  },
+  "roomOptions": [
+    {
+      "slug": "napoleon-two-bedroom-suite",
+      "roomType": "Napoleon Two-Bedroom Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed in the main bedroom; two queen beds in the second bedroom",
+      "bathrooms": 2.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Second bedroom has two queen beds",
+      "description": "On the 2nd floor of the Main Building, with a wet bar, living room and spa-style main bathroom. City skyline and rooftop garden views. About 1,500 sq ft (139 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    },
+    {
+      "slug": "one-bedroom-suite-king-sofa-bed",
+      "roomType": "One Bedroom Suite, King with Sofa Bed",
+      "maxOccupancy": 5,
+      "beds": "King bed and a sofa bed in the parlor; room for a rollaway",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the parlor, plus space for a rollaway",
+      "description": "Separate parlor with a private door and an oversized bathroom, city views. Can connect to a Fairmont King room on request for a two-bedroom layout. About 753 sq ft (70 m²).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-13"
+    },
+    {
+      "slug": "one-bedroom-balcony-suite",
+      "roomType": "One Bedroom Balcony Suite, Queen with Sofa Bed",
+      "maxOccupancy": 5,
+      "beds": "Queen bed and a sofa bed in the parlor",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the parlor",
+      "description": "French doors open to a balcony over the rooftop garden. Can connect to a Fairmont King room on request for a two-bedroom layout. About 753 sq ft (70 m²).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

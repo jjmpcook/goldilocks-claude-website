@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/kinshicho",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "4-11-5 Kotobashi, Sumida-ku, Tokyo 130-0022"
+    "address": "4-11-5 Kotobashi, Sumida-ku, Tokyo 130-0022",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

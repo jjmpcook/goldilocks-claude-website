@@ -8,8 +8,8 @@
     "bookingUrl": null,
     "featured": true,
     "sortOrder": 10,
-    "priceLevel": 2,
-    "lastVerifiedAt": null
+    "lastVerifiedAt": null,
+    "priceLevel": 2
   },
   "roomOptions": [
     {

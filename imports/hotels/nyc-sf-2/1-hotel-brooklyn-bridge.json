@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "1-hotel-brooklyn-bridge",
+    "name": "1 Hotel Brooklyn Bridge",
+    "neighborhood": "Brooklyn Bridge Park",
+    "description": null,
+    "bookingUrl": "https://www.1hotels.com/brooklyn-bridge",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJI3iV7jlawokRGIVhEkj651U",
+    "address": "60 Furman St, Brooklyn, NY 11201"
+  },
+  "roomOptions": [
+    {
+      "slug": "connecting-skyline-suite-and-king",
+      "roomType": "Skyline Suite connecting to a King room",
+      "maxOccupancy": 6,
+      "beds": "King and sofa bed in the suite; king in the connecting room",
+      "bathrooms": 2.5,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sofa bed in the suite's living room",
+      "description": "Two connecting rooms, booked together. About 862 sq ft in total.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

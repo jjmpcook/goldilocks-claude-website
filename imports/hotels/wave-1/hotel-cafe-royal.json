@@ -8,21 +8,77 @@
     "bookingUrl": "https://www.hotelcaferoyal.com/accommodation/three-bedroom-dome-penthouse/",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": null
+    "lastVerifiedAt": null,
+    "familyHighlights": [
+      "Kids Corner during school holidays, with toys, games, crafts, films and consoles (parents stay with children)",
+      "Baby essentials for under-2s; child-size robes, slippers and toiletries for ages 2 to 12",
+      "Welcome treats and themed in-room touches such as a teepee, plus toy trunks for three age groups",
+      "Scooters and helmets from the concierge",
+      "Kids' menus in the Café Royal Grill and in-room dining, and a Little Royal Afternoon Tea",
+      "Family swim times in the Akasha pool for children up to 16, and a Sunday kids' fitness class for ages 5 to 12"
+    ],
+    "priceLevel": 3
   },
   "roomOptions": [
+    {
+      "slug": "two-bedroom-family-room",
+      "roomType": "Two Bedroom Family Room",
+      "maxOccupancy": 5,
+      "beds": "2 king beds (either can be twin beds)",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Two bedrooms for 4 adults, plus room for 1 child",
+      "description": "Two bedrooms off a shared lobby, about 80 m² (860 sq ft), with a lounge area and workspace, designed by David Chipperfield in Portland stone. Sleeps up to 4 adults and 1 child. Each of the two Carrara marble bathrooms has a large bath and rainfall shower.",
+      "lastVerifiedAt": "2026-10-10",
+      "sortOrder": 5
+    },
+    {
+      "slug": "family-suite",
+      "roomType": "Family Suite",
+      "maxOccupancy": 6,
+      "beds": "3 king beds, one in each bedroom",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Three bedrooms, each with a king bed",
+      "description": "Three bedrooms, about 108 m² (1,160 sq ft), with a separate living area and workspace, overlooking Air or Glasshouse Street. Designed by David Chipperfield in Portland stone, with Carrara marble bathrooms. Sleeps up to 6. The hotel has just four. Suite perks include return transfers and a daily chauffeur-driven Mercedes for up to 5 hours, packing and unpacking, and 24-hour VIP service.",
+      "lastVerifiedAt": "2026-10-10",
+      "sortOrder": 6
+    },
+    {
+      "slug": "tudor-suite",
+      "roomType": "Tudor Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed in the main bedroom, a second bedroom, and a screening room that converts to a third bedroom",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Screening room converts to a third bedroom",
+      "description": "A historic suite with a restored Tudor fireplace and original wood panelling, about 166 m² (1,787 sq ft), overlooking Regent Street. The main bedroom has a king bed, dressing area and marble bathroom; there's a second bedroom, a guest bathroom, and a screening room that converts to a third bedroom. Sleeps up to 6 adults, and can interconnect with a Grand Junior Suite. Includes a daily chauffeur-driven Mercedes for up to 5 hours.",
+      "lastVerifiedAt": "2026-10-10",
+      "sortOrder": 7
+    },
+    {
+      "slug": "two-bedroom-royal-suite",
+      "roomType": "Two Bedroom Royal Suite",
+      "maxOccupancy": 8,
+      "beds": "2 king beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Adjoining suite with its own living area and bedroom",
+      "description": "A fourth-floor residence of about 302 m² (3,251 sq ft) overlooking Regent Street, with a grand living and dining room, a butler's pantry and a Carrara marble bathroom, plus an adjoining suite with its own living area and bedroom. Sleeps up to 8. It can be extended into the Royal Wing of 6 to 13 bedrooms. Includes a daily chauffeur-driven Rolls-Royce for up to 5 hours.",
+      "lastVerifiedAt": "2026-10-10",
+      "sortOrder": 8
+    },
     {
       "slug": "three-bedroom-dome-penthouse",
       "roomType": "Three Bedroom Dome Penthouse",
       "maxOccupancy": 8,
-      "beds": "3 bedrooms",
+      "beds": "3 bedrooms, including a king",
       "bathrooms": null,
       "connectingStatus": "single_unit",
-      "fifthBedDetails": "3 bedrooms",
-      "description": "About 3,143 sq ft (292 m²).",
-      "sortOrder": 10,
-      "lastVerifiedAt": null
+      "fifthBedDetails": "Three bedrooms",
+      "description": "A circular, open-plan three-bedroom penthouse on the sixth floor, in the building's former fire lookout, about 292 m² (3,143 sq ft). Two large terraces look over Westminster, Big Ben, Regent Street and Piccadilly Circus. Sleeps up to 8, and can be extended into a 12-room wing. Includes a daily chauffeur-driven Rolls-Royce for up to 5 hours.",
+      "lastVerifiedAt": "2026-10-10",
+      "sortOrder": 10
     }
   ],
   "media": [

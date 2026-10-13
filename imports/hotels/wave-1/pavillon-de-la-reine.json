@@ -8,11 +8,11 @@
     "bookingUrl": "https://en.pavillon-de-la-reine.com/chambres/appartement-familial",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
     "lastVerifiedAt": null,
     "placeId": "ChIJowDQ3_9x5kcRTtwZxXwH_kQ",
     "address": "28, place des Vosges, 75003 Paris - FRANCE",
-    "phoneNumber": "01 40 29 19 19"
+    "phoneNumber": "01 40 29 19 19",
+    "priceLevel": 3
   },
   "roomOptions": [
     {

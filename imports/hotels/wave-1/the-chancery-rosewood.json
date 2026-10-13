@@ -8,8 +8,8 @@
     "bookingUrl": "https://www.rosewoodhotels.com/en/the-chancery-rosewood",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 4,
-    "lastVerifiedAt": "2026-10-09"
+    "lastVerifiedAt": "2026-10-09",
+    "priceLevel": 5
   },
   "roomOptions": [
     {

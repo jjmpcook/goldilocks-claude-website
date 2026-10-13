@@ -8,9 +8,9 @@
     "bookingUrl": "https://mimaruhotels.com/en/hotel/suites-tokyo-nihombashi",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 1,
     "lastVerifiedAt": "2026-10-10",
-    "address": "2-10-9 Nihombashi Horidome-cho, Chuo-ku, Tokyo 103-0012"
+    "address": "2-10-9 Nihombashi Horidome-cho, Chuo-ku, Tokyo 103-0012",
+    "priceLevel": 1
   },
   "roomOptions": [
     {

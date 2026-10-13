@@ -8,10 +8,10 @@
     "bookingUrl": "https://www.firmdalehotels.com/hotels/london/charlotte-street-hotel",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
     "lastVerifiedAt": "2026-10-11",
     "placeId": "ChIJZWQtdiwbdkgRDtcPz5yALlU",
-    "address": "15-17 Charlotte St., London W1T 1RJ, United Kingdom"
+    "address": "15-17 Charlotte St., London W1T 1RJ, United Kingdom",
+    "priceLevel": 3
   },
   "roomOptions": [
     {

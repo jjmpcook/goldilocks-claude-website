@@ -1,0 +1,30 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "the-fairmont-heritage-place-ghirardelli-square",
+    "name": "Fairmont Heritage Place, Ghirardelli Square",
+    "neighborhood": "Ghirardelli Square (Fisherman's Wharf)",
+    "description": null,
+    "bookingUrl": "https://www.fairmont.com/ghirardelli-san-francisco/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-13",
+    "placeId": "ChIJvXl2weCAhYARzPGrri9s2Ok",
+    "address": "900 North Point St, San Francisco, CA 94109"
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-residence",
+      "roomType": "Two Bedroom Residence",
+      "maxOccupancy": 6,
+      "beds": "Two king beds and a queen sofa bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Queen sofa bed in the living room",
+      "description": "Each bedroom has its own bathroom. Full gourmet kitchen. About 1,200 sq ft.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-13"
+    }
+  ],
+  "media": []
+}

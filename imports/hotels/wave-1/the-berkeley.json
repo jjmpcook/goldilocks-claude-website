@@ -8,8 +8,8 @@
     "bookingUrl": "https://www.maybourne.com/en/hotels/the-berkeley/suites-rooms/the-apartment",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": null
+    "lastVerifiedAt": null,
+    "priceLevel": 4
   },
   "roomOptions": [
     {

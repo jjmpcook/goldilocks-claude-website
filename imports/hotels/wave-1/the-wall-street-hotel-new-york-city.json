@@ -8,13 +8,13 @@
     "bookingUrl": null,
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 2,
     "lastVerifiedAt": null,
     "placeId": "ChIJgdS9yu1bwokRQqyymeQoiyU",
     "address": "88 Wall St, New York, NY 10005, United States",
     "lat": 40.7055706,
     "lng": -74.007662,
-    "phoneNumber": "(212) 688-9255"
+    "phoneNumber": "(212) 688-9255",
+    "priceLevel": 2
   },
   "roomOptions": [
     {

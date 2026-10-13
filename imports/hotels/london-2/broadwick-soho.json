@@ -8,8 +8,14 @@
     "bookingUrl": "https://broadwicksoho.com/",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": "2026-10-11"
+    "lastVerifiedAt": "2026-10-11",
+    "familyHighlights": [
+      "Cookies and milk on arrival, child-size robes and a plush elephant to take home",
+      "Films and in-room entertainment",
+      "Babysitting on request",
+      "The concierge plans family itineraries"
+    ],
+    "priceLevel": 3
   },
   "roomOptions": [
     {

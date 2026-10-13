@@ -8,11 +8,23 @@
     "bookingUrl": "https://firmdalehotels.com/hotels/london/haymarket-hotel/townhouse",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
     "lastVerifiedAt": "2026-10-11",
-    "address": "1 Suffolk Place, London SW1Y 4HX"
+    "address": "1 Suffolk Place, London SW1Y 4HX",
+    "priceLevel": 2
   },
   "roomOptions": [
+    {
+      "slug": "connecting-family-suite",
+      "roomType": "Connecting Family Suite",
+      "maxOccupancy": 8,
+      "beds": "2 king beds (twins on request) and 2 sofa beds",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two sofa beds, one in each junior suite",
+      "description": "A Deluxe Junior Suite and a Luxury Junior Suite that interconnect, about 1,001 sq ft (93 m²) in all, designed by Kit Kemp. Sleeps up to 8: 4 adults and 4 children. Each side has a seating area with sofa and armchairs, and each en-suite bathroom has a bath, walk-in shower and double basins.",
+      "lastVerifiedAt": "2026-10-10",
+      "sortOrder": 5
+    },
     {
       "slug": "five-bedroom-townhouse",
       "roomType": "Five Bedroom Townhouse",

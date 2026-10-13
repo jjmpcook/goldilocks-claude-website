@@ -220,6 +220,9 @@ function JournalPostPage() {
               height={800}
               className={`${post.heroAlt.toLowerCase().startsWith("floor plan") ? "gl-floor-plan object-contain" : "gl-photo object-cover"} mt-10 aspect-[3/2] w-full`}
             />
+            {post.heroCredit && (
+              <p className="gl-caption mt-2 text-right text-muted-foreground">{post.heroCredit}</p>
+            )}
           </div>
         </header>
 

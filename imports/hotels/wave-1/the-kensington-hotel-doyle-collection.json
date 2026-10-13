@@ -8,21 +8,26 @@
     "bookingUrl": "https://www.doylecollection.com/hotels/the-kensington-hotel/rooms/luxury-suite",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 2,
-    "lastVerifiedAt": null
+    "lastVerifiedAt": null,
+    "familyHighlights": [
+      "Adjoining rooms for families",
+      "Personalised amenities for little ones, a play tent and milk and cookies at turndown",
+      "Afternoon tea in The Drawing Room, for all ages"
+    ],
+    "priceLevel": 2
   },
   "roomOptions": [
     {
       "slug": "luxury-suite-interconnected-with-cosy-room",
-      "roomType": "Luxury Suite (interconnected with Cosy Room)",
+      "roomType": "Luxury Suite with interconnecting Cosy Room",
       "maxOccupancy": 5,
-      "beds": "1 bed in separate bedroom; rollaways available (free under 12, GBP 70/night 13+); connects to Cosy Room",
-      "bathrooms": null,
+      "beds": "Separate bedroom in the suite, plus a double bed in the Cosy Room; rollaway available",
+      "bathrooms": 2,
       "connectingStatus": "connecting",
-      "fifthBedDetails": "1 bed in separate bedroom; rollaways available (free under 12, GBP 70/night 13+); connects to Cosy Room",
-      "description": "About 452 sq ft (42 m²).",
+      "fifthBedDetails": "Rollaway bed in the suite (free for children 12 and under; £70 a night for 13+)",
+      "description": "A one-bedroom suite of about 43 m² (452 sq ft) on the fifth floor, with a separate living room and views over the Kensington rooftops, interconnecting with a Cosy Room (about 12–14 m², double bed, marble en-suite). Together they sleep up to 5. Rollaway beds are free for children 12 and under (£70 a night for 13+). The interconnecting room needs to be requested when booking.",
       "sortOrder": 10,
-      "lastVerifiedAt": null
+      "lastVerifiedAt": "2026-10-11"
     }
   ],
   "media": []

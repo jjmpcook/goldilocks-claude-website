@@ -8,8 +8,8 @@
     "bookingUrl": "https://delanohotels.com/paris/",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": "2026-10-09"
+    "lastVerifiedAt": "2026-10-09",
+    "priceLevel": 5
   },
   "roomOptions": [
     {

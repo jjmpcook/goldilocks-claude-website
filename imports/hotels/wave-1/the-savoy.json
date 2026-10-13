@@ -8,21 +8,21 @@
     "bookingUrl": "https://thesavoylondon.com/rooms-and-suites/two-bedroom-family-room",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": null
+    "lastVerifiedAt": null,
+    "priceLevel": 4
   },
   "roomOptions": [
     {
       "slug": "two-bedroom-family-room",
       "roomType": "Two Bedroom Family Room",
-      "maxOccupancy": 5,
-      "beds": "1 king (bedroom 1) + 2 doubles (bedroom 2)",
+      "maxOccupancy": 6,
+      "beds": "King bed in the first bedroom, 2 double beds in the second",
       "bathrooms": null,
       "connectingStatus": "single_unit",
-      "fifthBedDetails": "1 king (bedroom 1) + 2 doubles (bedroom 2)",
-      "description": "About 548 sq ft (51 m²). Kitchen: Mini-bar (complimentary soft drinks).",
+      "fifthBedDetails": "Second bedroom with 2 double beds",
+      "description": "Two bedrooms, about 51 m² (548 sq ft), overlooking the courtyard: a king bedroom and a second room with two double beds, for up to six guests. Cots on request. Complimentary soft drinks in the minibar, and families can use the indoor pool.",
       "sortOrder": 10,
-      "lastVerifiedAt": null
+      "lastVerifiedAt": "2026-10-12"
     }
   ],
   "media": []

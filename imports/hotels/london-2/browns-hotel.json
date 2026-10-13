@@ -8,20 +8,53 @@
     "bookingUrl": "https://www.roccofortehotels.com/hotels-and-resorts/brown-s-hotel/accommodation/sir-paul-smith-suite/",
     "featured": false,
     "sortOrder": 100,
-    "priceLevel": 3,
-    "lastVerifiedAt": "2026-10-11"
+    "familyHighlights": [
+      "Part of Rocco Forte Kids, with separate touches for babies, children and teens",
+      "A kids' passport and welcome treats at check-in, plus child-size robes, slippers and a cuddly toy",
+      "Cot, baby bath, bottle warmer and baby meals at no charge; changing mat, steriliser and other baby kit on request",
+      "Kids' menus in the restaurants and in-room dining, with milk and cookies at turndown",
+      "24-hour babysitting on request",
+      "Extra beds, interconnecting rooms, games and consoles on request",
+      "The concierge plans city outings for children and teens"
+    ],
+    "lastVerifiedAt": "2026-10-11",
+    "priceLevel": 3
   },
   "roomOptions": [
     {
+      "slug": "two-bedroom-family-room",
+      "roomType": "Two Bedroom Family Room",
+      "maxOccupancy": 6,
+      "beds": "2 king beds (each can be twinned), plus a rollaway for a child",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Rollaway bed for a child (up to 16)",
+      "description": "Two bedrooms and two bathrooms, about 80 m² (870 sq ft), with a walk-in wardrobe, overlooking Albemarle Street. Sleeps up to 4 adults and 2 children aged 16 and under, with children on rollaway beds. Bathrooms have a separate shower and bathtub.",
+      "lastVerifiedAt": "2026-10-10",
+      "sortOrder": 3
+    },
+    {
+      "slug": "two-bedroom-family-suite",
+      "roomType": "Two Bedroom Family Suite",
+      "maxOccupancy": 6,
+      "beds": "1 super king and 1 king (can be twinned), plus a rollaway for a child",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Rollaway bed for a child (up to 16)",
+      "description": "Two bedrooms and two bathrooms, about 105 m² (1,130 sq ft), with a living room and dining table for four, overlooking Albemarle Street. Sleeps up to 4 adults and 2 children aged 16 and under, with children on rollaway beds. Bathrooms have a walk-in shower, a bathtub with TV and double basins. Forte Suite benefits include breakfast in the suite or at Charlie's, an in-room bar with soft drinks and beer, in-suite check-in, and pressing of up to 4 garments.",
+      "lastVerifiedAt": "2026-10-10",
+      "sortOrder": 5
+    },
+    {
       "slug": "three-bedroom-paul-smith-grand-suite",
       "roomType": "Three-Bedroom Paul Smith Grand Suite",
-      "maxOccupancy": 6,
-      "beds": "3 king beds (each can be twinned)",
-      "bathrooms": null,
+      "maxOccupancy": 7,
+      "beds": "3 king beds (each can be twinned), plus 1 extra bed",
+      "bathrooms": 3,
       "connectingStatus": "single_unit",
-      "fifthBedDetails": "3 king beds (each can be twinned)",
-      "description": "Three bedrooms designed by Sir Paul Smith, about 155 m² (1,668 sq ft). An extra bed is available for a child under 16.",
-      "lastVerifiedAt": "2026-10-11",
+      "fifthBedDetails": "3 king beds (each can be twinned), plus an extra bed for a seventh guest",
+      "description": "Three bedrooms designed by Sir Paul Smith, about 155 m² (1,668 sq ft), with a living room and dining table for four. Sleeps up to 6 adults, plus one more guest on an extra bed. The main bathroom has a bathtub and walk-in double shower; the other two have showers. Forte Suite benefits include return airport transfers, breakfast in the suite or restaurant, in-suite check-in, an in-room bar including alcoholic drinks, and wardrobe concierge (packing, pressing, shoe shining).",
+      "lastVerifiedAt": "2026-10-10",
       "sortOrder": 10
     }
   ],
