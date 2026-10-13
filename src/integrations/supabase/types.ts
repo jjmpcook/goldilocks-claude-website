@@ -222,6 +222,7 @@ export type Database = {
           destination_slug: string | null;
           family_deal_available: boolean | null;
           family_deal_only: boolean | null;
+          family_highlights: string[];
           featured: boolean;
           id: string;
           image_urls: string | null;
@@ -264,6 +265,7 @@ export type Database = {
           destination_slug?: string | null;
           family_deal_available?: boolean | null;
           family_deal_only?: boolean | null;
+          family_highlights?: string[];
           featured?: boolean;
           id?: string;
           image_urls?: string | null;
@@ -306,6 +308,7 @@ export type Database = {
           destination_slug?: string | null;
           family_deal_available?: boolean | null;
           family_deal_only?: boolean | null;
+          family_highlights?: string[];
           featured?: boolean;
           id?: string;
           image_urls?: string | null;

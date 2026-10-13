@@ -438,6 +438,41 @@ function HotelPage() {
           </div>
         </section>
 
+        {hotel.familyHighlights.length > 0 && (
+          <section className="border-t border-chocolate bg-cream">
+            <div className="section-pad mx-auto max-w-6xl px-6">
+              <div className="grid gap-10 md:grid-cols-[0.7fr_1.3fr]">
+                <div>
+                  <p className="eyebrow text-coral">For the kids</p>
+                  <h2 className="gl-heading mt-4 text-chocolate">
+                    Family-friendly touches
+                  </h2>
+                </div>
+                <div>
+                  <ul className="grid gap-x-10 gap-y-4 sm:grid-cols-2">
+                    {hotel.familyHighlights.map((item) => (
+                      <li
+                        key={item}
+                        className="flex gap-3 text-base leading-relaxed text-chocolate"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-coral"
+                        />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
+                    Some of these are on request or depend on your children's
+                    ages. Ask when you book so the hotel has them ready.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        )}
+
         <FaqSection page="hotel" />
         <NextStepPanel hotelName={hotel.name} hotelSlug={hotel.slug} />
       </main>

@@ -94,6 +94,13 @@ export const faqEntries: FaqEntry[] = [
     a: "I review available information from the hotel and identify room configurations relevant to families of five or more, including occupancy, bed types, bathrooms and connecting-room details. A researched listing does not mean I have personally stayed at or inspected the property; a personal visit is stated only when it happened. Current details are reconfirmed for the exact room and dates before booking.",
     pages: ["hotel", "journal"],
   },
+  {
+    id: "price-levels",
+    group: "rooms",
+    q: "What do the $ signs on each hotel mean?",
+    a: "They're a guide to what a family of five or more will pay per night, based on the most affordable family setup we list at that hotel (one room or suite, or connecting rooms together), at a refundable rate before tax. $ is under $1,000 a night, $$ is $1,000–2,000, $$$ is $2,000–3,500, $$$$ is $3,500–6,000, and $$$$$ is over $6,000. Rates change with dates and availability, so I confirm the exact price for your stay before you book.",
+    pages: ["hotel"],
+  },
 ];
 
 export function getFaqById(id: string) {

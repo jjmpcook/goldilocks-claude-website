@@ -31,9 +31,11 @@ const importSchema = z.object({
     lat: z.number().min(-90).max(90).nullable().optional(),
     lng: z.number().min(-180).max(180).nullable().optional(),
     phoneNumber: nullableText,
-    // 1–5, shown on the site as $–$$$$$ (standard room per night, USD:
-    // 1 under 400, 2 400–700, 3 700–1,200, 4 1,200–2,000, 5 2,000+).
+    // 1–5, shown on the site as $–$$$$$ (family setup per night, refundable, before tax, USD:
+    // 1 under 1,000, 2 1,000–2,000, 3 2,000–3,500, 4 3,500–6,000, 5 6,000+).
     priceLevel: z.number().int().min(1).max(5).nullable().optional(),
+    // Short family-friendly highlights shown in their own section on the hotel page.
+    familyHighlights: z.array(z.string().trim().min(1)).optional(),
   }),
   roomOptions: z
     .array(
@@ -296,6 +298,7 @@ async function importHotel(configPath, data, options) {
   if (data.hotel.lng != null) hotelRow.lng = data.hotel.lng;
   if (data.hotel.phoneNumber) hotelRow.phone_number = data.hotel.phoneNumber;
   if (data.hotel.priceLevel != null) hotelRow.price_level = data.hotel.priceLevel;
+  if (data.hotel.familyHighlights) hotelRow.family_highlights = data.hotel.familyHighlights;
 
   const hotelQuery = placeMatch
     ? supabase.from("hotels").update(hotelRow).eq("id", placeMatch.id)

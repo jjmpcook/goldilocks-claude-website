@@ -52,8 +52,10 @@ export type Hotel = {
   roomType: string;
   fitNote: string;
   imageUrl: string | null;
-  /** 1–5, shown as $–$$$$$. Based on the hotel's standard room rate per night (USD): $ under 400, $$ 400–700, $$$ 700–1,200, $$$$ 1,200–2,000, $$$$$ 2,000+. */
+  /** 1–5, shown as $–$$$$$. Per night for the family setup, refundable rate before tax (USD): $ under 1,000, $$ 1,000–2,000, $$$ 2,000–3,500, $$$$ 3,500–6,000, $$$$$ 6,000+. */
   priceLevel: number | null;
+  /** Short family-friendly feature highlights (kids' club, cots, babysitting...). */
+  familyHighlights: string[];
   roomOptions: RoomOption[];
   media: HotelMedia[];
   lastVerifiedAt: string | null;

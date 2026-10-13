@@ -12,6 +12,7 @@ import { CitySketch } from "@/components/cities/CitySketch";
 import { NextStepPanel } from "@/components/booking/NextStepPanel";
 import { INTAKE_FORM_URL } from "@/components/booking/service-links";
 import { HotelListRow } from "@/components/hotels/HotelListRow";
+import { PriceLevelKey } from "@/components/hotels/PriceLevel";
 import { JournalCard } from "@/components/journal/JournalCard";
 import {
   JOURNAL_CITIES,
@@ -348,6 +349,9 @@ function DestinationHotels({
             />
           ))}
         </ul>
+        {hotels.some((hotel) => hotel.priceLevel) && (
+          <PriceLevelKey className="mt-6 max-w-3xl" />
+        )}
       </div>
     </section>
   );

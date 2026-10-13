@@ -83,15 +83,29 @@ Put a `credit.txt` file in a hotel's media folder and `photos:attach` fills in t
 ## Price level ($–$$$$$)
 
 `hotel.priceLevel` is a whole number from 1 to 5, shown on the site as $ to $$$$$.
-It is based on the hotel's standard room rate per night, in USD:
+It is the nightly rate for the hotel's most affordable family setup (the room, suite or
+connecting rooms we list for five or more), at a refundable rate before tax, in USD:
 
-| Level | Shown | Standard room per night |
+| Level | Shown | Family setup per night |
 | --- | --- | --- |
-| 1 | $ | under $400 |
-| 2 | $$ | $400–700 |
-| 3 | $$$ | $700–1,200 |
-| 4 | $$$$ | $1,200–2,000 |
-| 5 | $$$$$ | over $2,000 |
+| 1 | $ | under $1,000 |
+| 2 | $$ | $1,000–2,000 |
+| 3 | $$$ | $2,000–3,500 |
+| 4 | $$$$ | $3,500–6,000 |
+| 5 | $$$$$ | over $6,000 |
 
-Leave it out if unknown; the importer never blanks a level already set in Supabase.
-`price-levels.sql` sets the levels for hotels that were imported before this field existed.
+Rates come from the price_check tab in the Goldilocks Google Sheet. Leave the field out if
+unknown; the importer never blanks a level already set in Supabase.
+
+## Family-friendly highlights
+
+`hotel.familyHighlights` is a list of short lines shown in a "Family-friendly touches" section on the hotel page:
+
+```json
+"familyHighlights": [
+  "24-hour babysitting on request",
+  "Kids' menus in the restaurants and in-room dining"
+]
+```
+
+Write them in your own words from the hotel's family page (don't copy its text). Leave the field out to keep what's already in Supabase; the section is hidden when the list is empty.

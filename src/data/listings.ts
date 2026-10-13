@@ -167,6 +167,9 @@ function mapHotel(
       row.price_level && row.price_level >= 1 && row.price_level <= 5
         ? row.price_level
         : null,
+    familyHighlights: (row.family_highlights ?? [])
+      .map((item) => publicCopy(item.trim()))
+      .filter(Boolean),
     roomOptions,
     media,
     lastVerifiedAt: reviewedAt,
