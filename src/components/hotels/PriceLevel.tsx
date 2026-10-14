@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { INTAKE_FORM_URL } from "@/components/booking/service-links";
 import { cn } from "@/lib/utils";
 
 // Nightly rate for the family setup (the most affordable room or connecting rooms
@@ -54,12 +54,14 @@ export function PriceLevelKey({ className }: { className?: string }) {
       <p className="mt-2">
         Have a budget in mind? Tell me what you'd like to spend and I'll find the best family setup
         within it.{" "}
-        <Link
-          to="/plan"
+        <a
+          href={INTAKE_FORM_URL}
+          target="_blank"
+          rel="noreferrer"
           className="whitespace-nowrap border-b border-chocolate pb-0.5 text-chocolate transition-colors hover:border-ember hover:text-ember"
         >
           Share your budget →
-        </Link>
+        </a>
       </p>
     </div>
   );
