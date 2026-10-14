@@ -186,10 +186,6 @@ function HotelPage() {
   const heroPhotos = hotelPhotos.length > 0 ? hotelPhotos : roomPhotos;
   const floorPlans = hotel.media.filter((item) => item.kind === "floor_plan");
   const isOneHotelSanFrancisco = hotel.slug === "1-hotel-san-francisco";
-  const visibleLayoutMedia = isOneHotelSanFrancisco
-    ? [...floorPlans, ...roomPhotos.slice(0, 2)]
-    : floorPlans;
-  const showHeroMedia = hotel.slug !== "1-hotel-san-francisco";
 
   return (
     <div className="wes bg-cream">
@@ -197,11 +193,9 @@ function HotelPage() {
 
       <main>
         <section
-          className={`${blockClasses[destination.block] ?? "bg-cream"} min-h-[70vh] pt-24 md:pt-0 ${showHeroMedia ? "grid md:grid-cols-2" : ""}`}
+          className={`${blockClasses[destination.block] ?? "bg-cream"} grid min-h-[70vh] pt-24 md:grid-cols-2 md:pt-0`}
         >
-          <div
-            className={`flex flex-col px-6 py-14 md:px-12 md:py-20 ${showHeroMedia ? "justify-end" : "mx-auto min-h-[70vh] w-full max-w-6xl justify-center"}`}
-          >
+          <div className="flex flex-col justify-end px-6 py-14 md:px-12 md:py-20">
             <ResearchBasis basis={hotel.researchBasis} link />
             <p className="eyebrow text-muted-foreground">
               {destination.name} · {hotel.neighborhood}
@@ -252,31 +246,29 @@ function HotelPage() {
             </div>
           </div>
 
-          {showHeroMedia && (
-            <div className="relative min-h-[48vh] bg-cream md:min-h-[70vh]">
-              {heroPhotos.length > 0 ? (
-                <PhotoCarousel
-                  photos={heroPhotos}
-                  priority
-                  className="absolute inset-0 h-full"
+          <div className="relative min-h-[48vh] bg-cream md:min-h-[70vh]">
+            {heroPhotos.length > 0 ? (
+              <PhotoCarousel
+                photos={heroPhotos}
+                priority
+                className="absolute inset-0 h-full"
+              />
+            ) : (
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-5 bg-cream p-10 text-center">
+                <CitySketch
+                  src={destination.homeImage ?? destination.icon}
+                  label={`${destination.name} line sketch`}
+                  className="h-64 w-52 max-w-full"
                 />
-              ) : (
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-5 bg-cream p-10 text-center">
-                  <CitySketch
-                    src={destination.homeImage ?? destination.icon}
-                    label={`${destination.name} line sketch`}
-                    className="h-64 w-52 max-w-full"
-                  />
-                  <span className="gl-caption text-muted-foreground">
-                    Photos coming soon
-                  </span>
-                </div>
-              )}
-            </div>
-          )}
+                <span className="gl-caption text-muted-foreground">
+                  Photos coming soon
+                </span>
+              </div>
+            )}
+          </div>
         </section>
 
-        {floorPlans.length > 0 && (
+        {floorPlans.length > 0 && !isOneHotelSanFrancisco && (
           <section className="border-t border-chocolate bg-cream">
             <div className="section-pad mx-auto max-w-6xl px-6">
               <p className="gl-section-label text-coral">Room layout</p>
@@ -284,18 +276,7 @@ function HotelPage() {
                 See how the rooms work
               </h2>
               <div className="mt-10 grid gap-8 md:grid-cols-2">
-                {visibleLayoutMedia.map((item) => {
-                  const roomPhotoIndex = visibleLayoutMedia
-                    .filter((entry) => entry.kind === "room_photo")
-                    .findIndex((entry) => entry.id === item.id);
-                  const caption =
-                    hotel.slug === "1-hotel-san-francisco" &&
-                    item.kind === "room_photo"
-                      ? roomPhotoIndex === 0
-                        ? "Two queens: the kids' side"
-                        : "King: the parents' side"
-                      : item.caption;
-
+                {floorPlans.map((item) => {
                   return (
                     <figure
                       key={item.id}
@@ -311,15 +292,10 @@ function HotelPage() {
                           decoding="async"
                           className={`w-full ${item.kind === "floor_plan" ? "gl-floor-plan max-h-[48rem] object-contain" : "gl-photo aspect-[4/3] object-cover"}`}
                         />
-                        {item.kind === "room_photo" && item.credit && (
-                          <span className="pointer-events-none absolute right-0 bottom-0 z-10 max-w-[85%] bg-gradient-to-l from-chocolate/80 to-transparent px-3 py-2 text-right font-sans text-[10px] leading-tight font-medium tracking-[0.08em] text-white/80">
-                            {item.credit}
-                          </span>
-                        )}
                       </div>
-                      {caption && (
+                      {item.caption && (
                         <figcaption className="gl-caption mt-3 text-muted-foreground">
-                          {caption}
+                          {item.caption}
                         </figcaption>
                       )}
                     </figure>
@@ -362,7 +338,7 @@ function HotelPage() {
                       key={room.id}
                       className="border-4 border-chocolate bg-cream p-6 md:p-8"
                     >
-                      {!isOneHotelSanFrancisco && photosForRoom.length > 0 && (
+                      {photosForRoom.length > 0 && (
                         <PhotoCarousel
                           photos={photosForRoom}
                           aspect="3/2"

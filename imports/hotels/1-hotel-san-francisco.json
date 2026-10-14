@@ -28,10 +28,11 @@
   "media": [
     {
       "kind": "hotel_photo",
-      "file": "../../src/assets/hero-room.jpg",
+      "file": "media/1-hotel-san-francisco/room-waterfront-king.jpg",
       "storagePath": "hotels/1-hotel-san-francisco/hotel/hero-room.jpg",
-      "altText": "A room at 1 Hotel San Francisco overlooking the bay",
-      "caption": "The waterfront rooms",
+      "altText": "The Waterfront King room at 1 Hotel San Francisco overlooking the bay",
+      "caption": "The Waterfront King room, with bay views",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
       "roomOptionSlug": null,
       "sortOrder": 10,
       "lastVerifiedAt": null
