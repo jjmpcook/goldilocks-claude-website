@@ -79,7 +79,15 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
           </a>
         </div>
 
-        <p className="mt-8 text-base tracking-wide">© {new Date().getFullYear()} Goldilocks List</p>
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-base tracking-wide">
+          <p>© {new Date().getFullYear()} Goldilocks List</p>
+          <Link
+            to="/unsubscribe"
+            className="transition-colors hover:text-goldenrod"
+          >
+            Email Preferences
+          </Link>
+        </div>
       </div>
     </footer>
   );

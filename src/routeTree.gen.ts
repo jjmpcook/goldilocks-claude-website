@@ -17,6 +17,7 @@ import { Route as HotelRequestRouteImport } from './routes/hotel-request'
 import { Route as JournalRouteImport } from './routes/journal'
 import { Route as PlanRouteImport } from './routes/plan'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as UnsubscribeRouteImport } from './routes/unsubscribe'
 import { Route as DestinationsCityRouteImport } from './routes/destinations.$city'
 import { Route as JournalIndexRouteImport } from './routes/journal.index'
 import { Route as JournalSlugRouteImport } from './routes/journal.$slug'
@@ -63,6 +64,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const UnsubscribeRoute = UnsubscribeRouteImport.update({
+  id: '/unsubscribe',
+  path: '/unsubscribe',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DestinationsCityRoute = DestinationsCityRouteImport.update({
   id: '/destinations/$city',
   path: '/destinations/$city',
@@ -98,6 +104,7 @@ export interface FileRoutesByFullPath {
   '/journal': typeof JournalRouteWithChildren
   '/plan': typeof PlanRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/unsubscribe': typeof UnsubscribeRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
   '/journal/$slug': typeof JournalSlugRoute
   '/stories/$slug': typeof StoriesSlugRoute
@@ -112,6 +119,7 @@ export interface FileRoutesByTo {
   '/hotel-request': typeof HotelRequestRoute
   '/plan': typeof PlanRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/unsubscribe': typeof UnsubscribeRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
   '/journal/$slug': typeof JournalSlugRoute
   '/stories/$slug': typeof StoriesSlugRoute
@@ -128,6 +136,7 @@ export interface FileRoutesById {
   '/journal': typeof JournalRouteWithChildren
   '/plan': typeof PlanRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/unsubscribe': typeof UnsubscribeRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
   '/journal/$slug': typeof JournalSlugRoute
   '/stories/$slug': typeof StoriesSlugRoute
@@ -145,6 +154,7 @@ export interface FileRouteTypes {
     | '/journal'
     | '/plan'
     | '/sitemap.xml'
+    | '/unsubscribe'
     | '/destinations/$city'
     | '/journal/$slug'
     | '/stories/$slug'
@@ -159,6 +169,7 @@ export interface FileRouteTypes {
     | '/hotel-request'
     | '/plan'
     | '/sitemap.xml'
+    | '/unsubscribe'
     | '/destinations/$city'
     | '/journal/$slug'
     | '/stories/$slug'
@@ -174,6 +185,7 @@ export interface FileRouteTypes {
     | '/journal'
     | '/plan'
     | '/sitemap.xml'
+    | '/unsubscribe'
     | '/destinations/$city'
     | '/journal/$slug'
     | '/stories/$slug'
@@ -190,6 +202,7 @@ export interface RootRouteChildren {
   JournalRoute: typeof JournalRouteWithChildren
   PlanRoute: typeof PlanRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  UnsubscribeRoute: typeof UnsubscribeRoute
   DestinationsCityRoute: typeof DestinationsCityRouteWithChildren
   StoriesSlugRoute: typeof StoriesSlugRoute
 }
@@ -250,6 +263,13 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/unsubscribe': {
+      id: '/unsubscribe'
+      path: '/unsubscribe'
+      fullPath: '/unsubscribe'
+      preLoaderRoute: typeof UnsubscribeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/destinations/$city': {
@@ -323,6 +343,7 @@ const rootRouteChildren: RootRouteChildren = {
   JournalRoute: JournalRouteWithChildren,
   PlanRoute: PlanRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  UnsubscribeRoute: UnsubscribeRoute,
   DestinationsCityRoute: DestinationsCityRouteWithChildren,
   StoriesSlugRoute: StoriesSlugRoute,
 }
