@@ -25,35 +25,41 @@ const submitUnsubscribe = createServerFn({ method: "POST" })
     const supabaseUrl =
       process.env["SUPABASE_URL"] ?? process.env["VITE_SUPABASE_URL"];
     const serviceRoleKey = process.env["SUPABASE_SERVICE_ROLE_KEY"];
+    const publishableKey =
+      process.env["SUPABASE_PUBLISHABLE_KEY"] ??
+      process.env["VITE_SUPABASE_PUBLISHABLE_KEY"];
+    const supabaseKey = serviceRoleKey ?? publishableKey;
 
-    if (!supabaseUrl || !serviceRoleKey) {
+    if (!supabaseUrl || !supabaseKey) {
       throw new Error("Email preferences are temporarily unavailable.");
     }
 
     const headers: Record<string, string> = {
-      apikey: serviceRoleKey,
+      apikey: supabaseKey,
       "Content-Type": "application/json",
-      Prefer: "resolution=merge-duplicates,return=minimal",
+      Prefer: "return=minimal",
     };
 
-    if (!serviceRoleKey.startsWith("sb_secret_")) {
-      headers["Authorization"] = `Bearer ${serviceRoleKey}`;
+    if (
+      !supabaseKey.startsWith("sb_publishable_") &&
+      !supabaseKey.startsWith("sb_secret_")
+    ) {
+      headers["Authorization"] = `Bearer ${supabaseKey}`;
     }
 
-    const response = await fetch(
-      `${supabaseUrl}/rest/v1/email_opt_outs?on_conflict=email`,
-      {
-        method: "POST",
-        headers,
-        body: JSON.stringify({
-          email: data.email.trim().toLowerCase(),
-          source: "website-unsubscribe",
-          requested_at: new Date().toISOString(),
-        }),
-      },
-    );
+    const response = await fetch(`${supabaseUrl}/rest/v1/email_opt_outs`, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({
+        email: data.email.trim().toLowerCase(),
+        source: "website-unsubscribe",
+        requested_at: new Date().toISOString(),
+      }),
+    });
 
-    if (!response.ok) {
+    // A duplicate means this address is already opted out, which is success
+    // from the visitor's perspective.
+    if (!response.ok && response.status !== 409) {
       console.error(
         "[unsubscribe] Supabase rejected the opt-out request",
         response.status,
