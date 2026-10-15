@@ -38,7 +38,6 @@ const uploads = [
   ["src/assets/hero-room.jpg", "hotels/1-hotel-san-francisco/hotel/hero-room.jpg"],
   ["src/assets/room-two-queens.jpg", "hotels/1-hotel-san-francisco/rooms/two-queens.jpg"],
   ["src/assets/room-king.jpg", "hotels/1-hotel-san-francisco/rooms/king.jpg"],
-  ["src/assets/room-pullback.jpg", "hotels/1-hotel-san-francisco/rooms/pullback.jpg"],
   [
     "src/assets/floorplan-waterfront.png",
     "hotels/1-hotel-san-francisco/floor-plans/waterfront.png",

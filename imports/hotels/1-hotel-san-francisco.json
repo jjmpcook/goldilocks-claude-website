@@ -58,16 +58,6 @@
       "lastVerifiedAt": null
     },
     {
-      "kind": "room_photo",
-      "file": "../../src/assets/room-pullback.jpg",
-      "storagePath": "hotels/1-hotel-san-francisco/rooms/pullback.jpg",
-      "altText": "A wide view of the connecting-room layout",
-      "caption": "The connected rooms together",
-      "roomOptionSlug": "connecting-king-two-queens",
-      "sortOrder": 40,
-      "lastVerifiedAt": null
-    },
-    {
       "kind": "floor_plan",
       "file": "../../src/assets/floorplan-waterfront.png",
       "storagePath": "hotels/1-hotel-san-francisco/floor-plans/waterfront.png",
