@@ -47,16 +47,22 @@ for (const name of files) {
   }
   if (publishing) {
     const data = raw;
-    const photo = (data.media ?? []).some((m) => m.kind === "hotel_photo" || m.kind === "room_photo");
+    const photo = (data.media ?? []).some(
+      (m) => m.kind === "hotel_photo" || m.kind === "room_photo",
+    );
     if (!photo) {
       results.skipped.push(`${name} (no photo yet)`);
       continue;
     }
   }
   process.stdout.write(`\n=== ${name} ===\n`);
-  const run = spawnSync(process.execPath, ["scripts/import-hotel.mjs", "--file", file, ...passThrough], {
-    stdio: "inherit",
-  });
+  const run = spawnSync(
+    process.execPath,
+    ["scripts/import-hotel.mjs", "--file", file, ...passThrough],
+    {
+      stdio: "inherit",
+    },
+  );
   (run.status === 0 ? results.ok : results.failed).push(name);
 }
 
@@ -67,7 +73,9 @@ process.stdout.write(
     `Folder: ${dir}`,
     `Passed: ${results.ok.length}`,
     `Failed: ${results.failed.length}${results.failed.length ? `\n  - ${results.failed.join("\n  - ")}` : ""}`,
-    results.skipped.length ? `Skipped: ${results.skipped.length}\n  - ${results.skipped.join("\n  - ")}` : "",
+    results.skipped.length
+      ? `Skipped: ${results.skipped.length}\n  - ${results.skipped.join("\n  - ")}`
+      : "",
   ]
     .filter(Boolean)
     .join("\n") + "\n",

@@ -32,7 +32,9 @@ for (let i = 0; i < args.length; i += 1) {
 
 const IMAGE = new Set([".jpg", ".jpeg", ".png", ".webp"]);
 const folder = resolve(dir);
-const files = (await readdir(folder)).filter((n) => n.endsWith(".json") && !n.startsWith("_")).sort();
+const files = (await readdir(folder))
+  .filter((n) => n.endsWith(".json") && !n.startsWith("_"))
+  .sort();
 const withPhoto = [];
 const without = [];
 
@@ -49,7 +51,11 @@ for (const name of files) {
     images = (await readdir(join(folder, "media", slug)))
       .filter((f) => !f.startsWith(".") && f !== "credit.txt")
       // "hotel.jpg" before "hotel-2.jpg", so the unnumbered photo becomes the listing picture
-      .sort((a, b) => a.replace(/\.[^.]+$/, "").localeCompare(b.replace(/\.[^.]+$/, ""), undefined, { numeric: true }));
+      .sort((a, b) =>
+        a
+          .replace(/\.[^.]+$/, "")
+          .localeCompare(b.replace(/\.[^.]+$/, ""), undefined, { numeric: true }),
+      );
   } catch {
     // no media folder yet
   }
@@ -83,14 +89,21 @@ for (const name of files) {
       if (!IMAGE.has(ext)) continue;
       kind = "hotel_photo";
     } else {
-      process.stderr.write(`  ${slug}: skipped ${file} (name must start with hotel, room or floorplan)\n`);
+      process.stderr.write(
+        `  ${slug}: skipped ${file} (name must start with hotel, room or floorplan)\n`,
+      );
       continue;
     }
 
     const storagePath = `hotels/${slug}/${file.toLowerCase().replace(/[^a-z0-9.-]+/g, "-")}`;
     if (known.has(storagePath)) continue;
     const room = rooms.find((r) => r.slug === roomOptionSlug);
-    const what = kind === "hotel_photo" ? "the hotel" : kind === "floor_plan" ? `floor plan of the ${room?.roomType}` : `the ${room?.roomType}`;
+    const what =
+      kind === "hotel_photo"
+        ? "the hotel"
+        : kind === "floor_plan"
+          ? `floor plan of the ${room?.roomType}`
+          : `the ${room?.roomType}`;
     const order = 10 * (data.media.filter((m) => m.kind === kind).length + 1);
     data.media.push({
       kind,
@@ -104,7 +117,9 @@ for (const name of files) {
       lastVerifiedAt: null,
     });
     known.add(storagePath);
-    added.push(`${file} -> ${kind}${roomOptionSlug && kind !== "hotel_photo" ? ` (${roomOptionSlug})` : ""}`);
+    added.push(
+      `${file} -> ${kind}${roomOptionSlug && kind !== "hotel_photo" ? ` (${roomOptionSlug})` : ""}`,
+    );
   }
 
   if (added.length) {

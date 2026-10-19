@@ -5,13 +5,7 @@ import { PriceLevel } from "@/components/hotels/PriceLevel";
 import { ResearchBasis } from "@/components/hotels/ResearchBasis";
 import type { Destination, Hotel } from "@/data/listing-types";
 
-export function HotelListRow({
-  hotel,
-  destination,
-}: {
-  hotel: Hotel;
-  destination?: Destination;
-}) {
+export function HotelListRow({ hotel, destination }: { hotel: Hotel; destination?: Destination }) {
   return (
     <li className="grid grid-cols-[5rem_1fr] gap-5 py-7 md:grid-cols-[6rem_1fr_auto] md:items-start md:gap-8">
       <Link
@@ -58,9 +52,7 @@ export function HotelListRow({
           )}
         </p>
         {hotel.summary && (
-          <p className="gl-body-sm mt-3 max-w-2xl text-muted-foreground">
-            {hotel.summary}
-          </p>
+          <p className="gl-body-sm mt-3 max-w-2xl text-muted-foreground">{hotel.summary}</p>
         )}
       </div>
       <div className="col-start-2 md:col-start-auto md:max-w-xs md:text-right">

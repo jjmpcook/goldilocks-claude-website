@@ -17,11 +17,6 @@ export function CitySketch({
   } as CSSProperties;
 
   return (
-    <span
-      role="img"
-      aria-label={label}
-      style={style}
-      className={`city-sketch ${className}`}
-    />
+    <span role="img" aria-label={label} style={style} className={`city-sketch ${className}`} />
   );
 }

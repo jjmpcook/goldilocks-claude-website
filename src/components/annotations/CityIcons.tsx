@@ -30,12 +30,7 @@ const paths: Record<string, string[]> = {
     "M32 40h16M160 40h16M32 56h16M160 56h16",
     "M8 74h192",
   ],
-  tokyo: [
-    "M18 30c22-8 62-8 84 0",
-    "M14 22c26-10 66-10 92 0",
-    "M32 30v66M74 30v66",
-    "M24 46h58",
-  ],
+  tokyo: ["M18 30c22-8 62-8 84 0", "M14 22c26-10 66-10 92 0", "M32 30v66M74 30v66", "M24 46h58"],
 };
 
 const viewBoxes: Record<string, string> = {

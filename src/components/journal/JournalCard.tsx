@@ -1,18 +1,8 @@
 import { Link } from "@tanstack/react-router";
 
-import {
-  JOURNAL_CITY_NAMES,
-  formatJournalDate,
-  type JournalPost,
-} from "@/data/journal";
+import { JOURNAL_CITY_NAMES, formatJournalDate, type JournalPost } from "@/data/journal";
 
-export function JournalCard({
-  post,
-  compact = false,
-}: {
-  post: JournalPost;
-  compact?: boolean;
-}) {
+export function JournalCard({ post, compact = false }: { post: JournalPost; compact?: boolean }) {
   return (
     <article className="h-full">
       <Link
@@ -35,14 +25,8 @@ export function JournalCard({
           <h2 className="gl-heading-sm mt-2 text-foreground transition-colors group-hover:text-ember">
             {post.title}
           </h2>
-          {!compact && (
-            <p className="gl-body-sm mt-3 text-muted-foreground">
-              {post.description}
-            </p>
-          )}
-          <p className="gl-caption mt-4 text-muted-foreground">
-            {formatJournalDate(post.date)}
-          </p>
+          {!compact && <p className="gl-body-sm mt-3 text-muted-foreground">{post.description}</p>}
+          <p className="gl-caption mt-4 text-muted-foreground">{formatJournalDate(post.date)}</p>
         </div>
       </Link>
     </article>

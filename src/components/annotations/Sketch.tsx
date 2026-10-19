@@ -13,7 +13,10 @@ const draw = (delay: number, reduced: boolean) => ({
   viewport: { once: true, amount: 0.4 },
   transition: reduced
     ? { duration: 0 }
-    : { pathLength: { duration: 1.4, delay, ease: [0.22, 1, 0.36, 1] as const }, opacity: { duration: 0.3, delay } },
+    : {
+        pathLength: { duration: 1.4, delay, ease: [0.22, 1, 0.36, 1] as const },
+        opacity: { duration: 0.3, delay },
+      },
 });
 
 /** A loose pencil ellipse, drawn once in view. */

@@ -4,11 +4,7 @@ import type { Destination } from "@/data/listing-types";
 
 const posterOrder = ["paris", "london", "tokyo", "san-francisco", "new-york"];
 
-export function Destinations({
-  destinations,
-}: {
-  destinations: Destination[];
-}) {
+export function Destinations({ destinations }: { destinations: Destination[] }) {
   const ordered = posterOrder.flatMap((slug) => {
     const destination = destinations.find((entry) => entry.slug === slug);
     return destination ? [destination] : [];
@@ -25,9 +21,8 @@ export function Destinations({
             </h2>
           </div>
           <p className="gl-body-sm max-w-md text-muted-foreground md:justify-self-end">
-            Each destination page gathers hotel options with the room setup and
-            fit notes up front. Open a property to see the details that matter
-            for five or more travelers.
+            Each destination page gathers hotel options with the room setup and fit notes up front.
+            Open a property to see the details that matter for five or more travelers.
           </p>
         </div>
 
@@ -37,11 +32,7 @@ export function Destinations({
               key={destination.slug}
               className="group w-[74vw] shrink-0 snap-start sm:w-[44vw] md:w-auto"
             >
-              <Link
-                to="/destinations/$city"
-                params={{ city: destination.slug }}
-                className="block"
-              >
+              <Link to="/destinations/$city" params={{ city: destination.slug }} className="block">
                 {destination.posterImage && (
                   <img
                     src={destination.posterImage}

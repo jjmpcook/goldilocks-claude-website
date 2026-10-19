@@ -10,7 +10,11 @@ const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}(?:T.*)?$/;
 
 const nullableText = z.string().trim().min(1).nullable().optional();
-const verifiedDate = z.string().regex(DATE_PATTERN, "Use YYYY-MM-DD or an ISO timestamp").nullable().optional();
+const verifiedDate = z
+  .string()
+  .regex(DATE_PATTERN, "Use YYYY-MM-DD or an ISO timestamp")
+  .nullable()
+  .optional();
 
 const importSchema = z.object({
   hotel: z.object({
@@ -45,7 +49,13 @@ const importSchema = z.object({
         maxOccupancy: z.number().int().positive(),
         beds: z.string().trim().min(1),
         bathrooms: z.number().positive().nullable().optional(),
-        connectingStatus: z.enum(["not_connecting", "connecting", "adjoining", "single_unit", "unknown"]),
+        connectingStatus: z.enum([
+          "not_connecting",
+          "connecting",
+          "adjoining",
+          "single_unit",
+          "unknown",
+        ]),
         fifthBedDetails: z.string().trim().min(1),
         description: nullableText,
         sortOrder: z.number().int().nonnegative().default(10),
@@ -108,7 +118,8 @@ function parseArguments(argv) {
   }
 
   if (!options.file) throw new Error(`--file is required.\n\n${usage()}`);
-  if (options.publish && options.draft) throw new Error("Use either --publish or --draft, not both.");
+  if (options.publish && options.draft)
+    throw new Error("Use either --publish or --draft, not both.");
   return options;
 }
 
@@ -205,13 +216,11 @@ async function uploadMedia(supabase, configPath, media) {
   const localPath = resolveMediaFile(configPath, media.file);
   const contents = await readFile(localPath);
   const contentType = contentTypes[extname(localPath).toLowerCase()];
-  const { error } = await supabase.storage
-    .from(MEDIA_BUCKET)
-    .upload(media.storagePath, contents, {
-      contentType,
-      cacheControl: "3600",
-      upsert: true,
-    });
+  const { error } = await supabase.storage.from(MEDIA_BUCKET).upload(media.storagePath, contents, {
+    contentType,
+    cacheControl: "3600",
+    upsert: true,
+  });
 
   if (error) throw new Error(`Could not upload ${media.file}: ${error.message}`);
   process.stdout.write(`Uploaded ${media.storagePath}\n`);
@@ -239,7 +248,9 @@ async function importHotel(configPath, data, options) {
     throw new Error(`Destination '${data.hotel.destinationSlug}' does not exist in Supabase.`);
   }
   if (options.publish && destination.status !== "published") {
-    throw new Error(`Destination '${destination.slug}' must be published before publishing a hotel.`);
+    throw new Error(
+      `Destination '${destination.slug}' must be published before publishing a hotel.`,
+    );
   }
 
   const { data: existingHotel, error: existingHotelError } = await supabase
@@ -376,7 +387,12 @@ async function importHotel(configPath, data, options) {
 function describeError(error) {
   if (error instanceof Error && !error.code) return error.message;
   if (error && typeof error === "object") {
-    const parts = [error.message, error.details, error.hint && `Hint: ${error.hint}`, error.code && `(code ${error.code})`];
+    const parts = [
+      error.message,
+      error.details,
+      error.hint && `Hint: ${error.hint}`,
+      error.code && `(code ${error.code})`,
+    ];
     const text = parts.filter(Boolean).join(" ");
     return `Supabase error: ${text || JSON.stringify(error)}`;
   }

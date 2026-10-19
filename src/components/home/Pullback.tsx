@@ -6,11 +6,8 @@ import type { Hotel } from "@/data/listing-types";
 export function Pullback({ hotel }: { hotel: Hotel | null }) {
   const reduced = useReducedMotion() ?? false;
   const floorPlan = hotel?.media.find((item) => item.kind === "floor_plan");
-  const roomPhotos =
-    hotel?.media.filter((item) => item.kind === "room_photo").slice(0, 2) ?? [];
-  const gallery = [floorPlan, ...roomPhotos].filter(
-    (item) => item !== undefined,
-  );
+  const roomPhotos = hotel?.media.filter((item) => item.kind === "room_photo").slice(0, 2) ?? [];
+  const gallery = [floorPlan, ...roomPhotos].filter((item) => item !== undefined);
 
   return (
     <section className="section-pad relative bg-cream">
@@ -28,10 +25,7 @@ export function Pullback({ hotel }: { hotel: Hotel | null }) {
             className="mt-12 grid gap-6 md:grid-cols-2"
           >
             {gallery.map((item, index) => (
-              <figure
-                key={item.id}
-                className={index === 0 ? "md:row-span-2" : undefined}
-              >
+              <figure key={item.id} className={index === 0 ? "md:row-span-2" : undefined}>
                 <img
                   src={item.url}
                   alt={item.altText}
@@ -64,11 +58,10 @@ export function Pullback({ hotel }: { hotel: Hotel | null }) {
             Beautiful, well located, and built for your family of 5+.
           </h3>
           <p className="max-w-md text-muted-foreground">
-            Every hotel on the list is measured against the same question: where
-            does the fifth person actually sleep? Not a cot wedged by the
-            bathroom door — a real bed, in a room you'd be glad to wake up in.
-            Connecting rooms, family suites and true five-sleeper layouts, floor
-            plan by floor plan.
+            Every hotel on the list is measured against the same question: where does the fifth
+            person actually sleep? Not a cot wedged by the bathroom door — a real bed, in a room
+            you'd be glad to wake up in. Connecting rooms, family suites and true five-sleeper
+            layouts, floor plan by floor plan.
           </p>
         </div>
         <Link to="/book" className="primary-cta mt-10">

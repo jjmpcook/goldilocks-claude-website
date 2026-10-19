@@ -47,8 +47,7 @@ function fifthBedCopy(value: string) {
 
 function hotelSummary(value: string | null) {
   if (!value) return null;
-  if (/reference layout shown on the Goldilocks List homepage/i.test(value))
-    return null;
+  if (/reference layout shown on the Goldilocks List homepage/i.test(value)) return null;
   return publicCopy(value);
 }
 
@@ -94,15 +93,9 @@ function mapRoomOption(row: RoomOptionRow): RoomOption {
   };
 }
 
-function mapMedia(
-  row: HotelMediaRow,
-  signedUrls: Map<string, string>,
-): HotelMedia | null {
+function mapMedia(row: HotelMediaRow, signedUrls: Map<string, string>): HotelMedia | null {
   const url = signedUrls.get(row.storage_path);
-  if (
-    !url ||
-    !["hotel_photo", "room_photo", "floor_plan"].includes(row.media_kind)
-  ) {
+  if (!url || !["hotel_photo", "room_photo", "floor_plan"].includes(row.media_kind)) {
     return null;
   }
 
@@ -146,9 +139,7 @@ function mapHotel(
     media.find((item) => item.kind === "hotel_photo") ??
     media.find((item) => item.kind === "room_photo");
   const reviewedAt =
-    row.last_verified_at ??
-    roomOptions.find((room) => room.lastVerifiedAt)?.lastVerifiedAt ??
-    null;
+    row.last_verified_at ?? roomOptions.find((room) => room.lastVerifiedAt)?.lastVerifiedAt ?? null;
 
   return {
     id: row.id,
@@ -164,9 +155,7 @@ function mapHotel(
     fitNote: fitNote(primaryRoom),
     imageUrl: primaryImage?.url ?? null,
     priceLevel:
-      row.price_level && row.price_level >= 1 && row.price_level <= 5
-        ? row.price_level
-        : null,
+      row.price_level && row.price_level >= 1 && row.price_level <= 5 ? row.price_level : null,
     familyHighlights: (row.family_highlights ?? [])
       .map((item) => publicCopy(item.trim()))
       .filter(Boolean),
@@ -174,73 +163,58 @@ function mapHotel(
     media,
     lastVerifiedAt: reviewedAt,
     researchBasis:
-      row.slug === "1-hotel-san-francisco" || reviewedAt
-        ? "researched"
-        : "research_in_progress",
+      row.slug === "1-hotel-san-francisco" || reviewedAt ? "researched" : "research_in_progress",
   };
 }
 
 export function isPublishableHotel(hotel: Hotel) {
   const room = hotel.roomOptions[0];
   if (!hotel.imageUrl || !room) return false;
-  if (!room.roomType.trim() || !room.beds.trim() || room.maxOccupancy < 1)
-    return false;
-  if (
-    !room.connectingStatus.trim() ||
-    /not_confirmed|unknown|tbd/i.test(room.connectingStatus)
-  ) {
+  if (!room.roomType.trim() || !room.beds.trim() || room.maxOccupancy < 1) return false;
+  if (!room.connectingStatus.trim() || /not_confirmed|unknown|tbd/i.test(room.connectingStatus)) {
     return false;
   }
   return true;
 }
 
-async function loadPublishedListings(
-  includeUnready = false,
-): Promise<ListingsPayload> {
-  const [destinationResult, hotelResult, roomResult, mediaResult] =
-    await Promise.all([
-      supabase
-        .from("destinations")
-        .select("*")
-        .eq("status", "published")
-        .order("sort_order", { ascending: true })
-        .order("name", { ascending: true }),
-      supabase
-        .from("hotels")
-        .select("*")
-        .eq("status", "published")
-        .order("sort_order", { ascending: true })
-        .order("name", { ascending: true }),
-      supabase
-        .from("room_options")
-        .select("*")
-        .eq("status", "published")
-        .order("sort_order", { ascending: true }),
-      supabase
-        .from("hotel_media")
-        .select("*")
-        .eq("status", "published")
-        .order("sort_order", { ascending: true }),
-    ]);
+async function loadPublishedListings(includeUnready = false): Promise<ListingsPayload> {
+  const [destinationResult, hotelResult, roomResult, mediaResult] = await Promise.all([
+    supabase
+      .from("destinations")
+      .select("*")
+      .eq("status", "published")
+      .order("sort_order", { ascending: true })
+      .order("name", { ascending: true }),
+    supabase
+      .from("hotels")
+      .select("*")
+      .eq("status", "published")
+      .order("sort_order", { ascending: true })
+      .order("name", { ascending: true }),
+    supabase
+      .from("room_options")
+      .select("*")
+      .eq("status", "published")
+      .order("sort_order", { ascending: true }),
+    supabase
+      .from("hotel_media")
+      .select("*")
+      .eq("status", "published")
+      .order("sort_order", { ascending: true }),
+  ]);
 
   if (destinationResult.error) throw destinationResult.error;
   if (hotelResult.error) throw hotelResult.error;
   if (roomResult.error) throw roomResult.error;
   if (mediaResult.error) throw mediaResult.error;
 
-  const publishedDestinationIds = new Set(
-    destinationResult.data.map((row) => row.destination_id),
-  );
+  const publishedDestinationIds = new Set(destinationResult.data.map((row) => row.destination_id));
   const publishedHotels = hotelResult.data.filter(
     (row): row is HotelRow & { destination_id: string } =>
-      Boolean(
-        row.destination_id && publishedDestinationIds.has(row.destination_id),
-      ),
+      Boolean(row.destination_id && publishedDestinationIds.has(row.destination_id)),
   );
   const publishedHotelIds = new Set(publishedHotels.map((row) => row.id));
-  const roomRows = roomResult.data.filter((row) =>
-    publishedHotelIds.has(row.hotel_id),
-  );
+  const roomRows = roomResult.data.filter((row) => publishedHotelIds.has(row.hotel_id));
   const roomIds = new Set(roomRows.map((row) => row.id));
   const mediaRows = mediaResult.data.filter(
     (row) =>
@@ -251,9 +225,7 @@ async function loadPublishedListings(
     ...destinationResult.data.flatMap(destinationStoragePaths),
     ...mediaRows.map((row) => row.storage_path),
   ]);
-  const destinationById = new Map(
-    destinationResult.data.map((row) => [row.destination_id, row]),
-  );
+  const destinationById = new Map(destinationResult.data.map((row) => [row.destination_id, row]));
   const roomsByHotel = groupByHotel(roomRows);
   const mediaByHotel = groupByHotel(mediaRows);
   const candidateHotels = publishedHotels.flatMap((row) => {
@@ -269,14 +241,10 @@ async function loadPublishedListings(
       ),
     ];
   });
-  const hotels = includeUnready
-    ? candidateHotels
-    : candidateHotels.filter(isPublishableHotel);
+  const hotels = includeUnready ? candidateHotels : candidateHotels.filter(isPublishableHotel);
   const hotelCountByDestination = new Map<string, number>();
   for (const hotel of hotels) {
-    const destination = destinationResult.data.find(
-      (entry) => entry.slug === hotel.city,
-    );
+    const destination = destinationResult.data.find((entry) => entry.slug === hotel.city);
     if (!destination) continue;
     hotelCountByDestination.set(
       destination.destination_id,
@@ -289,22 +257,14 @@ async function loadPublishedListings(
     slug: row.slug,
     name: row.name,
     country: row.country ?? "",
-    note: row.description
-      ? publicCopy(row.description)
-      : `The family-room edit for ${row.name}.`,
+    note: row.description ? publicCopy(row.description) : `The family-room edit for ${row.name}.`,
     windowNote: publicCopy(row.window_note),
     image: row.artwork_path ? (signedUrls.get(row.artwork_path) ?? null) : null,
-    homeImage: row.home_artwork_path
-      ? (signedUrls.get(row.home_artwork_path) ?? null)
-      : null,
-    icon: row.icon_artwork_path
-      ? (signedUrls.get(row.icon_artwork_path) ?? null)
-      : null,
+    homeImage: row.home_artwork_path ? (signedUrls.get(row.home_artwork_path) ?? null) : null,
+    icon: row.icon_artwork_path ? (signedUrls.get(row.icon_artwork_path) ?? null) : null,
     posterImage:
       posterArtworkBySlug[row.slug] ??
-      (row.poster_artwork_path
-        ? (signedUrls.get(row.poster_artwork_path) ?? null)
-        : null),
+      (row.poster_artwork_path ? (signedUrls.get(row.poster_artwork_path) ?? null) : null),
     block: row.theme_class,
     homeBlock: row.home_theme_class,
     hotels: hotelCountByDestination.get(row.destination_id) ?? 0,
@@ -314,8 +274,8 @@ async function loadPublishedListings(
   return { destinations, hotels };
 }
 
-export const getPublishedListings = createServerFn({ method: "GET" }).handler(
-  () => loadPublishedListings(),
+export const getPublishedListings = createServerFn({ method: "GET" }).handler(() =>
+  loadPublishedListings(),
 );
 
 export const getPublishedSitemapEntries = createServerFn({
@@ -347,18 +307,14 @@ export const getPublishedDestination = createServerFn({ method: "GET" })
   )
   .handler(async ({ data }) => {
     const listings = await loadPublishedListings();
-    const destination = listings.destinations.find(
-      (entry) => entry.slug === data.slug,
-    );
+    const destination = listings.destinations.find((entry) => entry.slug === data.slug);
 
     if (!destination) return null;
 
     return {
       destination,
       navigationDestinations: listings.destinations,
-      hotels: listings.hotels.filter(
-        (hotel) => hotel.city === destination.slug,
-      ),
+      hotels: listings.hotels.filter((hotel) => hotel.city === destination.slug),
     };
   });
 
@@ -370,12 +326,8 @@ export const getPublishedHotel = createServerFn({ method: "GET" })
     }),
   )
   .handler(async ({ data }) => {
-    const listings = await loadPublishedListings(
-      process.env["NODE_ENV"] !== "production",
-    );
-    const destination = listings.destinations.find(
-      (entry) => entry.slug === data.citySlug,
-    );
+    const listings = await loadPublishedListings(process.env["NODE_ENV"] !== "production");
+    const destination = listings.destinations.find((entry) => entry.slug === data.citySlug);
     const hotel = listings.hotels.find(
       (entry) => entry.city === data.citySlug && entry.slug === data.hotelSlug,
     );

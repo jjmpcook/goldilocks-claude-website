@@ -11,11 +11,7 @@ export function LatestFinds() {
       {/* featured spread */}
       <div className="border-y-4 border-chocolate bg-cream">
         <div className="section-pad mx-auto grid max-w-6xl items-center gap-10 px-6 md:grid-cols-2">
-          <Link
-            to="/stories/$slug"
-            params={{ slug: featuredStory.slug }}
-            className="group block"
-          >
+          <Link to="/stories/$slug" params={{ slug: featuredStory.slug }} className="group block">
             <div className="overflow-hidden">
               <img
                 src={featuredStory.image}
@@ -29,9 +25,7 @@ export function LatestFinds() {
           </Link>
           <div>
             <p className="eyebrow text-coral">Latest finds — featured</p>
-            <h2 className="poster mt-5 text-chocolate">
-              {featuredStory.title}
-            </h2>
+            <h2 className="poster mt-5 text-chocolate">{featuredStory.title}</h2>
             <p className="mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">
               {featuredStory.excerpt}
             </p>
@@ -66,11 +60,7 @@ export function LatestFinds() {
               }}
               className="group"
             >
-              <Link
-                to="/stories/$slug"
-                params={{ slug: s.slug }}
-                className="block"
-              >
+              <Link to="/stories/$slug" params={{ slug: s.slug }} className="block">
                 <div className="overflow-hidden bg-muted">
                   <img
                     src={s.image}
@@ -83,9 +73,7 @@ export function LatestFinds() {
                 </div>
                 <p className="eyebrow mt-5 text-goldenrod-ink">{s.city}</p>
                 <h3 className="poster mt-3 text-chocolate">{s.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {s.excerpt}
-                </p>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.excerpt}</p>
                 <p className="hand mt-4 text-steel">{s.fitNote}</p>
               </Link>
             </motion.article>
