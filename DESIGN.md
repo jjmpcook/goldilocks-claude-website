@@ -4,7 +4,7 @@ Upscale hotels, verified for big families. Goldilocks List is a directory for we
 
 ## Voice
 
-- Confident and warm, never stuffy. We've stayed there; we tell you what matters.
+- Confident and warm, never stuffy. We've done the research; we tell you what matters. Only say we've stayed somewhere when we actually have.
 - Specific beats superlative: "two connecting rooms sleep seven" beats "spacious family suites."
 - The Goldilocks idea (not too big, not too small, just right) is the brand's playful thread. Use it lightly.
 
@@ -84,4 +84,4 @@ The uploaded wordmark (the Goldilocks Travel version, under Assets) sets the log
 
 ### Hotel card pattern
 
-Card on `--surface-raised`, 1px `--line` border, `--radius-md`, `--space-6` padding. Top to bottom: photo; `.gl-caption` location in `--ink-muted`; hotel name in `.gl-heading-sm`; one-line `.gl-subhead`; `.gl-body-sm` description; a hairline, then a `.gl-caption` row with "Verified stay" in `--gold-deep` and the date. At most one badge: a pill in `--orange-deep` with `--on-orange` text, `.gl-caption` styling.
+Card on `--surface-raised`, 1px `--line` border, `--radius-md`, `--space-6` padding. Top to bottom: photo; `.gl-caption` location in `--ink-muted`; hotel name in `.gl-heading-sm`; one-line `.gl-subhead`; `.gl-body-sm` description; a hairline, then a `.gl-caption` row with "Verified details" in `--gold-deep` and the date the details were last checked. Never label a card "Verified stay" or imply a personal visit unless one happened. At most one badge: a pill in `--orange-deep` with `--on-orange` text, `.gl-caption` styling.

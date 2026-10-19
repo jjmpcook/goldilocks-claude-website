@@ -102,6 +102,17 @@
       "roomOptionSlug": null,
       "sortOrder": 40,
       "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/browns-hotel/hotel-5.jpg",
+      "storagePath": "hotels/browns-hotel/hotel-5.jpg",
+      "altText": "Brown's Hotel: charlie's restaurant",
+      "caption": "Charlie's restaurant",
+      "credit": "Photo courtesy of Brown's Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
     }
   ]
 }

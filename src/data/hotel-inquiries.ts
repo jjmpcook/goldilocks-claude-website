@@ -1,8 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 
-const optionalText = (maximum: number) =>
-  z.string().trim().max(maximum).nullable();
+const optionalText = (maximum: number) => z.string().trim().max(maximum).nullable();
 
 const externalHotelSchema = z.object({
   name: z.string().trim().min(1).max(160),
@@ -24,12 +23,7 @@ export const hotelInquirySchema = z
     rooms: z.number().int().min(1).max(10),
     minimumBeds: z.number().int().min(1).max(20).nullable(),
     bedConfiguration: z.string().trim().min(2).max(500),
-    connectingPreference: z.enum([
-      "required",
-      "preferred",
-      "not_needed",
-      "unsure",
-    ]),
+    connectingPreference: z.enum(["required", "preferred", "not_needed", "unsure"]),
     nightlyBudget: optionalText(120),
     notes: optionalText(2_000),
     hotelIds: z.array(z.string().uuid()).max(10),
@@ -47,16 +41,11 @@ export const hotelInquirySchema = z
       });
     }
 
-    if (
-      !value.hotelIds.length &&
-      !value.externalHotels.length &&
-      !value.openToSuggestions
-    ) {
+    if (!value.hotelIds.length && !value.externalHotels.length && !value.openToSuggestions) {
       context.addIssue({
         code: z.ZodIssueCode.custom,
         path: ["hotelIds"],
-        message:
-          "Choose a hotel, add one not on the list, or ask for recommendations.",
+        message: "Choose a hotel, add one not on the list, or ask for recommendations.",
       });
     }
   });
@@ -110,21 +99,13 @@ export const submitHotelInquiry = createServerFn({ method: "POST" })
       source_path: data.sourcePath,
       hotels,
     };
-    const { data: inquiryId, error } = await client.rpc(
-      "submit_hotel_inquiry",
-      {
-        payload,
-      },
-    );
+    const { data: inquiryId, error } = await client.rpc("submit_hotel_inquiry", {
+      payload,
+    });
 
     if (error || typeof inquiryId !== "string") {
-      console.error(
-        "[Hotel inquiry] Supabase submission failed:",
-        error?.message ?? "No ID",
-      );
-      throw new Error(
-        "Your request could not be sent. Please try again or email Justine.",
-      );
+      console.error("[Hotel inquiry] Supabase submission failed:", error?.message ?? "No ID");
+      throw new Error("Your request could not be sent. Please try again or email Justine.");
     }
 
     return {

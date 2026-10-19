@@ -81,6 +81,105 @@
       "roomOptionSlug": "two-bedroom-garden-apartment",
       "sortOrder": 10,
       "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-4.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-4.jpg",
+      "altText": "Flemings Mayfair: ormer Mayfair restaurant",
+      "caption": "Ormer Mayfair restaurant",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-5.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-5.jpg",
+      "altText": "Flemings Mayfair: ormer Mayfair restaurant",
+      "caption": "Ormer Mayfair restaurant",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-6.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-6.jpg",
+      "altText": "Flemings Mayfair: reception",
+      "caption": "Reception",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-7.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-7.jpg",
+      "altText": "Flemings Mayfair: manetta's Bar",
+      "caption": "Manetta's Bar",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-8.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-8.jpg",
+      "altText": "Flemings Mayfair: manetta's Bar",
+      "caption": "Manetta's Bar",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-9.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-9.jpg",
+      "altText": "Flemings Mayfair: manetta's Bar",
+      "caption": "Manetta's Bar",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-10.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-10.jpg",
+      "altText": "Flemings Mayfair: the lobby",
+      "caption": "The lobby",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-11.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-11.jpg",
+      "altText": "Flemings Mayfair: guest services",
+      "caption": "Guest services",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/flemings-mayfair/hotel-12.jpg",
+      "storagePath": "hotels/flemings-mayfair/hotel-12.jpg",
+      "altText": "Flemings Mayfair: the stairs down to Ormer",
+      "caption": "The stairs down to Ormer",
+      "credit": "Photo courtesy of Flemings Mayfair",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null
     }
   ]
 }

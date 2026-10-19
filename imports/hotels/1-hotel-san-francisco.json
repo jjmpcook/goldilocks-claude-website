@@ -5,24 +5,65 @@
     "name": "1 Hotel San Francisco",
     "neighborhood": "Embarcadero",
     "description": "The reference layout shown on the Goldilocks List homepage.",
-    "bookingUrl": null,
+    "bookingUrl": "https://www.1hotels.com/san-francisco/sleep?filter=connecting%2520%2526%2520neighboring",
     "featured": true,
     "sortOrder": 10,
-    "lastVerifiedAt": null,
-    "priceLevel": 2
+    "lastVerifiedAt": "2026-10-14",
+    "priceLevel": 2,
+    "familyHighlights": [
+      "A Starlit Sleepover set-up for kids, with an in-room tent, a galaxy star projector, and cookies and milk",
+      "Every room has robes, slippers and filtered water taps",
+      "Pet friendly"
+    ]
   },
   "roomOptions": [
     {
       "slug": "connecting-king-two-queens",
-      "roomType": "Connecting king + two queens",
+      "roomType": "Connecting Waterfront King + Two Queen",
       "maxOccupancy": 6,
-      "beds": "1 king + 2 queen beds",
+      "beds": "King in one room; two queens in the connecting room",
       "bathrooms": 2,
       "connectingStatus": "connecting",
-      "fifthBedDetails": "Floor plan verified for a family of 5+",
-      "description": null,
+      "fifthBedDetails": "Two queen beds in the connecting room",
+      "description": "Bay views. Two connecting rooms, each with a rain shower (no bathtub). About 728 sq ft (67 m²) in total.",
       "sortOrder": 10,
-      "lastVerifiedAt": null
+      "lastVerifiedAt": "2026-10-14"
+    },
+    {
+      "slug": "connecting-city-king-sofa-bed-two-queen",
+      "roomType": "Connecting City King with Sofa Bed + Two Queen",
+      "maxOccupancy": 6,
+      "beds": "King and sofa bed in one room; two queens in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two queen beds in the connecting room, plus a sofa bed",
+      "description": "Tower and city views. Two connecting rooms, each with a rain shower (no bathtub). About 683 sq ft (63 m²) in total.",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-14"
+    },
+    {
+      "slug": "connecting-city-king-two-queen",
+      "roomType": "Connecting City King + Two Queen",
+      "maxOccupancy": 6,
+      "beds": "King in one room; two queens in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two queen beds in the connecting room",
+      "description": "Tower and city views. Two connecting rooms, each with a rain shower (no bathtub). About 666 sq ft (61 m²) in total.",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-14"
+    },
+    {
+      "slug": "connecting-city-king-king-sofa-bed",
+      "roomType": "Connecting City King + King with Sofa Bed",
+      "maxOccupancy": 5,
+      "beds": "King in one room; king and sofa bed in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sofa bed in the connecting room",
+      "description": "Tower and city views. Two connecting rooms, each with a rain shower (no bathtub). About 687 sq ft (63 m²) in total.",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-14"
     }
   ],
   "media": [
@@ -62,9 +103,185 @@
       "file": "../../src/assets/floorplan-waterfront.png",
       "storagePath": "hotels/1-hotel-san-francisco/floor-plans/waterfront.png",
       "altText": "Floor plan of connecting waterfront rooms with a king room and a two-queen room",
-      "caption": "Connecting king + two queens",
+      "caption": "Connecting Waterfront King + Two Queen",
       "roomOptionSlug": "connecting-king-two-queens",
       "sortOrder": 50,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-waterfront-king.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-king-two-queens/room-waterfront-king.jpg",
+      "altText": "1 Hotel San Francisco: A king bed facing windows over the bay",
+      "caption": "The Waterfront King room, with bay views",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-king-two-queens",
+      "sortOrder": 60,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-waterfront-two-queen.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-king-two-queens/room-waterfront-two-queen.jpg",
+      "altText": "1 Hotel San Francisco: Two queen beds overlooking the waterfront",
+      "caption": "The Waterfront Two Queen room",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-king-two-queens",
+      "sortOrder": 70,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-bathroom.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-king-two-queens/room-bathroom.jpg",
+      "altText": "1 Hotel San Francisco: A bathroom sink and vanity",
+      "caption": "Each room has a rain shower (no bathtub)",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-king-two-queens",
+      "sortOrder": 80,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-city-king.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-two-queen/room-city-king.jpg",
+      "altText": "1 Hotel San Francisco: A king bed with city and tower views",
+      "caption": "The City King room",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-two-queen",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-city-two-queen.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-two-queen/room-city-two-queen.jpg",
+      "altText": "1 Hotel San Francisco: Two queen beds with city views",
+      "caption": "The City Two Queen room",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-two-queen",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-bathroom.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-two-queen/room-bathroom.jpg",
+      "altText": "1 Hotel San Francisco: A bathroom sink and vanity",
+      "caption": "Each room has a rain shower (no bathtub)",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-two-queen",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/1-hotel-san-francisco/floorplan-connecting-city-king-two-queen.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/floor-plans/floorplan-connecting-city-king-two-queen.jpg",
+      "altText": "Floor plan of the Connecting City King + Two Queen at 1 Hotel San Francisco",
+      "caption": "Connecting City King + Two Queen",
+      "credit": "Floor plan courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-two-queen",
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-city-king.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-king-sofa-bed/room-city-king.jpg",
+      "altText": "1 Hotel San Francisco: A king bed with city and tower views",
+      "caption": "The City King room",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-king-sofa-bed",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-city-king-sofa-bed.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-king-sofa-bed/room-city-king-sofa-bed.jpg",
+      "altText": "1 Hotel San Francisco: A king bed and a sofa bed with city views",
+      "caption": "The City King with Sofa Bed room",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-king-sofa-bed",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-bathroom.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-king-sofa-bed/room-bathroom.jpg",
+      "altText": "1 Hotel San Francisco: A bathroom sink and vanity",
+      "caption": "Each room has a rain shower (no bathtub)",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-king-sofa-bed",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/1-hotel-san-francisco/floorplan-connecting-city-king-king-sofa-bed.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/floor-plans/floorplan-connecting-city-king-king-sofa-bed.jpg",
+      "altText": "Floor plan of the Connecting City King + King with Sofa Bed at 1 Hotel San Francisco",
+      "caption": "Connecting City King + King with Sofa Bed",
+      "credit": "Floor plan courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-king-sofa-bed",
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-city-king-sofa-bed.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-sofa-bed-two-queen/room-city-king-sofa-bed.jpg",
+      "altText": "1 Hotel San Francisco: A king bed and a sofa bed with city views",
+      "caption": "The City King with Sofa Bed room",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-sofa-bed-two-queen",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-city-two-queen.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-sofa-bed-two-queen/room-city-two-queen.jpg",
+      "altText": "1 Hotel San Francisco: Two queen beds with city views",
+      "caption": "The City Two Queen room",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-sofa-bed-two-queen",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-san-francisco/room-bathroom.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/rooms/connecting-city-king-sofa-bed-two-queen/room-bathroom.jpg",
+      "altText": "1 Hotel San Francisco: A bathroom sink and vanity",
+      "caption": "Each room has a rain shower (no bathtub)",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-sofa-bed-two-queen",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/1-hotel-san-francisco/floorplan-connecting-city-king-sofa-bed-two-queen.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/floor-plans/floorplan-connecting-city-king-sofa-bed-two-queen.jpg",
+      "altText": "Floor plan of the Connecting City King with Sofa Bed + Two Queen at 1 Hotel San Francisco",
+      "caption": "Connecting City King with Sofa Bed + Two Queen",
+      "credit": "Floor plan courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": "connecting-city-king-sofa-bed-two-queen",
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-hotel-san-francisco/family-starlit-sleepover-tent.jpg",
+      "storagePath": "hotels/1-hotel-san-francisco/hotel/family-starlit-sleepover-tent.jpg",
+      "altText": "1 Hotel San Francisco: a children's canvas tent set up in a suite living room",
+      "caption": "A Starlit Sleepover tent set up for kids",
+      "credit": "Photo courtesy of 1 Hotel San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
       "lastVerifiedAt": null
     }
   ]

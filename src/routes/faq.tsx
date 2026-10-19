@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { INTAKE_FORM_URL } from "@/components/booking/service-links";
+import { TRIP_PLANNING_FORM_URL } from "@/config/links";
 import { FaqSection } from "@/components/faq/FaqSection";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -51,7 +51,7 @@ function FaqPage() {
 
   return (
     <div className="wes bg-cream">
-      <SiteHeader destinations={destinations} planCtaVariant="secondary" />
+      <SiteHeader destinations={destinations} />
 
       <main>
         <section className="px-6 pt-36 pb-16 md:pt-40 md:pb-24">
@@ -82,7 +82,12 @@ function FaqPage() {
               Not sure yet what you need? I can help with that too.
             </p>
             <div className="mt-4 inline-flex flex-col items-start gap-2">
-              <a href={INTAKE_FORM_URL} target="_blank" rel="noreferrer" className="primary-cta">
+              <a
+                href={TRIP_PLANNING_FORM_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="primary-cta"
+              >
                 Explore my options
               </a>
               <span className="gl-caption text-muted-foreground">A short form. No commitment.</span>

@@ -50,5 +50,39 @@
       "lastVerifiedAt": "2026-10-13"
     }
   ],
-  "media": []
+  "media": [
+    {
+      "kind": "room_photo",
+      "file": "media/the-peninsula-new-york/room-two-bedroom-superior-suite.jpg",
+      "storagePath": "hotels/the-peninsula-new-york/room-two-bedroom-superior-suite.jpg",
+      "altText": "The Peninsula New York: Superior Suite bedroom",
+      "caption": "Superior Suite bedroom",
+      "credit": "Photo courtesy of The Peninsula New York",
+      "roomOptionSlug": "two-bedroom-superior-suite",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-peninsula-new-york/room-two-bedroom-superior-suite-2.jpg",
+      "storagePath": "hotels/the-peninsula-new-york/room-two-bedroom-superior-suite-2.jpg",
+      "altText": "The Peninsula New York: Superior Suite living room",
+      "caption": "Superior Suite living room",
+      "credit": "Photo courtesy of The Peninsula New York",
+      "roomOptionSlug": "two-bedroom-superior-suite",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/the-peninsula-new-york/floorplan-two-bedroom-superior-suite.jpg",
+      "storagePath": "hotels/the-peninsula-new-york/floorplan-two-bedroom-superior-suite.jpg",
+      "altText": "The Peninsula New York: Two Bedroom Superior Suite: floor plan of the Superior Suite and connecting Superior Room",
+      "caption": "Two Bedroom Superior Suite: floor plan of the Superior Suite and connecting Superior Room",
+      "credit": "Floor plan courtesy of The Peninsula New York",
+      "roomOptionSlug": "two-bedroom-superior-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ]
 }

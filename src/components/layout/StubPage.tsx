@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { NextStepPanel } from "@/components/booking/NextStepPanel";
+import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import type { Destination } from "@/data/listing-types";
 
 export function StubPage({
@@ -49,9 +49,7 @@ export function StubPage({
 
         <section className="section-pad mx-auto max-w-3xl px-6">
           <p className="display text-[clamp(1.5rem,3vw,2.25rem)]">{lede}</p>
-          <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
-            {body}
-          </p>
+          <p className="mt-8 text-sm leading-relaxed text-muted-foreground">{body}</p>
           {action && <div className="mt-10">{action}</div>}
           <div className="mt-10 h-px w-24 bg-goldenrod" />
           {contact ? (
@@ -65,7 +63,7 @@ export function StubPage({
             </Link>
           )}
         </section>
-        <NextStepPanel />
+        <FoundHotelPanel />
       </main>
 
       <SiteFooter destinations={destinations} />

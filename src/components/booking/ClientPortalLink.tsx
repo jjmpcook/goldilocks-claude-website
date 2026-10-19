@@ -15,31 +15,24 @@ export function ClientPortalLink({
     return (
       <div className="flex flex-wrap items-center gap-4">
         {showUnavailablePortal && (
-          <button
-            type="button"
-            disabled
-            className="secondary-cta cursor-not-allowed gap-2"
-          >
+          <button type="button" disabled className="secondary-cta cursor-not-allowed gap-2">
             <span>{label}</span>
-            <span className="text-base font-medium tracking-normal normal-case">
-              Coming soon
-            </span>
+            <span className="text-base font-medium tracking-normal normal-case">Coming soon</span>
           </button>
         )}
         <span className="inline-flex flex-col items-start gap-2">
           <Link
-            to="/hotel-request"
-            search={{}}
+            to="/portal"
             className={
               showUnavailablePortal
                 ? "inline-block border-b border-chocolate pb-1 font-sans text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
                 : "primary-cta"
             }
           >
-            {inquiryLabel}
+            {inquiryLabel === "Have me book it" ? "Open Client Portal" : inquiryLabel}
           </Link>
           <span className="gl-caption text-muted-foreground">
-            Opens a short form
+            Search live rates or contact your advisor
           </span>
         </span>
         <a
@@ -53,12 +46,7 @@ export function ClientPortalLink({
   }
 
   return (
-    <a
-      href={clientBookingPortalUrl}
-      className="primary-cta"
-      target="_blank"
-      rel="noreferrer"
-    >
+    <a href={clientBookingPortalUrl} className="primary-cta" target="_blank" rel="noreferrer">
       {label}
     </a>
   );

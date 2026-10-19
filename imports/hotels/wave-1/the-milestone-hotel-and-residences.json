@@ -124,6 +124,182 @@
       "roomOptionSlug": "kensington-palace-residence-3-bedroom",
       "sortOrder": 10,
       "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-4.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-4.jpg",
+      "altText": "The Milestone Hotel and Residences: the Stables Bar conservatory corridor",
+      "caption": "The Stables Bar conservatory corridor",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-5.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-5.jpg",
+      "altText": "The Milestone Hotel and Residences: the Oratory",
+      "caption": "The Oratory",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-6.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-6.jpg",
+      "altText": "The Milestone Hotel and Residences: the Stables Bar",
+      "caption": "The Stables Bar",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-7.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-7.jpg",
+      "altText": "The Milestone Hotel and Residences: the Stables Bar conservatory",
+      "caption": "The Stables Bar conservatory",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-8.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-8.jpg",
+      "altText": "The Milestone Hotel and Residences: the Oratory, set for dinner",
+      "caption": "The Oratory, set for dinner",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-9.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-9.jpg",
+      "altText": "The Milestone Hotel and Residences: the Park Lounge",
+      "caption": "The Park Lounge",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-10.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-10.jpg",
+      "altText": "The Milestone Hotel and Residences: the Stables Bar",
+      "caption": "The Stables Bar",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-11.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-11.jpg",
+      "altText": "The Milestone Hotel and Residences: the Stables Bar entrance",
+      "caption": "The Stables Bar entrance",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-12.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-12.jpg",
+      "altText": "The Milestone Hotel and Residences: cheneston's restaurant",
+      "caption": "Cheneston's restaurant",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-13.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-13.jpg",
+      "altText": "The Milestone Hotel and Residences: a window table at Cheneston's",
+      "caption": "A window table at Cheneston's",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 130,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-14.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-14.jpg",
+      "altText": "The Milestone Hotel and Residences: afternoon tea in the Park Lounge",
+      "caption": "Afternoon tea in the Park Lounge",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 140,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-15.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-15.jpg",
+      "altText": "The Milestone Hotel and Residences: the Hideaway",
+      "caption": "The Hideaway",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 150,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-16.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-16.jpg",
+      "altText": "The Milestone Hotel and Residences: looking into Cheneston's",
+      "caption": "Looking into Cheneston's",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 160,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-17.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-17.jpg",
+      "altText": "The Milestone Hotel and Residences: the doorman at the entrance",
+      "caption": "The doorman at the entrance",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 170,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-18.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-18.jpg",
+      "altText": "The Milestone Hotel and Residences: dog walking in Kensington Gardens",
+      "caption": "Dog walking in Kensington Gardens",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 180,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-milestone-hotel-and-residences/hotel-19.jpg",
+      "storagePath": "hotels/the-milestone-hotel-and-residences/hotel-19.jpg",
+      "altText": "The Milestone Hotel and Residences: a hotel picnic in the park",
+      "caption": "A hotel picnic in the park",
+      "credit": "Photo courtesy of The Milestone Hotel and Residences",
+      "roomOptionSlug": null,
+      "sortOrder": 190,
+      "lastVerifiedAt": null
     }
   ],
   "pendingRoomOptions": [

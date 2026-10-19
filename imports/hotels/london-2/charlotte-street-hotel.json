@@ -60,6 +60,50 @@
       "roomOptionSlug": null,
       "sortOrder": 30,
       "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/charlotte-street-hotel/hotel-4.jpg",
+      "storagePath": "hotels/charlotte-street-hotel/hotel-4.jpg",
+      "altText": "Charlotte Street Hotel: oscar Bar & Restaurant",
+      "caption": "Oscar Bar & Restaurant",
+      "credit": "Photo courtesy of Charlotte Street Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/charlotte-street-hotel/hotel-5.jpg",
+      "storagePath": "hotels/charlotte-street-hotel/hotel-5.jpg",
+      "altText": "Charlotte Street Hotel: the entrance",
+      "caption": "The entrance",
+      "credit": "Photo courtesy of Charlotte Street Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/charlotte-street-hotel/hotel-6.jpg",
+      "storagePath": "hotels/charlotte-street-hotel/hotel-6.jpg",
+      "altText": "Charlotte Street Hotel: the library",
+      "caption": "The library",
+      "credit": "Photo courtesy of Charlotte Street Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/charlotte-street-hotel/hotel-7.jpg",
+      "storagePath": "hotels/charlotte-street-hotel/hotel-7.jpg",
+      "altText": "Charlotte Street Hotel: the library",
+      "caption": "The library",
+      "credit": "Photo courtesy of Charlotte Street Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null
     }
   ]
 }

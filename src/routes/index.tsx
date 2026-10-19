@@ -5,7 +5,7 @@ import { Destinations } from "@/components/home/Destinations";
 import { Planning } from "@/components/home/Planning";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
-import { NextStepPanel } from "@/components/booking/NextStepPanel";
+import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import { getPublishedListings } from "@/data/listings";
 import { HOME_SOCIAL_IMAGE, SITE_NAME, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
 
@@ -90,7 +90,7 @@ function Index() {
         <WindowExperience hotel={featuredHotel} />
         <Planning />
         <Destinations destinations={destinations} />
-        <NextStepPanel />
+        <FoundHotelPanel />
       </main>
       <SiteFooter destinations={destinations} />
     </div>

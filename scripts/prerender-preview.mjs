@@ -5,9 +5,7 @@ import worker from "../.output/server/index.mjs";
 
 function argumentValue(name, fallback) {
   const index = process.argv.indexOf(name);
-  return index >= 0 && process.argv[index + 1]
-    ? process.argv[index + 1]
-    : fallback;
+  return index >= 0 && process.argv[index + 1] ? process.argv[index + 1] : fallback;
 }
 
 const port = Number(argumentValue("--port", process.env.PORT ?? "3000"));
@@ -26,10 +24,7 @@ const server = createServer(async (incoming, outgoing) => {
 
     const method = incoming.method ?? "GET";
     const request = new Request(
-      new URL(
-        incoming.url ?? "/",
-        `http://${incoming.headers.host ?? `${host}:${port}`}`,
-      ),
+      new URL(incoming.url ?? "/", `http://${incoming.headers.host ?? `${host}:${port}`}`),
       {
         method,
         headers,
@@ -59,6 +54,24 @@ const server = createServer(async (incoming, outgoing) => {
     if (!outgoing.headersSent) outgoing.statusCode = 500;
     outgoing.end("Internal Server Error");
   }
+});
+
+// Vite's preview server can probe its upstream with a WebSocket upgrade while
+// TanStack is prerendering. This bridge only serves HTTP, but Nitro's proxy
+// treats a normal rejection as a fatal preview error. Complete the handshake
+// and close it immediately so the probe cannot interrupt page generation.
+server.on("upgrade", (incoming, socket) => {
+  if (incoming.headers.upgrade?.toLowerCase() !== "websocket") {
+    socket.destroy();
+    return;
+  }
+
+  socket.write(
+    "HTTP/1.1 101 Switching Protocols\r\n" +
+      "Connection: Upgrade\r\n" +
+      "Upgrade: websocket\r\n\r\n",
+  );
+  socket.end();
 });
 
 server.listen(port, host);

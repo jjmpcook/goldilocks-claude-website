@@ -23,9 +23,10 @@ export const Route = createFileRoute("/sitemap.xml")({
           "/about",
           "/book",
           "/faq",
-          "/hotel-request",
           "/journal",
           "/plan",
+          "/portal",
+          "/privacy",
           ...getPublishedJournalPosts().map((post) => `/journal/${encodeURIComponent(post.slug)}`),
           ...destinations.map((slug) => `/destinations/${encodeURIComponent(slug)}`),
           ...hotels.map(

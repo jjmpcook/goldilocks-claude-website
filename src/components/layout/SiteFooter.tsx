@@ -19,7 +19,8 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
           <div className="w-full max-w-sm xl:w-64 xl:shrink-0">
             <Logo tone="ivory" />
             <p className="mt-5 gl-body-sm">
-              Hotel room research for larger families, plus trip planning with Justine Cook.
+              Hotel selection and complimentary booking help, plus custom trip planning with Justine
+              Cook.
             </p>
           </div>
 
@@ -52,8 +53,8 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
           </nav>
 
           <p className="gl-body-sm max-w-sm xl:shrink-0">
-            Browse the hotel directory or plan a trip with Justine, a Fora travel advisor and mother
-            of three.
+            Find and book the right hotel, or work with Justine on a custom trip from start to
+            finish.
           </p>
         </div>
 
@@ -81,10 +82,10 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
 
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-base tracking-wide">
           <p>© {new Date().getFullYear()} Goldilocks List</p>
-          <Link
-            to="/unsubscribe"
-            className="transition-colors hover:text-goldenrod"
-          >
+          <Link to="/privacy" className="transition-colors hover:text-goldenrod">
+            Privacy Policy
+          </Link>
+          <Link to="/unsubscribe" className="transition-colors hover:text-goldenrod">
             Email Preferences
           </Link>
         </div>

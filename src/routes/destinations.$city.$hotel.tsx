@@ -4,20 +4,15 @@ import { PhotoCarousel } from "@/components/hotels/PhotoCarousel";
 import { PriceLevel } from "@/components/hotels/PriceLevel";
 import { ResearchBasis } from "@/components/hotels/ResearchBasis";
 import { CitySketch } from "@/components/cities/CitySketch";
-import { NextStepPanel } from "@/components/booking/NextStepPanel";
-import { HOTEL_PAGE_PRIMARY_LABEL } from "@/components/booking/service-links";
+import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
+import { BOOKING_PORTAL_URL } from "@/config/links";
 import { FaqSection } from "@/components/faq/FaqSection";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { getFaqsForPage } from "@/content/faq";
 import { getPublishedHotel } from "@/data/listings";
 import { faqPageJsonLd } from "@/lib/faq";
-import {
-  HOME_SOCIAL_IMAGE,
-  SITE_ORIGIN,
-  siteUrl,
-  socialImageMeta,
-} from "@/lib/seo";
+import { HOME_SOCIAL_IMAGE, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
 
 const hotelFaqs = getFaqsForPage("hotel");
 const hotelFaqJsonLd = faqPageJsonLd(hotelFaqs);
@@ -33,10 +28,7 @@ export const Route = createFileRoute("/destinations/$city/$hotel")({
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [
-          { title: "Hotel not found" },
-          { name: "robots", content: "noindex" },
-        ],
+        meta: [{ title: "Hotel not found" }, { name: "robots", content: "noindex" }],
       };
     }
 
@@ -101,9 +93,7 @@ export const Route = createFileRoute("/destinations/$city/$hotel")({
                     "@type": "ListItem",
                     position: 2,
                     name: destination.name,
-                    item: siteUrl(
-                      `/destinations/${encodeURIComponent(destination.slug)}`,
-                    ),
+                    item: siteUrl(`/destinations/${encodeURIComponent(destination.slug)}`),
                   },
                   {
                     "@type": "ListItem",
@@ -148,9 +138,7 @@ function formatReviewedDate(value: string | null) {
 
 function hasRealValue(value: string | null | undefined) {
   if (!value?.trim()) return false;
-  return !/^(tbd|not yet confirmed|unknown|n\/?a|confirm with hotel)$/i.test(
-    value.trim(),
-  );
+  return !/^(tbd|not yet confirmed|unknown|n\/?a|confirm with hotel)$/i.test(value.trim());
 }
 
 const CONNECTION_LABELS: Record<string, string> = {
@@ -173,9 +161,7 @@ function hasUsefulFifthBedAnswer(value: string) {
   ) {
     return false;
   }
-  return /(sofa bed|daybed|bunk|queen|king|twin|double|window alcove)/i.test(
-    value,
-  );
+  return /(sofa bed|daybed|bunk|queen|king|twin|double|window alcove)/i.test(value);
 }
 
 function HotelPage() {
@@ -206,9 +192,7 @@ function HotelPage() {
                 </>
               )}
             </p>
-            <h1 className="poster mt-6 max-w-2xl text-chocolate">
-              {hotel.name}
-            </h1>
+            <h1 className="poster mt-6 max-w-2xl text-chocolate">{hotel.name}</h1>
             <p className="display mt-8 max-w-xl text-[clamp(1.25rem,2.7vw,1.8rem)] leading-[1.15] text-muted-foreground">
               {hotel.fitNote}
             </p>
@@ -219,15 +203,12 @@ function HotelPage() {
             )}
             <div className="mt-10 flex flex-wrap items-start gap-6">
               <div className="inline-flex flex-col items-start gap-2">
-                <Link
-                  to="/hotel-request"
-                  search={{ hotels: hotel.slug }}
-                  className="primary-cta"
-                >
-                  {HOTEL_PAGE_PRIMARY_LABEL}
+                <Link to={BOOKING_PORTAL_URL} className="primary-cta">
+                  Open Client Portal
                 </Link>
-                <span className="gl-caption text-muted-foreground">
-                  Opens a short form
+                <span className="max-w-xs font-serif text-[15px] leading-relaxed text-muted-foreground">
+                  Sign in and search for {hotel.name}. If it is not available to book online, use
+                  “contact your advisor to book.”
                 </span>
               </div>
               <Link
@@ -248,11 +229,7 @@ function HotelPage() {
 
           <div className="relative min-h-[48vh] bg-cream md:min-h-[70vh]">
             {heroPhotos.length > 0 ? (
-              <PhotoCarousel
-                photos={heroPhotos}
-                priority
-                className="absolute inset-0 h-full"
-              />
+              <PhotoCarousel photos={heroPhotos} priority className="absolute inset-0 h-full" />
             ) : (
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-5 bg-cream p-10 text-center">
                 <CitySketch
@@ -260,9 +237,7 @@ function HotelPage() {
                   label={`${destination.name} line sketch`}
                   className="h-64 w-52 max-w-full"
                 />
-                <span className="gl-caption text-muted-foreground">
-                  Photos coming soon
-                </span>
+                <span className="gl-caption text-muted-foreground">Photos coming soon</span>
               </div>
             )}
           </div>
@@ -272,17 +247,13 @@ function HotelPage() {
           <section className="border-t border-chocolate bg-cream">
             <div className="section-pad mx-auto max-w-6xl px-6">
               <p className="gl-section-label text-coral">Room layout</p>
-              <h2 className="gl-heading mt-4 text-chocolate">
-                See how the rooms work
-              </h2>
+              <h2 className="gl-heading mt-4 text-chocolate">See how the rooms work</h2>
               <div className="mt-10 grid gap-8 md:grid-cols-2">
                 {floorPlans.map((item) => {
                   return (
                     <figure
                       key={item.id}
-                      className={
-                        item.kind === "floor_plan" ? "md:col-span-2" : undefined
-                      }
+                      className={item.kind === "floor_plan" ? "md:col-span-2" : undefined}
                     >
                       <div className="relative">
                         <img
@@ -311,9 +282,7 @@ function HotelPage() {
             <div className="grid gap-10 md:grid-cols-[0.7fr_1.3fr]">
               <div>
                 <p className="eyebrow text-coral">Rooms that fit</p>
-                <h2 className="poster mt-4 text-chocolate">
-                  The practical details
-                </h2>
+                <h2 className="poster mt-4 text-chocolate">The practical details</h2>
                 {reviewedDate && (
                   <p className="mt-5 text-sm text-muted-foreground">
                     Room details reviewed {reviewedDate}
@@ -339,45 +308,27 @@ function HotelPage() {
                       className="border-4 border-chocolate bg-cream p-6 md:p-8"
                     >
                       {photosForRoom.length > 0 && (
-                        <PhotoCarousel
-                          photos={photosForRoom}
-                          aspect="3/2"
-                          className="mb-6"
-                        />
+                        <PhotoCarousel photos={photosForRoom} aspect="3/2" className="mb-6" />
                       )}
-                      <p className="eyebrow text-goldenrod-ink">
-                        Sleeps {room.maxOccupancy}
-                      </p>
-                      <h3 className="display mt-3 text-chocolate">
-                        {room.roomType}
-                      </h3>
+                      <p className="eyebrow text-goldenrod-ink">Sleeps {room.maxOccupancy}</p>
+                      <h3 className="display mt-3 text-chocolate">{room.roomType}</h3>
                       <dl className="mt-6 grid gap-5 text-sm sm:grid-cols-2">
                         {hasRealValue(room.beds) && (
                           <div>
-                            <dt className="eyebrow text-muted-foreground">
-                              Beds
-                            </dt>
+                            <dt className="eyebrow text-muted-foreground">Beds</dt>
                             <dd className="mt-2 text-chocolate">{room.beds}</dd>
                           </div>
                         )}
                         {room.bathrooms !== null && (
                           <div>
-                            <dt className="eyebrow text-muted-foreground">
-                              Bathrooms
-                            </dt>
-                            <dd className="mt-2 text-chocolate">
-                              {room.bathrooms}
-                            </dd>
+                            <dt className="eyebrow text-muted-foreground">Bathrooms</dt>
+                            <dd className="mt-2 text-chocolate">{room.bathrooms}</dd>
                           </div>
                         )}
                         {hasRealValue(room.connectingStatus) &&
-                          !/not_confirmed|unknown|tbd/i.test(
-                            room.connectingStatus,
-                          ) && (
+                          !/not_confirmed|unknown|tbd/i.test(room.connectingStatus) && (
                             <div>
-                              <dt className="eyebrow text-muted-foreground">
-                                Room connection
-                              </dt>
+                              <dt className="eyebrow text-muted-foreground">Room connection</dt>
                               <dd className="mt-2 text-chocolate">
                                 {connectionLabel(room.connectingStatus)}
                               </dd>
@@ -385,12 +336,8 @@ function HotelPage() {
                           )}
                         {hasUsefulFifthBedAnswer(room.fifthBedDetails) && (
                           <div>
-                            <dt className="eyebrow text-muted-foreground">
-                              The fifth bed
-                            </dt>
-                            <dd className="mt-2 text-chocolate">
-                              {room.fifthBedDetails}
-                            </dd>
+                            <dt className="eyebrow text-muted-foreground">The fifth bed</dt>
+                            <dd className="mt-2 text-chocolate">{room.fifthBedDetails}</dd>
                           </div>
                         )}
                       </dl>
@@ -406,9 +353,9 @@ function HotelPage() {
             </div>
             <div className="mt-12 border-t border-chocolate/20 pt-8 text-sm leading-relaxed text-muted-foreground">
               <p className="max-w-3xl">
-                Room names, occupancy rules, bed setup, and connecting-room
-                policies can change. Reconfirm the exact category for your
-                dates, guest ages, and party size before booking.
+                Room names, occupancy rules, bed setup, and connecting-room policies can change.
+                Reconfirm the exact category for your dates, guest ages, and party size before
+                booking.
               </p>
             </div>
           </div>
@@ -420,9 +367,7 @@ function HotelPage() {
               <div className="grid gap-10 md:grid-cols-[0.7fr_1.3fr]">
                 <div>
                   <p className="eyebrow text-coral">For the kids</p>
-                  <h2 className="gl-heading mt-4 text-chocolate">
-                    Family-friendly touches
-                  </h2>
+                  <h2 className="gl-heading mt-4 text-chocolate">Family-friendly touches</h2>
                 </div>
                 <div>
                   <ul className="grid gap-x-10 gap-y-4 sm:grid-cols-2">
@@ -440,8 +385,8 @@ function HotelPage() {
                     ))}
                   </ul>
                   <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
-                    Some of these are on request or depend on your children's
-                    ages. Ask when you book so the hotel has them ready.
+                    Some of these are on request or depend on your children's ages. Ask when you
+                    book so the hotel has them ready.
                   </p>
                 </div>
               </div>
@@ -449,8 +394,8 @@ function HotelPage() {
           </section>
         )}
 
+        <FoundHotelPanel hotelName={hotel.name} />
         <FaqSection page="hotel" />
-        <NextStepPanel hotelName={hotel.name} hotelSlug={hotel.slug} />
       </main>
 
       <SiteFooter destinations={navigationDestinations} />

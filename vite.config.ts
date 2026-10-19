@@ -22,7 +22,7 @@ function journalPrerenderRoutes() {
   return ["/journal", ...publishedPostRoutes];
 }
 
-const staticPrerenderRoutes = ["/", "/plan", "/about", "/book", "/faq"];
+const staticPrerenderRoutes = ["/", "/plan", "/about", "/book", "/faq", "/portal", "/privacy"];
 const fallbackDestinationRoutes = [
   "/destinations/paris",
   "/destinations/london",
@@ -46,19 +46,14 @@ async function publishedListingPrerenderRoutes(env: Record<string, string>) {
     url.searchParams.set("status", "eq.published");
     const response = await fetch(url, { headers });
     if (!response.ok) {
-      throw new Error(
-        `Supabase prerender query for ${table} failed with ${response.status}`,
-      );
+      throw new Error(`Supabase prerender query for ${table} failed with ${response.status}`);
     }
     return (await response.json()) as T;
   };
 
   try {
     const [destinations, hotels, rooms, media] = await Promise.all([
-      query<Array<{ destination_id: string; slug: string }>>(
-        "destinations",
-        "destination_id,slug",
-      ),
+      query<Array<{ destination_id: string; slug: string }>>("destinations", "destination_id,slug"),
       query<Array<{ id: string; slug: string; destination_id: string }>>(
         "hotels",
         "id,slug,destination_id",
@@ -71,28 +66,17 @@ async function publishedListingPrerenderRoutes(env: Record<string, string>) {
           max_occupancy: number;
           connecting_status: string;
         }>
-      >(
-        "room_options",
-        "hotel_id,room_type,beds,max_occupancy,connecting_status",
-      ),
-      query<Array<{ hotel_id: string; media_kind: string }>>(
-        "hotel_media",
-        "hotel_id,media_kind",
-      ),
+      >("room_options", "hotel_id,room_type,beds,max_occupancy,connecting_status"),
+      query<Array<{ hotel_id: string; media_kind: string }>>("hotel_media", "hotel_id,media_kind"),
     ]);
 
     const destinationById = new Map(
-      destinations.map((destination) => [
-        destination.destination_id,
-        destination.slug,
-      ]),
+      destinations.map((destination) => [destination.destination_id, destination.slug]),
     );
     const roomByHotel = new Map(rooms.map((room) => [room.hotel_id, room]));
     const hotelsWithPhotos = new Set(
       media
-        .filter((item) =>
-          ["hotel_photo", "room_photo"].includes(item.media_kind),
-        )
+        .filter((item) => ["hotel_photo", "room_photo"].includes(item.media_kind))
         .map((item) => item.hotel_id),
     );
     const hotelRoutes = hotels.flatMap((hotel) => {
@@ -115,10 +99,7 @@ async function publishedListingPrerenderRoutes(env: Record<string, string>) {
     });
 
     return [
-      ...destinations.map(
-        (destination) =>
-          `/destinations/${encodeURIComponent(destination.slug)}`,
-      ),
+      ...destinations.map((destination) => `/destinations/${encodeURIComponent(destination.slug)}`),
       ...hotelRoutes,
     ];
   } catch (error) {

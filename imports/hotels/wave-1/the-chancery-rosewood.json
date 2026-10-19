@@ -127,6 +127,39 @@
       "roomOptionSlug": null,
       "sortOrder": 60,
       "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel-7.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel-7.jpg",
+      "altText": "The Chancery Rosewood: the restaurant",
+      "caption": "The restaurant",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel-8.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel-8.jpg",
+      "altText": "The Chancery Rosewood: the façade and eagle",
+      "caption": "The façade and eagle",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-chancery-rosewood/hotel-9.jpg",
+      "storagePath": "hotels/the-chancery-rosewood/hotel-9.jpg",
+      "altText": "The Chancery Rosewood: the building through the trees",
+      "caption": "The building through the trees",
+      "credit": "Photo courtesy of The Chancery Rosewood",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null
     }
   ]
 }

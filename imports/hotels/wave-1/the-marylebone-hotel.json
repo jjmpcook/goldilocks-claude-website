@@ -53,6 +53,17 @@
       "roomOptionSlug": "two-bedroom-suite",
       "sortOrder": 10,
       "lastVerifiedAt": "2026-10-11"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/the-marylebone-hotel/floorplan-studio-suite.jpg",
+      "storagePath": "hotels/the-marylebone-hotel/floorplan-studio-suite.jpg",
+      "altText": "The Marylebone Hotel: Floor plan of the Studio Suite King, one half of the interconnecting pair",
+      "caption": "Floor plan of the Studio Suite King, one half of the interconnecting pair",
+      "credit": "Floor plan courtesy of The Marylebone Hotel",
+      "roomOptionSlug": "interconnecting-studio-suite-and-deluxe-king",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
     }
   ]
 }

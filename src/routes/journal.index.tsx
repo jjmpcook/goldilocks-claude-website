@@ -1,8 +1,9 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { z } from "zod";
 
-import { NextStepPanel } from "@/components/booking/NextStepPanel";
+import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import { JournalCard } from "@/components/journal/JournalCard";
+import { NewsletterSignup } from "@/components/journal/NewsletterSignup";
 import {
   JOURNAL_CITIES,
   JOURNAL_CITY_NAMES,
@@ -49,14 +50,10 @@ function JournalIndexPage() {
   const availableCities = JOURNAL_CITIES.filter((candidate) =>
     posts.some((post) => post.city === candidate),
   );
-  const activeCity = availableCities.includes(
-    city as (typeof availableCities)[number],
-  )
+  const activeCity = availableCities.includes(city as (typeof availableCities)[number])
     ? city
     : undefined;
-  const visiblePosts = activeCity
-    ? posts.filter((post) => post.city === activeCity)
-    : posts;
+  const visiblePosts = activeCity ? posts.filter((post) => post.city === activeCity) : posts;
 
   return (
     <main>
@@ -67,8 +64,8 @@ function JournalIndexPage() {
             Notes on hotels that fit big families
           </h1>
           <p className="gl-body mt-6 max-w-3xl text-muted-foreground">
-            Practical notes on room layouts, hotel stays and planning thoughtful
-            trips with three children in tow.
+            Practical notes on room layouts, hotel stays and planning thoughtful trips with three
+            children in tow.
           </p>
 
           {availableCities.length > 0 && (
@@ -112,14 +109,14 @@ function JournalIndexPage() {
             </div>
           ) : (
             <p className="gl-body mt-12 max-w-2xl text-muted-foreground">
-              The first journal notes are being prepared. Please check back
-              soon.
+              The first journal notes are being prepared. Please check back soon.
             </p>
           )}
         </div>
       </section>
 
-      <NextStepPanel primaryAction="plan" />
+      <NewsletterSignup />
+      <FoundHotelPanel />
     </main>
   );
 }

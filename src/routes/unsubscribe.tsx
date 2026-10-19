@@ -22,12 +22,10 @@ const submitUnsubscribe = createServerFn({ method: "POST" })
   .handler(async ({ data }) => {
     if (data.website) return { ok: true };
 
-    const supabaseUrl =
-      process.env["SUPABASE_URL"] ?? process.env["VITE_SUPABASE_URL"];
+    const supabaseUrl = process.env["SUPABASE_URL"] ?? process.env["VITE_SUPABASE_URL"];
     const serviceRoleKey = process.env["SUPABASE_SERVICE_ROLE_KEY"];
     const publishableKey =
-      process.env["SUPABASE_PUBLISHABLE_KEY"] ??
-      process.env["VITE_SUPABASE_PUBLISHABLE_KEY"];
+      process.env["SUPABASE_PUBLISHABLE_KEY"] ?? process.env["VITE_SUPABASE_PUBLISHABLE_KEY"];
     const supabaseKey = serviceRoleKey ?? publishableKey;
 
     if (!supabaseUrl || !supabaseKey) {
@@ -40,10 +38,7 @@ const submitUnsubscribe = createServerFn({ method: "POST" })
       Prefer: "return=minimal",
     };
 
-    if (
-      !supabaseKey.startsWith("sb_publishable_") &&
-      !supabaseKey.startsWith("sb_secret_")
-    ) {
+    if (!supabaseKey.startsWith("sb_publishable_") && !supabaseKey.startsWith("sb_secret_")) {
       headers["Authorization"] = `Bearer ${supabaseKey}`;
     }
 
@@ -60,10 +55,7 @@ const submitUnsubscribe = createServerFn({ method: "POST" })
     // A duplicate means this address is already opted out, which is success
     // from the visitor's perspective.
     if (!response.ok && response.status !== 409) {
-      console.error(
-        "[unsubscribe] Supabase rejected the opt-out request",
-        response.status,
-      );
+      console.error("[unsubscribe] Supabase rejected the opt-out request", response.status);
       throw new Error("Email preferences are temporarily unavailable.");
     }
 
@@ -92,9 +84,7 @@ function UnsubscribePage() {
   const destinations = Route.useLoaderData();
   const search = Route.useSearch();
   const [email, setEmail] = useState(search.email ?? "");
-  const [status, setStatus] = useState<
-    "idle" | "submitting" | "success" | "error"
-  >("idle");
+  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [message, setMessage] = useState("");
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -124,29 +114,23 @@ function UnsubscribePage() {
 
   return (
     <div className="wes min-h-screen bg-cream">
-      <SiteHeader destinations={destinations} planCtaVariant="secondary" />
+      <SiteHeader destinations={destinations} />
 
       <main className="px-6 pt-36 pb-24 md:pt-40 md:pb-32">
         <section className="mx-auto max-w-[760px] border border-border bg-card px-6 py-12 md:px-14 md:py-16">
           {status === "success" ? (
             <div aria-live="polite" className="mx-auto max-w-xl text-center">
-              <p className="gl-section-label text-muted-foreground">
-                Email preferences updated
-              </p>
-              <h1 className="gl-title mt-5 text-foreground">
-                You&apos;re opted out.
-              </h1>
+              <p className="gl-section-label text-muted-foreground">Email preferences updated</p>
+              <h1 className="gl-title mt-5 text-foreground">You&apos;re opted out.</h1>
               <p className="gl-body mt-6 text-muted-foreground">
-                Goldilocks List will no longer send marketing or journal emails
-                to{" "}
+                Goldilocks List will no longer send marketing or journal emails to{" "}
                 <strong className="font-medium text-foreground">
                   {email.trim().toLowerCase()}
                 </strong>
                 . It may take a short time for every email system to update.
               </p>
               <p className="gl-body-sm mt-4 text-muted-foreground">
-                Necessary messages about a trip you requested or already booked
-                are not affected.
+                Necessary messages about a trip you requested or already booked are not affected.
               </p>
               <Link
                 to="/"
@@ -157,22 +141,17 @@ function UnsubscribePage() {
             </div>
           ) : (
             <div className="mx-auto max-w-xl">
-              <p className="gl-section-label text-muted-foreground">
-                Email preferences
-              </p>
+              <p className="gl-section-label text-muted-foreground">Email preferences</p>
               <h1 className="gl-title mt-5 text-foreground">
                 Unsubscribe from Goldilocks List emails
               </h1>
               <p className="gl-body mt-6 text-muted-foreground">
-                Enter the address that receives Goldilocks List updates. We&apos;ll
-                stop sending marketing and journal emails to that address.
+                Enter the address that receives Goldilocks List updates. We&apos;ll stop sending
+                marketing and journal emails to that address.
               </p>
 
               <form onSubmit={handleSubmit} className="mt-10" noValidate>
-                <label
-                  htmlFor="unsubscribe-email"
-                  className="gl-caption block text-foreground"
-                >
+                <label htmlFor="unsubscribe-email" className="gl-caption block text-foreground">
                   Email address
                 </label>
                 <input
@@ -204,11 +183,7 @@ function UnsubscribePage() {
                 </div>
 
                 {status === "error" && (
-                  <p
-                    id="unsubscribe-error"
-                    role="alert"
-                    className="gl-body-sm mt-3 text-ember"
-                  >
+                  <p id="unsubscribe-error" role="alert" className="gl-body-sm mt-3 text-ember">
                     {message}
                   </p>
                 )}
@@ -221,13 +196,10 @@ function UnsubscribePage() {
                   {status === "submitting" ? "Updating…" : "Unsubscribe"}
                 </button>
 
-                <p
-                  id="unsubscribe-note"
-                  className="gl-body-sm mt-6 text-muted-foreground"
-                >
-                  Your address is kept on a suppression list only so this
-                  request can continue to be honored. Necessary messages about
-                  an active travel inquiry or booking may still be sent.
+                <p id="unsubscribe-note" className="gl-body-sm mt-6 text-muted-foreground">
+                  Your address is kept on a suppression list only so this request can continue to be
+                  honored. Necessary messages about an active travel inquiry or booking may still be
+                  sent.
                 </p>
                 <p className="gl-body-sm mt-4 text-muted-foreground">
                   Need help?{" "}

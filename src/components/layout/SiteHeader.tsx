@@ -11,11 +11,9 @@ const linkClass = "eyebrow text-chocolate transition-colors hover:text-coral";
 export function SiteHeader({
   logo,
   destinations,
-  planCtaVariant = "primary",
 }: {
   logo?: ReactNode;
   destinations: Destination[];
-  planCtaVariant?: "primary" | "secondary";
 }) {
   const [openCities, setOpenCities] = useState(false);
   const [openMenu, setOpenMenu] = useState(false);
@@ -32,8 +30,7 @@ export function SiteHeader({
   useEffect(() => {
     if (!openCities) return;
     const onClick = (event: MouseEvent) => {
-      if (!dropdownRef.current?.contains(event.target as Node))
-        setOpenCities(false);
+      if (!dropdownRef.current?.contains(event.target as Node)) setOpenCities(false);
     };
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") setOpenCities(false);
@@ -55,15 +52,11 @@ export function SiteHeader({
         ].join(" ")}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-2 md:px-8">
-          <Link
-            to="/"
-            aria-label="Goldilocks List home"
-            className="block w-28 md:w-36"
-          >
+          <Link to="/" aria-label="Goldilocks List home" className="block w-28 md:w-36">
             {logo ?? <Logo />}
           </Link>
 
-          <nav className="hidden items-center gap-8 md:flex">
+          <nav className="hidden items-center gap-5 lg:flex xl:gap-8">
             <div
               ref={dropdownRef}
               className="relative"
@@ -114,21 +107,12 @@ export function SiteHeader({
             <Link to="/about" className={linkClass}>
               About
             </Link>
-            <Link
-              to="/plan"
-              className={`${planCtaVariant === "secondary" ? "secondary-cta" : "primary-cta"} !px-5 !py-3`}
-            >
-              Plan my trip
+            <Link to="/portal" className="secondary-cta !px-5 !py-3">
+              Client Portal
             </Link>
           </nav>
 
-          <div className="flex items-center gap-3 md:hidden">
-            <Link
-              to="/plan"
-              className={`${planCtaVariant === "secondary" ? "secondary-cta" : "primary-cta"} !px-3 !py-2`}
-            >
-              Plan my trip
-            </Link>
+          <div className="flex items-center gap-3 lg:hidden">
             <button
               type="button"
               aria-expanded={openMenu}
@@ -142,7 +126,7 @@ export function SiteHeader({
         </div>
 
         {openMenu && (
-          <nav className="border-t border-chocolate/10 px-2 pb-2 md:hidden">
+          <nav className="border-t border-chocolate/10 px-2 pb-3 lg:hidden">
             {destinations.map((d) => (
               <Link
                 key={d.slug}
@@ -181,11 +165,11 @@ export function SiteHeader({
               About
             </Link>
             <Link
-              to="/plan"
+              to="/portal"
               onClick={() => setOpenMenu(false)}
-              className={`${planCtaVariant === "secondary" ? "secondary-cta" : "primary-cta"} mx-4 my-3 !px-4 !py-3`}
+              className="secondary-cta mx-4 mt-3 !px-4 !py-3"
             >
-              Plan my trip
+              Client Portal
             </Link>
           </nav>
         )}

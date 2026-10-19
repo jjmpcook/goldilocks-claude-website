@@ -249,6 +249,7 @@ small {
 .primary-cta,
 .secondary-cta {
   display: inline-flex;
+  max-width: 100%;
   align-items: center;
   justify-content: center;
   border-radius: var(--radius-pill);
@@ -258,7 +259,10 @@ small {
   line-height: 1.2;
   font-weight: 600;
   letter-spacing: 0.18em;
+  text-align: center;
+  text-wrap: balance;
   text-transform: uppercase;
+  white-space: normal;
   transition:
     background-color 180ms ease,
     color 180ms ease,

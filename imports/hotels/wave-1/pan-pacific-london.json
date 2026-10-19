@@ -9,20 +9,41 @@
     "featured": false,
     "sortOrder": 100,
     "lastVerifiedAt": null,
-    "priceLevel": 3
+    "priceLevel": 3,
+    "familyHighlights": [
+      "Singa Cub Club for children: a Singa lion plush to keep, an activity booklet and an in-room tepee set-up",
+      "Complimentary roll-out beds for children under 12",
+      "The Bishopsgate Two Bedroom Suite is designed for families, with games, books and a play tepee",
+      "Children's swimming hours in the heated infinity pool (up to age 16)",
+      "Bonpoint spa treatments for ages 6 to 16",
+      "Children's afternoon tea with cupcake decorating, and a kids' menu at Straits Kitchen",
+      "A Children's Concierge for personalised family itineraries"
+    ]
   },
   "roomOptions": [
+    {
+      "slug": "bishopsgate-two-bedroom-suite",
+      "roomType": "Bishopsgate Two Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "King bed in each bedroom; complimentary rollaway for a child under 12",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Complimentary rollaway bed for a child under 12 (confirmed with the hotel)",
+      "description": "Over 100 m², looking out over the historic St Botolph's Church. Designed with families in mind: games and books, a Singa's Den adventure tepee for children, and a flexible living area with dining table and a third TV.",
+      "lastVerifiedAt": "2026-10-14",
+      "sortOrder": 5
+    },
     {
       "slug": "pan-pacific-two-bedroom-suite",
       "roomType": "Pan Pacific Two Bedroom Suite",
       "maxOccupancy": 6,
-      "beds": "Two bedrooms (exact bed mix not listed)",
-      "bathrooms": null,
+      "beds": "King bed in each bedroom; complimentary rollaway for a child under 12",
+      "bathrooms": 2,
       "connectingStatus": "single_unit",
-      "fifthBedDetails": "Two bedrooms (exact bed mix not listed)",
+      "fifthBedDetails": "Complimentary rollaway bed for a child under 12 (confirmed with the hotel)",
       "description": "About 1,657 sq ft (154 m²).",
       "sortOrder": 10,
-      "lastVerifiedAt": null
+      "lastVerifiedAt": "2026-10-14"
     }
   ],
   "media": [
@@ -67,7 +88,7 @@
       "caption": "The suite's living and dining room",
       "credit": "Photo courtesy of Pan Pacific London",
       "roomOptionSlug": "pan-pacific-two-bedroom-suite",
-      "sortOrder": 10,
+      "sortOrder": 20,
       "lastVerifiedAt": null
     },
     {
@@ -78,23 +99,85 @@
       "caption": "The suite's king bedroom",
       "credit": "Photo courtesy of Pan Pacific London",
       "roomOptionSlug": "pan-pacific-two-bedroom-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/pan-pacific-london/room-bishopsgate-two-bedroom-suite.jpg",
+      "storagePath": "hotels/pan-pacific-london/room-bishopsgate-two-bedroom-suite.jpg",
+      "altText": "Pan Pacific London: the Bishopsgate Two Bedroom Suite living room with a children's play tepee",
+      "caption": "The Bishopsgate Two Bedroom Suite, set up for children",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": "bishopsgate-two-bedroom-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/pan-pacific-london/family-tipi.jpg",
+      "storagePath": "hotels/pan-pacific-london/family-tipi.jpg",
+      "altText": "Pan Pacific London: a jungle-themed play tepee with Singa lion plush toys",
+      "caption": "The Singa Cub Club tepee set-up for children",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/pan-pacific-london/family-plush.jpg",
+      "storagePath": "hotels/pan-pacific-london/family-plush.jpg",
+      "altText": "Pan Pacific London: two Singa lion plush toys in outfits",
+      "caption": "Singa, the lion plush every young guest takes home",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/pan-pacific-london/hotel-4.jpg",
+      "storagePath": "hotels/pan-pacific-london/hotel-4.jpg",
+      "altText": "Pan Pacific London: children's robes and slippers",
+      "caption": "Children's robes and slippers",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/pan-pacific-london/hotel-5.jpg",
+      "storagePath": "hotels/pan-pacific-london/hotel-5.jpg",
+      "altText": "Pan Pacific London: a bedroom made up with children's soft toys",
+      "caption": "A bedroom made up with children's soft toys",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/pan-pacific-london/room-bishopsgate-two-bedroom-suite-2.jpg",
+      "storagePath": "hotels/pan-pacific-london/room-bishopsgate-two-bedroom-suite-2.jpg",
+      "altText": "Pan Pacific London: A bedroom",
+      "caption": "A bedroom",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": "bishopsgate-two-bedroom-suite",
       "sortOrder": 20,
       "lastVerifiedAt": null
-    }
-  ],
-  "pendingRoomOptions": [
+    },
     {
-      "pendingReason": "Justine 2026-10-11: confirm with the hotel where the fifth guest sleeps and the maximum occupancy before publishing. Not imported while it sits here.",
-      "slug": "bishopsgate-two-bedroom-suite",
-      "roomType": "Bishopsgate Two Bedroom Suite",
-      "maxOccupancy": 5,
-      "beds": "Two bedrooms (bed mix to confirm)",
-      "bathrooms": null,
-      "connectingStatus": "single_unit",
-      "fifthBedDetails": "To confirm with the hotel",
-      "description": "Over 100 m², looking out over the historic St Botolph's Church. Designed with families in mind: games and books, a Singa's Den adventure tepee for children, and a flexible living area with dining table and a third TV.",
-      "lastVerifiedAt": null,
-      "sortOrder": 5
+      "kind": "room_photo",
+      "file": "media/pan-pacific-london/room-pan-pacific-two-bedroom-suite-3.jpg",
+      "storagePath": "hotels/pan-pacific-london/room-pan-pacific-two-bedroom-suite-3.jpg",
+      "altText": "Pan Pacific London: The Pan Pacific Suite bathroom",
+      "caption": "The Pan Pacific Suite bathroom",
+      "credit": "Photo courtesy of Pan Pacific London",
+      "roomOptionSlug": "pan-pacific-two-bedroom-suite",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
     }
   ]
 }

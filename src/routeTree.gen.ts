@@ -16,6 +16,8 @@ import { Route as FaqRouteImport } from './routes/faq'
 import { Route as HotelRequestRouteImport } from './routes/hotel-request'
 import { Route as JournalRouteImport } from './routes/journal'
 import { Route as PlanRouteImport } from './routes/plan'
+import { Route as PortalRouteImport } from './routes/portal'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as UnsubscribeRouteImport } from './routes/unsubscribe'
 import { Route as DestinationsCityRouteImport } from './routes/destinations.$city'
@@ -57,6 +59,16 @@ const JournalRoute = JournalRouteImport.update({
 const PlanRoute = PlanRouteImport.update({
   id: '/plan',
   path: '/plan',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortalRoute = PortalRouteImport.update({
+  id: '/portal',
+  path: '/portal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -103,6 +115,8 @@ export interface FileRoutesByFullPath {
   '/hotel-request': typeof HotelRequestRoute
   '/journal': typeof JournalRouteWithChildren
   '/plan': typeof PlanRoute
+  '/portal': typeof PortalRoute
+  '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
@@ -118,6 +132,8 @@ export interface FileRoutesByTo {
   '/faq': typeof FaqRoute
   '/hotel-request': typeof HotelRequestRoute
   '/plan': typeof PlanRoute
+  '/portal': typeof PortalRoute
+  '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
@@ -135,6 +151,8 @@ export interface FileRoutesById {
   '/hotel-request': typeof HotelRequestRoute
   '/journal': typeof JournalRouteWithChildren
   '/plan': typeof PlanRoute
+  '/portal': typeof PortalRoute
+  '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/unsubscribe': typeof UnsubscribeRoute
   '/destinations/$city': typeof DestinationsCityRouteWithChildren
@@ -153,6 +171,8 @@ export interface FileRouteTypes {
     | '/hotel-request'
     | '/journal'
     | '/plan'
+    | '/portal'
+    | '/privacy'
     | '/sitemap.xml'
     | '/unsubscribe'
     | '/destinations/$city'
@@ -168,6 +188,8 @@ export interface FileRouteTypes {
     | '/faq'
     | '/hotel-request'
     | '/plan'
+    | '/portal'
+    | '/privacy'
     | '/sitemap.xml'
     | '/unsubscribe'
     | '/destinations/$city'
@@ -184,6 +206,8 @@ export interface FileRouteTypes {
     | '/hotel-request'
     | '/journal'
     | '/plan'
+    | '/portal'
+    | '/privacy'
     | '/sitemap.xml'
     | '/unsubscribe'
     | '/destinations/$city'
@@ -201,6 +225,8 @@ export interface RootRouteChildren {
   HotelRequestRoute: typeof HotelRequestRoute
   JournalRoute: typeof JournalRouteWithChildren
   PlanRoute: typeof PlanRoute
+  PortalRoute: typeof PortalRoute
+  PrivacyRoute: typeof PrivacyRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   UnsubscribeRoute: typeof UnsubscribeRoute
   DestinationsCityRoute: typeof DestinationsCityRouteWithChildren
@@ -256,6 +282,20 @@ declare module '@tanstack/react-router' {
       path: '/plan'
       fullPath: '/plan'
       preLoaderRoute: typeof PlanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portal': {
+      id: '/portal'
+      path: '/portal'
+      fullPath: '/portal'
+      preLoaderRoute: typeof PortalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -342,6 +382,8 @@ const rootRouteChildren: RootRouteChildren = {
   HotelRequestRoute: HotelRequestRoute,
   JournalRoute: JournalRouteWithChildren,
   PlanRoute: PlanRoute,
+  PortalRoute: PortalRoute,
+  PrivacyRoute: PrivacyRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   UnsubscribeRoute: UnsubscribeRoute,
   DestinationsCityRoute: DestinationsCityRouteWithChildren,

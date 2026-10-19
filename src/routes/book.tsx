@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import { NextStepPanel } from "@/components/booking/NextStepPanel";
+import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import { HotelListRow } from "@/components/hotels/HotelListRow";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -85,9 +85,7 @@ function BookPage() {
         <section className="bg-mint">
           <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
             <p className="eyebrow text-muted-foreground">Premium hotels for families of 5+</p>
-            <h1 className="poster mx-auto mt-6 max-w-4xl text-ember">
-              Find the room that fits
-            </h1>
+            <h1 className="poster mx-auto mt-6 max-w-4xl text-ember">Find the room that fits</h1>
             <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground">
               Browse hotel options by city. Each listing focuses on the room category, sleeping
               arrangement, connection details, and current research status. Always reconfirm the
@@ -116,9 +114,7 @@ function BookPage() {
                 <div className="mx-auto flex max-w-5xl flex-wrap items-end justify-between gap-4">
                   <div>
                     <p className="eyebrow text-muted-foreground">{destination.country}</p>
-                    <h2 className="poster mt-3 text-chocolate">
-                      {destination.name}
-                    </h2>
+                    <h2 className="poster mt-3 text-chocolate">{destination.name}</h2>
                   </div>
                   <Link
                     to="/destinations/$city"
@@ -141,7 +137,7 @@ function BookPage() {
           );
         })}
 
-        <NextStepPanel />
+        <FoundHotelPanel />
       </main>
 
       <SiteFooter destinations={destinations} />
