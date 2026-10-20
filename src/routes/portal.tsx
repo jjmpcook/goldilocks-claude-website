@@ -53,8 +53,7 @@ function BookingPortalPage() {
               </p>
               <p className="gl-body-sm mx-auto mt-5 max-w-2xl text-muted-foreground">
                 After signing in, search by hotel or destination to see live rates for supported
-                inventory. Online-bookable inventory is limited and growing, and hotel-specific deep
-                links are not currently available.
+                inventory. Online-bookable inventory is limited but growing daily.
               </p>
 
               <div className="mt-9 flex flex-col items-center">
