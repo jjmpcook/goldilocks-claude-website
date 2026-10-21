@@ -77,11 +77,11 @@
       "kind": "room_photo",
       "file": "media/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite.jpg",
       "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite.jpg",
-      "altText": "MIMARU Tokyo Asakusa Station: the Deluxe Two-Bedroom Suite",
-      "caption": "Deluxe Two-Bedroom Suite: 4 single beds plus 2 bunk beds",
+      "altText": "MIMARU Tokyo Asakusa Station: deluxe Two-Bedroom Suite: the living room",
+      "caption": "Deluxe Two-Bedroom Suite: the living room",
       "roomOptionSlug": "deluxe-two-bedroom-suite",
       "sortOrder": 10,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     },
     {
@@ -93,6 +93,116 @@
       "roomOptionSlug": "river-view-one-bedroom-apartment",
       "sortOrder": 20,
       "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-2.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: deluxe Two-Bedroom Suite: bedroom with a bunk bed",
+      "caption": "Deluxe Two-Bedroom Suite: bedroom with a bunk bed",
+      "roomOptionSlug": "deluxe-two-bedroom-suite",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-3.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: deluxe Two-Bedroom Suite: washbasin and bathroom",
+      "caption": "Deluxe Two-Bedroom Suite: washbasin and bathroom",
+      "roomOptionSlug": "deluxe-two-bedroom-suite",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-4.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: deluxe Two-Bedroom Suite: the kitchen",
+      "caption": "Deluxe Two-Bedroom Suite: the kitchen",
+      "roomOptionSlug": "deluxe-two-bedroom-suite",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-5.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-5.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: deluxe Two-Bedroom Suite: wide, step-free entry",
+      "caption": "Deluxe Two-Bedroom Suite: wide, step-free entry",
+      "roomOptionSlug": "deluxe-two-bedroom-suite",
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-6.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: deluxe Two-Bedroom Suite: accessible bathroom",
+      "caption": "Deluxe Two-Bedroom Suite: accessible bathroom",
+      "roomOptionSlug": "deluxe-two-bedroom-suite",
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-7.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-deluxe-two-bedroom-suite-7.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: deluxe Two-Bedroom Suite: step-free hallway",
+      "caption": "Deluxe Two-Bedroom Suite: step-free hallway",
+      "roomOptionSlug": "deluxe-two-bedroom-suite",
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-one-bedroom-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-one-bedroom-apartment-2.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: one-Bedroom Apartment: beds and the bunk bed",
+      "caption": "One-Bedroom Apartment: beds and the bunk bed",
+      "roomOptionSlug": "one-bedroom-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-one-bedroom-apartment-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-one-bedroom-apartment-3.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: one-Bedroom Apartment: the living and dining area",
+      "caption": "One-Bedroom Apartment: the living and dining area",
+      "roomOptionSlug": "one-bedroom-apartment",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/room-river-view-one-bedroom-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/room-river-view-one-bedroom-apartment-2.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: river View One-Bedroom Apartment: dining area by the window",
+      "caption": "River View One-Bedroom Apartment: dining area by the window",
+      "roomOptionSlug": "river-view-one-bedroom-apartment",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/hotel-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/hotel-3.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: the lobby",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     }
   ]

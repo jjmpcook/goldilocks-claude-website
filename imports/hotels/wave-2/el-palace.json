@@ -1,0 +1,165 @@
+{
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "el-palace",
+    "name": "El Palace",
+    "neighborhood": "Barcelona, Catalunya",
+    "description": null,
+    "bookingUrl": "https://www.hotelpalacebarcelona.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJxXEkMe6ipBIRJXdyhVotT8g",
+    "address": "Gran Via de les Corts Catalanes, 668, 08010 Barcelona",
+    "lat": 41.3915035,
+    "lng": 2.1715182
+  },
+  "roomOptions": [
+    {
+      "slug": "spacious",
+      "roomType": "Family Suite (Two Junior Suites and a Single Room)",
+      "maxOccupancy": 7,
+      "beds": "King or twin beds and a sofa bed in each Junior Suite, plus a single room",
+      "bathrooms": 3,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Three rooms joined by a private corridor, sleeping up to 7",
+      "description": "Two Junior Suites and a Single Room joined by a private corridor, with three bathrooms and windows onto the courtyard. About 1,506 sq ft (140 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/el-palace/entrance.jpg",
+      "storagePath": "hotels/el-palace/entrance.jpg",
+      "altText": "El Palace: The hotel entrance on Gran Via",
+      "caption": "The hotel entrance on Gran Via",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/el-palace/exterior.jpg",
+      "storagePath": "hotels/el-palace/exterior.jpg",
+      "altText": "El Palace: The hotel building on Gran Via",
+      "caption": "The hotel building on Gran Via",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/el-palace/lobby.jpg",
+      "storagePath": "hotels/el-palace/lobby.jpg",
+      "altText": "El Palace: The grand lobby and lounge",
+      "caption": "The grand lobby and lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/el-palace/bar.jpg",
+      "storagePath": "hotels/el-palace/bar.jpg",
+      "altText": "El Palace: The bar",
+      "caption": "The bar",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/el-palace/cocktail-bar.jpg",
+      "storagePath": "hotels/el-palace/cocktail-bar.jpg",
+      "altText": "El Palace: The cocktail bar",
+      "caption": "The cocktail bar",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/el-palace/rooftop-pool.jpg",
+      "storagePath": "hotels/el-palace/rooftop-pool.jpg",
+      "altText": "El Palace: The rooftop pool with city views",
+      "caption": "The rooftop pool with city views",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/el-palace/junior-suite.jpg",
+      "storagePath": "hotels/el-palace/junior-suite.jpg",
+      "altText": "El Palace: A suite sitting area",
+      "caption": "A suite sitting area",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/el-palace/guest-room.jpg",
+      "storagePath": "hotels/el-palace/guest-room.jpg",
+      "altText": "El Palace: A guest room with a balcony",
+      "caption": "A guest room with a balcony",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/el-palace/family-suite-1.jpg",
+      "storagePath": "hotels/el-palace/family-suite-1.jpg",
+      "altText": "El Palace Family Suite: one of the bedrooms",
+      "caption": "Family Suite: one of the bedrooms",
+      "roomOptionSlug": "spacious",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/el-palace/family-suite-2.jpg",
+      "storagePath": "hotels/el-palace/family-suite-2.jpg",
+      "altText": "El Palace Family Suite: the living area with a kids’ teepee",
+      "caption": "Family Suite: the living area with a kids’ teepee",
+      "roomOptionSlug": "spacious",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/el-palace/family-suite-3.jpg",
+      "storagePath": "hotels/el-palace/family-suite-3.jpg",
+      "altText": "El Palace Family Suite: the living area",
+      "caption": "Family Suite: the living area",
+      "roomOptionSlug": "spacious",
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/el-palace/family-suite-4.jpg",
+      "storagePath": "hotels/el-palace/family-suite-4.jpg",
+      "altText": "El Palace Family Suite: another bedroom",
+      "caption": "Family Suite: another bedroom",
+      "roomOptionSlug": "spacious",
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of El Palace Barcelona"
+    }
+  ]
+}

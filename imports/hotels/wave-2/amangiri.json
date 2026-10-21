@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "mountain-west-ranches",
+    "slug": "amangiri",
+    "name": "Amangiri",
+    "neighborhood": "Canyon Point, Utah",
+    "description": null,
+    "bookingUrl": "https://www.aman.com/resorts/amangiri",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20"
+  },
+  "roomOptions": [
+    {
+      "slug": "four-bedroom-mesa-home",
+      "roomType": "Four-Bedroom Mesa Home",
+      "maxOccupancy": 8,
+      "beds": "King and twin beds across four bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Four bedrooms in a private home",
+      "description": "Private home with a 15 m (50 ft) infinity pool and a professional kitchen; private chef available.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": []
+}

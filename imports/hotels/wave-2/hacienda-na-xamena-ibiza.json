@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "hacienda-na-xamena-ibiza",
+    "name": "Hacienda Na Xamena, Ibiza",
+    "neighborhood": "Sant Miquel de Balansat, Balearic Islands",
+    "description": null,
+    "bookingUrl": "https://www.hotelhacienda-ibiza.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "suite-sea-view-na-xamena",
+      "roomType": "Suite, Sea View (Na Xamena)",
+      "maxOccupancy": 5,
+      "beds": "1 King + 2 Twin",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": "About 860 sq ft (80 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

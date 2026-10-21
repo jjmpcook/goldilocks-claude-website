@@ -50,6 +50,10 @@
   --font-display: Fraunces, Georgia, serif;
   --font-serif: "EB Garamond", Garamond, Georgia, serif;
   --font-sans: Montserrat, system-ui, sans-serif;
+  /* Handwritten accent. Free stand-ins until Weekend in Paris (Nicky Laatz) is licensed:
+     swap these two values for the self-hosted WOFF2 families and nothing else changes. */
+  --font-hand: "Sue Ellen Francisco", "Bradley Hand", cursive;
+  --font-script: "Homemade Apple", "Bradley Hand", cursive;
   --font-size-body: 18px;
   --font-size-body-mobile: 17px;
   --font-size-secondary: 16px;
@@ -139,6 +143,30 @@ body {
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+/* Handwritten accent. Short asides in Justine's voice only: a few words, never
+   details people need to read carefully (beds, prices, occupancy). */
+.gl-hand {
+  font-family: var(--font-hand);
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+  line-height: 1.1;
+  font-weight: 400;
+}
+
+/* Handwritten script. Sign-offs and the odd flourish. */
+.gl-script {
+  font-family: var(--font-script);
+  font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Notes are divs, not <p>, so the .wes paragraph sizing doesn't flatten them.
+   Set color with a utility (text-ember, text-chocolate). */
+.gl-tilt {
+  transform: rotate(-3deg);
+  transform-origin: left center;
 }
 
 @media (max-width: 640px) {

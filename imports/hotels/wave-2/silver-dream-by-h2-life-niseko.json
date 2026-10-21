@@ -1,0 +1,29 @@
+{
+  "keepDraft": "Justine is confirming a commissionable rate before publishing (2026-10-20).",
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "silver-dream-by-h2-life-niseko",
+    "name": "Silver Dream by H2 Life, Niseko",
+    "neighborhood": "Hirafu, Niseko",
+    "description": null,
+    "bookingUrl": "https://www.h2life.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "silver-dream-5-bedroom-luxury-collection-residence",
+      "roomType": "Silver Dream Five-Bedroom Residence",
+      "maxOccupancy": 12,
+      "beds": "5 bedrooms; bed mix to confirm",
+      "bathrooms": 4.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 12 in its own beds",
+      "description": "Separate bedroom. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

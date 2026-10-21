@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "hyatt-regency-grand-reserve-puerto-rico",
+    "name": "Hyatt Regency Grand Reserve Puerto Rico",
+    "neighborhood": "Río Grande, Puerto Rico",
+    "description": null,
+    "bookingUrl": "https://www.hyatt.com/hyatt-regency/en-US/sjugr-hyatt-regency-grand-reserve-puerto-rico",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-villa-2-queen-beds",
+      "roomType": "Deluxe Villa (2 Queen Beds)",
+      "maxOccupancy": 6,
+      "beds": "2 Double beds + 1 Double sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "About 690 sq ft (64 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

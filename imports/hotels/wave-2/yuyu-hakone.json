@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "yuyu-hakone",
+    "name": "YuYu Hakone",
+    "neighborhood": "Hakone",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "family-room-japanese-style",
+      "roomType": "Family Room (Japanese-style)",
+      "maxOccupancy": 6,
+      "beds": "6 single futons on tatami, plus living area",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

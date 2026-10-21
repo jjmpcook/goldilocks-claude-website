@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "mountain-west-ranches",
+    "slug": "c-lazy-u-ranch",
+    "name": "C Lazy U Ranch",
+    "neighborhood": "Granby, Colorado",
+    "description": null,
+    "bookingUrl": "https://www.clazyu.com",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "evergreen-lodge",
+      "roomType": "Evergreen Lodge",
+      "maxOccupancy": 12,
+      "beds": "4 bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 12 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 3,580 sq ft (333 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "english-scottish-countryside",
+    "slug": "four-seasons-hotel-hampshire",
+    "name": "Four Seasons Hotel Hampshire",
+    "neighborhood": "Dogmersfield, Hampshire",
+    "description": null,
+    "bookingUrl": "https://www.fourseasons.com/hampshire/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "royal-suite",
+      "roomType": "Royal Suite",
+      "maxOccupancy": 5,
+      "beds": "2 king beds (2 bedrooms) + 1 sofabed; 2 cribs on request",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. Kitchen: Kitchen with dining table. More than one bathroom. About 2,420 sq ft (225 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

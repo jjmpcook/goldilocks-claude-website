@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "english-scottish-countryside",
+    "slug": "the-fife-arms",
+    "name": "The Fife Arms",
+    "neighborhood": "Braemar, Aberdeenshire",
+    "description": null,
+    "bookingUrl": "https://thefifearms.com",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "majestic-family-suite-royal-victoriana-suites-combined",
+      "roomType": "Majestic Family Suite",
+      "maxOccupancy": 8,
+      "beds": "Two connecting suites, each with its own bathroom; bed details not published",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two connecting suites",
+      "description": "Separate bedroom. More than one bathroom. About 650 sq ft (60 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

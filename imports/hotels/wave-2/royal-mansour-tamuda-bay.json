@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "morocco",
+    "slug": "royal-mansour-tamuda-bay",
+    "name": "Royal Mansour Tamuda Bay",
+    "neighborhood": "M'Diq, Morocco",
+    "description": null,
+    "bookingUrl": "https://www.royalmansour.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJCYuGIodfCw0ReyzrZbsVjB4",
+    "address": "203, ROUTE DE FNIDEQ, 93200 M’DIQ, MOROCCO",
+    "lat": 35.7124293,
+    "lng": -5.3356024
+  },
+  "roomOptions": [
+    {
+      "slug": "prestige-villa-3-bedrooms",
+      "roomType": "Prestige Villa (3 bedrooms)",
+      "maxOccupancy": 7,
+      "beds": "Bed details not published; confirm with the hotel",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 7 in its own beds",
+      "description": "Kitchen: kitchen. About 6,780 sq ft (630 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

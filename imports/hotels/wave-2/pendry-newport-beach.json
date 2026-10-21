@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "california",
+    "slug": "pendry-newport-beach",
+    "name": "Pendry Newport Beach",
+    "neighborhood": "Newport Beach, California",
+    "description": null,
+    "bookingUrl": "https://www.pendry.com/newport-beach/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "newport-residential-two-bedroom-king-suite",
+      "roomType": "Newport Residential Two Bedroom King Suite",
+      "maxOccupancy": 6,
+      "beds": "2 King beds + sofa bed + 1 rollaway",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. Kitchen: Full residential kitchen: stove, dishwasher, full-size fridge. More than one bathroom. About 1,470 sq ft (137 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "sugar-beach-a-viceroy-resort",
+    "name": "Sugar Beach, A Viceroy Resort",
+    "neighborhood": "Soufrière, St Lucia",
+    "description": null,
+    "bookingUrl": "https://www.viceroyhotelsandresorts.com/sugar-beach",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "four-bedroom-beachfront-collection",
+      "roomType": "Four Bedroom Beachfront Collection",
+      "maxOccupancy": 8,
+      "beds": "4 bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 8 in its own beds",
+      "description": "Separate bedroom. Kitchen: Full kitchen (per residences). More than one bathroom. About 4,000 sq ft (372 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

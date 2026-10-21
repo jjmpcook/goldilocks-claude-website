@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "hyatt-ziva-cap-cana",
+    "name": "Hyatt Ziva Cap Cana",
+    "neighborhood": "Cap Cana, Dominican Republic",
+    "description": null,
+    "bookingUrl": "https://www.hyatt.com/hyatt-ziva/en-US/pujiz-hyatt-ziva-cap-cana",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "resort-view-junior-suite",
+      "roomType": "Resort View Junior Suite",
+      "maxOccupancy": 5,
+      "beds": "King or 2 Queens, plus queen sleeper sofa",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "About 600 sq ft (56 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

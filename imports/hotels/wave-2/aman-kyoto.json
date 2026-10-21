@@ -1,0 +1,177 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "aman-kyoto",
+    "name": "Aman Kyoto",
+    "neighborhood": "Takagamine, Kyoto",
+    "description": null,
+    "bookingUrl": "https://www.aman.com/resorts/aman-kyoto",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJ-8IdwOupAWARZk21GnGrDU8",
+    "address": "1 Okitayama Washimine-cho, 大北山鷲峯町 北区 京都市 京都府 603-8458, Japan",
+    "lat": 35.0507641,
+    "lng": 135.7305842
+  },
+  "roomOptions": [
+    {
+      "slug": "takagamine-pavilion",
+      "roomType": "Takagamine Pavilion",
+      "maxOccupancy": 6,
+      "beds": "two king bedrooms and a tatami room",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Kitchen: Kitchen with wine cellera. About 2,590 sq ft (241 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "washigamine-pavilion",
+      "roomType": "Washigamine Pavilion",
+      "maxOccupancy": 6,
+      "beds": "two king bedrooms and a tatami room",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Kitchen: Kitchen with wine cellera. About 2,430 sq ft (226 m²).",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/pavilion-exterior.jpg",
+      "storagePath": "hotels/aman-kyoto/pavilion-exterior.jpg",
+      "altText": "Aman Kyoto: A guest pavilion in the forest garden",
+      "caption": "A guest pavilion in the forest garden",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/garden-path.jpg",
+      "storagePath": "hotels/aman-kyoto/garden-path.jpg",
+      "altText": "Aman Kyoto: The stone path through the autumn garden",
+      "caption": "The stone path through the autumn garden",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/living-pavilion.jpg",
+      "storagePath": "hotels/aman-kyoto/living-pavilion.jpg",
+      "altText": "Aman Kyoto: The Living Pavilion",
+      "caption": "The Living Pavilion",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/living-room.jpg",
+      "storagePath": "hotels/aman-kyoto/living-room.jpg",
+      "altText": "Aman Kyoto: A lounge in the Living Pavilion",
+      "caption": "A lounge in the Living Pavilion",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/dining.jpg",
+      "storagePath": "hotels/aman-kyoto/dining.jpg",
+      "altText": "Aman Kyoto: Dining with forest views",
+      "caption": "Dining with forest views",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/pavilion-interior.jpg",
+      "storagePath": "hotels/aman-kyoto/pavilion-interior.jpg",
+      "altText": "Aman Kyoto: A pavilion sitting room with forest views",
+      "caption": "A pavilion sitting room with forest views",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/pavilion-autumn.jpg",
+      "storagePath": "hotels/aman-kyoto/pavilion-autumn.jpg",
+      "altText": "Aman Kyoto: A pavilion in autumn",
+      "caption": "A pavilion in autumn",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/tea-room.jpg",
+      "storagePath": "hotels/aman-kyoto/tea-room.jpg",
+      "altText": "Aman Kyoto: A tatami sitting room",
+      "caption": "A tatami sitting room",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/tatami.jpg",
+      "storagePath": "hotels/aman-kyoto/tatami.jpg",
+      "altText": "Aman Kyoto: Low table seating by the window",
+      "caption": "Low table seating by the window",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/bedroom.jpg",
+      "storagePath": "hotels/aman-kyoto/bedroom.jpg",
+      "altText": "Aman Kyoto: A pavilion bedroom",
+      "caption": "A pavilion bedroom",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/sitting-area.jpg",
+      "storagePath": "hotels/aman-kyoto/sitting-area.jpg",
+      "altText": "Aman Kyoto: A pavilion sitting area",
+      "caption": "A pavilion sitting area",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/aman-kyoto/bathroom.jpg",
+      "storagePath": "hotels/aman-kyoto/bathroom.jpg",
+      "altText": "Aman Kyoto: A pavilion bathroom with a cypress tub",
+      "caption": "A pavilion bathroom with a cypress tub",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Aman Kyoto"
+    }
+  ]
+}

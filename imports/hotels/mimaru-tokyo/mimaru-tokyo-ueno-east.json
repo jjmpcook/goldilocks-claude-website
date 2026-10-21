@@ -42,11 +42,77 @@
       "kind": "room_photo",
       "file": "media/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment.jpg",
       "storagePath": "hotels/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment.jpg",
-      "altText": "MIMARU Tokyo Ueno East: the Connecting Japanese Apartment",
-      "caption": "Connecting Japanese Apartment: 6 single beds plus 2 futons",
+      "altText": "MIMARU Tokyo Ueno East: connecting Japanese Apartment: the tatami room",
+      "caption": "Connecting Japanese Apartment: the tatami room",
       "roomOptionSlug": "connecting-japanese-apartment",
       "sortOrder": 10,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-2.jpg",
+      "altText": "MIMARU Tokyo Ueno East: connecting Japanese Apartment: kitchen, dining and living area",
+      "caption": "Connecting Japanese Apartment: kitchen, dining and living area",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-3.jpg",
+      "altText": "MIMARU Tokyo Ueno East: connecting Japanese Apartment: twin beds",
+      "caption": "Connecting Japanese Apartment: twin beds",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-4.jpg",
+      "altText": "MIMARU Tokyo Ueno East: connecting Japanese Apartment: living area, with the beds beyond",
+      "caption": "Connecting Japanese Apartment: living area, with the beds beyond",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-5.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-5.jpg",
+      "altText": "MIMARU Tokyo Ueno East: connecting Japanese Apartment: beds and tatami area",
+      "caption": "Connecting Japanese Apartment: beds and tatami area",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/room-connecting-japanese-apartment-6.jpg",
+      "altText": "MIMARU Tokyo Ueno East: connecting Japanese Apartment: washbasin and bathtub",
+      "caption": "Connecting Japanese Apartment: washbasin and bathtub",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-east/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/hotel-2.jpg",
+      "altText": "MIMARU Tokyo Ueno East: the lobby",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     }
   ]

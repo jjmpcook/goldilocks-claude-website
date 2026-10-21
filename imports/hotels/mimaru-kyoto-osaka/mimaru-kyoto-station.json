@@ -1,0 +1,252 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "mimaru-kyoto-station",
+    "name": "MIMARU Kyoto Station",
+    "neighborhood": "Kyoto Station, Kyoto",
+    "description": "A convenient base for exploring Kyoto and taking day trips to Shiga or Nara. Train-view rooms offer a unique stay right by the station.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/kyoto-station/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20",
+    "address": "15-1 Higashikujo, Higashisanno-cho, Minami-ku, Kyoto 601-8004",
+    "priceLevel": 1
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-family-suite",
+      "roomType": "Two-Bedroom Family Suite",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 1 bunk bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 1 bunk bed",
+      "description": "About 80 m² (861 sq ft). 2 bedrooms. 1 bathroom plus a separate shower room, 3 washbasins, 2 toilets. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    },
+    {
+      "slug": "connecting-family-apartment",
+      "roomType": "Connecting Family Apartment",
+      "maxOccupancy": 8,
+      "beds": "4 single beds + 2 bunk beds",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "4 single beds + 2 bunk beds",
+      "description": "About 80 m² (861 sq ft). Two apartments joined by a connecting door, each with its own bathroom. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel.jpg",
+      "altText": "MIMARU Kyoto Station: the entrance at night",
+      "caption": "The entrance at night",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-2.jpg",
+      "altText": "MIMARU Kyoto Station: the entrance garden",
+      "caption": "The entrance garden",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-3.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-3.jpg",
+      "altText": "MIMARU Kyoto Station: the lobby",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-4.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-4.jpg",
+      "altText": "MIMARU Kyoto Station: reception",
+      "caption": "Reception",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-5.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-5.jpg",
+      "altText": "MIMARU Kyoto Station: the stone-lantern courtyard",
+      "caption": "The stone-lantern courtyard",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-6.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-6.jpg",
+      "altText": "MIMARU Kyoto Station: the roof terrace",
+      "caption": "The roof terrace",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-7.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-7.jpg",
+      "altText": "MIMARU Kyoto Station: bullet trains pass right below the hotel",
+      "caption": "Bullet trains pass right below the hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-8.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-8.jpg",
+      "altText": "MIMARU Kyoto Station: a family apartment with bunk beds and a train view",
+      "caption": "A family apartment with bunk beds and a train view",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-9.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-9.jpg",
+      "altText": "MIMARU Kyoto Station: a train-view bedroom",
+      "caption": "A train-view bedroom",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-10.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-10.jpg",
+      "altText": "MIMARU Kyoto Station: a garden-view apartment with its own veranda",
+      "caption": "A garden-view apartment with its own veranda",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-11.jpg",
+      "altText": "MIMARU Kyoto Station: a garden-view family apartment with bunk beds",
+      "caption": "A garden-view family apartment with bunk beds",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-12.jpg",
+      "altText": "MIMARU Kyoto Station: an apartment living and dining area",
+      "caption": "An apartment living and dining area",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-13.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-13.jpg",
+      "altText": "MIMARU Kyoto Station: dining table and kitchen",
+      "caption": "Dining table and kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 130,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-14.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-14.jpg",
+      "altText": "MIMARU Kyoto Station: a city-view apartment",
+      "caption": "A city-view apartment",
+      "roomOptionSlug": null,
+      "sortOrder": 140,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-15.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-15.jpg",
+      "altText": "MIMARU Kyoto Station: a full kitchen",
+      "caption": "A full kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 150,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-16.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-16.jpg",
+      "altText": "MIMARU Kyoto Station: the bathroom",
+      "caption": "The bathroom",
+      "roomOptionSlug": null,
+      "sortOrder": 160,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-kyoto-station/hotel-17.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/hotel-17.jpg",
+      "altText": "MIMARU Kyoto Station: coin laundry",
+      "caption": "Coin laundry",
+      "roomOptionSlug": null,
+      "sortOrder": 170,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/mimaru-kyoto-station/floorplan-two-bedroom-family-suite.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/floorplan-two-bedroom-family-suite.jpg",
+      "altText": "MIMARU Kyoto Station Two-Bedroom Family Suite: floor plan",
+      "caption": "Two-Bedroom Family Suite: floor plan",
+      "roomOptionSlug": "two-bedroom-family-suite",
+      "sortOrder": 5,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/mimaru-kyoto-station/floorplan-connecting-family-apartment.jpg",
+      "storagePath": "hotels/mimaru-kyoto-station/floorplan-connecting-family-apartment.jpg",
+      "altText": "MIMARU Kyoto Station Connecting Family Apartment: floor plan",
+      "caption": "Connecting Family Apartment: floor plan",
+      "roomOptionSlug": "connecting-family-apartment",
+      "sortOrder": 5,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

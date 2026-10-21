@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "california",
+    "slug": "the-ranch-at-laguna-beach",
+    "name": "The Ranch at Laguna Beach",
+    "neighborhood": "Laguna Beach, California",
+    "description": null,
+    "bookingUrl": "https://www.ranchlb.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "the-treehouse-two-bedroom",
+      "roomType": "The Treehouse (two-bedroom)",
+      "maxOccupancy": 6,
+      "beds": "Bedroom 1: King; Bedroom 2: Queen + sofa bed; plus living room queen sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. Kitchen: Full gourmet kitchen: stove, oven, microwave, espresso machine, refrigerator, cookware. More than one bathroom. About 1,600 sq ft (149 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

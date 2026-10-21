@@ -61,6 +61,171 @@
       "sortOrder": 10,
       "lastVerifiedAt": null,
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-2.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: family Apartment (Sofa-Bed) for 5: the bedroom",
+      "caption": "Family Apartment (Sofa-Bed) for 5: the bedroom",
+      "roomOptionSlug": "family-apartment-sofa-bed-for-5",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-3.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: family Apartment (Sofa-Bed) for 5: living and dining area, with the bunk bed beyond",
+      "caption": "Family Apartment (Sofa-Bed) for 5: living and dining area, with the bunk bed beyond",
+      "roomOptionSlug": "family-apartment-sofa-bed-for-5",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-4.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: family Apartment (Sofa-Bed) for 5: the sofa bed",
+      "caption": "Family Apartment (Sofa-Bed) for 5: the sofa bed",
+      "roomOptionSlug": "family-apartment-sofa-bed-for-5",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-5.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-5.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: family Apartment (Sofa-Bed) for 5: the bunk bed",
+      "caption": "Family Apartment (Sofa-Bed) for 5: the bunk bed",
+      "roomOptionSlug": "family-apartment-sofa-bed-for-5",
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-japanese-apartment-for-5-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-japanese-apartment-for-5-2.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: japanese Apartment for 5: kitchen, dining table and tatami seating",
+      "caption": "Japanese Apartment for 5: kitchen, dining table and tatami seating",
+      "roomOptionSlug": "japanese-apartment-for-5",
+      "sortOrder": 500,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-2.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: connecting Japanese Apartment for 9: kitchen, dining table and tatami seating",
+      "caption": "Connecting Japanese Apartment for 9: kitchen, dining table and tatami seating",
+      "roomOptionSlug": "connecting-japanese-apartment-for-9",
+      "sortOrder": 500,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-3.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: connecting Japanese Apartment for 9: the Western-style side",
+      "caption": "Connecting Japanese Apartment for 9: the Western-style side",
+      "roomOptionSlug": "connecting-japanese-apartment-for-9",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-4.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: connecting Japanese Apartment for 9: kitchen and dining area",
+      "caption": "Connecting Japanese Apartment for 9: kitchen and dining area",
+      "roomOptionSlug": "connecting-japanese-apartment-for-9",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-5.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-5.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: connecting Japanese Apartment for 9: the bunk bed",
+      "caption": "Connecting Japanese Apartment for 9: the bunk bed",
+      "roomOptionSlug": "connecting-japanese-apartment-for-9",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-6.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: connecting Japanese Apartment for 9: beds, bunk and kitchen",
+      "caption": "Connecting Japanese Apartment for 9: beds, bunk and kitchen",
+      "roomOptionSlug": "connecting-japanese-apartment-for-9",
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-7.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-connecting-japanese-apartment-for-9-7.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: connecting Japanese Apartment for 9: the washbasin and shower",
+      "caption": "Connecting Japanese Apartment for 9: the washbasin and shower",
+      "roomOptionSlug": "connecting-japanese-apartment-for-9",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-japanese-apartment-for-5-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-japanese-apartment-for-5-3.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: japanese Apartment for 5: the washbasin and shower",
+      "caption": "Japanese Apartment for 5: the washbasin and shower",
+      "roomOptionSlug": "japanese-apartment-for-5",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/room-family-apartment-sofa-bed-for-5-6.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: family Apartment (Sofa-Bed) for 5: the washbasin and shower",
+      "caption": "Family Apartment (Sofa-Bed) for 5: the washbasin and shower",
+      "roomOptionSlug": "family-apartment-sofa-bed-for-5",
+      "sortOrder": 500,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/hotel-2.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: the lobby",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/hotel-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/hotel-3.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: reception",
+      "caption": "Reception",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

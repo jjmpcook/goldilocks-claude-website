@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "mexico",
+    "slug": "conrad-tulum-riviera-maya",
+    "name": "Conrad Tulum Riviera Maya",
+    "neighborhood": "Tulum, Quintana Roo",
+    "description": null,
+    "bookingUrl": "https://www.hilton.com/en/hotels/cuncici-conrad-tulum-riviera-maya/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "ceiba-family-suite-2-bedrooms",
+      "roomType": "Ceiba Family Suite - 2 Bedrooms",
+      "maxOccupancy": 6,
+      "beds": "1 King + 2 Double beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

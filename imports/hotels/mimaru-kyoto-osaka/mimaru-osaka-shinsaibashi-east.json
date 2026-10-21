@@ -1,0 +1,108 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "mimaru-osaka-shinsaibashi-east",
+    "name": "MIMARU Osaka Shinsaibashi East",
+    "neighborhood": "Shinsaibashi, Osaka",
+    "description": "A fun and lively stay with a true Osaka feel. Relax with family or friends, with Shinsaibashi and Dotonbori within walking distance.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/shinsaibashi-east/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20",
+    "address": "1-7-9 Higashishinsaibashi, Chuo-ku, Osaka 542-0083",
+    "priceLevel": 1
+  },
+  "roomOptions": [
+    {
+      "slug": "superior-two-bedroom-japanese-apartment-for-7",
+      "roomType": "Superior Two-Bedroom Japanese Apartment for 7",
+      "maxOccupancy": 7,
+      "beds": "2 single beds + 1 bunk bed + 3 futons",
+      "bathrooms": 1,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 1 bunk bed + 3 futons",
+      "description": "About 58 m² (624 sq ft). 2 bedrooms with a tatami room. 2 washbasins, 2 toilets. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-east/hotel.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-east/hotel.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi East: the entrance at night",
+      "caption": "The entrance at night",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-east/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-east/hotel-2.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi East: the lobby, with its street-food cart",
+      "caption": "The lobby, with its street-food cart",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-east/hotel-3.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-east/hotel-3.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi East: a baby cot and baby bath, free to borrow on request",
+      "caption": "A baby cot and baby bath, free to borrow on request",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-east/hotel-4.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-east/hotel-4.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi East: a full kitchen in every apartment",
+      "caption": "A full kitchen in every apartment",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-east/room-superior-two-bedroom-japanese-apartment-for-7.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-east/room-superior-two-bedroom-japanese-apartment-for-7.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi East Superior Two-Bedroom Japanese Apartment for 7: a bedroom",
+      "caption": "Superior Two-Bedroom Japanese Apartment for 7: a bedroom",
+      "roomOptionSlug": "superior-two-bedroom-japanese-apartment-for-7",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-east/room-superior-two-bedroom-japanese-apartment-for-7-2.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-east/room-superior-two-bedroom-japanese-apartment-for-7-2.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi East Superior Two-Bedroom Japanese Apartment for 7: dining table and the tatami room",
+      "caption": "Superior Two-Bedroom Japanese Apartment for 7: dining table and the tatami room",
+      "roomOptionSlug": "superior-two-bedroom-japanese-apartment-for-7",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-east/room-superior-two-bedroom-japanese-apartment-for-7-3.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-east/room-superior-two-bedroom-japanese-apartment-for-7-3.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi East Superior Two-Bedroom Japanese Apartment for 7: double washbasins and bath",
+      "caption": "Superior Two-Bedroom Japanese Apartment for 7: double washbasins and bath",
+      "roomOptionSlug": "superior-two-bedroom-japanese-apartment-for-7",
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

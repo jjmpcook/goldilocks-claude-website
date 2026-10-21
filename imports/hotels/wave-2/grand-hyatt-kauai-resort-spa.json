@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "hawaii",
+    "slug": "grand-hyatt-kauai-resort-spa",
+    "name": "Grand Hyatt Kauai Resort & Spa",
+    "neighborhood": "Koloa, Hawaii",
+    "description": null,
+    "bookingUrl": "https://www.hyatt.com/grand-hyatt/en-US/kauai-grand-hyatt-kauai-resort-and-spa",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "royal-suite",
+      "roomType": "Royal Suite",
+      "maxOccupancy": 6,
+      "beds": "1 King + Queen sleeper sofa + trundle",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. Kitchen: Wine chiller. About 1,500 sq ft (139 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

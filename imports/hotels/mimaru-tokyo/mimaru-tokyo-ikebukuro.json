@@ -60,6 +60,94 @@
       "sortOrder": 10,
       "lastVerifiedAt": null,
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/room-two-bedroom-family-suite-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/room-two-bedroom-family-suite-2.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: two-Bedroom Family Suite: a bedroom with two single beds",
+      "caption": "Two-Bedroom Family Suite: a bedroom with two single beds",
+      "roomOptionSlug": "two-bedroom-family-suite",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/room-two-bedroom-family-suite-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/room-two-bedroom-family-suite-3.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: two-Bedroom Family Suite: the bedroom with the bunk bed",
+      "caption": "Two-Bedroom Family Suite: the bedroom with the bunk bed",
+      "roomOptionSlug": "two-bedroom-family-suite",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/room-two-bedroom-family-suite-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/room-two-bedroom-family-suite-4.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: two-Bedroom Family Suite: the living room",
+      "caption": "Two-Bedroom Family Suite: the living room",
+      "roomOptionSlug": "two-bedroom-family-suite",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/room-two-bedroom-family-suite-5.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/room-two-bedroom-family-suite-5.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: two-Bedroom Family Suite: bathroom",
+      "caption": "Two-Bedroom Family Suite: bathroom",
+      "roomOptionSlug": "two-bedroom-family-suite",
+      "sortOrder": 500,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/room-connecting-one-bedroom-apartment-8-single-beds-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/room-connecting-one-bedroom-apartment-8-single-beds-2.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: connecting One-Bedroom Apartment (8 Single-Beds): bathroom",
+      "caption": "Connecting One-Bedroom Apartment (8 Single-Beds): bathroom",
+      "roomOptionSlug": "connecting-one-bedroom-apartment-8-single-beds",
+      "sortOrder": 500,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/room-connecting-one-bedroom-apartment-8-single-beds-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/room-connecting-one-bedroom-apartment-8-single-beds-3.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: connecting One-Bedroom Apartment: dining area in one of the two rooms",
+      "caption": "Connecting One-Bedroom Apartment: dining area in one of the two rooms",
+      "roomOptionSlug": "connecting-one-bedroom-apartment-8-single-beds",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/room-connecting-one-bedroom-apartment-8-single-beds-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/room-connecting-one-bedroom-apartment-8-single-beds-4.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: connecting One-Bedroom Apartment: four single beds in one of the two rooms",
+      "caption": "Connecting One-Bedroom Apartment: four single beds in one of the two rooms",
+      "roomOptionSlug": "connecting-one-bedroom-apartment-8-single-beds",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/hotel-2.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: the lobby",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

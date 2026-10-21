@@ -1,0 +1,260 @@
+{
+  "hotel": {
+    "destinationSlug": "california",
+    "slug": "hotel-june-west-la",
+    "name": "Hotel June West LA",
+    "neighborhood": "Los Angeles, California",
+    "description": null,
+    "bookingUrl": "https://www.thehoteljune.com/west-los-angeles/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-studio",
+      "roomType": "Two Bedroom Studio",
+      "maxOccupancy": 6,
+      "beds": "1 King in one bedroom; 2 Queens in the second bedroom",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds: two bedrooms joined by a private foyer",
+      "description": "Two separate bedrooms, one king and one with two queens, joined by a private foyer. Each bedroom has its own full bathroom. About 595 sq ft (55 m²), on floors 8 to 12.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/exterior.jpg",
+      "storagePath": "hotels/hotel-june-west-la/exterior.jpg",
+      "altText": "Hotel June West LA: The Hotel June sign at the front of the hotel",
+      "caption": "The Hotel June sign at the front of the hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/tower.jpg",
+      "storagePath": "hotels/hotel-june-west-la/tower.jpg",
+      "altText": "Hotel June West LA: The hotel tower framed by palms",
+      "caption": "The hotel tower framed by palms",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/pool.jpg",
+      "storagePath": "hotels/hotel-june-west-la/pool.jpg",
+      "altText": "Hotel June West LA: The outdoor pool on a sunny day",
+      "caption": "The outdoor pool on a sunny day",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/courtyard-aerial.jpg",
+      "storagePath": "hotels/hotel-june-west-la/courtyard-aerial.jpg",
+      "altText": "Hotel June West LA: The pool courtyard from above",
+      "caption": "The pool courtyard from above",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/pool-loungers.jpg",
+      "storagePath": "hotels/hotel-june-west-la/pool-loungers.jpg",
+      "altText": "Hotel June West LA: The pool and loungers",
+      "caption": "The pool and loungers",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/pool-2.jpg",
+      "storagePath": "hotels/hotel-june-west-la/pool-2.jpg",
+      "altText": "Hotel June West LA: The pool",
+      "caption": "The pool",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/pool-deck.jpg",
+      "storagePath": "hotels/hotel-june-west-la/pool-deck.jpg",
+      "altText": "Hotel June West LA: The pool deck and courtyard",
+      "caption": "The pool deck and courtyard",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/lobby.jpg",
+      "storagePath": "hotels/hotel-june-west-la/lobby.jpg",
+      "altText": "Hotel June West LA: Reception, with its mural wall",
+      "caption": "Reception, with its mural wall",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/lounge.jpg",
+      "storagePath": "hotels/hotel-june-west-la/lounge.jpg",
+      "altText": "Hotel June West LA: The lobby lounge",
+      "caption": "The lobby lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/patio-dining.jpg",
+      "storagePath": "hotels/hotel-june-west-la/patio-dining.jpg",
+      "altText": "Hotel June West LA: Shaded outdoor dining by the pool",
+      "caption": "Shaded outdoor dining by the pool",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/restaurant.jpg",
+      "storagePath": "hotels/hotel-june-west-la/restaurant.jpg",
+      "altText": "Hotel June West LA: The restaurant",
+      "caption": "The restaurant",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/bar.jpg",
+      "storagePath": "hotels/hotel-june-west-la/bar.jpg",
+      "altText": "Hotel June West LA: The bar",
+      "caption": "The bar",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/terrace-bar.jpg",
+      "storagePath": "hotels/hotel-june-west-la/terrace-bar.jpg",
+      "altText": "Hotel June West LA: The terrace bar and lounge",
+      "caption": "The terrace bar and lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 130,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/bar-2.jpg",
+      "storagePath": "hotels/hotel-june-west-la/bar-2.jpg",
+      "altText": "Hotel June West LA: The bar",
+      "caption": "The bar",
+      "roomOptionSlug": null,
+      "sortOrder": 140,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/gym.jpg",
+      "storagePath": "hotels/hotel-june-west-la/gym.jpg",
+      "altText": "Hotel June West LA: The fitness room",
+      "caption": "The fitness room",
+      "roomOptionSlug": null,
+      "sortOrder": 150,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/two-bed-room.jpg",
+      "storagePath": "hotels/hotel-june-west-la/two-bed-room.jpg",
+      "altText": "Hotel June West LA: A guest room with two beds",
+      "caption": "A guest room with two beds",
+      "roomOptionSlug": null,
+      "sortOrder": 160,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/king-room.jpg",
+      "storagePath": "hotels/hotel-june-west-la/king-room.jpg",
+      "altText": "Hotel June West LA: A king guest room",
+      "caption": "A king guest room",
+      "roomOptionSlug": null,
+      "sortOrder": 170,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-june-west-la/bathroom.jpg",
+      "storagePath": "hotels/hotel-june-west-la/bathroom.jpg",
+      "altText": "Hotel June West LA: A guest bathroom",
+      "caption": "A guest bathroom",
+      "roomOptionSlug": null,
+      "sortOrder": 180,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-june-west-la/two-bedroom-studio-1.jpg",
+      "storagePath": "hotels/hotel-june-west-la/two-bedroom-studio-1.jpg",
+      "altText": "Hotel June West LA Two Bedroom Studio: one of the two bedrooms",
+      "caption": "Two Bedroom Studio: one of the two bedrooms",
+      "roomOptionSlug": "two-bedroom-studio",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-june-west-la/two-bedroom-studio-2.jpg",
+      "storagePath": "hotels/hotel-june-west-la/two-bedroom-studio-2.jpg",
+      "altText": "Hotel June West LA Two Bedroom Studio: a bedroom with city views",
+      "caption": "Two Bedroom Studio: a bedroom with city views",
+      "roomOptionSlug": "two-bedroom-studio",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-june-west-la/two-bedroom-studio-3.jpg",
+      "storagePath": "hotels/hotel-june-west-la/two-bedroom-studio-3.jpg",
+      "altText": "Hotel June West LA Two Bedroom Studio: the room with two queen beds",
+      "caption": "Two Bedroom Studio: the room with two queen beds",
+      "roomOptionSlug": "two-bedroom-studio",
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Hotel June"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "onHold": "Dropped by Justine on the Wave 2 decisions list (2026-10-20).",
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "petit-palace-boqueria-garden",
+    "name": "Petit Palace Boquería Garden",
+    "neighborhood": "Barcelona, Catalunya",
+    "description": null,
+    "bookingUrl": "https://www.petitpalace.com/en/petit-palace-boqueria-garden/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJUZIU8PeipBIRgiJrowjz5FQ",
+    "address": "Carrer de la Boqueria, 10 08002 Barcelona,",
+    "lat": 41.3814185,
+    "lng": 2.1739661
+  },
+  "roomOptions": [
+    {
+      "slug": "apartment",
+      "roomType": "Apartment",
+      "maxOccupancy": 6,
+      "beds": "1 Double Bed, 4 singles",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "About 320 sq ft (30 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

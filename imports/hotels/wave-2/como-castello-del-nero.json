@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "como-castello-del-nero",
+    "name": "COMO Castello Del Nero",
+    "neighborhood": "Tavarnelle Val di Pesa, Tuscany",
+    "description": null,
+    "bookingUrl": "https://www.comohotels.com/italy/como-castello-del-nero",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "villa-san-luigi",
+      "roomType": "Villa San Luigi",
+      "maxOccupancy": 12,
+      "beds": "5 en-suite bedrooms across three buildings",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 12 in its own beds",
+      "description": "Separate bedroom. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

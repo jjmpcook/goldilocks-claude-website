@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "castiglion-del-bosco-a-rosewood-hotel",
+    "name": "Castiglion del Bosco, A Rosewood Hotel",
+    "neighborhood": "Montalcino, Tuscany",
+    "description": null,
+    "bookingUrl": "https://www.rosewoodhotels.com/en/castiglion-del-bosco",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "villa-gauggiole",
+      "roomType": "Villa Gauggiole",
+      "maxOccupancy": 8,
+      "beds": "Main house with master bedroom, double bedroom and twin bedroom, plus separate guest house and pool house",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 8 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 4,800 sq ft (446 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

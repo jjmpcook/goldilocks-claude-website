@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "tachibana-shikitei",
+    "name": "Tachibana Shikitei",
+    "neighborhood": "Kaga, Ishikawa",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "japanese-western-room-with-open-air-bath",
+      "roomType": "Japanese-Western Room with Open-Air Bath",
+      "maxOccupancy": 5,
+      "beds": "2 Twin beds + 3 futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": "More than one bathroom. About 1,080 sq ft (100 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

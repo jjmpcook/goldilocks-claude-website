@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "bali",
+    "slug": "amandari",
+    "name": "Amandari",
+    "neighborhood": "Ubud, Bali",
+    "description": null,
+    "bookingUrl": "https://www.aman.com/resorts/amandari",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJm5Osf0Y90i0R2UVAJOJyJn0",
+    "address": "Jl. Raya Kedewatan, Kedewatan, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia",
+    "lat": -8.0,
+    "lng": 115.0
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-villa",
+      "roomType": "Three-Bedroom Villa",
+      "maxOccupancy": 6,
+      "beds": "3 ensuite bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "About 16,140 sq ft (1500 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

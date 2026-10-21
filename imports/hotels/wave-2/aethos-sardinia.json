@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "aethos-sardinia",
+    "name": "Aethos Sardinia",
+    "neighborhood": "Cannigione, Sardinia",
+    "description": null,
+    "bookingUrl": "https://aethos.com/destination-stay/sardinia",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-aethos-signature-pool-suite",
+      "roomType": "Three-Bedroom Aethos Signature Pool Suite",
+      "maxOccupancy": 6,
+      "beds": "3 bedrooms (King primary)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. About 1,560 sq ft (145 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

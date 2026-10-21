@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "mountain-west-ranches",
+    "slug": "magee-homestead-at-brush-creek-ranch",
+    "name": "Magee Homestead at Brush Creek Ranch",
+    "neighborhood": "Saratoga, Wyoming",
+    "description": null,
+    "bookingUrl": "https://www.brushcreekranch.com/magee-homestead",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "tz-multi-bedroom-cabin",
+      "roomType": "TZ Cabin",
+      "maxOccupancy": 8,
+      "beds": "Several bedrooms; bed mix to confirm with the ranch",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 8 in its own beds",
+      "description": "Separate bedroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

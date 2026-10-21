@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "hawaii",
+    "slug": "the-royal-hawaiian",
+    "name": "The Royal Hawaiian, a Luxury Collection Resort",
+    "neighborhood": "Waikiki, Oahu",
+    "description": null,
+    "bookingUrl": "https://www.royal-hawaiian.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20"
+  },
+  "roomOptions": [
+    {
+      "slug": "queen-kaahumanu-suite",
+      "roomType": "Queen Ka'ahumanu Suite",
+      "maxOccupancy": 6,
+      "beds": "1 king bed and 2 double beds, plus a rollaway on request",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Second bedroom has two double beds",
+      "description": "Two bedrooms and two full bathrooms. Can connect to other rooms. About 2,000 sq ft (185 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": []
+}

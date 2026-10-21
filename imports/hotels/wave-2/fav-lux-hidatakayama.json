@@ -1,0 +1,56 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "fav-lux-hidatakayama",
+    "name": "FAV LUX Hidatakayama",
+    "neighborhood": "Takayama, Gifu",
+    "description": null,
+    "bookingUrl": "https://www.fav-lux.com/hotel/hidatakayama/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJa_BtyUe7AmARLf9AlU_mQXQ",
+    "address": "6-101 Hanakatomachi Takayama Gifu 506-0026 Japan",
+    "lat": 36.1426975,
+    "lng": 137.2517234
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-family-suite",
+      "roomType": "Deluxe Family Suite",
+      "maxOccupancy": 6,
+      "beds": "2 Queen + 1 Sofa Bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Kitchen: Kitchenette. About 520 sq ft (48 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "executive-bunk-suite",
+      "roomType": "Executive Bunk Suite",
+      "maxOccupancy": 6,
+      "beds": "2 Double + 1 Bunk",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk beds",
+      "description": "Kitchen: Kitchenette. About 540 sq ft (50 m²).",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "premium-japanese-style-suite",
+      "roomType": "Premium Japanese-Style Suite",
+      "maxOccupancy": 5,
+      "beds": "2 Twin + 3 Futon",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": "Kitchen: Kitchenette. About 560 sq ft (52 m²).",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

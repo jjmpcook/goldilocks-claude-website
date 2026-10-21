@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "english-scottish-countryside",
+    "slug": "estelle-manor",
+    "name": "Estelle Manor",
+    "neighborhood": "Eynsham, Oxfordshire (Cotswolds edge)",
+    "description": null,
+    "bookingUrl": "https://estellemanor.com",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "the-farriers-5-bedroom-house",
+      "roomType": "The Farriers (5-bedroom house)",
+      "maxOccupancy": 13,
+      "beds": "5 bedrooms with emperor king beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 13 in its own beds",
+      "description": "Separate bedroom. Kitchen: Dine-in kitchen. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "the-palms-turks-and-caicos",
+    "name": "The Palms Turks and Caicos",
+    "neighborhood": "Grace Bay, Providenciales",
+    "description": null,
+    "bookingUrl": "https://www.thepalmstc.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-oceanfront-suite",
+      "roomType": "Three Bedroom Oceanfront Suite",
+      "maxOccupancy": 8,
+      "beds": "3 King beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 8 in its own beds",
+      "description": "Separate bedroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

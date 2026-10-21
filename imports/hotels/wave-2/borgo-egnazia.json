@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "borgo-egnazia",
+    "name": "Borgo Egnazia",
+    "neighborhood": "Savelletri di Fasano, Puglia",
+    "description": null,
+    "bookingUrl": "https://www.borgoegnazia.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "casa-private-villa-3-bedrooms",
+      "roomType": "Casa (private villa), 3 bedrooms",
+      "maxOccupancy": 6,
+      "beds": "3 ensuite double or twin bedrooms over 3 floors",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. Kitchen: Full kitchen. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

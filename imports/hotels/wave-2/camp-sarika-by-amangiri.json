@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "mountain-west-ranches",
+    "slug": "camp-sarika-by-amangiri",
+    "name": "Camp Sarika by Amangiri",
+    "neighborhood": "Canyon Point, Utah",
+    "description": null,
+    "bookingUrl": "https://www.aman.com/resorts/amangiri/camp-sarika",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJbb2C9VNDNIcRSVyd3Li-B5k",
+    "address": "Amangiri 1, Kayenta Rd, Canyon Point, UT 84741, USA",
+    "lat": 37.0134359,
+    "lng": -111.6104888
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-tented-pavilion",
+      "roomType": "Two-Bedroom Tented Pavilion",
+      "maxOccupancy": 5,
+      "beds": "Bedroom 1: 1 King, Bedroom 2: 1 King",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": "About 2,820 sq ft (262 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

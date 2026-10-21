@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "mountain-west-ranches",
+    "slug": "enchantment-resort",
+    "name": "Enchantment Resort",
+    "neighborhood": "Sedona, Arizona",
+    "description": null,
+    "bookingUrl": "https://www.enchantmentresort.com",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "hacienda-two-bedroom-suite",
+      "roomType": "Hacienda Two Bedroom Suite",
+      "maxOccupancy": 10,
+      "beds": "2 bedrooms with king/queens plus multiple Murphy beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 10 in its own beds",
+      "description": "Separate bedroom. Kitchen: Kitchen. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

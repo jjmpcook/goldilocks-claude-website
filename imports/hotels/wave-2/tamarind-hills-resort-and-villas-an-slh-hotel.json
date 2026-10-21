@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "tamarind-hills-resort-and-villas-an-slh-hotel",
+    "name": "Tamarind Hills Resort and Villas, an SLH Hotel",
+    "neighborhood": "Ffryes Beach, Antigua",
+    "description": null,
+    "bookingUrl": "https://www.tamarindhillsresort.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "ocean-blue-three-bedroom-villa",
+      "roomType": "Ocean Blue Three Bedroom Villa",
+      "maxOccupancy": 6,
+      "beds": "3 bedrooms, each with a King bed and en-suite bath",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. Kitchen: Fully equipped kitchen with refrigerator, convection oven, microwave, coffee maker, toaster; washer/dryer. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "sir-victor-hotel",
+    "name": "Sir Victor Hotel",
+    "neighborhood": "Barcelona, Cataluña",
+    "description": null,
+    "bookingUrl": "https://www.sirhotels.com/en/victor/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJdZ_LyeOjpBIRoP7nY8c4oZI",
+    "address": "Carrer del Rosselló 265, 08008 Barcelona, Spain",
+    "lat": 41.3962147,
+    "lng": 2.1609684
+  },
+  "roomOptions": [
+    {
+      "slug": "family-room",
+      "roomType": "Family Room",
+      "maxOccupancy": 6,
+      "beds": "1 King Bed bedroom, 2 twin br, sofabed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Kitchen: kitchen, kitchenette, fridge, coffee. About 260 sq ft (24 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

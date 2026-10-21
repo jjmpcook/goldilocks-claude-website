@@ -55,11 +55,11 @@
       "kind": "hotel_photo",
       "file": "media/mimaru-tokyo-ueno-north/hotel.jpg",
       "storagePath": "hotels/mimaru-tokyo-ueno-north/hotel.jpg",
-      "altText": "MIMARU Tokyo Ueno North: the hotel",
-      "caption": "The lobby, the first MIMARU in Tokyo",
+      "altText": "MIMARU Tokyo Ueno North: the lobby, with its festival float",
+      "caption": "The lobby, with its festival float",
       "roomOptionSlug": null,
       "sortOrder": 10,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     },
     {
@@ -77,11 +77,11 @@
       "kind": "room_photo",
       "file": "media/mimaru-tokyo-ueno-north/room-premium-japanese-apartment.jpg",
       "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-japanese-apartment.jpg",
-      "altText": "MIMARU Tokyo Ueno North: the Premium Japanese Apartment",
-      "caption": "Premium Japanese Apartment: 4 single beds plus 1 bunk bed",
+      "altText": "MIMARU Tokyo Ueno North: premium Japanese Apartment: the tatami living room",
+      "caption": "Premium Japanese Apartment: the tatami living room",
       "roomOptionSlug": "premium-japanese-apartment",
-      "sortOrder": 20,
-      "lastVerifiedAt": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     },
     {
@@ -93,6 +93,160 @@
       "roomOptionSlug": "superior-family-apartment-for-6",
       "sortOrder": 30,
       "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/mimaru-tokyo-ueno-north/floorplan-premium-family-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/floorplan-premium-family-apartment-2.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Family Apartment: floor plan, about 50 m²",
+      "caption": "Premium Family Apartment: floor plan, about 50 m²",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 5,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-family-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-family-apartment-2.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Family Apartment: kitchen island and living room",
+      "caption": "Premium Family Apartment: kitchen island and living room",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-family-apartment-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-family-apartment-3.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Family Apartment: beds and lounge",
+      "caption": "Premium Family Apartment: beds and lounge",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-family-apartment-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-family-apartment-4.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Family Apartment: the kitchen island",
+      "caption": "Premium Family Apartment: the kitchen island",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/mimaru-tokyo-ueno-north/floorplan-premium-japanese-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/floorplan-premium-japanese-apartment-2.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Japanese Apartment: floor plan, about 51 m²",
+      "caption": "Premium Japanese Apartment: floor plan, about 51 m²",
+      "roomOptionSlug": "premium-japanese-apartment",
+      "sortOrder": 5,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-superior-family-apartment-for-6-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-superior-family-apartment-for-6-2.jpg",
+      "altText": "MIMARU Tokyo Ueno North: superior Family Apartment for 6: double washbasin",
+      "caption": "Superior Family Apartment for 6: double washbasin",
+      "roomOptionSlug": "superior-family-apartment-for-6",
+      "sortOrder": 500,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-family-apartment-5.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-family-apartment-5.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Family Apartment: double washbasin",
+      "caption": "Premium Family Apartment: double washbasin",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 500,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-japanese-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-japanese-apartment-2.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Japanese Apartment: double washbasin",
+      "caption": "Premium Japanese Apartment: double washbasin",
+      "roomOptionSlug": "premium-japanese-apartment",
+      "sortOrder": 500,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-superior-family-apartment-for-6-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-superior-family-apartment-for-6-3.jpg",
+      "altText": "MIMARU Tokyo Ueno North: superior Family Apartment for 6: the bathroom",
+      "caption": "Superior Family Apartment for 6: the bathroom",
+      "roomOptionSlug": "superior-family-apartment-for-6",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-family-apartment-6.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-family-apartment-6.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Family Apartment: the bathroom",
+      "caption": "Premium Family Apartment: the bathroom",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-north/room-premium-japanese-apartment-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/room-premium-japanese-apartment-3.jpg",
+      "altText": "MIMARU Tokyo Ueno North: premium Japanese Apartment: the bathroom",
+      "caption": "Premium Japanese Apartment: the bathroom",
+      "roomOptionSlug": "premium-japanese-apartment",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-north/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/hotel-2.jpg",
+      "altText": "MIMARU Tokyo Ueno North: the entrance",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-north/hotel-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/hotel-3.jpg",
+      "altText": "MIMARU Tokyo Ueno North: the building at dusk",
+      "caption": "The building at dusk",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-north/hotel-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-north/hotel-4.jpg",
+      "altText": "MIMARU Tokyo Ueno North: the lobby lounge",
+      "caption": "The lobby lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     }
   ]

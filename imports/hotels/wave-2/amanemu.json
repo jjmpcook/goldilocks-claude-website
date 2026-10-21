@@ -1,0 +1,56 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "amanemu",
+    "name": "Amanemu",
+    "neighborhood": "Shima, Mie",
+    "description": null,
+    "bookingUrl": "https://www.aman.com/resorts/amanemu",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJFZmD84epBWARx8-NHR5HgAU",
+    "address": "Hamajima-cho, 2165 Hamajimachō Hazako, Shima, Mie 517-0403, Japan",
+    "lat": 34.0,
+    "lng": 137.0
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-mori-villa",
+      "roomType": "Two-Bedroom Mori Villa",
+      "maxOccupancy": 6,
+      "beds": "King and Twin beds",
+      "bathrooms": 2.0,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "About 3,940 sq ft (366 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "two-bedroom-sora-villa",
+      "roomType": "Two-Bedroom Sora Villa",
+      "maxOccupancy": 6,
+      "beds": "King and Twin beds",
+      "bathrooms": 3.0,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "About 3,940 sq ft (366 m²).",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "two-bedroom-tsuki-villa",
+      "roomType": "Two-Bedroom Tsuki Villa",
+      "maxOccupancy": 6,
+      "beds": "King and Twin beds",
+      "bathrooms": 4.0,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "About 4,100 sq ft (381 m²).",
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

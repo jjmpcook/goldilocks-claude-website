@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "english-scottish-countryside",
+    "slug": "the-mitre-hampton-court",
+    "name": "The Mitre, Hampton Court",
+    "neighborhood": "Hampton Court, Surrey",
+    "description": null,
+    "bookingUrl": "https://themitre.onejourney.travel/rooms/FAMILY",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "family-room",
+      "roomType": "Family Room",
+      "maxOccupancy": 5,
+      "beds": "1 King bed + 1 twin bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk beds",
+      "description": "About 240 sq ft (22 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

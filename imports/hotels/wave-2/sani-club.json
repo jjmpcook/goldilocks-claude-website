@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "greece",
+    "slug": "sani-club",
+    "name": "Sani Club",
+    "neighborhood": "Sani, Halkidiki",
+    "description": null,
+    "bookingUrl": "https://www.sani-resort.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-bungalow-suite-beach-front-with-private-pool",
+      "roomType": "Two Bedroom Bungalow Suite Beach Front with Private Pool",
+      "maxOccupancy": 6,
+      "beds": "Two bedrooms plus living room with dining corner",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 1,290 sq ft (120 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

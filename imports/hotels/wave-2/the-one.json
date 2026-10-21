@@ -1,0 +1,44 @@
+{
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "the-one",
+    "name": "The One",
+    "neighborhood": "Barcelona, Catalunya",
+    "description": null,
+    "bookingUrl": "https://www.hotelstheone.com/en/barcelona-hotels/the-one-barcelona",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJAweFnpSipBIRKPc2haxNuq8",
+    "address": "Provença, 277, 08037, Barcelona",
+    "lat": 41.396113,
+    "lng": 2.163037
+  },
+  "roomOptions": [
+    {
+      "slug": "family-grand-room",
+      "roomType": "Family Grand Room",
+      "maxOccupancy": 10,
+      "beds": "2 king bedrooms, 2 sofabeds",
+      "bathrooms": 2.0,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "family-room",
+      "roomType": "Family Room",
+      "maxOccupancy": 7,
+      "beds": "2 Twin Beds, 1 King",
+      "bathrooms": 2.0,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 7 in its own beds",
+      "description": "Kitchen: coffee.",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

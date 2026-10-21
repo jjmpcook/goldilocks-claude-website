@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "english-scottish-countryside",
+    "slug": "cottage-orne",
+    "name": "Cottage Orné",
+    "neighborhood": "Pelynt, Cornwall",
+    "description": null,
+    "bookingUrl": "https://www.cottageorne.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "manor-house-west-wing-4-bedrooms",
+      "roomType": "Manor House - West Wing (4 bedrooms)",
+      "maxOccupancy": 8,
+      "beds": "4 bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 8 in its own beds",
+      "description": "Separate bedroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

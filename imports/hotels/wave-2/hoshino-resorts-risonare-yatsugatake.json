@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "hoshino-resorts-risonare-yatsugatake",
+    "name": "Hoshino Resorts RISONARE Yatsugatake",
+    "neighborhood": "Hokuto, Yamanashi",
+    "description": null,
+    "bookingUrl": "https://hoshinoresorts.com/en/hotels/risonareyatsugatake/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "suite-2-bedrooms",
+      "roomType": "Two-Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "2 twin beds, plus extra bedding for up to 5 guests",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Extra bedding on request",
+      "description": "Separate bedroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

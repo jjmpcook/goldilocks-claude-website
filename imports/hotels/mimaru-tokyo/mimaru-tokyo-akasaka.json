@@ -31,11 +31,66 @@
       "kind": "hotel_photo",
       "file": "media/mimaru-tokyo-akasaka/hotel.jpg",
       "storagePath": "hotels/mimaru-tokyo-akasaka/hotel.jpg",
-      "altText": "MIMARU Tokyo Akasaka: the hotel",
+      "altText": "MIMARU Tokyo Akasaka: the entrance",
       "caption": "The entrance",
       "roomOptionSlug": null,
       "sortOrder": 10,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-akasaka/room-connecting-japanese-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/room-connecting-japanese-apartment-2.jpg",
+      "altText": "MIMARU Tokyo Akasaka: connecting Japanese Apartment: the room with sofa beds",
+      "caption": "Connecting Japanese Apartment: the room with sofa beds",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-akasaka/room-connecting-japanese-apartment-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/room-connecting-japanese-apartment-3.jpg",
+      "altText": "MIMARU Tokyo Akasaka: connecting Japanese Apartment: the tatami room with kitchen",
+      "caption": "Connecting Japanese Apartment: the tatami room with kitchen",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-akasaka/room-connecting-japanese-apartment-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/room-connecting-japanese-apartment-4.jpg",
+      "altText": "MIMARU Tokyo Akasaka: connecting Japanese Apartment: washbasin",
+      "caption": "Connecting Japanese Apartment: washbasin",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-akasaka/room-connecting-japanese-apartment-5.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/room-connecting-japanese-apartment-5.jpg",
+      "altText": "MIMARU Tokyo Akasaka: connecting Japanese Apartment: kitchen and entry",
+      "caption": "Connecting Japanese Apartment: kitchen and entry",
+      "roomOptionSlug": "connecting-japanese-apartment",
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel-2.jpg",
+      "altText": "MIMARU Tokyo Akasaka: view over Akasaka",
+      "caption": "View over Akasaka",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     }
   ]

@@ -1,0 +1,117 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "minn-kiyomizu-gojo",
+    "name": "Minn Kiyomizu Gojo",
+    "neighborhood": "Kiyomizu-Gojo, Kyoto",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "premium-suite",
+      "roomType": "Premium Suite",
+      "maxOccupancy": 5,
+      "beds": "2 Twin beds, 1 twin sofa bed, 2 twin futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": "Separate bedroom. Kitchen: Full kitchen: stovetop, microwave, refrigerator, rice cooker, cookware; laundry. About 660 sq ft (61 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-kiyomizu-gojo/apartment.jpg",
+      "storagePath": "hotels/minn-kiyomizu-gojo/apartment.jpg",
+      "altText": "Minn Kiyomizu Gojo: An apartment with dining table and bedroom",
+      "caption": "An apartment with dining table and bedroom",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Kiyomizu Gojo"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-kiyomizu-gojo/kitchen.jpg",
+      "storagePath": "hotels/minn-kiyomizu-gojo/kitchen.jpg",
+      "altText": "Minn Kiyomizu Gojo: The kitchen",
+      "caption": "The kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Kiyomizu Gojo"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-kiyomizu-gojo/dining-bedroom.jpg",
+      "storagePath": "hotels/minn-kiyomizu-gojo/dining-bedroom.jpg",
+      "altText": "Minn Kiyomizu Gojo: Dining area and bedroom",
+      "caption": "Dining area and bedroom",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Kiyomizu Gojo"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-kiyomizu-gojo/living-dining.jpg",
+      "storagePath": "hotels/minn-kiyomizu-gojo/living-dining.jpg",
+      "altText": "Minn Kiyomizu Gojo: Living and dining area",
+      "caption": "Living and dining area",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Kiyomizu Gojo"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-kiyomizu-gojo/dining.jpg",
+      "storagePath": "hotels/minn-kiyomizu-gojo/dining.jpg",
+      "altText": "Minn Kiyomizu Gojo: Dining area",
+      "caption": "Dining area",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Kiyomizu Gojo"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-kiyomizu-gojo/sofa.jpg",
+      "storagePath": "hotels/minn-kiyomizu-gojo/sofa.jpg",
+      "altText": "Minn Kiyomizu Gojo: Sofa and sitting area",
+      "caption": "Sofa and sitting area",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Kiyomizu Gojo"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-kiyomizu-gojo/bedroom.jpg",
+      "storagePath": "hotels/minn-kiyomizu-gojo/bedroom.jpg",
+      "altText": "Minn Kiyomizu Gojo: A bedroom",
+      "caption": "A bedroom",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Kiyomizu Gojo"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-kiyomizu-gojo/bedroom-mural.jpg",
+      "storagePath": "hotels/minn-kiyomizu-gojo/bedroom-mural.jpg",
+      "altText": "Minn Kiyomizu Gojo: A bedroom with a forest mural",
+      "caption": "A bedroom with a forest mural",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Kiyomizu Gojo"
+    }
+  ]
+}

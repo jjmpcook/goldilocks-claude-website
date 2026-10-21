@@ -1,0 +1,29 @@
+{
+  "onHold": "Dropped by Justine on the Wave 2 decisions list (2026-10-20).",
+  "hotel": {
+    "destinationSlug": "california",
+    "slug": "stanford-inn-by-the-sea",
+    "name": "Stanford Inn by the Sea",
+    "neighborhood": "Mendocino, California",
+    "description": null,
+    "bookingUrl": "https://stanfordinn.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "2-bedroom-2-bath-expanded-forest-suite",
+      "roomType": "2-Bedroom & 2-Bath Expanded Forest Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed in bedroom + queen sofa bed in living room (combined Forest 2-Room Suite + King Executive Suite)",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. Kitchen: Wet bar with refrigerator, microwave, coffee maker. More than one bathroom. About 1,000 sq ft (93 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

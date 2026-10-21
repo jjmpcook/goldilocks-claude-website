@@ -147,6 +147,10 @@ function DestinationPage() {
               <h1 className="poster mt-5 max-w-xl text-chocolate">
                 {destination.name} hotels for families of five
               </h1>
+              <div className="gl-hand gl-tilt mt-4 flex items-end gap-2 text-ember">
+                <HandArrow />
+                Trust me, these actually fit five.
+              </div>
               <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground">
                 {destination.note}
               </p>
@@ -169,6 +173,9 @@ function DestinationPage() {
                 >
                   Browse the hotels below →
                 </a>
+              </div>
+              <div className="gl-script gl-tilt mt-5 ml-2 text-chocolate">
+                or hand me the whole trip, I love this part
               </div>
             </div>
           </section>
@@ -272,7 +279,10 @@ function DestinationHotels({ destination, hotels }: { destination: Destination; 
     <section id="hotel-list" className="scroll-mt-24 border-t-4 border-chocolate bg-ivory">
       <div className="section-pad mx-auto max-w-5xl px-6">
         <p className="eyebrow text-coral">Hotels on the list</p>
-        <h2 className="poster mt-4 text-chocolate">Rooms that fit in {destination.name}</h2>
+        <div className="mt-4 flex flex-wrap items-end gap-x-7 gap-y-2">
+          <h2 className="poster text-chocolate">Rooms that fit in {destination.name}</h2>
+          <div className="gl-hand gl-tilt pb-1 text-ember">only rooms that truly sleep five</div>
+        </div>
 
         {!hotels.length && (
           <p className="gl-body mt-8 max-w-2xl text-muted-foreground">
@@ -286,7 +296,47 @@ function DestinationHotels({ destination, hotels }: { destination: Destination; 
           ))}
         </ul>
         {hotels.some((hotel) => hotel.priceLevel) && <PriceLevelKey className="mt-6 max-w-3xl" />}
+        <div className="mt-16 flex flex-col items-end text-right">
+          <div className="gl-hand text-chocolate">
+            Don&apos;t see your dates or your crew size?{" "}
+            <Link
+              to="/plan"
+              className="underline decoration-ember/40 underline-offset-4 hover:text-ember"
+            >
+              Ask me.
+            </Link>
+          </div>
+          <div className="gl-script mt-2 text-chocolate">xx, Justine</div>
+        </div>
       </div>
     </section>
+  );
+}
+
+/** Little hand-drawn arrow that points up at the headline above a handwritten note. */
+function HandArrow() {
+  return (
+    <svg
+      width="44"
+      height="32"
+      viewBox="0 0 54 40"
+      fill="none"
+      aria-hidden="true"
+      className="shrink-0"
+    >
+      <path
+        d="M50 36C34 34 18 26 10 8"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+      <path
+        d="M4 14l6-8 6 7"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
   );
 }

@@ -31,22 +31,44 @@
       "kind": "hotel_photo",
       "file": "media/mimaru-suites-tokyo-asakusa/hotel.jpg",
       "storagePath": "hotels/mimaru-suites-tokyo-asakusa/hotel.jpg",
-      "altText": "MIMARU SUITES Tokyo Asakusa: the hotel",
+      "altText": "MIMARU SUITES Tokyo Asakusa: the entrance",
       "caption": "The entrance",
       "roomOptionSlug": null,
       "sortOrder": 10,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     },
     {
       "kind": "room_photo",
       "file": "media/mimaru-suites-tokyo-asakusa/room-two-bedroom-japanese-suite.jpg",
       "storagePath": "hotels/mimaru-suites-tokyo-asakusa/room-two-bedroom-japanese-suite.jpg",
-      "altText": "MIMARU SUITES Tokyo Asakusa: the Two-Bedroom Japanese Suite",
-      "caption": "Two-Bedroom Japanese Suite: 4 single beds plus 2 futons",
+      "altText": "MIMARU SUITES Tokyo Asakusa: two-Bedroom Japanese Suite: living room with the raised tatami area",
+      "caption": "Two-Bedroom Japanese Suite: living room with the raised tatami area",
       "roomOptionSlug": "two-bedroom-japanese-suite",
       "sortOrder": 10,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-suites-tokyo-asakusa/room-two-bedroom-japanese-suite-2.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-asakusa/room-two-bedroom-japanese-suite-2.jpg",
+      "altText": "MIMARU SUITES Tokyo Asakusa: two-Bedroom Japanese Suite: the tatami room",
+      "caption": "Two-Bedroom Japanese Suite: the tatami room",
+      "roomOptionSlug": "two-bedroom-japanese-suite",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-tokyo-asakusa/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-asakusa/hotel-2.jpg",
+      "altText": "MIMARU SUITES Tokyo Asakusa: the lobby",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     }
   ]

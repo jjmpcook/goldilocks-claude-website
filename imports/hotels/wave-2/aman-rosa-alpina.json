@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "aman-rosa-alpina",
+    "name": "Aman Rosa Alpina",
+    "neighborhood": "San Cassiano, South Tyrol",
+    "description": null,
+    "bookingUrl": "https://www.aman.com/hotels/aman-rosa-alpina",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "aman-suite",
+      "roomType": "Aman Suite",
+      "maxOccupancy": 6,
+      "beds": "2 bedrooms, each with King bed and en-suite",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 1,700 sq ft (158 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

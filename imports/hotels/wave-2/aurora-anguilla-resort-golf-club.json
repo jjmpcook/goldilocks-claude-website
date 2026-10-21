@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "aurora-anguilla-resort-golf-club",
+    "name": "Aurora Anguilla Resort & Golf Club",
+    "neighborhood": "Rendezvous Bay, Anguilla",
+    "description": null,
+    "bookingUrl": "https://www.auroraanguilla.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "five-bedroom-merrywing-beachfront-villa",
+      "roomType": "Five-Bedroom Merrywing Beachfront Villa",
+      "maxOccupancy": 10,
+      "beds": "3 King, 2 Double",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 10 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 9,680 sq ft (899 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

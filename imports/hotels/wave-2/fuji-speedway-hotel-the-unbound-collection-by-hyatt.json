@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "fuji-speedway-hotel-the-unbound-collection-by-hyatt",
+    "name": "Fuji Speedway Hotel - The Unbound Collection by Hyatt",
+    "neighborhood": "Oyama, Shizuoka",
+    "description": null,
+    "bookingUrl": "https://www.hyatt.com/unbound-collection/en-US/tyozu-fuji-speedway-hotel",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "villa-private-garage",
+      "roomType": "Villa with Private Garage",
+      "maxOccupancy": 5,
+      "beds": "2 twin beds, plus extra bedding for up to 5 guests",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Extra bedding on request",
+      "description": "About 1,540 sq ft (143 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

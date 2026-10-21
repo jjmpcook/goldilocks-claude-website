@@ -1,0 +1,44 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "six-senses-kyoto",
+    "name": "Six Senses Kyoto",
+    "neighborhood": "Higashiyama, Kyoto",
+    "description": null,
+    "bookingUrl": "https://www.sixsenses.com/kyoto",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJxw86kOEJAWARjz2nCSevbI8",
+    "address": "431 Myōhōin Maekawachō, Higashiyama-ku, Kyoto 605-0932, Japan",
+    "lat": 34.9909956,
+    "lng": 135.7743567
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-penthouse-suite",
+      "roomType": "Three Bedroom Penthouse Suite",
+      "maxOccupancy": 6,
+      "beds": "two king bedrooms and a 2 twin bedroom each with an ensuite bathroom",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Kitchen: kitchenette, coffee. About 2,560 sq ft (238 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "two-bedroom-suite",
+      "roomType": "Two Bedroom Suite",
+      "maxOccupancy": 6,
+      "beds": "1 King Bed, connecting 2 doubles, baby cot on request",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Kitchen: coffee, tea, minibar. About 1,430 sq ft (133 m²).",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "hacienda-del-mar-melia-collection",
+    "name": "Hacienda del Mar, Meliá Collection",
+    "neighborhood": "Estepona, Andalusia",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-grand-suite",
+      "roomType": "Two-Bedroom Grand Suite",
+      "maxOccupancy": 8,
+      "beds": "Bed details not published; confirm with the hotel",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 8 in its own beds",
+      "description": "Separate bedroom. About 1,880 sq ft (175 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

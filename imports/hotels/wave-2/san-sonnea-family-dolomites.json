@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "san-sonnea-family-dolomites",
+    "name": "SAN SONNEA Family Dolomites",
+    "neighborhood": "Lüsen, South Tyrol",
+    "description": null,
+    "bookingUrl": "https://www.sansonnea.com/family-dolomites/en",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "luxury-mountain-villa",
+      "roomType": "Luxury Mountain Villa",
+      "maxOccupancy": 10,
+      "beds": "2 bedrooms + 1 additional sleeping area, sleeps up to 10",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 10 in its own beds",
+      "description": "Separate bedroom. Kitchen: Designer kitchen. More than one bathroom. About 2,910 sq ft (270 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

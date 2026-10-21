@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "morocco",
+    "slug": "royal-mansour-marrakech",
+    "name": "Royal Mansour Marrakech",
+    "neighborhood": "Marrakech, Morocco",
+    "description": null,
+    "bookingUrl": "https://www.royalmansour.com/en/marrakech/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJyx6ijl7urw0RJmV3ZuinO5o",
+    "address": "Rue Abou El Abbas Sebti, 40 000, Marrakech, Morocco",
+    "lat": 31.6251861,
+    "lng": -7.9983783
+  },
+  "roomOptions": [
+    {
+      "slug": "prestige-riad-3-bedroom",
+      "roomType": "Prestige riad - 3 Bedroom",
+      "maxOccupancy": 6,
+      "beds": "Kings or Twins",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Kitchen: Full Kitchen. About 9,150 sq ft (850 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

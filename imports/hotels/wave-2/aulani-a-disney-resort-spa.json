@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "hawaii",
+    "slug": "aulani-a-disney-resort-spa",
+    "name": "Aulani, A Disney Resort & Spa",
+    "neighborhood": "Kapolei, Hawaii",
+    "description": null,
+    "bookingUrl": "https://www.disneyaulani.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "2-bedroom-villa-dvc",
+      "roomType": "2-Bedroom Villa (DVC)",
+      "maxOccupancy": 9,
+      "beds": "King (master), 2 queens (guest room), sleeper sofa + sleeper chair in living room",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. Kitchen: Full kitchen; washer/dryer. More than one bathroom. About 1,170 sq ft (109 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

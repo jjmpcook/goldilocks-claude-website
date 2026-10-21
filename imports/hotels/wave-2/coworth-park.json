@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "english-scottish-countryside",
+    "slug": "coworth-park",
+    "name": "Coworth Park",
+    "neighborhood": "Ascot, Berkshire",
+    "description": null,
+    "bookingUrl": "https://www.dorchestercollection.com/ascot/coworth-park",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJc1UjjQt5dkgRH2J6xaM5m0o",
+    "address": "Blacknest Rd, Sunningdale, Ascot SL5 7SE, UK",
+    "lat": 51.4044466,
+    "lng": -0.616623
+  },
+  "roomOptions": [
+    {
+      "slug": "the-dower-house-farmers-cottage-suite-with-connecting-suite",
+      "roomType": "The Dower House; Farmer’s Cottage Suite with connecting-suite option",
+      "maxOccupancy": 6,
+      "beds": "The Dower House is a private multi-bedroom house",
+      "bathrooms": null,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Kitchen: Farmhouse kitchen with Miele appliances. About 3,280 sq ft (305 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

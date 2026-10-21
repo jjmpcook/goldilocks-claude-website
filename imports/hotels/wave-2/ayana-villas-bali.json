@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "bali",
+    "slug": "ayana-villas-bali",
+    "name": "AYANA Villas Bali",
+    "neighborhood": "Jimbaran, Bali",
+    "description": null,
+    "bookingUrl": "https://ayana.com/bali/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "the-ayana-villa-3-bedroom-presidential-villa",
+      "roomType": "The AYANA Villa (3-Bedroom Presidential Villa)",
+      "maxOccupancy": 9,
+      "beds": "2 King beds + 1 Twin bed across 3 bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 9 in its own beds",
+      "description": "Separate bedroom. Kitchen: Private kitchen. More than one bathroom. Set on a clifftop plot of about 32,290 sq ft (3,000 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

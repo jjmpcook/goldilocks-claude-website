@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "il-borro",
+    "name": "Il Borro",
+    "neighborhood": "Loro Ciuffenna, Tuscany",
+    "description": null,
+    "bookingUrl": "https://www.ilborro.it/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite-3-bedrooms-countryside",
+      "roomType": "Family Suite, 3 Bedrooms (Countryside)",
+      "maxOccupancy": 6,
+      "beds": "3 King beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. About 820 sq ft (76 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

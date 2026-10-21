@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "austria",
+    "slug": "naturhotel-forsthofgut",
+    "name": "Naturhotel Forsthofgut",
+    "neighborhood": "Leogang, Austria",
+    "description": null,
+    "bookingUrl": "https://www.forsthofgut.at/en/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite-heimatgefuhl",
+      "roomType": "Family Suite Heimatgefühl",
+      "maxOccupancy": 6,
+      "beds": "Master bedroom + children's room with 2 bunk beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk beds",
+      "description": "Separate bedroom. Kitchen: Coffee machine, kettle. More than one bathroom. About 650 sq ft (60 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

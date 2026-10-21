@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "mexico",
+    "slug": "cuixmala",
+    "name": "Cuixmala",
+    "neighborhood": "La Huerta, Jalisco",
+    "description": null,
+    "bookingUrl": "https://cuixmala.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "casa-orquidea-3-bedroom",
+      "roomType": "Casa Orquidea (3-bedroom)",
+      "maxOccupancy": 6,
+      "beds": "3 bedrooms, 3 bathrooms, living room",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. Kitchen: Kitchenette. More than one bathroom. About 4,240 sq ft (394 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

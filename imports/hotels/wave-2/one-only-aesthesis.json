@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "greece",
+    "slug": "one-only-aesthesis",
+    "name": "One&Only Aesthesis",
+    "neighborhood": "Glyfada, Athens Riviera",
+    "description": null,
+    "bookingUrl": "https://www.oneandonlyresorts.com/aesthesis",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "four-bedroom-villa",
+      "roomType": "Four-Bedroom Villa",
+      "maxOccupancy": 8,
+      "beds": "4 bedrooms (bed details not listed)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 8 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 3,160 sq ft (294 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

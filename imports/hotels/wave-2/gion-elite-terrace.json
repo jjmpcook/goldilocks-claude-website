@@ -1,0 +1,106 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "gion-elite-terrace",
+    "name": "Gion Elite Terrace",
+    "neighborhood": "Gion, Kyoto",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-suite-with-private-sauna",
+      "roomType": "Deluxe Suite with Private Sauna",
+      "maxOccupancy": 5,
+      "beds": "2 queen beds, plus a sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the living room",
+      "description": "A suite with a separate living room, a private sauna and a garden, with views from the bath. A Super Suite combining three rooms behind one private entrance (105 to 125 m²) is also available.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/gion-elite-terrace/lounge.jpg",
+      "storagePath": "hotels/gion-elite-terrace/lounge.jpg",
+      "altText": "Gion Elite Terrace: The guest lounge",
+      "caption": "The guest lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Gion Elite Terrace"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/gion-elite-terrace/lounge-seating.jpg",
+      "storagePath": "hotels/gion-elite-terrace/lounge-seating.jpg",
+      "altText": "Gion Elite Terrace: Lounge seating",
+      "caption": "Lounge seating",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Gion Elite Terrace"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/gion-elite-terrace/reception.jpg",
+      "storagePath": "hotels/gion-elite-terrace/reception.jpg",
+      "altText": "Gion Elite Terrace: Reception",
+      "caption": "Reception",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Gion Elite Terrace"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/gion-elite-terrace/cafe.jpg",
+      "storagePath": "hotels/gion-elite-terrace/cafe.jpg",
+      "altText": "Gion Elite Terrace: The café area",
+      "caption": "The café area",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Gion Elite Terrace"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/gion-elite-terrace/coffee.jpg",
+      "storagePath": "hotels/gion-elite-terrace/coffee.jpg",
+      "altText": "Gion Elite Terrace: Complimentary coffee in the lounge",
+      "caption": "Complimentary coffee in the lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Gion Elite Terrace"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/gion-elite-terrace/dining.jpg",
+      "storagePath": "hotels/gion-elite-terrace/dining.jpg",
+      "altText": "Gion Elite Terrace: A dining table and kitchenette",
+      "caption": "A dining table and kitchenette",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Gion Elite Terrace"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/gion-elite-terrace/twin-room.jpg",
+      "storagePath": "hotels/gion-elite-terrace/twin-room.jpg",
+      "altText": "Gion Elite Terrace: A twin bedroom",
+      "caption": "A twin bedroom",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Gion Elite Terrace"
+    }
+  ]
+}

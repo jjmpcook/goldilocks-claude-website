@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "il-falconiere-relais-spa",
+    "name": "Il Falconiere Relais & Spa",
+    "neighborhood": "Cortona, Tuscany",
+    "description": null,
+    "bookingUrl": "https://relaischateaux.com/us/hotel/relais-il-falconiere-spa",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "winery-master-suite",
+      "roomType": "Winery Master Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed, plus extra sleeping space for up to 6",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "About 1,020 sq ft (95 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

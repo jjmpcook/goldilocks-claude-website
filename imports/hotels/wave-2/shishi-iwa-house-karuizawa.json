@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "shishi-iwa-house-karuizawa",
+    "name": "Shishi-Iwa House Karuizawa",
+    "neighborhood": "Karuizawa, Nagano",
+    "description": null,
+    "bookingUrl": "http://www.shishiiwahouse.jp/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJXwJGAc3RHWARW6X4klKYQf8",
+    "address": "2147-768 Nagakura, Karuizawa-machi, Kitasaku-gun, Nagano 389-0111, Japan (SSH No.1 & No.2); 2147-40 Nagakura, Karuizawa-machi, Kitasaku-gun, Nagano 389-0111, Japan (SSH No.3)",
+    "lat": 36.3681863,
+    "lng": 138.5877222
+  },
+  "roomOptions": [
+    {
+      "slug": "ssh-no-01-villa",
+      "roomType": "SSH No.01 VILLA",
+      "maxOccupancy": 7,
+      "beds": "Bed details not published; confirm with the hotel",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 7 in its own beds",
+      "description": "Kitchen: Kitchen (shared within villa).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

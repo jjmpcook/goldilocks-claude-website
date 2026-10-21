@@ -1,0 +1,381 @@
+{
+  "hotel": {
+    "destinationSlug": "mexico",
+    "slug": "grand-velas-riviera-maya",
+    "name": "Grand Velas Riviera Maya",
+    "neighborhood": "Playa del Carmen, Quintana Roo",
+    "description": null,
+    "bookingUrl": "https://rivieramaya.grandvelas.com",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "zen-grand-presidential-nature-view-suite-2-bedrooms",
+      "roomType": "Zen Grand Presidential Nature View Suite (2 bedrooms)",
+      "maxOccupancy": 6,
+      "beds": "Master: 1 King; guest bedroom: 2 Queens",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. Kitchen: Bar area, daily-restocked minibar, Nespresso (no kitchen). More than one bathroom. About 3,520 sq ft (327 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/beach-aerial.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/beach-aerial.jpg",
+      "altText": "Grand Velas Riviera Maya: The resort and beach from above",
+      "caption": "The resort and beach from above",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/pool-aerial.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/pool-aerial.jpg",
+      "altText": "Grand Velas Riviera Maya: The main pool and gardens",
+      "caption": "The main pool and gardens",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/pool.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/pool.jpg",
+      "altText": "Grand Velas Riviera Maya: The infinity pool at sunset",
+      "caption": "The infinity pool at sunset",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/pool-palms.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/pool-palms.jpg",
+      "altText": "Grand Velas Riviera Maya: A pool among the palms",
+      "caption": "A pool among the palms",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/garden-pool.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/garden-pool.jpg",
+      "altText": "Grand Velas Riviera Maya: A quiet garden pool",
+      "caption": "A quiet garden pool",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/entrance.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/entrance.jpg",
+      "altText": "Grand Velas Riviera Maya: The resort entrance at dusk",
+      "caption": "The resort entrance at dusk",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/lobby.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/lobby.jpg",
+      "altText": "Grand Velas Riviera Maya: The open-air lobby",
+      "caption": "The open-air lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/lounge.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/lounge.jpg",
+      "altText": "Grand Velas Riviera Maya: The lobby lounge",
+      "caption": "The lobby lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/beach-restaurant.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/beach-restaurant.jpg",
+      "altText": "Grand Velas Riviera Maya: Beachside dining",
+      "caption": "Beachside dining",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/restaurant.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/restaurant.jpg",
+      "altText": "Grand Velas Riviera Maya: One of the resort’s restaurants",
+      "caption": "One of the resort’s restaurants",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/buffet.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/buffet.jpg",
+      "altText": "Grand Velas Riviera Maya: The oceanfront restaurant",
+      "caption": "The oceanfront restaurant",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/mexican-restaurant.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/mexican-restaurant.jpg",
+      "altText": "Grand Velas Riviera Maya: The Mexican restaurant",
+      "caption": "The Mexican restaurant",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/fine-dining.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/fine-dining.jpg",
+      "altText": "Grand Velas Riviera Maya: Fine dining",
+      "caption": "Fine dining",
+      "roomOptionSlug": null,
+      "sortOrder": 130,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/asian-restaurant.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/asian-restaurant.jpg",
+      "altText": "Grand Velas Riviera Maya: The Asian restaurant",
+      "caption": "The Asian restaurant",
+      "roomOptionSlug": null,
+      "sortOrder": 140,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/cafe.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/cafe.jpg",
+      "altText": "Grand Velas Riviera Maya: The café",
+      "caption": "The café",
+      "roomOptionSlug": null,
+      "sortOrder": 150,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/spa.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/spa.jpg",
+      "altText": "Grand Velas Riviera Maya: The spa water journey",
+      "caption": "The spa water journey",
+      "roomOptionSlug": null,
+      "sortOrder": 160,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/spa-lounge.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/spa-lounge.jpg",
+      "altText": "Grand Velas Riviera Maya: The spa relaxation lounge",
+      "caption": "The spa relaxation lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 170,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/kids-club.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/kids-club.jpg",
+      "altText": "Grand Velas Riviera Maya: The kids’ club",
+      "caption": "The kids’ club",
+      "roomOptionSlug": null,
+      "sortOrder": 180,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/kids-club-crafts.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/kids-club-crafts.jpg",
+      "altText": "Grand Velas Riviera Maya: Arts and crafts at the kids’ club",
+      "caption": "Arts and crafts at the kids’ club",
+      "roomOptionSlug": null,
+      "sortOrder": 190,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/kids-club-play.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/kids-club-play.jpg",
+      "altText": "Grand Velas Riviera Maya: Play space at the kids’ club",
+      "caption": "Play space at the kids’ club",
+      "roomOptionSlug": null,
+      "sortOrder": 200,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/teens-club.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/teens-club.jpg",
+      "altText": "Grand Velas Riviera Maya: The teens’ club",
+      "caption": "The teens’ club",
+      "roomOptionSlug": null,
+      "sortOrder": 210,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/teens-lounge.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/teens-lounge.jpg",
+      "altText": "Grand Velas Riviera Maya: The teens’ lounge",
+      "caption": "The teens’ lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 220,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/games-room.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/games-room.jpg",
+      "altText": "Grand Velas Riviera Maya: Games and table tennis",
+      "caption": "Games and table tennis",
+      "roomOptionSlug": null,
+      "sortOrder": 230,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/baby-amenities.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/baby-amenities.jpg",
+      "altText": "Grand Velas Riviera Maya: Baby amenities set up in a suite",
+      "caption": "Baby amenities set up in a suite",
+      "roomOptionSlug": null,
+      "sortOrder": 240,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/suite-teepee.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/suite-teepee.jpg",
+      "altText": "Grand Velas Riviera Maya: A suite set up with a kids’ teepee",
+      "caption": "A suite set up with a kids’ teepee",
+      "roomOptionSlug": null,
+      "sortOrder": 250,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/suite-teepee-2.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/suite-teepee-2.jpg",
+      "altText": "Grand Velas Riviera Maya: A suite set up for kids",
+      "caption": "A suite set up for kids",
+      "roomOptionSlug": null,
+      "sortOrder": 260,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/plunge-pool.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/plunge-pool.jpg",
+      "altText": "Grand Velas Riviera Maya: A suite terrace with a plunge pool",
+      "caption": "A suite terrace with a plunge pool",
+      "roomOptionSlug": null,
+      "sortOrder": 270,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/terrace.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/terrace.jpg",
+      "altText": "Grand Velas Riviera Maya: An ocean-view suite terrace",
+      "caption": "An ocean-view suite terrace",
+      "roomOptionSlug": null,
+      "sortOrder": 280,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/ocean-suite.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/ocean-suite.jpg",
+      "altText": "Grand Velas Riviera Maya: An ocean-view suite",
+      "caption": "An ocean-view suite",
+      "roomOptionSlug": null,
+      "sortOrder": 290,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/suite.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/suite.jpg",
+      "altText": "Grand Velas Riviera Maya: A suite with ocean views",
+      "caption": "A suite with ocean views",
+      "roomOptionSlug": null,
+      "sortOrder": 300,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/family-beach.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/family-beach.jpg",
+      "altText": "Grand Velas Riviera Maya: Family time on the beach",
+      "caption": "Family time on the beach",
+      "roomOptionSlug": null,
+      "sortOrder": 310,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/grand-velas-riviera-maya/family-swim.jpg",
+      "storagePath": "hotels/grand-velas-riviera-maya/family-swim.jpg",
+      "altText": "Grand Velas Riviera Maya: Swimming in the sea",
+      "caption": "Swimming in the sea",
+      "roomOptionSlug": null,
+      "sortOrder": 320,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Grand Velas Riviera Maya"
+    }
+  ]
+}

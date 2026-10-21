@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "cotton-house-hotel",
+    "name": "Cotton House Hotel",
+    "neighborhood": "Barcelona, Catalunya",
+    "description": null,
+    "bookingUrl": "https://www.marriott.com/en-us/hotels/bcnak-cotton-house-hotel-autograph-collection/overview/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJu6gINO6ipBIRG-Qp7wa_H0c",
+    "address": "Gran Via de les Corts Catalanes, 670, Barcelona, Spain, 08010",
+    "lat": 41.3917358,
+    "lng": 2.1718019
+  },
+  "roomOptions": [
+    {
+      "slug": "vichy-suite",
+      "roomType": "Vichy Suite",
+      "maxOccupancy": 6,
+      "beds": "1 King Bed, 2 sofabeds",
+      "bathrooms": 2.0,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "About 650 sq ft (60 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

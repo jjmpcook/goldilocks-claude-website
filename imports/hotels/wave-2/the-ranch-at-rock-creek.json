@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "mountain-west-ranches",
+    "slug": "the-ranch-at-rock-creek",
+    "name": "The Ranch at Rock Creek",
+    "neighborhood": "Philipsburg, Montana",
+    "description": null,
+    "bookingUrl": "https://www.theranchatrockcreek.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "sara-jane-s-cottage",
+      "roomType": "Sara Jane's Cottage",
+      "maxOccupancy": 10,
+      "beds": "Four or more bedrooms; bed mix to confirm with the ranch",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 10 in its own beds",
+      "description": "Separate bedroom. Kitchen: Full kitchen. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

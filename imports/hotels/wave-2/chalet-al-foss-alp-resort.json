@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "chalet-al-foss-alp-resort",
+    "name": "Chalet Al Foss Alp Resort",
+    "neighborhood": "Vermiglio, Trentino",
+    "description": null,
+    "bookingUrl": "https://www.hotelchaletalfoss.it/en/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "alpine-lodge",
+      "roomType": "Alpine Lodge",
+      "maxOccupancy": 6,
+      "beds": "Two bedrooms (bed types not published)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 480 sq ft (45 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

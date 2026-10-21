@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "gardena-grodnerhof-hotel-spa",
+    "name": "Gardena Grödnerhof Hotel & Spa",
+    "neighborhood": "Ortisei, South Tyrol",
+    "description": null,
+    "bookingUrl": "https://www.gardena.it/en",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "chalet-garden-suite",
+      "roomType": "Chalet Garden Suite",
+      "maxOccupancy": 6,
+      "beds": "2 bedrooms with king or twin beds, plus a sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. About 1,180 sq ft (110 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

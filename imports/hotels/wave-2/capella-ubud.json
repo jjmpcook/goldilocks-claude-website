@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "bali",
+    "slug": "capella-ubud",
+    "name": "Capella Ubud",
+    "neighborhood": "Ubud, Bali",
+    "description": null,
+    "bookingUrl": "https://capellahotels.com/en/capella-ubud",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "the-lodge-two-bedroom",
+      "roomType": "The Lodge (two-bedroom)",
+      "maxOccupancy": 5,
+      "beds": "Master bedroom: 1 King; second bedroom: 2 Double beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": "Separate bedroom. About 2,340 sq ft (217 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

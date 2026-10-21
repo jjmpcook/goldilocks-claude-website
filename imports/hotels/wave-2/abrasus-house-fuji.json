@@ -1,0 +1,29 @@
+{
+  "onHold": "Dropped by Justine on the Wave 2 decisions list (2026-10-20).",
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "abrasus-house-fuji",
+    "name": "abrAsus house Fuji",
+    "neighborhood": "Narusawa, Yamanashi",
+    "description": null,
+    "bookingUrl": "https://abrasushouse.jp/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "entire-villa-2-bedrooms-one-group-per-day",
+      "roomType": "Entire Villa (two bedrooms)",
+      "maxOccupancy": 6,
+      "beds": "4 semi-double beds in one bedroom and 2 in the other",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. Kitchen: Professional-grade kitchen; prepped-ingredient meal kits (grill/stew/smoke) from Roppongi Hills supplier.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

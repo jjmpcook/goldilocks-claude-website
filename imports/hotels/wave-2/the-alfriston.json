@@ -1,0 +1,40 @@
+{
+  "hotel": {
+    "destinationSlug": "english-scottish-countryside",
+    "slug": "the-alfriston",
+    "name": "The Alfriston",
+    "neighborhood": "Alfriston, East Sussex",
+    "description": null,
+    "bookingUrl": "https://thealfriston.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "the-cottage",
+      "roomType": "The Cottage",
+      "maxOccupancy": 6,
+      "beds": "1 double + 2 twin",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "coach-house",
+      "roomType": "Coach House",
+      "maxOccupancy": 6,
+      "beds": "Bed details not published; confirm with the hotel",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. More than one bathroom.",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

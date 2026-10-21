@@ -1,0 +1,44 @@
+{
+  "hotel": {
+    "destinationSlug": "greece",
+    "slug": "four-seasons-astir-palace-hotel-athens",
+    "name": "Four Seasons Astir Palace Hotel Athens",
+    "neighborhood": "Vouliagmeni, Athens Riviera",
+    "description": null,
+    "bookingUrl": "https://www.fourseasons.com/athens/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJKwqn-87roRQRo5RKNIcMG64",
+    "address": "Apollonos 40, Vouliagmeni 166 71, Greece",
+    "lat": 38.0,
+    "lng": 24.0
+  },
+  "roomOptions": [
+    {
+      "slug": "arion-royal-suite",
+      "roomType": "Arion Royal Suite",
+      "maxOccupancy": 6,
+      "beds": "2 King + 2 rollaway beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Rollaway or extra bed",
+      "description": "Separate bedroom. More than one bathroom. About 3,340 sq ft (310 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "arion-panoramic-sea-view-suite-panoramic-sea-view-suite",
+      "roomType": "Arion Panoramic Sea-View Suite",
+      "maxOccupancy": 6,
+      "beds": "2 king beds and a sofa bed",
+      "bathrooms": 2.0,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "About 1,610 sq ft (150 m²).",
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

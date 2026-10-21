@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "marufukuro",
+    "name": "Marufukuro",
+    "neighborhood": "Kyoto",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJaaNt6YIJAWARL2yVsTV42nw",
+    "address": "Japan, 〒600-8126 Kyoto, Shimogyo Ward, Kagiyachō, 342番地",
+    "lat": 34.991777,
+    "lng": 135.7662705
+  },
+  "roomOptions": [
+    {
+      "slug": "adjoining-superior-twin-standard-twin",
+      "roomType": "Adjoining Superior Twin and Standard Twin",
+      "maxOccupancy": 5,
+      "beds": "2 twin beds in each room, plus an extra single bed on request",
+      "bathrooms": null,
+      "connectingStatus": "adjoining",
+      "fifthBedDetails": "Two adjoining rooms",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

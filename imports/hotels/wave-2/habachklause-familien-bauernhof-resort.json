@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "austria",
+    "slug": "habachklause-familien-bauernhof-resort",
+    "name": "Habachklause Familien Bauernhof Resort",
+    "neighborhood": "Bramberg am Wildkogel, Austria",
+    "description": null,
+    "bookingUrl": "https://www.habachklause.com/en/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "4-room-suite-enzian",
+      "roomType": "4-Room Suite Enzian",
+      "maxOccupancy": 7,
+      "beds": "Double (master) + 150cm double + fixed bunk bed + couch nook",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk beds",
+      "description": "Separate bedroom. About 670 sq ft (63 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

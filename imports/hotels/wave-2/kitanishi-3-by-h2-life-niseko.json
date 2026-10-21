@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "kitanishi-3-by-h2-life-niseko",
+    "name": "Kitanishi 3 by H2 Life, Niseko",
+    "neighborhood": "Hirafu, Niseko",
+    "description": null,
+    "bookingUrl": "https://www.h2life.com/properties/kitanishi-3",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20",
+    "address": "Aza Yamada 163-73, Kutchan, Hokkaido 044-0081, Japan"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-house",
+      "roomType": "Four-Bedroom House (three bedrooms plus a bunk room)",
+      "maxOccupancy": 9,
+      "beds": "3 bedrooms, including a primary with its own bathroom, plus a bunk room with bunk beds; bed sizes not published",
+      "bathrooms": 3,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk room with bunk beds, a couch and a TV",
+      "description": "Three floors in Hirafu, a walk to the ski lifts and the village restaurants. Ground floor: laundry and dry room for ski gear, a bathroom and the bunk room. First floor: three bedrooms, the primary with an en suite. Top floor: modern kitchen with a bar, dining area and a living room with couches and beanbags. A cot and an extra futon are available. Can be booked together with Kitanishi 2 for larger groups.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": []
+}

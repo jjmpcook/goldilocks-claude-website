@@ -1,0 +1,216 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "minn-gion",
+    "name": "Minn Gion",
+    "neighborhood": "Gion, Kyoto",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "premium-apartment",
+      "roomType": "Premium Apartment",
+      "maxOccupancy": 5,
+      "beds": "2 bedrooms",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": "Separate bedroom. Kitchen: Kitchen with stovetop, microwave, refrigerator, cookware, dining table. About 670 sq ft (62 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/lounge.jpg",
+      "storagePath": "hotels/minn-gion/lounge.jpg",
+      "altText": "Minn Gion: The shared lounge",
+      "caption": "The shared lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/apartment-living.jpg",
+      "storagePath": "hotels/minn-gion/apartment-living.jpg",
+      "altText": "Minn Gion: An apartment living and dining area",
+      "caption": "An apartment living and dining area",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/apartment-mural.jpg",
+      "storagePath": "hotels/minn-gion/apartment-mural.jpg",
+      "altText": "Minn Gion: An apartment with a plum-blossom mural",
+      "caption": "An apartment with a plum-blossom mural",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/living-room.jpg",
+      "storagePath": "hotels/minn-gion/living-room.jpg",
+      "altText": "Minn Gion: A living room with a large sofa",
+      "caption": "A living room with a large sofa",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/apartment-dining.jpg",
+      "storagePath": "hotels/minn-gion/apartment-dining.jpg",
+      "altText": "Minn Gion: A dining area for the whole family",
+      "caption": "A dining area for the whole family",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/lounge-area.jpg",
+      "storagePath": "hotels/minn-gion/lounge-area.jpg",
+      "altText": "Minn Gion: A lounge area",
+      "caption": "A lounge area",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/dining-table.jpg",
+      "storagePath": "hotels/minn-gion/dining-table.jpg",
+      "altText": "Minn Gion: A dining table for six",
+      "caption": "A dining table for six",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/living-tatami.jpg",
+      "storagePath": "hotels/minn-gion/living-tatami.jpg",
+      "altText": "Minn Gion: A living room opening onto a tatami room",
+      "caption": "A living room opening onto a tatami room",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/tatami.jpg",
+      "storagePath": "hotels/minn-gion/tatami.jpg",
+      "altText": "Minn Gion: A tatami room",
+      "caption": "A tatami room",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/tatami-2.jpg",
+      "storagePath": "hotels/minn-gion/tatami-2.jpg",
+      "altText": "Minn Gion: A tatami room with floor seating",
+      "caption": "A tatami room with floor seating",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/bedroom.jpg",
+      "storagePath": "hotels/minn-gion/bedroom.jpg",
+      "altText": "Minn Gion: A bedroom with twin beds",
+      "caption": "A bedroom with twin beds",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/twin-beds.jpg",
+      "storagePath": "hotels/minn-gion/twin-beds.jpg",
+      "altText": "Minn Gion: Twin beds",
+      "caption": "Twin beds",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/studio.jpg",
+      "storagePath": "hotels/minn-gion/studio.jpg",
+      "altText": "Minn Gion: An open-plan apartment",
+      "caption": "An open-plan apartment",
+      "roomOptionSlug": null,
+      "sortOrder": 130,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/open-plan.jpg",
+      "storagePath": "hotels/minn-gion/open-plan.jpg",
+      "altText": "Minn Gion: An open-plan apartment with living, dining and beds",
+      "caption": "An open-plan apartment with living, dining and beds",
+      "roomOptionSlug": null,
+      "sortOrder": 140,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/kitchen-dining.jpg",
+      "storagePath": "hotels/minn-gion/kitchen-dining.jpg",
+      "altText": "Minn Gion: Kitchen and dining",
+      "caption": "Kitchen and dining",
+      "roomOptionSlug": null,
+      "sortOrder": 150,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/kitchen.jpg",
+      "storagePath": "hotels/minn-gion/kitchen.jpg",
+      "altText": "Minn Gion: A full kitchen",
+      "caption": "A full kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 160,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/minn-gion/bathroom.jpg",
+      "storagePath": "hotels/minn-gion/bathroom.jpg",
+      "altText": "Minn Gion: Double sinks in the bathroom",
+      "caption": "Double sinks in the bathroom",
+      "roomOptionSlug": null,
+      "sortOrder": 170,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of Minn Gion"
+    }
+  ]
+}

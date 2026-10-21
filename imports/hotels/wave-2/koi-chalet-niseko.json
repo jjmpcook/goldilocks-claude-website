@@ -1,0 +1,29 @@
+{
+  "onHold": "Dropped by Justine on the Wave 2 decisions list (2026-10-20).",
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "koi-chalet-niseko",
+    "name": "KOI Chalet, Niseko",
+    "neighborhood": "Niseko, Hokkaido",
+    "description": null,
+    "bookingUrl": "https://www.samuraisnow.com/node/5255126",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "4-bedroom-chalet-whole-house",
+      "roomType": "Four-Bedroom Chalet",
+      "maxOccupancy": 10,
+      "beds": "4 bedrooms, each with a king bed and its own bathroom; up to 2 extra futons",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": "Separate bedroom. Kitchen: Full kitchen: oven, cooktop, microwave, fridge, dishwasher, Nespresso; dining for 10. More than one bathroom. About 3,230 sq ft (300 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

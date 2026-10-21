@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "wellness-spa-resort-quellenhof",
+    "name": "Wellness & Spa Resort Quellenhof",
+    "neighborhood": "St. Martin in Passeier, South Tyrol",
+    "description": null,
+    "bookingUrl": "https://www.quellenhof.it/en/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "garden-suite-deluxe",
+      "roomType": "Garden-Suite deluxe",
+      "maxOccupancy": 6,
+      "beds": "Double bed + sofa bed in lounge; children's room with 2 singles",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. About 810 sq ft (75 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "kimpton-seafire-resort-spa",
+    "name": "Kimpton Seafire Resort + Spa",
+    "neighborhood": "Seven Mile Beach, Grand Cayman",
+    "description": null,
+    "bookingUrl": "https://www.seafireresortandspa.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "2-bedroom-family-suite-ocean-view",
+      "roomType": "2 Bedroom Family Suite Ocean View",
+      "maxOccupancy": 10,
+      "beds": "1 King, 2 Queens, 1 bunk bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk beds",
+      "description": "Separate bedroom. About 1,430 sq ft (133 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

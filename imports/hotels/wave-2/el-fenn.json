@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "morocco",
+    "slug": "el-fenn",
+    "name": "El Fenn",
+    "neighborhood": "Marrakech, Morocco",
+    "description": null,
+    "bookingUrl": "https://el-fenn.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-family-suite",
+      "roomType": "Three Bedroom Family Suite",
+      "maxOccupancy": 6,
+      "beds": "1 king (master) + 2 doubles (convertible to twins)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. About 1,480 sq ft (138 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

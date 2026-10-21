@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "il-bottaccio-relais-chateaux",
+    "name": "Il Bottaccio, Relais & Châteaux",
+    "neighborhood": "Montignoso, Tuscany",
+    "description": null,
+    "bookingUrl": "https://www.relaischateaux.com/us/hotel/il-bottaccio/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "prestige-suite",
+      "roomType": "Prestige Suite",
+      "maxOccupancy": 5,
+      "beds": "2 King beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": "About 1,180 sq ft (110 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

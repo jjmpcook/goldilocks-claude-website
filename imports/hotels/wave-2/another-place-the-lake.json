@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "english-scottish-countryside",
+    "slug": "another-place-the-lake",
+    "name": "Another Place, The Lake",
+    "neighborhood": "Ullswater, Lake District",
+    "description": null,
+    "bookingUrl": "https://another.place/the-lake/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite-best",
+      "roomType": "Family Suite",
+      "maxOccupancy": 5,
+      "beds": "1 king bed and 1 twin room",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

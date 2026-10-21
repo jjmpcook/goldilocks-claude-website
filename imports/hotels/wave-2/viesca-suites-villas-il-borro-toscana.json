@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "viesca-suites-villas-il-borro-toscana",
+    "name": "VIESCA Suites & Villas - Il Borro Toscana",
+    "neighborhood": "Reggello, Tuscany",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "luxury-villa-gelso",
+      "roomType": "Luxury Villa (Gelso)",
+      "maxOccupancy": 14,
+      "beds": "7 King beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 14 in its own beds",
+      "description": "Separate bedroom. Kitchen: Kitchen.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "hawaii",
+    "slug": "four-seasons-resort-hualalai",
+    "name": "Four Seasons Resort Hualalai",
+    "neighborhood": "Kailua-Kona, Hawaii",
+    "description": null,
+    "bookingUrl": "https://www.fourseasons.com/hualalai/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "makaloa-villa",
+      "roomType": "Makaloa Villa",
+      "maxOccupancy": 12,
+      "beds": "Downstairs primary: King. Upstairs: King primary + bedroom with 2 Queens. Optional 4th bedroom with 2 Queens and optional 5th bedroom with King. Crib available",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 12 in its own beds",
+      "description": "Separate bedroom. Kitchen: Pantry (full kitchen not confirmed). More than one bathroom. About 4,600 sq ft (428 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

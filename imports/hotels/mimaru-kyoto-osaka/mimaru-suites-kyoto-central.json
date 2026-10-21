@@ -1,0 +1,218 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "mimaru-suites-kyoto-central",
+    "name": "MIMARU SUITES Kyoto Central",
+    "neighborhood": "Karasuma Oike, Kyoto",
+    "description": "An exclusive 19-room property in Kyoto, offering quiet comfort in multi-bedroom layouts of 85m².",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/suites-kyoto-central/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20",
+    "address": "154-3 Nagahama-cho, Oike-sagaru, Koromonotana-dori, Nakagyo-ku, Kyoto 604-8201",
+    "priceLevel": 1
+  },
+  "roomOptions": [
+    {
+      "slug": "two-bedroom-japanese-suite-for-6",
+      "roomType": "Two-Bedroom Japanese Suite for 6",
+      "maxOccupancy": 6,
+      "beds": "4 single beds + 2 futons",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "4 single beds + 2 futons",
+      "description": "About 85 m² (915 sq ft). Two bedrooms plus a Japanese-style room you can open up or close off. 3 washbasins, 2 toilets. Full kitchen and dining area. In-room washer-dryer. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: the entrance",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-2.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: the lobby",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-3.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-3.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: a suite living and dining room",
+      "caption": "A suite living and dining room",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-4.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-4.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: a suite with a tatami seating area",
+      "caption": "A suite with a tatami seating area",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-5.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-5.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: a suite dining and living room",
+      "caption": "A suite dining and living room",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-6.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-6.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: dining table and kitchen",
+      "caption": "Dining table and kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-7.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-7.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: a suite dining table",
+      "caption": "A suite dining table",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-8.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-8.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: a suite living room",
+      "caption": "A suite living room",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-9.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-9.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: a suite bedroom",
+      "caption": "A suite bedroom",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-10.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-10.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: a twin bedroom",
+      "caption": "A twin bedroom",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-11.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: the kitchen",
+      "caption": "The kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-12.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: the bathroom",
+      "caption": "The bathroom",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-13.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-13.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: double washbasins",
+      "caption": "Double washbasins",
+      "roomOptionSlug": null,
+      "sortOrder": 130,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-kyoto-central/hotel-14.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/hotel-14.jpg",
+      "altText": "MIMARU SUITES Kyoto Central: in-room washer-dryer",
+      "caption": "In-room washer-dryer",
+      "roomOptionSlug": null,
+      "sortOrder": 140,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-suites-kyoto-central/room-two-bedroom-japanese-suite-for-6.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/room-two-bedroom-japanese-suite-for-6.jpg",
+      "altText": "MIMARU SUITES Kyoto Central Two-Bedroom Japanese Suite for 6: futons laid out in the Japanese-style room",
+      "caption": "Two-Bedroom Japanese Suite for 6: futons laid out in the Japanese-style room",
+      "roomOptionSlug": "two-bedroom-japanese-suite-for-6",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-suites-kyoto-central/room-two-bedroom-japanese-suite-for-6-2.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/room-two-bedroom-japanese-suite-for-6-2.jpg",
+      "altText": "MIMARU SUITES Kyoto Central Two-Bedroom Japanese Suite for 6: the Japanese-style room set for sleeping",
+      "caption": "Two-Bedroom Japanese Suite for 6: the Japanese-style room set for sleeping",
+      "roomOptionSlug": "two-bedroom-japanese-suite-for-6",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-suites-kyoto-central/room-two-bedroom-japanese-suite-for-6-3.jpg",
+      "storagePath": "hotels/mimaru-suites-kyoto-central/room-two-bedroom-japanese-suite-for-6-3.jpg",
+      "altText": "MIMARU SUITES Kyoto Central Two-Bedroom Japanese Suite for 6: the bathroom",
+      "caption": "Two-Bedroom Japanese Suite for 6: the bathroom",
+      "roomOptionSlug": "two-bedroom-japanese-suite-for-6",
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

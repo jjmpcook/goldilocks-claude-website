@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "verdura-resort-a-rocco-forte-hotel",
+    "name": "Verdura Resort, a Rocco Forte Hotel",
+    "neighborhood": "Sciacca, Sicily",
+    "description": null,
+    "bookingUrl": "https://www.roccofortehotels.com/hotels-and-resorts/verdura-resort/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite",
+      "roomType": "Family Suite",
+      "maxOccupancy": 6,
+      "beds": "Primary bedroom 1 King; children's bedroom 1 King (can be twinned); 2 additional guests possible",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 1,210 sq ft (112 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

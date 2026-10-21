@@ -1,0 +1,297 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "mimaru-osaka-shinsaibashi-west",
+    "name": "MIMARU Osaka Shinsaibashi West",
+    "neighborhood": "Shinsaibashi, Osaka",
+    "description": "A quiet neighborhood near Shinsaibashi, with nearby supermarkets and transport for a restful, convenient stay.",
+    "bookingUrl": "https://mimaruhotels.com/en/hotel/shinsaibashi-west/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20",
+    "address": "1-24-1 Shinmachi, Nishi-ku, Osaka 550-0013",
+    "priceLevel": 1
+  },
+  "roomOptions": [
+    {
+      "slug": "one-bedroom-japanese-apartment-for-5",
+      "roomType": "One-Bedroom Japanese Apartment for 5",
+      "maxOccupancy": 5,
+      "beds": "2 single beds + 3 futons",
+      "bathrooms": 1,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 3 futons",
+      "description": "About 43 m² (463 sq ft). Premium tatami floor. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    },
+    {
+      "slug": "premium-one-bedroom-japanese-apartment",
+      "roomType": "Premium One-Bedroom Japanese Apartment",
+      "maxOccupancy": 7,
+      "beds": "2 single beds + 1 bunk bed + 3 futons",
+      "bathrooms": 1,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "2 single beds + 1 bunk bed + 3 futons",
+      "description": "About 59 m² (635 sq ft). Designed with a Japanese designer and Italian artisans. 2 washbasins. Mind the 10 cm step up to the tatami room. Full kitchen and dining area. Also fits up to 2 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-20"
+    },
+    {
+      "slug": "connecting-japanese-apartment-for-9",
+      "roomType": "Connecting Japanese Apartment for 9",
+      "maxOccupancy": 9,
+      "beds": "4 single beds + 1 bunk bed + 3 futons",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "4 single beds + 1 bunk bed + 3 futons",
+      "description": "About 81 m² (872 sq ft). A Japanese-style room and a bunk-bed room joined by a connecting door, each with its own bathroom. Mind the 10 cm step up to the tatami room. Full kitchen and dining area. Also fits up to 4 children aged 6 and under sharing beds (MIMARU counts age 7+ as adults).",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: the hotel and its garden",
+      "caption": "The hotel and its garden",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-2.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: the entrance at night",
+      "caption": "The entrance at night",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-3.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-3.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: the lobby",
+      "caption": "The lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-4.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-4.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: the courtyard garden",
+      "caption": "The courtyard garden",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-5.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-5.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: a baby cot and baby bath, free to borrow on request",
+      "caption": "A baby cot and baby bath, free to borrow on request",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-6.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-6.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: a family apartment with bunk beds",
+      "caption": "A family apartment with bunk beds",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-7.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-7.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: living area, beds and bunk bed",
+      "caption": "Living area, beds and bunk bed",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-8.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-8.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: a bedroom with bunk beds",
+      "caption": "A bedroom with bunk beds",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-9.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-9.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: a Japanese-style apartment with futons",
+      "caption": "A Japanese-style apartment with futons",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-10.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-10.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: a tatami living room",
+      "caption": "A tatami living room",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-11.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: an apartment living area",
+      "caption": "An apartment living area",
+      "roomOptionSlug": null,
+      "sortOrder": 110,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-12.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: beds behind sliding screens",
+      "caption": "Beds behind sliding screens",
+      "roomOptionSlug": null,
+      "sortOrder": 120,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-13.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-13.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: an apartment set for dinner",
+      "caption": "An apartment set for dinner",
+      "roomOptionSlug": null,
+      "sortOrder": 130,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-14.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-14.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: coin laundry",
+      "caption": "Coin laundry",
+      "roomOptionSlug": null,
+      "sortOrder": 140,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/hotel-15.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/hotel-15.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West: a supermarket just down the street",
+      "caption": "A supermarket just down the street",
+      "roomOptionSlug": null,
+      "sortOrder": 150,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West Premium One-Bedroom Japanese Apartment: the living room",
+      "caption": "Premium One-Bedroom Japanese Apartment: the living room",
+      "roomOptionSlug": "premium-one-bedroom-japanese-apartment",
+      "sortOrder": 10,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment-2.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment-2.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West Premium One-Bedroom Japanese Apartment: futons on the tatami",
+      "caption": "Premium One-Bedroom Japanese Apartment: futons on the tatami",
+      "roomOptionSlug": "premium-one-bedroom-japanese-apartment",
+      "sortOrder": 20,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment-3.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment-3.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West Premium One-Bedroom Japanese Apartment: the kitchen",
+      "caption": "Premium One-Bedroom Japanese Apartment: the kitchen",
+      "roomOptionSlug": "premium-one-bedroom-japanese-apartment",
+      "sortOrder": 30,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment-4.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment-4.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West Premium One-Bedroom Japanese Apartment: the bathroom",
+      "caption": "Premium One-Bedroom Japanese Apartment: the bathroom",
+      "roomOptionSlug": "premium-one-bedroom-japanese-apartment",
+      "sortOrder": 40,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment-5.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/room-premium-one-bedroom-japanese-apartment-5.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West Premium One-Bedroom Japanese Apartment: double washbasins",
+      "caption": "Premium One-Bedroom Japanese Apartment: double washbasins",
+      "roomOptionSlug": "premium-one-bedroom-japanese-apartment",
+      "sortOrder": 50,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/mimaru-osaka-shinsaibashi-west/floorplan-premium-one-bedroom-japanese-apartment.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/floorplan-premium-one-bedroom-japanese-apartment.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West Premium One-Bedroom Japanese Apartment: floor plan (tatami, bunk bed and single beds)",
+      "caption": "Premium One-Bedroom Japanese Apartment: floor plan (tatami, bunk bed and single beds)",
+      "roomOptionSlug": "premium-one-bedroom-japanese-apartment",
+      "sortOrder": 5,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/mimaru-osaka-shinsaibashi-west/floorplan-connecting-japanese-apartment-for-9.jpg",
+      "storagePath": "hotels/mimaru-osaka-shinsaibashi-west/floorplan-connecting-japanese-apartment-for-9.jpg",
+      "altText": "MIMARU Osaka Shinsaibashi West Connecting Japanese Apartment for 9: floor plan of the two connecting rooms",
+      "caption": "Connecting Japanese Apartment for 9: floor plan of the two connecting rooms",
+      "roomOptionSlug": "connecting-japanese-apartment-for-9",
+      "sortOrder": 5,
+      "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    }
+  ]
+}

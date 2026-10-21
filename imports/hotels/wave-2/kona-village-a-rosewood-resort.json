@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "hawaii",
+    "slug": "kona-village-a-rosewood-resort",
+    "name": "Kona Village, A Rosewood Resort",
+    "neighborhood": "Kailua-Kona, Hawaii",
+    "description": null,
+    "bookingUrl": "https://www.rosewoodhotels.com/en/kona-village",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "beach-front-two-bedroom-kauhale",
+      "roomType": "Beach Front Two Bedroom Kauhale",
+      "maxOccupancy": 6,
+      "beds": "1 King, 2 Queens",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 2,390 sq ft (222 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

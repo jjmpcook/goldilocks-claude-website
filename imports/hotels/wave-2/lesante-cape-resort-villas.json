@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "greece",
+    "slug": "lesante-cape-resort-villas",
+    "name": "Lesante Cape Resort & Villas",
+    "neighborhood": "Akrotiri, Zakynthos, Ionian Islands",
+    "description": null,
+    "bookingUrl": "https://www.lesantecollection.gr/hotels/lesante-cape",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "the-edge-six-bedroom-sea-front-private-residence",
+      "roomType": "The Edge Six Bedroom Sea Front Private Residence",
+      "maxOccupancy": 12,
+      "beds": "4 bedrooms with King beds + 2 bedrooms with twin beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 12 in its own beds",
+      "description": "Separate bedroom. Kitchen: Fully equipped kitchen. More than one bathroom. About 3,880 sq ft (360 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

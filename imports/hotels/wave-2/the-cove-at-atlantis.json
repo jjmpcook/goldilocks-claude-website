@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "the-cove-at-atlantis",
+    "name": "The Cove at Atlantis",
+    "neighborhood": "Paradise Island, Bahamas",
+    "description": null,
+    "bookingUrl": "https://www.atlantisbahamas.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "sapphire-suite-2-bedrooms-the-cove",
+      "roomType": "Sapphire Suite, 2 Bedrooms (The Cove)",
+      "maxOccupancy": 6,
+      "beds": "1 King + 2 Queen beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": "Separate bedroom. More than one bathroom. About 2,460 sq ft (229 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

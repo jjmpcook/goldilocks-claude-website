@@ -1,0 +1,104 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "gora-kadan-fuji",
+    "name": "Gora Kadan Fuji",
+    "neighborhood": "Oyama, Shizuoka",
+    "description": null,
+    "bookingUrl": "https://www.gorakadan.com/fuji/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJqWEdI5d7GWARveeKUUFRB88",
+    "address": "110-1 Subashiri, Oyama, Sunto, Shizuoka 410-1431, Japan",
+    "lat": 35.3669991,
+    "lng": 138.860678
+  },
+  "roomOptions": [
+    {
+      "slug": "garden-suite-with-open-air-big-stone-bath-mine",
+      "roomType": "Garden Suite with Open Air Big Stone Bath “mine”",
+      "maxOccupancy": 6,
+      "beds": "2 twin + futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "garden-suite-with-open-air-big-stone-bath-roku",
+      "roomType": "Garden Suite with Open Air Big Stone Bath “roku”",
+      "maxOccupancy": 6,
+      "beds": "futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "villa-suite-hare",
+      "roomType": "Villa Suite “hare”",
+      "maxOccupancy": 6,
+      "beds": "futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "roof-top-suite-hana",
+      "roomType": "Roof Top Suite “hana”",
+      "maxOccupancy": 5,
+      "beds": "2 twin + futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "roof-top-suite-kei",
+      "roomType": "Roof Top Suite “kei”",
+      "maxOccupancy": 5,
+      "beds": "2 twin + futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "villa-suite-ame",
+      "roomType": "Villa Suite “ame”",
+      "maxOccupancy": 5,
+      "beds": "2 twin + futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "villa-suite-yuki",
+      "roomType": "Villa Suite “yuki”",
+      "maxOccupancy": 5,
+      "beds": "futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

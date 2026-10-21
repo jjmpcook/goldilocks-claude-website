@@ -8,6 +8,7 @@
 // so every safety rule there still applies. One failing hotel does not stop the rest.
 // With --publish, hotels without a photo are skipped (left as drafts) instead of failing.
 // Files with a top-level "onHold" note are always skipped.
+// Files with a top-level "keepDraft" note are imported or updated as drafts, even with --publish.
 
 import { spawnSync } from "node:child_process";
 import { readdir, readFile } from "node:fs/promises";
@@ -43,6 +44,15 @@ for (const name of files) {
   // A hotel file with "onHold" at the top is skipped until the note is removed.
   if (raw.onHold) {
     results.skipped.push(`${name} (on hold: ${raw.onHold})`);
+    continue;
+  }
+  if (raw.keepDraft) {
+    process.stdout.write(`\n=== ${name} (kept as draft: ${raw.keepDraft}) ===\n`);
+    const flags = passThrough.filter((flag) => flag !== "--publish");
+    const draftRun = spawnSync(process.execPath, ["scripts/import-hotel.mjs", "--file", file, ...flags, "--draft"], {
+      stdio: "inherit",
+    });
+    (draftRun.status === 0 ? results.ok : results.failed).push(`${name} (draft)`);
     continue;
   }
   if (publishing) {

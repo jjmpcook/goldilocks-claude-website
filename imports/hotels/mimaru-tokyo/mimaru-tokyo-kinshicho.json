@@ -43,22 +43,22 @@
       "kind": "hotel_photo",
       "file": "media/mimaru-tokyo-kinshicho/hotel.jpg",
       "storagePath": "hotels/mimaru-tokyo-kinshicho/hotel.jpg",
-      "altText": "MIMARU Tokyo Kinshicho: the hotel",
-      "caption": "The entrance",
+      "altText": "MIMARU Tokyo Kinshicho: the lobby",
+      "caption": "The lobby",
       "roomOptionSlug": null,
       "sortOrder": 10,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     },
     {
       "kind": "room_photo",
       "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6.jpg",
       "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6.jpg",
-      "altText": "MIMARU Tokyo Kinshicho: the Superior One-Bedroom Apartment for 6",
-      "caption": "Superior One-Bedroom Apartment for 6: 2 single beds plus 2 loft beds plus 2 futons",
+      "altText": "MIMARU Tokyo Kinshicho: superior One-Bedroom Apartment for 6: loft bed and lounge",
+      "caption": "Superior One-Bedroom Apartment for 6: loft bed and lounge",
       "roomOptionSlug": "superior-one-bedroom-apartment-for-6",
       "sortOrder": 10,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     },
     {
@@ -70,6 +70,94 @@
       "roomOptionSlug": "superior-one-bedroom-apartment-for-6",
       "sortOrder": 20,
       "lastVerifiedAt": null,
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6-2.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: superior One-Bedroom Apartment for 6: the bedroom",
+      "caption": "Superior One-Bedroom Apartment for 6: the bedroom",
+      "roomOptionSlug": "superior-one-bedroom-apartment-for-6",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6-3.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: superior One-Bedroom Apartment for 6: the raised loft bed",
+      "caption": "Superior One-Bedroom Apartment for 6: the raised loft bed",
+      "roomOptionSlug": "superior-one-bedroom-apartment-for-6",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-apartment-for-6-4.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: superior One-Bedroom Apartment for 6: the loft bed, lit from below",
+      "caption": "Superior One-Bedroom Apartment for 6: the loft bed, lit from below",
+      "roomOptionSlug": "superior-one-bedroom-apartment-for-6",
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6-2.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: superior One-Bedroom Japanese Apartment for 6: the living and dining room",
+      "caption": "Superior One-Bedroom Japanese Apartment for 6: the living and dining room",
+      "roomOptionSlug": "superior-one-bedroom-japanese-apartment-for-6",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6-3.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: superior One-Bedroom Japanese Apartment for 6: the tatami room",
+      "caption": "Superior One-Bedroom Japanese Apartment for 6: the tatami room",
+      "roomOptionSlug": "superior-one-bedroom-japanese-apartment-for-6",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6-4.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6-4.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: superior One-Bedroom Japanese Apartment for 6: living room, with the tatami room beyond",
+      "caption": "Superior One-Bedroom Japanese Apartment for 6: living room, with the tatami room beyond",
+      "roomOptionSlug": "superior-one-bedroom-japanese-apartment-for-6",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6-5.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/room-superior-one-bedroom-japanese-apartment-for-6-5.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: superior One-Bedroom Japanese Apartment for 6: the bedroom with the bunk bed",
+      "caption": "Superior One-Bedroom Japanese Apartment for 6: the bedroom with the bunk bed",
+      "roomOptionSlug": "superior-one-bedroom-japanese-apartment-for-6",
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-19",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-kinshicho/hotel-2.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/hotel-2.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: the entrance",
+      "caption": "The entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
     }
   ]

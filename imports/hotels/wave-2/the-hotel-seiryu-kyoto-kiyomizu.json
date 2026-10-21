@@ -1,0 +1,29 @@
+{
+  "onHold": "Dropped by Justine on the Wave 2 decisions list (2026-10-20).",
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "the-hotel-seiryu-kyoto-kiyomizu",
+    "name": "The Hotel Seiryu Kyoto Kiyomizu",
+    "neighborhood": "Higashiyama, Kyoto",
+    "description": null,
+    "bookingUrl": "https://www.seiryukiyomizu.com/en/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "executive-twin",
+      "roomType": "Executive Twin",
+      "maxOccupancy": 5,
+      "beds": "2 double beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": "About 650 sq ft (60 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "mexico",
+    "slug": "jungala-hotel-at-vidantaworld-riviera-maya",
+    "name": "Jungala Hotel at VidantaWorld Riviera Maya",
+    "neighborhood": "Playa del Carmen, Quintana Roo",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "one-bedroom-suite",
+      "roomType": "One-Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "1 King + 1 Queen sofa bed + 1 single sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. Kitchen: In-room kitchen with stove and sink. About 1,110 sq ft (103 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,92 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "gora-kadan-hakone",
+    "name": "Gora Kadan Hakone",
+    "neighborhood": "Gora, Hakone",
+    "description": null,
+    "bookingUrl": "https://www.gorakadan.com/hakone/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJge73U_-hGWARKnkwi9qEB0E",
+    "address": "1300 Gora, Hakone-machi, Ashigarashimo-gun, Kanagawa 250-0408, Japan",
+    "lat": 35.2473644,
+    "lng": 139.0485614
+  },
+  "roomOptions": [
+    {
+      "slug": "annex-kakou",
+      "roomType": "Annex Kakou",
+      "maxOccupancy": 6,
+      "beds": "2 twin + futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "bettei-suite-akatsuki",
+      "roomType": "Bettei Suite Akatsuki",
+      "maxOccupancy": 6,
+      "beds": "2 twin + futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "bettei-suite-shinonome",
+      "roomType": "Bettei Suite Shinonome",
+      "maxOccupancy": 6,
+      "beds": "2 twin + futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "kadan-suite-with-jacuzzi-steam-sauna",
+      "roomType": "Kadan Suite with Jacuzzi & Steam Sauna",
+      "maxOccupancy": 5,
+      "beds": "futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "kadan-suite-with-open-air-bath-aoi",
+      "roomType": "Kadan Suite with Open-air Bath Aoi",
+      "maxOccupancy": 5,
+      "beds": "futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": null
+    },
+    {
+      "slug": "kadan-suite-with-panoramic-wooden-bath-ajisai-rindo",
+      "roomType": "Kadan Suite with Panoramic Wooden Bath Ajisai / Rindo",
+      "maxOccupancy": 5,
+      "beds": "futons (tatami)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Futons laid out on the tatami floor",
+      "description": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

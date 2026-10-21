@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "caribbean",
+    "slug": "eden-rock-st-barths",
+    "name": "Eden Rock - St Barths",
+    "neighborhood": "St-Jean, St Barths",
+    "description": null,
+    "bookingUrl": "https://www.oetkerhotels.com/hotels/eden-rock-st-barths/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "villa-rockstar",
+      "roomType": "Villa Rockstar",
+      "maxOccupancy": 12,
+      "beds": "King beds; bedroom count to confirm with the hotel",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 12 in its own beds",
+      "description": "Separate bedroom. Kitchen: Full kitchen; chef service. More than one bathroom. About 16,000 sq ft (1486 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,29 @@
+{
+  "onHold": "Dropped by Justine on the Wave 2 decisions list (2026-10-20).",
+  "hotel": {
+    "destinationSlug": "greece",
+    "slug": "the-one-villa-crete",
+    "name": "The One Villa Crete",
+    "neighborhood": "Apokoronas, Crete",
+    "description": null,
+    "bookingUrl": "https://www.theonevilla.gr/the-one-villa-crete",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "entire-villa",
+      "roomType": "Entire villa",
+      "maxOccupancy": 15,
+      "beds": "Q, Q, Q, K, kids bedroom 2 doubles, 2 singles",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 15 in its own beds",
+      "description": "Separate bedroom. Kitchen: yes. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

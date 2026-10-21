@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "feuerstein-nature-family-resort",
+    "name": "Feuerstein Nature Family Resort",
+    "neighborhood": "Pflersch, South Tyrol",
+    "description": null,
+    "bookingUrl": "https://www.feuerstein.info/en/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "chalet-bergkristall",
+      "roomType": "Chalet Bergkristall",
+      "maxOccupancy": 6,
+      "beds": "Master bedroom with double bed; separate children's room with 2 bunk beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk beds",
+      "description": "Separate bedroom. Kitchen: Kitchenette: fridge, hob, kettle, coffee machine, tableware. About 810 sq ft (75 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

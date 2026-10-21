@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "iizukatei",
+    "name": "Iizukatei",
+    "neighborhood": "Nakagawa-machi, Tochigi",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "private-residence-shintaku",
+      "roomType": "Private residence (Shintaku)",
+      "maxOccupancy": 5,
+      "beds": "2 bedrooms with semi-double beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": "Separate bedroom. Kitchen: Full kitchen, living and dining area.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

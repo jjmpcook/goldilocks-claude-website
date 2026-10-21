@@ -90,7 +90,7 @@ const process = [
   },
 ];
 
-export function PlanPage() {
+function PlanPage() {
   const destinations = Route.useLoaderData();
   const trackConversion = useConversionTracking();
 

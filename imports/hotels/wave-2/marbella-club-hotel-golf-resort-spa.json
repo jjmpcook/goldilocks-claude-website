@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "marbella-club-hotel-golf-resort-spa",
+    "name": "Marbella Club Hotel, Golf Resort & Spa",
+    "neighborhood": "Marbella, Andalusia",
+    "description": null,
+    "bookingUrl": "https://www.marbellaclub.com/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-villa-with-kitchen-and-pool",
+      "roomType": "Three Bedroom Villa with Kitchen and Pool",
+      "maxOccupancy": 6,
+      "beds": "2 king bedrooms + 1 twin bedroom; up to 2 extra beds/cots for children",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Rollaway or extra bed",
+      "description": "Separate bedroom. Kitchen: Fully equipped kitchen. More than one bathroom. About 2,580 sq ft (240 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "il-salviatino",
+    "name": "Il Salviatino",
+    "neighborhood": "Florence, Tuscany",
+    "description": null,
+    "bookingUrl": "https://salviatino.com/luxury-suites-in-florence-hotel-salviatino/grand-family-suite/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "grand-family-suite",
+      "roomType": "Grand Family Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed, plus extra beds for children",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Rollaway or extra bed",
+      "description": "About 860 sq ft (80 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "california",
+    "slug": "carmel-valley-ranch-the-unbound-collection-by-hyatt",
+    "name": "Carmel Valley Ranch, The Unbound Collection by Hyatt",
+    "neighborhood": "Carmel, California",
+    "description": null,
+    "bookingUrl": "https://www.hyatt.com/unbound-collection/en-US/sjcjc-carmel-valley-ranch",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "carmel-two-bedroom-family-suite",
+      "roomType": "Carmel Two Bedroom Family Suite",
+      "maxOccupancy": 6,
+      "beds": "1 California king (primary) + 2 queens (second bedroom) + sleeper sofa in living room",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "Separate bedroom. Kitchen: Minifridge, Nespresso, kettle (no kitchen). More than one bathroom. About 1,200 sq ft (111 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

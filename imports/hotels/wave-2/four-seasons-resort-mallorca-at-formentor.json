@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "spain",
+    "slug": "four-seasons-resort-mallorca-at-formentor",
+    "name": "Four Seasons Resort Mallorca at Formentor",
+    "neighborhood": "Pollença, Balearic Islands",
+    "description": null,
+    "bookingUrl": "https://www.fourseasons.com/mallorca/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-royal-suite",
+      "roomType": "Three-Bedroom Royal Suite",
+      "maxOccupancy": 6,
+      "beds": "2 kings + 1 double; extra bed or crib on request",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Rollaway or extra bed",
+      "description": "Separate bedroom. Kitchen: Pantry with service door. More than one bathroom. About 2,220 sq ft (206 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "austria",
+    "slug": "hotel-krallerhof",
+    "name": "Hotel Krallerhof",
+    "neighborhood": "Leogang, Austria",
+    "description": null,
+    "bookingUrl": "https://www.krallerhof.com/en/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "vanilla-suite",
+      "roomType": "Vanilla Suite",
+      "maxOccupancy": 8,
+      "beds": "Separate bedroom + living room (bed types not published)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 8 in its own beds",
+      "description": "Separate bedroom. About 1,130 sq ft (105 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

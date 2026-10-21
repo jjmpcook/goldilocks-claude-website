@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "greece",
+    "slug": "eliamos-villas-hotel-spa",
+    "name": "Eliamos Villas Hotel & Spa",
+    "neighborhood": "Spartia, Kefalonia",
+    "description": null,
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "eliamos-three-bedroom-villa",
+      "roomType": "Eliamos Three Bedroom Villa",
+      "maxOccupancy": 7,
+      "beds": "3 King beds + 1 single bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 7 in its own beds",
+      "description": "Separate bedroom. Kitchen: Refrigerator. About 4,350 sq ft (404 m²).",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

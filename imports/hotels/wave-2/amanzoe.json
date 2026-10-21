@@ -1,0 +1,40 @@
+{
+  "hotel": {
+    "destinationSlug": "greece",
+    "slug": "amanzoe",
+    "name": "Amanzoe",
+    "neighborhood": "Porto Heli, Peloponnese",
+    "description": null,
+    "bookingUrl": "https://www.aman.com/resorts/amanzoe",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-villa",
+      "roomType": "Three-Bedroom Villa",
+      "maxOccupancy": 6,
+      "beds": "Three bedrooms; bed mix to confirm with Aman",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Three bedrooms in a private villa",
+      "description": "Private villa with its own pool and a study.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    },
+    {
+      "slug": "four-bedroom-villa",
+      "roomType": "Four-Bedroom Villa",
+      "maxOccupancy": 8,
+      "beds": "Four bedrooms; bed mix to confirm with Aman",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Four bedrooms in a private villa",
+      "description": "Private villa with a large pool, a study and a poolside lounge.",
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": []
+}

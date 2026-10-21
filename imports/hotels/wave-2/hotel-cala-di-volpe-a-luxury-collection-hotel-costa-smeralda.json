@@ -1,0 +1,28 @@
+{
+  "hotel": {
+    "destinationSlug": "italian-countryside",
+    "slug": "hotel-cala-di-volpe-a-luxury-collection-hotel-costa-smeralda",
+    "name": "Hotel Cala di Volpe, a Luxury Collection Hotel, Costa Smeralda",
+    "neighborhood": "Porto Cervo, Sardinia",
+    "description": null,
+    "bookingUrl": "https://www.marriott.com/en-us/hotels/olbcl-hotel-cala-di-volpe-a-luxury-collection-hotel-costa-smeralda/overview/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "suite-multiple-beds-bay-view-harrods-suite",
+      "roomType": "Suite, Multiple Beds, Bay View (Harrods Suite)",
+      "maxOccupancy": 6,
+      "beds": "3 King beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 6 in its own beds",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

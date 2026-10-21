@@ -1,0 +1,29 @@
+{
+  "onHold": "Dropped by Justine on the Wave 2 decisions list (2026-10-20).",
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "kira-kira-niseko",
+    "name": "Kira Kira, Niseko",
+    "neighborhood": "Hirafu, Niseko",
+    "description": null,
+    "bookingUrl": "https://www.samuraisnow.com/node/1842",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null
+  },
+  "roomOptions": [
+    {
+      "slug": "5-bedroom-penthouse",
+      "roomType": "Five-Bedroom Penthouse",
+      "maxOccupancy": 10,
+      "beds": "Bedroom 1 King; Bedroom 2 King or 2 singles; Bedroom 3 Queen; Bedroom 4 King; Bedroom 5 Queen",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 10 in its own beds",
+      "description": "Separate bedroom. Kitchen: Full kitchen: oven, cooktop, microwave, fridge, dishwasher, kettle, toaster, cookware. More than one bathroom.",
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

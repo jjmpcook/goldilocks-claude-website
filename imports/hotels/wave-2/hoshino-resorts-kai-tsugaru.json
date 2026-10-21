@@ -1,0 +1,32 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "hoshino-resorts-kai-tsugaru",
+    "name": "Hoshino Resorts KAI Tsugaru",
+    "neighborhood": "Owani, Aomori",
+    "description": null,
+    "bookingUrl": "https://hoshinoresorts.com/ja/hotels/kaitsugaru/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": null,
+    "placeId": "ChIJo_uL-Yjiml8RhGIkl5prMFI",
+    "address": "36-1 Aza-Kamibotanmori, Owani, Owani-machi, Minamitsugaru-gun, Aomori 038-0211",
+    "lat": 40.5117493,
+    "lng": 140.5748977
+  },
+  "roomOptions": [
+    {
+      "slug": "japanese-style-room-fa5",
+      "roomType": "Japanese-style Room FA5",
+      "maxOccupancy": 5,
+      "beds": "Bed details not published; confirm with the hotel",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeps 5 in its own beds",
+      "description": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": null
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,29 @@
+{
+  "hotel": {
+    "destinationSlug": "kyoto-beyond-tokyo",
+    "slug": "yuki-uchi-by-h2-life-niseko",
+    "name": "Yuki Uchi by H2 Life, Niseko",
+    "neighborhood": "Hirafu, Niseko",
+    "description": null,
+    "bookingUrl": "https://www.h2life.com/properties/yuki-uchi",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-10-20",
+    "address": "Aza Yamada 163-17, Kutchan, Hokkaido 044-0081, Japan"
+  },
+  "roomOptions": [
+    {
+      "slug": "three-bedroom-house",
+      "roomType": "Three-Bedroom House",
+      "maxOccupancy": 7,
+      "beds": "3 bedrooms upstairs, the primary with its own bathroom; bed sizes not published",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Three bedrooms, plus an extra futon on request",
+      "description": "A two-storey contemporary concrete-and-glass house in the heart of Hirafu, with views of Mt Yotei. Open living space, modern kitchen with a bar and dining area downstairs; all bedrooms upstairs. Laundry and dry room for ski gear, plus a boot and jacket drying room. A cot and an extra futon are available.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-10-20"
+    }
+  ],
+  "media": []
+}
