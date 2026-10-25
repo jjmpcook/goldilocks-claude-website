@@ -1,20 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 
-import californiaPoster from "@/assets/california-poster-brand.jpg";
-import caribbeanPoster from "@/assets/caribbean-poster-brand.jpg";
-import englishScottishCountrysidePoster from "@/assets/english-scottish-countryside-poster-brand.jpg";
-import hawaiiPoster from "@/assets/hawaii-poster-brand.jpg";
-import italianCountrysidePoster from "@/assets/italian-countryside-poster-brand.jpg";
-import kyotoBeyondTokyoPoster from "@/assets/kyoto-beyond-tokyo-poster-brand.jpg";
-import londonPoster from "@/assets/london-poster-brand.jpg";
-import mexicoPoster from "@/assets/mexico-poster-brand.jpg";
-import mountainWestRanchesPoster from "@/assets/mountain-west-ranches-poster-brand.jpg";
-import newYorkPoster from "@/assets/new-york-poster-brand.jpg";
-import parisPoster from "@/assets/paris-poster-brand.jpg";
-import sanFranciscoPoster from "@/assets/san-francisco-poster-brand.jpg";
-import spainPoster from "@/assets/spain-poster-brand.jpg";
-import tokyoPoster from "@/assets/tokyo-poster-brand.jpg";
 import type {
   Destination,
   Hotel,
@@ -35,25 +21,31 @@ const MEDIA_BUCKET = "listing-media";
 // URLs valid across long-lived static deployments instead of expiring hourly.
 const SIGNED_URL_TTL_SECONDS = 60 * 60 * 24 * 365 * 10;
 
-// Destination posters are self-hosted under src/assets as `<slug>-poster-brand.jpg`
-// (1024x1536). Keys must match `destinations.slug` in Supabase. A slug listed here
-// wins over `poster_artwork_path`; one that isn't falls back to Storage.
-const posterArtworkBySlug: Record<string, string> = {
-  paris: parisPoster,
-  "new-york": newYorkPoster,
-  london: londonPoster,
-  "san-francisco": sanFranciscoPoster,
-  tokyo: tokyoPoster,
-  "kyoto-beyond-tokyo": kyotoBeyondTokyoPoster,
-  "italian-countryside": italianCountrysidePoster,
-  "english-scottish-countryside": englishScottishCountrysidePoster,
-  spain: spainPoster,
-  california: californiaPoster,
-  caribbean: caribbeanPoster,
-  "mountain-west-ranches": mountainWestRanchesPoster,
-  hawaii: hawaiiPoster,
-  mexico: mexicoPoster,
-};
+// Destination posters live in public/images/destinations/<slug>.jpg (1024x1536) so
+// they are always uploaded with the site. Don't import them from src/assets here:
+// this module only runs on the server, so Vite would not ship imported images to
+// browsers. Keys must match `destinations.slug` in Supabase. A slug listed here wins
+// over `poster_artwork_path`; one that isn't falls back to Storage.
+const POSTER_SLUGS = [
+  "paris",
+  "new-york",
+  "london",
+  "san-francisco",
+  "tokyo",
+  "kyoto-beyond-tokyo",
+  "italian-countryside",
+  "english-scottish-countryside",
+  "spain",
+  "california",
+  "caribbean",
+  "mountain-west-ranches",
+  "hawaii",
+  "mexico",
+];
+
+const posterArtworkBySlug: Record<string, string> = Object.fromEntries(
+  POSTER_SLUGS.map((slug) => [slug, `/images/destinations/${slug}.jpg`]),
+);
 
 function publicCopy(value: string) {
   return value.replaceAll(" — ", ": ").replaceAll("—", "-");
