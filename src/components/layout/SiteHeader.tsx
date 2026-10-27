@@ -2,11 +2,30 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 
+import londonSketch from "@/assets/destination-icon-london.png";
+import newYorkSketch from "@/assets/destination-icon-new-york.png";
+import parisSketch from "@/assets/destination-icon-paris.png";
+import sanFranciscoSketch from "@/assets/destination-icon-san-francisco.png";
+import tokyoSketch from "@/assets/destination-icon-tokyo.png";
+import kyotoSketch from "@/assets/kyoto-beyond-tokyo-sketch.png";
 import { Logo } from "@/components/brand/Logo";
 import { CitySketch } from "@/components/cities/CitySketch";
 import type { Destination } from "@/data/listing-types";
 
 const linkClass = "eyebrow text-chocolate transition-colors hover:text-coral";
+
+const destinationSketchBySlug: Record<string, string> = {
+  paris: parisSketch,
+  "new-york": newYorkSketch,
+  london: londonSketch,
+  "san-francisco": sanFranciscoSketch,
+  tokyo: tokyoSketch,
+  "kyoto-beyond-tokyo": kyotoSketch,
+};
+
+function destinationSketch(destination: Destination) {
+  return destinationSketchBySlug[destination.slug] ?? destination.homeImage ?? destination.icon;
+}
 
 export function SiteHeader({
   logo,
@@ -87,7 +106,7 @@ export function SiteHeader({
                       className="flex items-center gap-3 rounded-sm px-4 py-2 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:text-ember"
                     >
                       <CitySketch
-                        src={d.homeImage ?? d.icon}
+                        src={destinationSketch(d)}
                         label={`${d.name} line sketch`}
                         className="h-10 w-9 shrink-0"
                       />
@@ -136,7 +155,7 @@ export function SiteHeader({
                 className="flex items-center gap-3 rounded-sm px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:text-ember"
               >
                 <CitySketch
-                  src={d.homeImage ?? d.icon}
+                  src={destinationSketch(d)}
                   label={`${d.name} line sketch`}
                   className="h-10 w-9 shrink-0"
                 />
