@@ -29,10 +29,6 @@ export function FoundHotelPanel({ hotelName }: { hotelName?: string }) {
             >
               Open the Client Portal
             </Link>
-            <div className="mt-3 max-w-xl font-serif text-[15px] leading-relaxed text-muted-foreground">
-              Online-bookable inventory is limited but growing daily, so sign in and search by hotel
-              or destination.
-            </div>
           </div>
 
           <div className="mt-5 font-serif text-[14px] leading-relaxed text-muted-foreground">
