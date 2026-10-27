@@ -10,7 +10,7 @@ import { siteUrl } from "@/lib/seo";
 
 const title = "Booking Portal | Goldilocks List";
 const description =
-  "Create or access your Goldilocks Travel booking portal account to search and book hotels.";
+  "Search and book a wider selection of hotels through the Goldilocks Travel Client Portal.";
 
 export const Route = createFileRoute("/portal")({
   loader: () => getPublishedDestinations(),
@@ -49,11 +49,13 @@ function BookingPortalPage() {
               <p className="gl-section-label text-goldenrod-ink">For registered clients</p>
               <h1 className="gl-title mt-5 text-foreground">Booking Portal</h1>
               <p className="gl-subhead mx-auto mt-5 max-w-2xl text-foreground">
-                Search and book hotels yourself, anytime.
+                Search live rates and book from a wider selection of hotels.
               </p>
               <p className="gl-body-sm mx-auto mt-5 max-w-2xl text-muted-foreground">
-                After signing in, search by hotel or destination to see live rates for supported
-                inventory. Online-bookable inventory is limited but growing daily.
+                The portal includes supported hotels beyond the curated Goldilocks List. Hotels
+                featured on the List have been specifically researched for family room
+                configurations; other properties in the portal have not necessarily received the
+                same review.
               </p>
 
               <div className="mt-9 flex flex-col items-center">
@@ -64,7 +66,7 @@ function BookingPortalPage() {
                   className="primary-cta"
                   onClick={() => trackConversion("portal_register_clicked")}
                 >
-                  Create your account
+                  Search hotels in the Client Portal
                 </a>
                 <div className="mt-3 font-serif text-[15px] leading-relaxed text-muted-foreground">
                   Just your name and email or phone.
