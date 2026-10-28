@@ -7,7 +7,7 @@ const heroHeading = "Hotels that fit your family, with help booking the right ro
 function HomeServicePaths() {
   return (
     <div
-      className="border-x border-b border-border bg-cream px-6 py-10 sm:px-10 md:px-14 md:py-12"
+      className="bg-cream px-6 py-10 sm:px-10 md:px-14 md:py-12"
       aria-labelledby="home-service-paths-heading"
     >
       <p className="gl-section-label text-muted-foreground">Two ways to work with me</p>
