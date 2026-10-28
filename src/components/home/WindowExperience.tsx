@@ -89,8 +89,8 @@ export function WindowExperience({ hotel }: { hotel: Hotel | null }) {
 
   return (
     <section className="bg-cream pt-20" aria-label="Goldilocks List">
-      <div className="mx-auto max-w-7xl px-6 pt-6 pb-16 md:px-10 md:pt-10 md:pb-24">
-        <figure className="relative min-h-[50rem] overflow-hidden bg-chocolate sm:min-h-[38rem] md:aspect-[4/3] md:min-h-0">
+      <div className="pt-6 pb-16 md:pt-10 md:pb-24">
+        <figure className="relative min-h-[50rem] w-full overflow-hidden bg-chocolate sm:min-h-[38rem] md:aspect-[4/3] md:min-h-0 lg:aspect-[16/9]">
           <img
             src={heroPhoto.url}
             alt={heroPhoto.altText}
@@ -119,46 +119,50 @@ export function WindowExperience({ hotel }: { hotel: Hotel | null }) {
           </div>
         </figure>
 
-        <HomeServicePaths />
+        <div className="mx-auto max-w-7xl px-6 md:px-10">
+          <HomeServicePaths />
 
-        <div className="grid md:grid-cols-[0.8fr_1.2fr]">
-          <Link
-            to="/destinations/$city/$hotel"
-            params={hotelParams}
-            aria-label={`See the room layout at ${hotel.name}`}
-            className="group flex flex-col bg-card p-6 sm:p-10"
-          >
-            <img
-              src={floorPlan.url}
-              alt={floorPlan.altText}
-              className="gl-floor-plan aspect-square w-full object-contain transition-transform duration-700 group-hover:scale-[1.01]"
-            />
-            <div className="mt-8 text-center">
-              <p className="gl-heading-sm text-foreground">{hotel.name}</p>
-              <p className="gl-body-sm text-muted-foreground">Connecting rooms, sleeps {sleeps}</p>
-            </div>
-          </Link>
+          <div className="grid md:grid-cols-[0.8fr_1.2fr]">
+            <Link
+              to="/destinations/$city/$hotel"
+              params={hotelParams}
+              aria-label={`See the room layout at ${hotel.name}`}
+              className="group flex flex-col bg-card p-6 sm:p-10"
+            >
+              <img
+                src={floorPlan.url}
+                alt={floorPlan.altText}
+                className="gl-floor-plan aspect-square w-full object-contain transition-transform duration-700 group-hover:scale-[1.01]"
+              />
+              <div className="mt-8 text-center">
+                <p className="gl-heading-sm text-foreground">{hotel.name}</p>
+                <p className="gl-body-sm text-muted-foreground">
+                  Connecting rooms, sleeps {sleeps}
+                </p>
+              </div>
+            </Link>
 
-          <Link
-            to="/destinations/$city/$hotel"
-            params={hotelParams}
-            aria-label={`View the family room at ${hotel.name}`}
-            className="group block min-h-80 overflow-hidden bg-chocolate"
+            <Link
+              to="/destinations/$city/$hotel"
+              params={hotelParams}
+              aria-label={`View the family room at ${hotel.name}`}
+              className="group block min-h-80 overflow-hidden bg-chocolate"
+            >
+              <img
+                src={supportingPhoto.url}
+                alt={supportingPhoto.altText}
+                className="gl-photo h-full min-h-80 w-full object-cover transition-transform duration-700 group-hover:scale-[1.01] md:min-h-full"
+              />
+            </Link>
+          </div>
+
+          <a
+            href="#destinations"
+            className="gl-caption mt-8 inline-block border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
           >
-            <img
-              src={supportingPhoto.url}
-              alt={supportingPhoto.altText}
-              className="gl-photo h-full min-h-80 w-full object-cover transition-transform duration-700 group-hover:scale-[1.01] md:min-h-full"
-            />
-          </Link>
+            Browse hotels →
+          </a>
         </div>
-
-        <a
-          href="#destinations"
-          className="gl-caption mt-8 inline-block border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
-        >
-          Browse hotels →
-        </a>
       </div>
     </section>
   );
