@@ -1,5 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
+import waterfrontFloorPlanImage from "@/assets/floorplan-waterfront.png";
+import waterfrontKidsImage from "@/assets/room-two-queens.jpg";
 import { PhotoCarousel } from "@/components/hotels/PhotoCarousel";
 import { PriceLevel } from "@/components/hotels/PriceLevel";
 import { ResearchBasis } from "@/components/hotels/ResearchBasis";
@@ -10,12 +12,14 @@ import { FaqSection } from "@/components/faq/FaqSection";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { getFaqsForPage } from "@/content/faq";
+import type { HotelMedia } from "@/data/listing-types";
 import { getPublishedHotel } from "@/data/listings";
 import { faqPageJsonLd } from "@/lib/faq";
 import { HOME_SOCIAL_IMAGE, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
 
 const hotelFaqs = getFaqsForPage("hotel");
 const hotelFaqJsonLd = faqPageJsonLd(hotelFaqs);
+const ONE_HOTEL_PHOTO_CREDIT = "Photo courtesy of 1 Hotel San Francisco";
 
 export const Route = createFileRoute("/destinations/$city/$hotel")({
   loader: async ({ params }) => {
@@ -170,8 +174,49 @@ function HotelPage() {
   const hotelPhotos = hotel.media.filter((item) => item.kind === "hotel_photo");
   const roomPhotos = hotel.media.filter((item) => item.kind === "room_photo");
   const heroPhotos = hotelPhotos.length > 0 ? hotelPhotos : roomPhotos;
-  const floorPlans = hotel.media.filter((item) => item.kind === "floor_plan");
   const isOneHotelSanFrancisco = hotel.slug === "1-hotel-san-francisco";
+  const heroPhotosForDisplay = isOneHotelSanFrancisco
+    ? heroPhotos.map((photo, index) => ({
+        ...photo,
+        caption: index === 0 ? "Parents’ side" : photo.caption,
+        credit: ONE_HOTEL_PHOTO_CREDIT,
+      }))
+    : heroPhotos;
+  const floorPlans = hotel.media.filter((item) => item.kind === "floor_plan");
+  const waterfrontRoom = hotel.roomOptions.find(
+    (room) => room.slug === "connecting-king-two-queens",
+  );
+  const waterfrontKidsPhoto: HotelMedia | null =
+    isOneHotelSanFrancisco && waterfrontRoom
+      ? {
+          id: "one-hotel-waterfront-kids",
+          roomOptionId: waterfrontRoom.id,
+          kind: "room_photo",
+          url: waterfrontKidsImage,
+          altText: "Two queen beds in the Waterfront Two Queen room at 1 Hotel San Francisco",
+          caption: "Kids’ side",
+          credit: ONE_HOTEL_PHOTO_CREDIT,
+        }
+      : null;
+  const waterfrontFloorPlan: HotelMedia | null =
+    isOneHotelSanFrancisco && waterfrontRoom
+      ? {
+          id: "one-hotel-waterfront-floor-plan",
+          roomOptionId: waterfrontRoom.id,
+          kind: "floor_plan",
+          url: waterfrontFloorPlanImage,
+          altText:
+            "Floor plan of the connecting Waterfront King and Two Queen rooms at 1 Hotel San Francisco",
+          caption: "Waterfront King + Two Queen floor plan",
+          credit: ONE_HOTEL_PHOTO_CREDIT,
+        }
+      : null;
+  const roomIds = new Set(hotel.roomOptions.map((room) => room.id));
+  // Floor plans tied to a room show inside that room's card; only plans with no
+  // matching room fall back to the standalone "Room layout" section.
+  const unassignedFloorPlans = floorPlans.filter(
+    (item) => !item.roomOptionId || !roomIds.has(item.roomOptionId),
+  );
 
   return (
     <div className="wes bg-cream">
@@ -229,7 +274,11 @@ function HotelPage() {
 
           <div className="relative min-h-[48vh] bg-cream md:min-h-[70vh]">
             {heroPhotos.length > 0 ? (
-              <PhotoCarousel photos={heroPhotos} priority className="absolute inset-0 h-full" />
+              <PhotoCarousel
+                photos={heroPhotosForDisplay}
+                priority
+                className="absolute inset-0 h-full"
+              />
             ) : (
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-5 bg-cream p-10 text-center">
                 <CitySketch
@@ -243,35 +292,28 @@ function HotelPage() {
           </div>
         </section>
 
-        {floorPlans.length > 0 && !isOneHotelSanFrancisco && (
+        {unassignedFloorPlans.length > 0 && (
           <section className="border-t border-chocolate bg-cream">
             <div className="section-pad mx-auto max-w-6xl px-6">
               <p className="gl-section-label text-coral">Room layout</p>
               <h2 className="gl-heading mt-4 text-chocolate">See how the rooms work</h2>
-              <div className="mt-10 grid gap-8 md:grid-cols-2">
-                {floorPlans.map((item) => {
-                  return (
-                    <figure
-                      key={item.id}
-                      className={item.kind === "floor_plan" ? "md:col-span-2" : undefined}
-                    >
-                      <div className="relative">
-                        <img
-                          src={item.url}
-                          alt={item.altText}
-                          loading="lazy"
-                          decoding="async"
-                          className={`w-full ${item.kind === "floor_plan" ? "gl-floor-plan max-h-[48rem] object-contain" : "gl-photo aspect-[4/3] object-cover"}`}
-                        />
-                      </div>
-                      {item.caption && (
-                        <figcaption className="gl-caption mt-3 text-muted-foreground">
-                          {item.caption}
-                        </figcaption>
-                      )}
-                    </figure>
-                  );
-                })}
+              <div className="mt-10 grid gap-8">
+                {unassignedFloorPlans.map((item) => (
+                  <figure key={item.id}>
+                    <img
+                      src={item.url}
+                      alt={item.altText}
+                      loading="lazy"
+                      decoding="async"
+                      className="gl-floor-plan max-h-[48rem] w-full object-contain"
+                    />
+                    {item.caption && (
+                      <figcaption className="gl-caption mt-3 text-muted-foreground">
+                        {item.caption}
+                      </figcaption>
+                    )}
+                  </figure>
+                ))}
               </div>
             </div>
           </section>
@@ -298,17 +340,55 @@ function HotelPage() {
 
               <div className="space-y-6">
                 {hotel.roomOptions.map((room) => {
-                  const photosForRoom = roomPhotos.filter(
+                  const rawPhotosForRoom = roomPhotos.filter(
                     (photo) => photo.roomOptionId === room.id,
                   );
+                  const photosForRoom =
+                    isOneHotelSanFrancisco && room.slug === "connecting-king-two-queens"
+                      ? rawPhotosForRoom.filter(
+                          (photo) =>
+                            ![
+                              "1 Hotel San Francisco: A king bed facing windows over the bay",
+                              "1 Hotel San Francisco: Two queen beds overlooking the waterfront",
+                            ].includes(photo.altText),
+                        )
+                      : rawPhotosForRoom;
+                  const floorPlansForRoom = floorPlans.filter(
+                    (plan) => plan.roomOptionId === room.id,
+                  );
+                  const roomCarouselMedia = isOneHotelSanFrancisco
+                    ? [
+                        ...photosForRoom.map((photo) => ({
+                          ...photo,
+                          caption:
+                            room.slug === "connecting-king-two-queens" &&
+                            photo.altText === "Hotel room with a king bed and a window sofa"
+                              ? "Parents’ side"
+                              : room.slug === "connecting-king-two-queens" &&
+                                  photo.altText ===
+                                    "Hotel room with two queen beds and a bay view window"
+                                ? "Kids’ side"
+                                : photo.caption,
+                          credit: ONE_HOTEL_PHOTO_CREDIT,
+                        })),
+                        ...(floorPlansForRoom.length > 0
+                          ? floorPlansForRoom.map((plan) => ({
+                              ...plan,
+                              credit: ONE_HOTEL_PHOTO_CREDIT,
+                            }))
+                          : room.slug === "connecting-king-two-queens" && waterfrontFloorPlan
+                            ? [waterfrontFloorPlan]
+                            : []),
+                      ]
+                    : photosForRoom;
 
                   return (
                     <article
                       key={room.id}
                       className="border-4 border-chocolate bg-cream p-6 md:p-8"
                     >
-                      {photosForRoom.length > 0 && (
-                        <PhotoCarousel photos={photosForRoom} aspect="3/2" className="mb-6" />
+                      {roomCarouselMedia.length > 0 && (
+                        <PhotoCarousel photos={roomCarouselMedia} aspect="3/2" className="mb-6" />
                       )}
                       <p className="eyebrow text-goldenrod-ink">Sleeps {room.maxOccupancy}</p>
                       <h3 className="display mt-3 text-chocolate">{room.roomType}</h3>
@@ -345,6 +425,31 @@ function HotelPage() {
                         <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
                           {room.description}
                         </p>
+                      )}
+                      {!isOneHotelSanFrancisco && floorPlansForRoom.length > 0 && (
+                        <div className="mt-8 border-t border-chocolate/20 pt-6">
+                          <p className="eyebrow text-muted-foreground">
+                            {floorPlansForRoom.length > 1 ? "Floor plans" : "Floor plan"}
+                          </p>
+                          <div className="mt-4 grid gap-6">
+                            {floorPlansForRoom.map((plan) => (
+                              <figure key={plan.id}>
+                                <img
+                                  src={plan.url}
+                                  alt={plan.altText}
+                                  loading="lazy"
+                                  decoding="async"
+                                  className="gl-floor-plan max-h-[40rem] w-full object-contain"
+                                />
+                                {plan.caption && (
+                                  <figcaption className="gl-caption mt-3 text-muted-foreground">
+                                    {plan.caption}
+                                  </figcaption>
+                                )}
+                              </figure>
+                            ))}
+                          </div>
+                        </div>
                       )}
                     </article>
                   );

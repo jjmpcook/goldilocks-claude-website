@@ -7,7 +7,7 @@ const contact = {
   name: "Justine Cook",
   title: "Travel Advisor",
   url: "https://www.foratravel.com/advisor/justine-cook",
-  email: "mailto:justine.cook@fora.travel",
+  email: "mailto:justine@GoldilocksList.com",
 };
 
 export function SiteFooter({ destinations }: { destinations: Destination[] }) {
@@ -15,44 +15,55 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
     <footer className="site-footer bg-charcoal">
       <div className="section-pad mx-auto max-w-6xl px-6">
         <div className="h-px w-full bg-goldenrod/60" />
-        <div className="mt-10 flex flex-col gap-10 xl:flex-row xl:items-start xl:justify-between">
-          <div className="w-full max-w-sm xl:w-64 xl:shrink-0">
+        <div className="mt-10 grid gap-10 md:grid-cols-[13rem_minmax(0,1fr)_15rem] md:items-start md:gap-8 xl:grid-cols-[15rem_minmax(0,1fr)_17rem] xl:gap-14">
+          <div className="w-full max-w-56 md:shrink-0 xl:max-w-60">
             <Logo tone="ivory" />
-            <p className="mt-5 gl-body-sm">
-              Hotel selection and complimentary booking help, plus custom trip planning with Justine
-              Cook.
-            </p>
           </div>
 
-          <nav className="flex max-w-xl flex-wrap gap-x-8 gap-y-3">
+          <nav className="grid max-w-xl grid-cols-2 gap-x-6 gap-y-3 lg:grid-cols-3">
             {destinations.map((d) => (
               <Link
                 key={d.slug}
                 to="/destinations/$city"
                 params={{ city: d.slug }}
-                className="eyebrow transition-colors hover:text-goldenrod"
+                className="eyebrow whitespace-nowrap transition-colors hover:text-goldenrod"
               >
                 {d.name}
               </Link>
             ))}
-            <Link to="/book" className="eyebrow transition-colors hover:text-goldenrod">
+            <Link
+              to="/book"
+              className="eyebrow whitespace-nowrap transition-colors hover:text-goldenrod"
+            >
               Hotels
             </Link>
-            <Link to="/journal" className="eyebrow transition-colors hover:text-goldenrod">
+            <Link
+              to="/journal"
+              className="eyebrow whitespace-nowrap transition-colors hover:text-goldenrod"
+            >
               Journal
             </Link>
-            <Link to="/about" className="eyebrow transition-colors hover:text-goldenrod">
+            <Link
+              to="/about"
+              className="eyebrow whitespace-nowrap transition-colors hover:text-goldenrod"
+            >
               About
             </Link>
-            <Link to="/faq" className="eyebrow transition-colors hover:text-goldenrod">
+            <Link
+              to="/faq"
+              className="eyebrow whitespace-nowrap transition-colors hover:text-goldenrod"
+            >
               FAQ
             </Link>
-            <Link to="/plan" className="eyebrow transition-colors hover:text-goldenrod">
+            <Link
+              to="/plan"
+              className="eyebrow whitespace-nowrap transition-colors hover:text-goldenrod"
+            >
               Plan my trip
             </Link>
           </nav>
 
-          <p className="gl-body-sm max-w-sm xl:shrink-0">
+          <p className="gl-body-sm max-w-sm md:max-w-none md:shrink-0">
             Find and book the right hotel, or work with Justine on a custom trip from start to
             finish.
           </p>
@@ -76,7 +87,7 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
             href={contact.email}
             className="justify-self-end transition-colors hover:text-goldenrod"
           >
-            justine.cook@fora.travel
+            justine@GoldilocksList.com
           </a>
         </div>
 

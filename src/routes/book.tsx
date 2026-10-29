@@ -66,14 +66,6 @@ export const Route = createFileRoute("/book")({
   component: BookPage,
 });
 
-const blockClasses: Record<string, string> = {
-  "bg-mint": "bg-mint",
-  "bg-mustard": "bg-mustard",
-  "bg-sky-pastel": "bg-sky-pastel",
-  "bg-blush": "bg-blush",
-  "bg-cream": "bg-cream",
-};
-
 function BookPage() {
   const { destinations, hotels } = Route.useLoaderData();
 
@@ -108,9 +100,7 @@ function BookPage() {
 
           return (
             <section key={destination.slug} className="border-t-4 border-chocolate">
-              <div
-                className={`${blockClasses[destination.block] ?? "bg-cream"} px-6 py-10 md:py-12`}
-              >
+              <div className="bg-blush px-6 py-10 md:py-12">
                 <div className="mx-auto flex max-w-5xl flex-wrap items-end justify-between gap-4">
                   <div>
                     <p className="eyebrow text-muted-foreground">{destination.country}</p>

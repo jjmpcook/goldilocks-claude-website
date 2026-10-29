@@ -325,13 +325,16 @@ small {
   object-position: 0% 50%;
 }
 
+@media (max-width: 767px) {
+  .home-hero-image {
+    inset: auto 0 0;
+    height: calc(100% + 4rem);
+  }
+}
+
 .home-hero-overlay {
   pointer-events: none;
-  background: linear-gradient(
-    to top,
-    rgba(31, 31, 31, 0.7) 0%,
-    transparent 65%
-  );
+  background: linear-gradient(to top, rgba(31, 31, 31, 0.7) 0%, transparent 65%);
 }
 
 .home-hero-copy {
@@ -339,13 +342,39 @@ small {
   text-shadow: 0 1px 12px rgba(0, 0, 0, 0.25);
 }
 
-@media (max-width: 767px) {
-  .home-hero-title {
-    font-size: clamp(2rem, 9vw, 2.25rem);
-  }
+.wes .home-hero-copy p.home-hero-eyebrow {
+  font-size: 0.8125rem;
+}
+
+.wes .home-hero-copy .home-hero-title {
+  font-size: clamp(2.625rem, 11vw, 3rem);
+}
+
+.wes .home-hero-copy .home-hero-support {
+  font-size: clamp(1.125rem, 4.8vw, 1.25rem);
+}
+
+.home-hero-copy .home-hero-action {
+  font-size: 0.8125rem;
 }
 
 @media (min-width: 768px) {
+  .wes .home-hero-copy p.home-hero-eyebrow {
+    font-size: 0.9375rem;
+  }
+
+  .wes .home-hero-copy .home-hero-title {
+    font-size: clamp(3.75rem, 6vw, 4.5rem);
+  }
+
+  .wes .home-hero-copy .home-hero-support {
+    font-size: clamp(1.125rem, 1.8vw, 1.375rem);
+  }
+
+  .home-hero-copy .home-hero-action {
+    font-size: 0.875rem;
+  }
+
   .home-hero-image {
     object-position: 0% 50%;
   }

@@ -75,7 +75,12 @@ export function PhotoCarousel({
             alt={photo.altText}
             loading={priority ? "eager" : "lazy"}
             decoding="async"
-            className="gl-photo h-full w-full object-cover"
+            className={cn(
+              "h-full w-full",
+              photo.kind === "floor_plan"
+                ? "gl-floor-plan object-contain"
+                : "gl-photo object-cover",
+            )}
           />
           <PhotoCredit credit={photo.credit} />
         </div>
@@ -108,7 +113,12 @@ export function PhotoCarousel({
                   alt={photo.altText}
                   loading={priority && index === 0 ? "eager" : "lazy"}
                   decoding="async"
-                  className="gl-photo h-full w-full object-cover"
+                  className={cn(
+                    "h-full w-full",
+                    photo.kind === "floor_plan"
+                      ? "gl-floor-plan object-contain"
+                      : "gl-photo object-cover",
+                  )}
                 />
                 <PhotoCredit credit={photo.credit} />
               </figure>

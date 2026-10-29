@@ -8,6 +8,7 @@ import { HotelListRow } from "@/components/hotels/HotelListRow";
 import { PriceLevelKey } from "@/components/hotels/PriceLevel";
 import { JournalCard } from "@/components/journal/JournalCard";
 import { JOURNAL_CITIES, getJournalPostsForCity, type JournalCity } from "@/data/journal";
+import { groupHotelsByArea } from "@/data/city-areas";
 import { getPublishedDestination } from "@/data/listings";
 import type { Destination, Hotel } from "@/data/listing-types";
 import { HOME_SOCIAL_IMAGE, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
@@ -275,6 +276,8 @@ function DestinationPage() {
 }
 
 function DestinationHotels({ destination, hotels }: { destination: Destination; hotels: Hotel[] }) {
+  const areaGroups = groupHotelsByArea(destination.slug, destination.name, hotels);
+
   return (
     <section id="hotel-list" className="scroll-mt-24 border-t-4 border-chocolate bg-ivory">
       <div className="section-pad mx-auto max-w-5xl px-6">
@@ -290,11 +293,56 @@ function DestinationHotels({ destination, hotels }: { destination: Destination; 
             the full trip with Justine now, or browse another city.
           </p>
         )}
-        <ul className="mt-10 divide-y divide-chocolate/15 border-y border-chocolate/15">
-          {hotels.map((hotel) => (
-            <HotelListRow key={hotel.id} hotel={hotel} destination={destination} />
-          ))}
-        </ul>
+        {areaGroups && areaGroups.length > 1 ? (
+          <>
+            <nav aria-label={`${destination.name} areas`} className="mt-8">
+              <p className="eyebrow text-muted-foreground">Jump to an area</p>
+              <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
+                {areaGroups.map((group) => (
+                  <li key={group.id}>
+                    <a
+                      href={`#area-${group.id}`}
+                      className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
+                    >
+                      {group.name} ({group.hotels.length})
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            {areaGroups.map((group) => (
+              <section
+                key={group.id}
+                id={`area-${group.id}`}
+                aria-labelledby={`area-${group.id}-title`}
+                className="mt-14 scroll-mt-24"
+              >
+                <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                  <h3 id={`area-${group.id}-title`} className="display text-chocolate">
+                    {group.name}
+                  </h3>
+                  <span className="eyebrow text-muted-foreground">
+                    {group.hotels.length} {group.hotels.length === 1 ? "hotel" : "hotels"}
+                  </span>
+                </div>
+                {group.blurb && (
+                  <p className="gl-body-sm mt-2 max-w-2xl text-muted-foreground">{group.blurb}</p>
+                )}
+                <ul className="mt-5 divide-y divide-chocolate/15 border-y border-chocolate/15">
+                  {group.hotels.map((hotel) => (
+                    <HotelListRow key={hotel.id} hotel={hotel} destination={destination} />
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </>
+        ) : (
+          <ul className="mt-10 divide-y divide-chocolate/15 border-y border-chocolate/15">
+            {hotels.map((hotel) => (
+              <HotelListRow key={hotel.id} hotel={hotel} destination={destination} />
+            ))}
+          </ul>
+        )}
         {hotels.some((hotel) => hotel.priceLevel) && <PriceLevelKey className="mt-6 max-w-3xl" />}
         <div className="mt-16 flex flex-col items-end text-right">
           <div className="gl-hand text-chocolate">
