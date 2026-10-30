@@ -35,6 +35,9 @@ export function FoundHotelPanel({ hotelName }: { hotelName?: string }) {
             If a property cannot be booked online, use “contact your advisor to book” in the portal.
             Requests are sent one hotel at a time.
           </div>
+          <p className="mx-auto mt-4 max-w-xl font-serif text-[14px] leading-relaxed text-muted-foreground">
+            Hotel bookings arranged by Justine Cook, an independent Fora travel advisor.
+          </p>
         </article>
       </div>
     </section>

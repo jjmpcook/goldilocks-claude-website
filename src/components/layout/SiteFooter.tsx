@@ -5,7 +5,7 @@ import type { Destination } from "@/data/listing-types";
 
 const contact = {
   name: "Justine Cook",
-  title: "Travel Advisor",
+  title: "Fora Travel Advisor",
   url: "https://www.foratravel.com/advisor/justine-cook",
   email: "mailto:justine@GoldilocksList.com",
 };
@@ -78,11 +78,15 @@ export function SiteFooter({ destinations }: { destinations: Destination[] }) {
           >
             {contact.url.replace("https://", "")}
           </a>
-          <div className="justify-self-center text-center">
+          <a
+            href={contact.url}
+            className="justify-self-center text-center transition-colors hover:text-goldenrod"
+            target="_blank"
+            rel="noreferrer"
+          >
             <span className="font-medium text-ivory">{contact.name}</span>
-            <span className="mx-2 text-ivory">·</span>
-            <span>{contact.title}</span>
-          </div>
+            <span>, {contact.title}</span>
+          </a>
           <a
             href={contact.email}
             className="justify-self-end transition-colors hover:text-goldenrod"

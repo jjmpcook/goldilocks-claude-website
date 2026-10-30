@@ -131,9 +131,10 @@ function AboutPage() {
                 Hotel research for families who need room for five or more.
               </h1>
               <p className="mt-7 max-w-xl text-base leading-relaxed text-muted-foreground">
-                I am Justine Cook, a Sonoma County travel advisor and mother of three. I built
-                Goldilocks List to make one difficult part of family travel easier: finding premium
-                and luxury hotels with room configurations that fit everyone.
+                I’m Justine Cook, an independent Fora travel advisor and founder of Goldilocks List.
+                As a Sonoma County mother of three, I built the site to make one difficult part of
+                family travel easier: finding premium and luxury hotels with room configurations
+                that fit everyone.
               </p>
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
                 I can book any hotel on the list or found elsewhere, or plan your entire trip.
