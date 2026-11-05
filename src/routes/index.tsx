@@ -5,6 +5,7 @@ import { Destinations } from "@/components/home/Destinations";
 import { Planning } from "@/components/home/Planning";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { BookingAccessPopup } from "@/components/booking/BookingAccessPopup";
 import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import { getPublishedListings } from "@/data/listings";
 import { HOME_SOCIAL_IMAGE, SITE_NAME, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
@@ -93,6 +94,7 @@ function Index() {
         <FoundHotelPanel />
       </main>
       <SiteFooter destinations={destinations} />
+      <BookingAccessPopup />
     </div>
   );
 }
