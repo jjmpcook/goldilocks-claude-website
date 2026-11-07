@@ -177,6 +177,10 @@ body {
   font-weight: 400;
 }
 
+.gl-trip-note {
+  font-size: clamp(2.25rem, 3.2vw, 2.5rem);
+}
+
 /* Notes are divs, not <p>, so the .wes paragraph sizing doesn't flatten them.
    Set color with a utility (text-ember, text-chocolate). */
 .gl-tilt {

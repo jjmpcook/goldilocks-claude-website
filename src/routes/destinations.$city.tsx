@@ -175,7 +175,7 @@ function DestinationPage() {
                   Browse the hotels below →
                 </a>
               </div>
-              <div className="gl-script gl-tilt mt-5 ml-2 text-chocolate">
+              <div className="gl-script gl-trip-note gl-tilt mt-5 ml-2 text-chocolate">
                 or hand me the whole trip, I love this part
               </div>
             </div>
