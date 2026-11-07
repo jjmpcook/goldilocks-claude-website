@@ -2,6 +2,22 @@
    Import once at the app root (main.tsx: import "./styles/tokens.css").
    Fraunces, EB Garamond and Montserrat load from Google Fonts (free, web-licensed).
    Arastin is NOT loaded here: it is licensed for desktop use only. Use the logo and any Arastin accents as PNG images. */
+@font-face {
+  font-family: "Weekend in Paris Caps";
+  src: url("../assets/fonts/WeekendInParisCaps-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Weekend in Paris";
+  src: url("../assets/fonts/WeekendInParis-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root,
 [data-theme="light"] {
   --surface: #f6f3ee;
@@ -50,10 +66,9 @@
   --font-display: Fraunces, Georgia, serif;
   --font-serif: "EB Garamond", Garamond, Georgia, serif;
   --font-sans: Montserrat, system-ui, sans-serif;
-  /* Handwritten accent. Free stand-ins until Weekend in Paris (Nicky Laatz) is licensed:
-     swap these two values for the self-hosted WOFF2 families and nothing else changes. */
-  --font-hand: "Sue Ellen Francisco", "Bradley Hand", cursive;
-  --font-script: "Homemade Apple", "Bradley Hand", cursive;
+  /* Self-hosted Weekend in Paris handwritten accents (Nicky Laatz). */
+  --font-hand: "Weekend in Paris Caps", "Bradley Hand", cursive;
+  --font-script: "Weekend in Paris", "Bradley Hand", cursive;
   --font-size-body: 18px;
   --font-size-body-mobile: 17px;
   --font-size-secondary: 16px;
