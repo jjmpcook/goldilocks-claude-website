@@ -1,3 +1,4 @@
+import { layoutLabels, roomLayout } from "@/data/room-layout";
 import { Link } from "@tanstack/react-router";
 
 import { CitySketch } from "@/components/cities/CitySketch";
@@ -60,6 +61,11 @@ export function HotelListRow({ hotel, destination }: { hotel: Hotel; destination
       <div className="col-start-2 md:col-start-auto md:max-w-xs md:text-right">
         <p className="gl-body-sm text-chocolate">{hotel.roomType}</p>
         <p className="gl-caption mt-2 text-coral">{hotel.fitNote}</p>
+        {hotel.roomOptions[0] && (
+          <p className="gl-caption mt-2 text-muted-foreground">
+            {layoutLabels[roomLayout(hotel.roomOptions[0])]}
+          </p>
+        )}
       </div>
     </li>
   );

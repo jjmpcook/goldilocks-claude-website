@@ -1,3 +1,4 @@
+import { RoomLayoutDetails } from "@/components/rooms/RoomLayoutDetails";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import waterfrontFloorPlanImage from "@/assets/floorplan-waterfront.png";
@@ -150,17 +151,6 @@ function formatReviewedDate(value: string | null) {
 function hasRealValue(value: string | null | undefined) {
   if (!value?.trim()) return false;
   return !/^(tbd|not yet confirmed|unknown|n\/?a|confirm with hotel)$/i.test(value.trim());
-}
-
-const CONNECTION_LABELS: Record<string, string> = {
-  connecting: "Connecting rooms",
-  adjoining: "Adjoining rooms",
-  not_connecting: "Not connecting",
-  single_unit: "Whole family in one room or suite",
-};
-
-function connectionLabel(value: string) {
-  return CONNECTION_LABELS[value] ?? value.replaceAll("_", " ");
 }
 
 function hasUsefulFifthBedAnswer(value: string) {
@@ -419,15 +409,6 @@ function HotelPage() {
                             <dd className="mt-2 text-chocolate">{formatRoomSize(room.sizeSqFt)}</dd>
                           </div>
                         )}
-                        {hasRealValue(room.connectingStatus) &&
-                          !/not_confirmed|unknown|tbd/i.test(room.connectingStatus) && (
-                            <div>
-                              <dt className="eyebrow text-muted-foreground">Room connection</dt>
-                              <dd className="mt-2 text-chocolate">
-                                {connectionLabel(room.connectingStatus)}
-                              </dd>
-                            </div>
-                          )}
                         {hasUsefulFifthBedAnswer(room.fifthBedDetails) && (
                           <div>
                             <dt className="eyebrow text-muted-foreground">The fifth bed</dt>
@@ -435,6 +416,7 @@ function HotelPage() {
                           </div>
                         )}
                       </dl>
+                      <RoomLayoutDetails room={room} />
                       {room.description && (
                         <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
                           {room.description}

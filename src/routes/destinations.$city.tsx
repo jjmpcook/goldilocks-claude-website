@@ -1,3 +1,6 @@
+import { useState } from "react";
+import { RoomFilters } from "@/components/rooms/RoomFilters";
+import { defaultRoomFilters, filterHotels } from "@/data/room-layout";
 import { createFileRoute, Link, notFound, Outlet, useMatchRoute } from "@tanstack/react-router";
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -278,7 +281,15 @@ function DestinationPage() {
   );
 }
 
-function DestinationHotels({ destination, hotels }: { destination: Destination; hotels: Hotel[] }) {
+function DestinationHotels({
+  destination,
+  hotels: allHotels,
+}: {
+  destination: Destination;
+  hotels: Hotel[];
+}) {
+  const [filters, setFilters] = useState(defaultRoomFilters);
+  const hotels = filterHotels(allHotels, filters);
   const areaGroups = groupHotelsByArea(destination.slug, destination.name, hotels);
 
   return (
@@ -290,7 +301,8 @@ function DestinationHotels({ destination, hotels }: { destination: Destination; 
           <div className="gl-hand gl-tilt pb-1 text-ember">only rooms that truly sleep five</div>
         </div>
 
-        {!hotels.length && (
+        <RoomFilters value={filters} onChange={setFilters} count={hotels.length} />
+        {!allHotels.length && (
           <p className="gl-body mt-8 max-w-2xl text-muted-foreground">
             The published hotel edit for {destination.name} is still being prepared. You can plan
             the full trip with Justine now, or browse another city.

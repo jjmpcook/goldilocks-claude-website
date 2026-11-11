@@ -93,6 +93,13 @@ function mapRoomOption(row: RoomOptionRow): RoomOption {
     bathrooms: row.bathrooms,
     sizeSqFt: row.size_sq_ft ?? null,
     connectingStatus: row.connecting_status,
+    enclosedBedrooms: row.enclosed_bedrooms ?? null,
+    additionalSleepingSpaces: row.additional_sleeping_spaces ?? null,
+    connectionGuarantee:
+      row.connection_guarantee === "guaranteed" || row.connection_guarantee === "request_only"
+        ? row.connection_guarantee
+        : "unknown",
+    sleepingArrangement: row.sleeping_arrangement ?? null,
     fifthBedDetails: fifthBedCopy(row.fifth_bed_details),
     description: row.description ? publicCopy(row.description) : null,
     lastVerifiedAt: row.last_verified_at,

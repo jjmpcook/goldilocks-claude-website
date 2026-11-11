@@ -5,6 +5,8 @@ import process from "node:process";
 import { createClient } from "@supabase/supabase-js";
 import { z } from "zod";
 
+import { roomLayoutColumns, roomLayoutSchema } from "./lib/room-layout.mjs";
+
 const MEDIA_BUCKET = "listing-media";
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}(?:T.*)?$/;
@@ -67,6 +69,7 @@ const importSchema = z.object({
           "single_unit",
           "unknown",
         ]),
+        ...roomLayoutSchema.shape,
         fifthBedDetails: z.string().trim().min(1),
         description: nullableText,
         sortOrder: z.number().int().nonnegative().default(10),
@@ -343,6 +346,7 @@ async function importHotel(configPath, data, options) {
     bathrooms: room.bathrooms ?? null,
     ...roomSizeColumn(room),
     connecting_status: room.connectingStatus,
+    ...roomLayoutColumns(room),
     fifth_bed_details: room.fifthBedDetails,
     description: room.description ?? null,
     sort_order: room.sortOrder,

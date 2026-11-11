@@ -25,6 +25,10 @@ export type RoomOption = {
   /** Total size of the room or setup in square feet (null when unknown). */
   sizeSqFt: number | null;
   connectingStatus: string;
+  enclosedBedrooms?: number | null;
+  additionalSleepingSpaces?: number | null;
+  connectionGuarantee?: "guaranteed" | "request_only" | "unknown";
+  sleepingArrangement?: string | null;
   fifthBedDetails: string;
   description: string | null;
   lastVerifiedAt: string | null;

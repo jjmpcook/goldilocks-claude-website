@@ -1,3 +1,7 @@
+import { useState } from "react";
+import { RoomFilters } from "@/components/rooms/RoomFilters";
+import { defaultRoomFilters, filterHotels } from "@/data/room-layout";
+import { HotelListRow } from "@/components/hotels/HotelListRow";
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
@@ -68,7 +72,10 @@ export const Route = createFileRoute("/book")({
 });
 
 function BookPage() {
-  const { destinations, hotels } = Route.useLoaderData();
+  const { destinations, hotels: allHotels } = Route.useLoaderData();
+  const [filters, setFilters] = useState(defaultRoomFilters);
+  const hotels = filterHotels(allHotels, filters);
+  const filtering = filters.separateBedrooms || filters.occupancy !== 5;
 
   return (
     <div className="wes bg-cream">
@@ -95,6 +102,9 @@ function BookPage() {
           </div>
         </section>
 
+        <div className="mx-auto max-w-5xl px-6">
+          <RoomFilters value={filters} onChange={setFilters} count={hotels.length} />
+        </div>
         <div id="destination-list">
           {destinations.map((destination) => {
             const cityHotels = hotels.filter((h) => h.city === destination.slug);
@@ -121,7 +131,13 @@ function BookPage() {
 
                 <div className="bg-ivory px-6 py-8 md:py-10">
                   <div className="mx-auto max-w-5xl">
-                    {areaGroups?.length ? (
+                    {filtering ? (
+                      <ul className="divide-y divide-chocolate/15">
+                        {cityHotels.map((hotel) => (
+                          <HotelListRow key={hotel.id} hotel={hotel} destination={destination} />
+                        ))}
+                      </ul>
+                    ) : areaGroups?.length ? (
                       <>
                         <div className="max-w-2xl">
                           <p className="eyebrow text-coral">Browse Tokyo by neighborhood</p>

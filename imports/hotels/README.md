@@ -11,7 +11,7 @@ Each hotel is described in one JSON file. The importer creates or updates its ho
 3. Add as many room options as needed. Use the exact bookable room-category names.
 4. Put the image files in an adjacent `media` folder, or change each `file` value to the correct relative path.
 5. Use a unique `storagePath` under `hotels/{hotel-slug}/` for every image or floor plan.
-6. Keep `connectingStatus` as `unknown` until it has been verified. Allowed values are `connecting`, `adjoining`, `not_connecting`, `single_unit`, and `unknown`. Use `single_unit` when one room, suite, villa or apartment sleeps the whole family on its own (no connecting door needed). The site shows it as "Whole family in one room or suite". The site hides any room still marked `unknown`.
+6. Keep `connectingStatus` as `unknown` until it has been verified. Allowed values are `connecting`, `adjoining`, `not_connecting`, `single_unit`, and `unknown`. Use `single_unit` when one room, suite, villa or apartment sleeps the whole family on its own (no connecting door needed). Sleeping-layout labels are maintained independently using the structured fields below. The existing publication-readiness rule still requires a verified physical connection status for the primary option.
 7. Optional: add `placeId` (Google place_id), `address`, `lat`, `lng` and `phoneNumber` to the `hotel` block. With a `placeId`, the importer updates a hotel that is already in Supabase with that place_id (for example a hidden row from the old spreadsheet) instead of creating a duplicate.
 8. Photos are optional for drafts. A hotel needs at least one `hotel_photo` or `room_photo` before it can be published.
 
@@ -123,3 +123,24 @@ unknown; the importer never blanks a level already set in Supabase.
 ```
 
 Write them in your own words from the hotel's family page (don't copy its text). Leave the field out to keep what's already in Supabase; the section is hidden when the list is empty.
+
+## Sleeping layouts and review
+
+Open `scripts/room-layout-editor.html` locally to edit room classifications in an existing hotel JSON and download a revised copy. It preserves other fields, including capacity, and never writes to Supabase. Review the JSON diff before replacing the source file. The existing importer validates and persists the same optional fields:
+
+- `enclosedBedrooms`: verified enclosed sleeping bedrooms across this exact setup. `null`/omitted = unknown; `0` = verified open plan.
+- `additionalSleepingSpaces`: additional physically separate areas with sleeping places, excluding the enclosed bedrooms (for example a living-room sofa bed). A living area without a bed does not count.
+- `connectionGuarantee`: `guaranteed`, `request_only`, or `unknown`. This is independent of `connectingStatus`, which describes the physical connection.
+- `sleepingArrangement`: optional concise factual visitor-facing description.
+
+Do not classify from room names alone. Existing `not_connecting`/`single_unit` values do not prove bedroom counts. Connecting setups need verified sleeping-space counts and a guaranteed interior connection to qualify for Separate bedroom(s). Request-only setups remain visible and explicitly labeled, but do not qualify for that filter. Adjoining rooms never qualify. The sleeping-layout labels are derived from these fields. For a suite with more than three bedrooms, the description retains the exact count.
+
+Apply `supabase/migrations/20261111130000_room_sleeping_layout.sql` through the approved migration process before importing these new fields. No migration or import is run automatically. Existing JSON without these fields preserves previously classified values; explicit null resets an unknown count. The Science Family Suite correction preserves occupancy five and the existing age restrictions.
+
+Read-only review queue (all currently published options with missing layout facts):
+
+```sh
+node --env-file=.env scripts/review-room-layouts.mjs /private/tmp/room-layout-review.json
+```
+
+The review script works before or after migration. After migration, `supabase/verification/20261111130000_room_layout_review.sql` provides an equivalent database review. Reconfirm occupancy and age restrictions from the exact bookable category before changing capacity. Filters match occupancy and layout on the same option, and listing summaries display that matching option.

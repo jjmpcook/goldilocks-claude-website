@@ -1,0 +1,21 @@
+{
+  "note": "Science Family Suite layout supplied by the user; capacity and age restrictions checked against existing published Supabase record on 2026-11-11. No occupancy change.",
+  "roomOptions": [
+    {
+      "slug": "science-family-suite",
+      "roomType": "The Science Family Suite",
+      "maxOccupancy": 5,
+      "beds": "Adult bedroom with the Ampersand velvet headboard; children’s bedroom with a rocket-style bunk bed",
+      "bathrooms": 1,
+      "connectingStatus": "not_connecting",
+      "fifthBedDetails": "The hotel books this suite for 2 adults and 3 children aged 12 and under",
+      "description": "A two-bedroom family suite inspired by the neighbouring Science Museum. The children’s bedroom has a rocket-style bunk bed and celestial details; the adjoining adult bedroom has the signature Ampersand velvet headboard. A kitchenette with a microwave for warming bottles and snacks, and an en suite bathroom with a shower and bath combination. Sleeps up to 2 adults and 3 children aged 12 and under.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-11-07",
+      "enclosedBedrooms": 2,
+      "additionalSleepingSpaces": 0,
+      "connectionGuarantee": "unknown",
+      "sleepingArrangement": "Separate adult and children's bedrooms within one suite."
+    }
+  ]
+}

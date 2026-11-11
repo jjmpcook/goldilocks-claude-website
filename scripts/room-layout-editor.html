@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Goldilocks room layout editor</title>
+  <style>
+    :root {
+      color: #493226;
+      background: #faf5e9;
+      font:
+        16px/1.6 system-ui,
+        sans-serif;
+    }
+    body {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1,
+    h2 {
+      font-family: Georgia, serif;
+      line-height: 1.2;
+    }
+    fieldset {
+      margin: 24px 0;
+      padding: 24px;
+      border: 1px solid #49322666;
+    }
+    label {
+      display: grid;
+      gap: 6px;
+      margin: 16px 0;
+    }
+    input,
+    select,
+    textarea,
+    button {
+      box-sizing: border-box;
+      max-width: 100%;
+      font: inherit;
+      padding: 10px;
+      color: inherit;
+      background: #fffcf7;
+      border: 1px solid #49322666;
+    }
+    button {
+      cursor: pointer;
+      background: #f2ded9;
+    }
+    input[type="number"] {
+      width: 130px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+      gap: 0 24px;
+    }
+    small {
+      display: block;
+    }
+  </style>
+  <h1>Room sleeping layouts</h1>
+  <p>
+    Open a hotel import JSON to edit its room classifications. Download the updated file and review
+    the diff before replacing the original. This tool never connects to Supabase.
+  </p>
+  <label>Hotel import JSON <input id="file" type="file" accept=".json,application/json" /></label>
+  <p>
+    Count only verified enclosed bedrooms and physically separate spaces with sleeping places. Blank
+    counts mean unknown; zero means a verified absence. Never infer a layout from a room name.
+    Occupancy and existing hotel details are preserved.
+  </p>
+  <form id="editor" hidden>
+    <h2 id="hotel"></h2>
+    <div id="rooms"></div>
+    <button type="submit">Download updated hotel JSON</button>
+  </form>
+  <p id="status" role="status"></p>
+  <script type="module">
+    const file = document.querySelector("#file");
+    const form = document.querySelector("#editor");
+    const rooms = document.querySelector("#rooms");
+    const status = document.querySelector("#status");
+    let data, filename;
+    file.addEventListener("change", async () => {
+      form.hidden = true;
+      rooms.replaceChildren();
+      status.textContent = "";
+      try {
+        data = JSON.parse(await file.files[0].text());
+        filename = file.files[0].name;
+        if (!data.hotel || !Array.isArray(data.roomOptions))
+          throw new Error("Choose a hotel import JSON with roomOptions.");
+        document.querySelector("#hotel").textContent = data.hotel.name;
+        data.roomOptions.forEach((room, index) => {
+          const fieldset = document.createElement("fieldset");
+          const legend = document.createElement("legend");
+          legend.textContent = room.roomType;
+          fieldset.append(legend);
+          const details = document.createElement("p");
+          details.textContent = `Existing occupancy: ${room.maxOccupancy}. Beds: ${room.beds}`;
+          fieldset.append(details);
+          const grid = document.createElement("div");
+          grid.className = "grid";
+          fieldset.append(grid);
+          const fields = [
+            ["enclosedBedrooms", "Enclosed bedrooms", "number"],
+            ["additionalSleepingSpaces", "Additional separate sleeping spaces", "number"],
+            [
+              "connectingStatus",
+              "Physical connection",
+              ["unknown", "not_connecting", "single_unit", "connecting", "adjoining"],
+            ],
+            [
+              "connectionGuarantee",
+              "Connection booking guarantee",
+              ["unknown", "guaranteed", "request_only"],
+            ],
+            ["sleepingArrangement", "Sleeping arrangement description (optional)", "textarea"],
+          ];
+          fields.forEach(([key, title, type]) => {
+            const label = document.createElement("label");
+            label.textContent = title;
+            const control = document.createElement(
+              Array.isArray(type) ? "select" : type === "textarea" ? "textarea" : "input",
+            );
+            control.name = `${index}.${key}`;
+            if (Array.isArray(type))
+              type.forEach((value) => {
+                const option = document.createElement("option");
+                option.value = value;
+                option.textContent = {
+                  unknown: "Not verified",
+                  not_connecting: "One room or suite",
+                  single_unit: "Single suite / apartment / villa",
+                  connecting: "Interior connecting door",
+                  adjoining: "Hallway entrances; no interior door",
+                  guaranteed: "Guaranteed connection",
+                  request_only: "Request only; not guaranteed",
+                }[value];
+                control.append(option);
+              });
+            else if (type === "number") {
+              control.type = "number";
+              control.min = "0";
+              control.max = "50";
+              control.step = "1";
+            }
+            control.value = room[key] ?? (Array.isArray(type) ? "unknown" : "");
+            control.dataset.originalValue = control.value;
+            label.append(control);
+            grid.append(label);
+          });
+          const note = document.createElement("small");
+          note.textContent =
+            "Only guaranteed internal connections with verified separate sleeping spaces qualify. Adjoining rooms and unknown layouts are excluded.";
+          fieldset.append(note);
+          rooms.append(fieldset);
+        });
+        form.hidden = false;
+      } catch (error) {
+        status.textContent = error.message;
+      }
+    });
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      // Read the form at submission, including the currently focused input.
+      // Untouched omitted fields preserve any classification already in Supabase.
+      for (const control of form.querySelectorAll("input[name], select[name], textarea[name]")) {
+        const [index, key] = control.name.split(".");
+        const room = data.roomOptions[Number(index)];
+        if (control.value === control.dataset.originalValue && !Object.hasOwn(room, key)) continue;
+        room[key] =
+          control.type === "number"
+            ? control.value === ""
+              ? null
+              : Number(control.value)
+            : control.value.trim() || null;
+      }
+      const url = URL.createObjectURL(
+        new Blob([JSON.stringify(data, null, 2) + "\n"], { type: "application/json" }),
+      );
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = filename;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      status.textContent =
+        "Downloaded updated JSON. Review its diff and validate with the existing importer before any database changes.";
+    });
+  </script>
+</html>

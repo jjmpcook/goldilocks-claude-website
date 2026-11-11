@@ -1,0 +1,66 @@
+import { useId } from "react";
+import { LayoutExplainer } from "./LayoutExplainer";
+import type { RoomFilters as Filters } from "@/data/room-layout";
+
+export function RoomFilters({
+  value,
+  onChange,
+  count,
+}: {
+  value: Filters;
+  onChange: (value: Filters) => void;
+  count: number;
+}) {
+  const id = useId();
+  return (
+    <div className="my-8 border-y border-chocolate/20 py-5">
+      <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+        <label className="gl-body-sm flex items-center gap-3" htmlFor={id}>
+          Guests
+          <input
+            id={id}
+            type="number"
+            min="1"
+            max="100"
+            step="1"
+            value={value.occupancy}
+            onChange={(event) =>
+              onChange({
+                ...value,
+                occupancy: Math.min(100, Math.max(1, Math.floor(Number(event.target.value) || 1))),
+              })
+            }
+            className="min-h-11 w-20 border border-chocolate/30 bg-cream px-3 text-chocolate"
+          />
+        </label>
+        <div className="flex items-center">
+          <label className="gl-body-sm flex min-h-11 cursor-pointer items-center gap-3">
+            <input
+              type="checkbox"
+              checked={value.separateBedrooms}
+              onChange={(event) => onChange({ ...value, separateBedrooms: event.target.checked })}
+              className="h-5 w-5 accent-chocolate"
+            />
+            Separate bedroom(s)
+          </label>
+          <LayoutExplainer />
+        </div>
+        <button
+          type="button"
+          onClick={() => onChange({ occupancy: 5, separateBedrooms: false })}
+          className="gl-caption min-h-11 underline underline-offset-4"
+        >
+          Reset filters
+        </button>
+      </div>
+      <p role="status" className="gl-body-sm mt-3 text-muted-foreground">
+        {count} {count === 1 ? "hotel matches" : "hotels match"} your room requirements.
+      </p>
+      {!count && (
+        <p className="gl-body-sm mt-2 text-chocolate">
+          No verified room options match. Try fewer guests or clear Separate bedroom(s).
+        </p>
+      )}
+    </div>
+  );
+}
