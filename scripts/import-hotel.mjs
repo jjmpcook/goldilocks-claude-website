@@ -16,6 +16,13 @@ const verifiedDate = z
   .nullable()
   .optional();
 
+// Only send size_sq_ft when the listing gives a size, so imports keep working
+// on a database that has not had the room-size migration yet.
+function roomSizeColumn(room) {
+  const sqFt = room.sizeSqFt ?? (room.sizeSqM ? Math.round(room.sizeSqM * 10.7639) : null);
+  return sqFt ? { size_sq_ft: sqFt } : {};
+}
+
 const importSchema = z.object({
   hotel: z.object({
     destinationSlug: z.string().regex(SLUG_PATTERN),
@@ -49,6 +56,10 @@ const importSchema = z.object({
         maxOccupancy: z.number().int().positive(),
         beds: z.string().trim().min(1),
         bathrooms: z.number().positive().nullable().optional(),
+        // Room size. Give sizeSqFt, or sizeSqM and it is converted to square feet.
+        // For connecting rooms or apartments, use the total for the whole setup.
+        sizeSqFt: z.number().int().positive().nullable().optional(),
+        sizeSqM: z.number().positive().nullable().optional(),
         connectingStatus: z.enum([
           "not_connecting",
           "connecting",
@@ -330,6 +341,7 @@ async function importHotel(configPath, data, options) {
     max_occupancy: room.maxOccupancy,
     beds: room.beds,
     bathrooms: room.bathrooms ?? null,
+    ...roomSizeColumn(room),
     connecting_status: room.connectingStatus,
     fifth_bed_details: room.fifthBedDetails,
     description: room.description ?? null,
@@ -380,6 +392,37 @@ async function importHotel(configPath, data, options) {
   process.stdout.write(
     `Imported ${data.hotel.name}: ${savedRooms.length} room option(s), ${mediaRows.length} media record(s), hotel status ${savedHotel.status}.\n`,
   );
+
+  // The website shows photos from the public bucket. Copy this hotel's
+  // published photos there now (resized, one-year cache header). Drafts are not
+  // copied; they stay private until the hotel is published.
+  const PUBLIC_BUCKET = "hotel-photos";
+  try {
+    // Loaded here so a dry run does not need the image library (sharp).
+    const { syncPublicPhotos } = await import("./lib/public-photos.mjs");
+    const localOriginals = new Map(
+      data.media
+        .filter((media) => media.file)
+        .map((media) => [media.storagePath, resolveMediaFile(configPath, media.file)]),
+    );
+    const result = await syncPublicPhotos(supabase, {
+      commit: true,
+      onlyPaths: storagePaths,
+      localOriginals,
+    });
+    if (result.failed) throw new Error(`${result.failed} photo(s) could not be copied`);
+    process.stdout.write(
+      result.copied
+        ? `Copied ${result.copied} published photo(s) to ${PUBLIC_BUCKET}.\n`
+        : `No published photos to copy to ${PUBLIC_BUCKET} (drafts stay private).\n`,
+    );
+  } catch (error) {
+    process.stderr.write(
+      `The import was saved, but copying photos to ${PUBLIC_BUCKET} failed: ${describeError(error)}\n` +
+        "Run `npm run photos:sync -- --commit` to finish.\n",
+    );
+    process.exitCode = 1;
+  }
 }
 
 // Supabase returns plain error objects (not Error instances); print their fields

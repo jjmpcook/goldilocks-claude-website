@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import waterfrontFloorPlanImage from "@/assets/floorplan-waterfront.png";
 import waterfrontKidsImage from "@/assets/room-two-queens.jpg";
+import { ListingImage } from "@/components/hotels/ListingImage";
 import { PhotoCarousel } from "@/components/hotels/PhotoCarousel";
 import { PriceLevel } from "@/components/hotels/PriceLevel";
 import { ResearchBasis } from "@/components/hotels/ResearchBasis";
@@ -131,6 +132,12 @@ const blockClasses: Record<string, string> = {
   "bg-blush": "bg-blush",
   "bg-cream": "bg-cream",
 };
+
+/** "870 sq ft / 81 m²" */
+function formatRoomSize(sqFt: number): string {
+  const sqM = Math.round(sqFt / 10.7639);
+  return `${sqFt.toLocaleString("en-US")} sq ft / ${sqM.toLocaleString("en-US")} m²`;
+}
 
 function formatReviewedDate(value: string | null) {
   if (!value) return null;
@@ -300,11 +307,12 @@ function HotelPage() {
               <div className="mt-10 grid gap-8">
                 {unassignedFloorPlans.map((item) => (
                   <figure key={item.id}>
-                    <img
-                      src={item.url}
+                    <ListingImage
+                      sources={[item.url]}
                       alt={item.altText}
                       loading="lazy"
-                      decoding="async"
+                      width={item.width ?? undefined}
+                      height={item.height ?? undefined}
                       className="gl-floor-plan max-h-[48rem] w-full object-contain"
                     />
                     {item.caption && (
@@ -405,6 +413,12 @@ function HotelPage() {
                             <dd className="mt-2 text-chocolate">{room.bathrooms}</dd>
                           </div>
                         )}
+                        {room.sizeSqFt !== null && (
+                          <div>
+                            <dt className="eyebrow text-muted-foreground">Size</dt>
+                            <dd className="mt-2 text-chocolate">{formatRoomSize(room.sizeSqFt)}</dd>
+                          </div>
+                        )}
                         {hasRealValue(room.connectingStatus) &&
                           !/not_confirmed|unknown|tbd/i.test(room.connectingStatus) && (
                             <div>
@@ -434,11 +448,12 @@ function HotelPage() {
                           <div className="mt-4 grid gap-6">
                             {floorPlansForRoom.map((plan) => (
                               <figure key={plan.id}>
-                                <img
-                                  src={plan.url}
+                                <ListingImage
+                                  sources={[plan.url]}
                                   alt={plan.altText}
                                   loading="lazy"
-                                  decoding="async"
+                                  width={plan.width ?? undefined}
+                                  height={plan.height ?? undefined}
                                   className="gl-floor-plan max-h-[40rem] w-full object-contain"
                                 />
                                 {plan.caption && (

@@ -445,6 +445,7 @@ export type Database = {
           last_verified_at: string | null;
           max_occupancy: number;
           room_type: string;
+          size_sq_ft: number | null;
           slug: string;
           sort_order: number;
           status: string;
@@ -462,6 +463,7 @@ export type Database = {
           last_verified_at?: string | null;
           max_occupancy: number;
           room_type: string;
+          size_sq_ft?: number | null;
           slug: string;
           sort_order?: number;
           status?: string;
@@ -479,6 +481,7 @@ export type Database = {
           last_verified_at?: string | null;
           max_occupancy?: number;
           room_type?: string;
+          size_sq_ft?: number | null;
           slug?: string;
           sort_order?: number;
           status?: string;

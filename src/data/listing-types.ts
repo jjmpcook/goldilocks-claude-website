@@ -22,6 +22,8 @@ export type RoomOption = {
   maxOccupancy: number;
   beds: string;
   bathrooms: number | null;
+  /** Total size of the room or setup in square feet (null when unknown). */
+  sizeSqFt: number | null;
   connectingStatus: string;
   fifthBedDetails: string;
   description: string | null;
@@ -33,6 +35,11 @@ export type HotelMedia = {
   roomOptionId: string | null;
   kind: "hotel_photo" | "room_photo" | "floor_plan";
   url: string;
+  /** 320px square thumbnail for photos (not floor plans). The file may be missing; fall back to `url`. */
+  thumbUrl?: string | null;
+  /** Pixel size of the image at `url`, when known. */
+  width?: number | null;
+  height?: number | null;
   altText: string;
   caption: string | null;
   /** Photo credit, e.g. "Photo courtesy of Pavillon de la Reine". Show small, apart from the caption. */
@@ -52,6 +59,8 @@ export type Hotel = {
   roomType: string;
   fitNote: string;
   imageUrl: string | null;
+  /** 320px square thumbnail of `imageUrl` for list rows. The file may be missing; fall back to `imageUrl`. */
+  thumbUrl?: string | null;
   /** 1–5, shown as $–$$$$$. Per night for the family setup, refundable rate before tax (USD): $ under 1,000, $$ 1,000–2,000, $$$ 2,000–3,500, $$$$ 3,500–6,000, $$$$$ 6,000+. */
   priceLevel: number | null;
   /** Short family-friendly feature highlights (kids' club, cots, babysitting...). */

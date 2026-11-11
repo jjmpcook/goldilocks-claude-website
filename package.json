@@ -18,7 +18,8 @@
     "supabase:types": "node scripts/generate-supabase-types.mjs",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "photos:attach": "node scripts/attach-wave-photos.mjs"
+    "photos:attach": "node scripts/attach-wave-photos.mjs",
+    "photos:sync": "node --env-file=.env scripts/sync-hotel-photos.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
@@ -93,6 +94,7 @@
     "lightningcss": "^1.33.0",
     "nitro": "3.0.260603-beta",
     "prettier": "^3.7.3",
+    "sharp": "^0.34.4",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.56.1",
     "vite": "^8.2.0",

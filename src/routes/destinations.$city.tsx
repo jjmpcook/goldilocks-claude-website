@@ -139,6 +139,7 @@ function DestinationPage() {
                 alt={`Illustrated poster of ${destination.name}`}
                 width={1023}
                 height={1537}
+                decoding="async"
                 className="gl-city-poster max-h-[65vh] w-auto max-w-full object-contain md:max-h-[calc(100vh-11rem)]"
               />
             </div>
@@ -194,6 +195,7 @@ function DestinationPage() {
                     alt={`Hand-drawn sketch of a ${destination.name} hotel facade`}
                     width={640}
                     height={640}
+                    decoding="async"
                     className="gl-city-poster h-full w-full object-contain"
                   />
                 ) : (
@@ -216,6 +218,7 @@ function DestinationPage() {
                   alt={`A view over ${destination.name}`}
                   width={1280}
                   height={960}
+                  decoding="async"
                   className="gl-photo absolute inset-0 h-full w-full object-cover"
                 />
               ) : (

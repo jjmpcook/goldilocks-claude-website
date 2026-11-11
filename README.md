@@ -30,8 +30,11 @@ npm run supabase:types
 ```
 
 Public reads use the publishable key and are limited by RLS to rows whose status is
-`published`. The Storage bucket is private; the server creates short-lived URLs only
-for published media. Keep `SUPABASE_SERVICE_ROLE_KEY` server-side and use it only for
+`published`. The `listing-media` Storage bucket is private and holds the originals,
+including drafts. Published photos are copied, resized, into the public `hotel-photos`
+bucket by `npm run photos:sync` (and by each hotel import), and the site links to those
+stable public URLs so they can be cached. See "Public photo copies" in
+`imports/hotels/README.md`. Keep `SUPABASE_SERVICE_ROLE_KEY` server-side and use it only for
 the one-time media upload or other trusted administrative scripts. Ongoing editing can
 be done in the Supabase Dashboard without a custom CMS.
 

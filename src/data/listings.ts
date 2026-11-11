@@ -8,6 +8,7 @@ import type {
   ListingsPayload,
   RoomOption,
 } from "@/data/listing-types";
+import mediaDimensions from "@/data/media-dimensions.json";
 import { supabase } from "@/integrations/supabase/client";
 import type { Tables } from "@/integrations/supabase/types";
 
@@ -16,10 +17,28 @@ type HotelRow = Tables<"hotels">;
 type RoomOptionRow = Tables<"room_options">;
 type HotelMediaRow = Tables<"hotel_media">;
 
-const MEDIA_BUCKET = "listing-media";
-// Public editorial images are embedded in prerendered HTML. Keep their signed
-// URLs valid across long-lived static deployments instead of expiring hourly.
-const SIGNED_URL_TTL_SECONDS = 60 * 60 * 24 * 365 * 10;
+// Published photos are served from the public "hotel-photos" bucket so their
+// URLs never change and browsers and the CDN can cache them for a year. The
+// originals (and drafts) stay in the private "listing-media" bucket;
+// scripts/sync-hotel-photos.mjs makes the resized public copies at the same paths.
+const PUBLIC_MEDIA_BUCKET = "hotel-photos";
+
+// Pixel sizes of the public copies, written by the sync script, so <img> tags
+// can reserve their space. A photo that is not listed yet just has no size.
+const dimensionsByPath = mediaDimensions as Record<string, number[] | undefined>;
+
+function publicMediaUrl(path: string) {
+  return supabase.storage.from(PUBLIC_MEDIA_BUCKET).getPublicUrl(path).data.publicUrl;
+}
+
+function optionalPublicMediaUrl(path: string | null) {
+  return path ? publicMediaUrl(path) : null;
+}
+
+/** Keep in step with thumbPath() in scripts/lib/public-photos.mjs. */
+function thumbPath(path: string) {
+  return `${path.replace(/\.[^./]+$/, "")}.thumb.jpg`;
+}
 
 // Destination posters live in public/images/destinations/<slug>.jpg (1024x1536) so
 // they are always uploaded with the site. Don't import them from src/assets here:
@@ -64,33 +83,6 @@ function hotelSummary(value: string | null) {
   return publicCopy(value);
 }
 
-function destinationStoragePaths(row: DestinationRow) {
-  return [
-    row.artwork_path,
-    row.home_artwork_path,
-    row.icon_artwork_path,
-    row.poster_artwork_path,
-  ].filter((path): path is string => Boolean(path));
-}
-
-async function signStoragePaths(paths: string[]) {
-  const uniquePaths = [...new Set(paths)];
-  if (!uniquePaths.length) return new Map<string, string>();
-
-  const { data, error } = await supabase.storage
-    .from(MEDIA_BUCKET)
-    .createSignedUrls(uniquePaths, SIGNED_URL_TTL_SECONDS);
-
-  if (error) throw error;
-
-  return new Map(
-    uniquePaths.flatMap((path, index) => {
-      const signedUrl = data[index]?.signedUrl;
-      return signedUrl ? [[path, signedUrl] as const] : [];
-    }),
-  );
-}
-
 function mapRoomOption(row: RoomOptionRow): RoomOption {
   return {
     id: row.id,
@@ -99,6 +91,7 @@ function mapRoomOption(row: RoomOptionRow): RoomOption {
     maxOccupancy: row.max_occupancy,
     beds: row.beds,
     bathrooms: row.bathrooms,
+    sizeSqFt: row.size_sq_ft ?? null,
     connectingStatus: row.connecting_status,
     fifthBedDetails: fifthBedCopy(row.fifth_bed_details),
     description: row.description ? publicCopy(row.description) : null,
@@ -106,17 +99,25 @@ function mapRoomOption(row: RoomOptionRow): RoomOption {
   };
 }
 
-function mapMedia(row: HotelMediaRow, signedUrls: Map<string, string>): HotelMedia | null {
-  const url = signedUrls.get(row.storage_path);
-  if (!url || !["hotel_photo", "room_photo", "floor_plan"].includes(row.media_kind)) {
+function mapMedia(row: HotelMediaRow): HotelMedia | null {
+  // Only images are copied to the public bucket; a PDF has nothing to show here.
+  if (
+    !/\.(jpe?g|png|webp)$/i.test(row.storage_path) ||
+    !["hotel_photo", "room_photo", "floor_plan"].includes(row.media_kind)
+  ) {
     return null;
   }
+
+  const size = dimensionsByPath[row.storage_path];
 
   return {
     id: row.id,
     roomOptionId: row.room_option_id,
     kind: row.media_kind as HotelMedia["kind"],
-    url,
+    url: publicMediaUrl(row.storage_path),
+    thumbUrl: row.media_kind === "floor_plan" ? null : publicMediaUrl(thumbPath(row.storage_path)),
+    width: size?.[0] ?? null,
+    height: size?.[1] ?? null,
     altText: publicCopy(row.alt_text),
     caption: row.caption ? publicCopy(row.caption) : null,
     credit: row.credit ? publicCopy(row.credit) : null,
@@ -141,11 +142,10 @@ function mapHotel(
   destination: DestinationRow,
   roomRows: RoomOptionRow[],
   mediaRows: HotelMediaRow[],
-  signedUrls: Map<string, string>,
 ): Hotel {
   const roomOptions = roomRows.map(mapRoomOption);
   const media = mediaRows
-    .map((item) => mapMedia(item, signedUrls))
+    .map((item) => mapMedia(item))
     .filter((item): item is HotelMedia => item !== null);
   const primaryRoom = roomOptions[0];
   const primaryImage =
@@ -167,6 +167,7 @@ function mapHotel(
     roomType: primaryRoom?.roomType ?? "Family-room details coming soon",
     fitNote: fitNote(primaryRoom),
     imageUrl: primaryImage?.url ?? null,
+    thumbUrl: primaryImage?.thumbUrl ?? null,
     priceLevel:
       row.price_level && row.price_level >= 1 && row.price_level <= 5 ? row.price_level : null,
     familyHighlights: (row.family_highlights ?? [])
@@ -234,10 +235,6 @@ async function loadPublishedListings(includeUnready = false): Promise<ListingsPa
       publishedHotelIds.has(row.hotel_id) &&
       (!row.room_option_id || roomIds.has(row.room_option_id)),
   );
-  const signedUrls = await signStoragePaths([
-    ...destinationResult.data.flatMap(destinationStoragePaths),
-    ...mediaRows.map((row) => row.storage_path),
-  ]);
   const destinationById = new Map(destinationResult.data.map((row) => [row.destination_id, row]));
   const roomsByHotel = groupByHotel(roomRows);
   const mediaByHotel = groupByHotel(mediaRows);
@@ -245,13 +242,7 @@ async function loadPublishedListings(includeUnready = false): Promise<ListingsPa
     const destination = destinationById.get(row.destination_id);
     if (!destination) return [];
     return [
-      mapHotel(
-        row,
-        destination,
-        roomsByHotel.get(row.id) ?? [],
-        mediaByHotel.get(row.id) ?? [],
-        signedUrls,
-      ),
+      mapHotel(row, destination, roomsByHotel.get(row.id) ?? [], mediaByHotel.get(row.id) ?? []),
     ];
   });
   const hotels = includeUnready ? candidateHotels : candidateHotels.filter(isPublishableHotel);
@@ -272,12 +263,10 @@ async function loadPublishedListings(includeUnready = false): Promise<ListingsPa
     country: row.country ?? "",
     note: row.description ? publicCopy(row.description) : `The family-room edit for ${row.name}.`,
     windowNote: publicCopy(row.window_note),
-    image: row.artwork_path ? (signedUrls.get(row.artwork_path) ?? null) : null,
-    homeImage: row.home_artwork_path ? (signedUrls.get(row.home_artwork_path) ?? null) : null,
-    icon: row.icon_artwork_path ? (signedUrls.get(row.icon_artwork_path) ?? null) : null,
-    posterImage:
-      posterArtworkBySlug[row.slug] ??
-      (row.poster_artwork_path ? (signedUrls.get(row.poster_artwork_path) ?? null) : null),
+    image: optionalPublicMediaUrl(row.artwork_path),
+    homeImage: optionalPublicMediaUrl(row.home_artwork_path),
+    icon: optionalPublicMediaUrl(row.icon_artwork_path),
+    posterImage: posterArtworkBySlug[row.slug] ?? optionalPublicMediaUrl(row.poster_artwork_path),
     block: row.theme_class,
     homeBlock: row.home_theme_class,
     hotels: hotelCountByDestination.get(row.destination_id) ?? 0,

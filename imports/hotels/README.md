@@ -71,6 +71,20 @@ Photos: drop images into `imports/hotels/<wave>/media/<hotel-slug>/` named `hote
 
 Run `supabase/migrations/20261010120000_room_single_unit_and_place_id.sql` in the Supabase SQL Editor once before the first wave import.
 
+## Public photo copies
+
+The website shows photos from the public `hotel-photos` bucket, not from the private `listing-media` bucket the importer uploads to. Published photos are copied across automatically at the end of each import (resized to 1600px, floor plans to 2000px, with a one-year cache header and a 320px thumbnail). Drafts are never copied.
+
+If you publish, unpublish or remove something in the Supabase dashboard instead of through the importer, run the sync yourself:
+
+```sh
+npm run photos:sync                      # dry run: lists what would be copied and the sizes
+npm run photos:sync -- --commit          # copy anything missing
+npm run photos:sync -- --commit --prune  # also remove public copies that are no longer published
+```
+
+The sync updates `src/data/media-dimensions.json` (image sizes the site uses to reserve space). Commit that file with the next site deploy.
+
 ## Photo captions and credits
 
 Each media entry has two text fields:

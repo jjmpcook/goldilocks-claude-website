@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { motion, useReducedMotion } from "motion/react";
 
+import { ListingImage } from "@/components/hotels/ListingImage";
 import type { Hotel } from "@/data/listing-types";
 
 export function Pullback({ hotel }: { hotel: Hotel | null }) {
@@ -26,10 +27,12 @@ export function Pullback({ hotel }: { hotel: Hotel | null }) {
           >
             {gallery.map((item, index) => (
               <figure key={item.id} className={index === 0 ? "md:row-span-2" : undefined}>
-                <img
-                  src={item.url}
+                <ListingImage
+                  sources={[item.url]}
                   alt={item.altText}
                   loading="lazy"
+                  width={item.width ?? undefined}
+                  height={item.height ?? undefined}
                   className={`w-full ${item.kind === "floor_plan" ? "gl-floor-plan object-contain" : "gl-photo object-cover"}`}
                 />
                 {item.caption && (

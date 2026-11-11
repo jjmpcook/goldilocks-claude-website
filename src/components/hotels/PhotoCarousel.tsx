@@ -8,6 +8,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
+import { ListingImage } from "@/components/hotels/ListingImage";
 import type { HotelMedia } from "@/data/listing-types";
 import { cn } from "@/lib/utils";
 
@@ -70,11 +71,12 @@ export function PhotoCarousel({
           className="relative min-h-0 w-full flex-1 overflow-hidden"
           style={{ aspectRatio: aspect }}
         >
-          <img
-            src={photo.url}
+          <ListingImage
+            sources={[photo.url]}
             alt={photo.altText}
             loading={priority ? "eager" : "lazy"}
-            decoding="async"
+            width={photo.width ?? undefined}
+            height={photo.height ?? undefined}
             className={cn(
               "h-full w-full",
               photo.kind === "floor_plan"
@@ -108,11 +110,12 @@ export function PhotoCarousel({
               aria-label={`Photo ${index + 1} of ${photos.length}`}
             >
               <figure className="relative h-full w-full">
-                <img
-                  src={photo.url}
+                <ListingImage
+                  sources={[photo.url]}
                   alt={photo.altText}
                   loading={priority && index === 0 ? "eager" : "lazy"}
-                  decoding="async"
+                  width={photo.width ?? undefined}
+                  height={photo.height ?? undefined}
                   className={cn(
                     "h-full w-full",
                     photo.kind === "floor_plan"
