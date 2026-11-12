@@ -66,11 +66,8 @@ function BookingPortalPage() {
                   className="primary-cta"
                   onClick={() => trackConversion("portal_register_clicked")}
                 >
-                  Search hotels in the Client Portal
+                  Register to Access
                 </a>
-                <div className="mt-3 font-serif text-[15px] leading-relaxed text-muted-foreground">
-                  Just your name and email or phone.
-                </div>
               </div>
 
               <a
