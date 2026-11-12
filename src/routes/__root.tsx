@@ -9,6 +9,7 @@ import {
 } from "@tanstack/react-router";
 import { type ReactNode } from "react";
 
+import { AnalyticsPreferences } from "@/components/AnalyticsPreferences";
 import { BRAND_FONT_STYLESHEET } from "@/lib/fonts";
 import {
   BRAND_LOGO_URL,
@@ -131,6 +132,7 @@ function RootShell({ children }: { children: ReactNode }) {
       </head>
       <body>
         {children}
+        <AnalyticsPreferences />
         <Scripts />
       </body>
     </html>

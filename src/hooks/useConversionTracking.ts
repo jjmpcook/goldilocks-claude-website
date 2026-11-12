@@ -2,6 +2,7 @@ import { useServerFn } from "@tanstack/react-start";
 import { useCallback } from "react";
 
 import { recordConversionEvent, type ConversionEventName } from "@/data/conversion-events";
+import { shouldTrackAnalytics } from "@/lib/analytics-client";
 
 type ConversionContext = {
   hotelSlug?: string | null;
@@ -13,7 +14,7 @@ export function useConversionTracking() {
 
   return useCallback(
     (eventName: ConversionEventName, context: ConversionContext = {}) => {
-      if (typeof window === "undefined") return;
+      if (!shouldTrackAnalytics(import.meta.env.PROD)) return;
 
       void recordEvent({
         data: {

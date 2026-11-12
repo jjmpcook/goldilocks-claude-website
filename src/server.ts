@@ -2,6 +2,7 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { allowsAnalyticsRequest, allowsWebAnalyticsCountry } from "./lib/analytics-policy";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -72,6 +73,20 @@ export default {
     try {
       const redirect = canonicalRedirect(request);
       if (redirect) return redirect;
+
+      if (new URL(request.url).pathname === "/api/analytics-config") {
+        const country = (request as Request & { cf?: { country?: string } }).cf?.country;
+        const token = import.meta.env["VITE_CLOUDFLARE_WEB_ANALYTICS_TOKEN"];
+        return Response.json(
+          import.meta.env.PROD &&
+            token &&
+            allowsAnalyticsRequest(request) &&
+            allowsWebAnalyticsCountry(country)
+            ? { token }
+            : {},
+          { headers: { "cache-control": "private, no-store" } },
+        );
+      }
 
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);

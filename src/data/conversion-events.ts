@@ -1,5 +1,8 @@
 import { createServerFn } from "@tanstack/react-start";
+import { getRequest } from "@tanstack/react-start/server";
 import { z } from "zod";
+
+import { allowsAnalyticsRequest } from "@/lib/analytics-policy";
 
 export const conversionEventNames = [
   "portal_page_viewed",
@@ -21,6 +24,9 @@ export type ConversionEventName = (typeof conversionEventNames)[number];
 export const recordConversionEvent = createServerFn({ method: "POST" })
   .validator(conversionEventSchema)
   .handler(async ({ data }) => {
+    if (!import.meta.env.PROD || !allowsAnalyticsRequest(getRequest())) {
+      return { ok: false as const };
+    }
     const supabaseUrl = process.env["SUPABASE_URL"] ?? process.env["VITE_SUPABASE_URL"];
     const serviceRoleKey = process.env["SUPABASE_SERVICE_ROLE_KEY"];
 

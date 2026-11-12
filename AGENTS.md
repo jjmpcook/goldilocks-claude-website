@@ -27,3 +27,9 @@ Cloudflare Workers via Nitro's `cloudflare-module` preset.
 - **`src/server.ts`** wraps the SSR entry to recover errors h3 swallows into a
   generic 500. `src/lib/error-capture.ts` is what makes that work — it patches
   `console.error` to stash the last real Error. Both are ours, not framework code.
+
+## Analytics during testing
+
+- Before any live-site browser testing, open `https://goldilockslist.com/?analytics=off` in that browser/profile and confirm the exclusion notice. Do this even when using automation.
+- Use local or preview hosts for development; never re-enable tracking during automated QA.
+- Preserve manual Cloudflare Web Analytics setup. See `docs/analytics.md` for the exclusion policy.
