@@ -7,7 +7,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { groupHotelsByArea } from "@/data/city-areas";
 import { getPublishedListings } from "@/data/listings";
 import { HOME_SOCIAL_IMAGE, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
 
@@ -75,7 +74,6 @@ function BookPage() {
   const { destinations, hotels: allHotels } = Route.useLoaderData();
   const [filters, setFilters] = useState(defaultRoomFilters);
   const hotels = filterHotels(allHotels, filters);
-  const filtering = filters.separateBedrooms || filters.occupancy !== 5;
 
   return (
     <div className="wes bg-cream">
@@ -87,9 +85,8 @@ function BookPage() {
             <p className="eyebrow text-muted-foreground">Premium hotels for families of 5+</p>
             <h1 className="poster mx-auto mt-6 max-w-4xl text-ember">Find the room that fits</h1>
             <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground">
-              Choose a destination to explore its researched hotel list. Each city page focuses on
-              the room category, sleeping arrangement, connection details, and current research
-              status.
+              Choose your guest count to see hotels with a room that sleeps that many or more. Each
+              listing shows the matching room category and sleeping arrangement.
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-5">
               <Link
@@ -109,7 +106,6 @@ function BookPage() {
           {destinations.map((destination) => {
             const cityHotels = hotels.filter((h) => h.city === destination.slug);
             if (cityHotels.length === 0) return null;
-            const areaGroups = groupHotelsByArea(destination.slug, destination.name, cityHotels);
 
             return (
               <section key={destination.slug} className="border-t-4 border-chocolate">
@@ -131,67 +127,11 @@ function BookPage() {
 
                 <div className="bg-ivory px-6 py-8 md:py-10">
                   <div className="mx-auto max-w-5xl">
-                    {filtering ? (
-                      <ul className="divide-y divide-chocolate/15">
-                        {cityHotels.map((hotel) => (
-                          <HotelListRow key={hotel.id} hotel={hotel} destination={destination} />
-                        ))}
-                      </ul>
-                    ) : areaGroups?.length ? (
-                      <>
-                        <div className="max-w-2xl">
-                          <p className="eyebrow text-coral">Browse Tokyo by neighborhood</p>
-                          <p className="gl-body-sm mt-3 text-muted-foreground">
-                            Choose an area to jump directly to its researched hotel listings.
-                          </p>
-                        </div>
-                        <ul className="mt-7 grid gap-4 md:grid-cols-2">
-                          {areaGroups.map((group) => (
-                            <li key={group.id}>
-                              <Link
-                                to="/destinations/$city"
-                                params={{ city: destination.slug }}
-                                hash={`area-${group.id}`}
-                                className="group block h-full border border-chocolate/20 bg-cream p-5 transition-colors hover:border-ember"
-                              >
-                                <div className="flex items-baseline justify-between gap-4">
-                                  <h3 className="display text-chocolate transition-colors group-hover:text-ember">
-                                    {group.name}
-                                  </h3>
-                                  <span className="eyebrow whitespace-nowrap text-muted-foreground">
-                                    {group.hotels.length}{" "}
-                                    {group.hotels.length === 1 ? "hotel" : "hotels"}
-                                  </span>
-                                </div>
-                                {group.blurb && (
-                                  <p className="gl-body-sm mt-3 text-muted-foreground">
-                                    {group.blurb}
-                                  </p>
-                                )}
-                                <span className="mt-5 inline-block border-b border-chocolate pb-1 text-xs tracking-[0.18em] text-chocolate uppercase transition-colors group-hover:border-ember group-hover:text-ember">
-                                  View neighborhood →
-                                </span>
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </>
-                    ) : (
-                      <div className="flex flex-wrap items-center justify-between gap-5">
-                        <p className="gl-body-sm max-w-2xl text-muted-foreground">
-                          Explore {cityHotels.length} researched{" "}
-                          {cityHotels.length === 1 ? "hotel" : "hotels"} with room and fit details
-                          for larger families.
-                        </p>
-                        <Link
-                          to="/destinations/$city"
-                          params={{ city: destination.slug }}
-                          className="border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
-                        >
-                          Browse {destination.name} hotels →
-                        </Link>
-                      </div>
-                    )}
+                    <ul className="divide-y divide-chocolate/15">
+                      {cityHotels.map((hotel) => (
+                        <HotelListRow key={hotel.id} hotel={hotel} destination={destination} />
+                      ))}
+                    </ul>
                   </div>
                 </div>
               </section>

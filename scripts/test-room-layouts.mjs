@@ -87,6 +87,30 @@ test("occupancy and layout must match the same room, and the summary shows that 
   assert.equal(matchingRooms([largeShared], { occupancy: 9, separateBedrooms: false }).length, 0);
 });
 
+test("guest minimum includes every hotel with an equal or larger room option", () => {
+  const hotels = [4, 5, 6, 8].map((capacity) => ({
+    id: `hotel-${capacity}`,
+    roomOptions: [room({ maxOccupancy: capacity })],
+  }));
+  // A hotel's first option can be too small while another one qualifies.
+  hotels.push({
+    id: "later-match",
+    roomOptions: [room({ maxOccupancy: 4 }), room({ maxOccupancy: 7 })],
+  });
+  for (const minimum of [5, 6, 8, 9]) {
+    const matches = filterHotels(hotels, { occupancy: minimum, separateBedrooms: false });
+    assert.deepEqual(
+      matches.map((hotel) => hotel.id),
+      hotels
+        .filter((hotel) => hotel.roomOptions.some((option) => option.maxOccupancy >= minimum))
+        .map((hotel) => hotel.id),
+    );
+    for (const hotel of matches)
+      assert.ok(hotel.roomOptions.every((option) => option.maxOccupancy >= minimum));
+  }
+  assert.equal(filterHotels(hotels, { occupancy: 5, separateBedrooms: false }).length, 4);
+});
+
 test("connection guarantee is distinct from physical arrangement", () => {
   assert.equal(connectionDescription(base), "Not applicable");
   assert.match(

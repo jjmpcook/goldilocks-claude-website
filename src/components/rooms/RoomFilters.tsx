@@ -16,7 +16,7 @@ export function RoomFilters({
     <div className="my-8 border-y border-chocolate/20 py-5">
       <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
         <label className="gl-body-sm flex items-center gap-3" htmlFor={id}>
-          Guests
+          Minimum guests
           <input
             id={id}
             type="number"
@@ -54,7 +54,9 @@ export function RoomFilters({
         </button>
       </div>
       <p role="status" className="gl-body-sm mt-3 text-muted-foreground">
-        {count} {count === 1 ? "hotel matches" : "hotels match"} your room requirements.
+        {count} {count === 1 ? "hotel has" : "hotels have"} a room for {value.occupancy}{" "}
+        {value.occupancy === 1 ? "guest" : "guests"} or more
+        {value.separateBedrooms ? " and separate bedrooms" : ""}.
       </p>
       {!count && (
         <p className="gl-body-sm mt-2 text-chocolate">
