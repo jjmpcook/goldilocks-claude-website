@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { getPublishedSitemapEntries } from "@/data/listings";
+import { getPublishedGuides } from "@/data/guides.server";
 import { getPublishedJournalPosts } from "@/data/journal";
 import { siteUrl } from "@/lib/seo";
 
@@ -24,6 +25,8 @@ export const Route = createFileRoute("/sitemap.xml")({
           "/book",
           "/faq",
           "/journal",
+          "/guides",
+          ...getPublishedGuides().map((guide) => `/guides/${guide.slug}`),
           "/plan",
           "/portal",
           "/privacy",

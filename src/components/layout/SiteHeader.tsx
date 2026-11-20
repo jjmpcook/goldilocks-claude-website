@@ -120,6 +120,9 @@ export function SiteHeader({
             <Link to="/book" className={linkClass}>
               Browse Hotels
             </Link>
+            <Link to="/guides" className={linkClass}>
+              Guides &amp; Itineraries
+            </Link>
             <Link to="/journal" className={linkClass}>
               Journal
             </Link>
@@ -168,6 +171,13 @@ export function SiteHeader({
               className="block rounded-sm border-t border-chocolate/10 px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:bg-chocolate/5"
             >
               Browse Hotels
+            </Link>
+            <Link
+              to="/guides"
+              onClick={() => setOpenMenu(false)}
+              className="block rounded-sm border-t border-chocolate/10 px-4 py-3 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:text-ember"
+            >
+              Guides &amp; Itineraries
             </Link>
             <Link
               to="/journal"
