@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { RoomFilters } from "@/components/rooms/RoomFilters";
 import { defaultRoomFilters, filterHotels } from "@/data/room-layout";
-import { createFileRoute, Link, notFound, Outlet, useMatchRoute } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, Outlet, useChildMatches } from "@tanstack/react-router";
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -112,13 +112,10 @@ const blockClasses: Record<string, string> = {
 
 function DestinationPage() {
   const destinationData = Route.useLoaderData();
-  const matchRoute = useMatchRoute();
-  const hotelRouteMatch = matchRoute({
-    to: "/destinations/$city/$hotel",
-    fuzzy: false,
-  });
+  // A matched child (the hotel page) takes over; this works with or without a trailing slash.
+  const childMatches = useChildMatches();
 
-  if (hotelRouteMatch) return <Outlet />;
+  if (childMatches.length > 0) return <Outlet />;
 
   const { destination, navigationDestinations, hotels } = destinationData;
   const journalPosts = JOURNAL_CITIES.includes(destination.slug as JournalCity)
