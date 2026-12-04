@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "1-hotel-san-francisco",
+    "name": "1 Hotel San Francisco",
+    "file": "imports/hotels/1-hotel-san-francisco.json",
+    "sourceUrl": "https://www.1hotels.com/san-francisco",
+    "verifiedAt": "2026-12-03",
+    "previousDescription": "The reference layout shown on the Goldilocks List homepage.",
+    "description": "On San Francisco’s Embarcadero, 1 Hotel takes its cues from Northern California’s landscape, with reclaimed wood, natural materials and views of the bay and skyline. The hotel combines a waterfront city base with sustainability-minded design, the Bamford Wellness Spa and Terrene restaurant."
+  },
+  {
+    "slug": "equinox-hotel-new-york",
+    "name": "Equinox Hotel New York",
+    "file": "imports/hotels/wave-1/equinox-hotel-new-york.json",
+    "sourceUrl": "https://equinox-hotels.com/nyc/",
+    "verifiedAt": "2026-12-03",
+    "previousDescription": null,
+    "description": "Equinox Hotel brings a focus on sleep, movement and restoration to Hudson Yards on Manhattan’s West Side. Floor-to-ceiling windows frame the skyline, while rooms are designed to keep light and noise at bay. The hotel’s spa, fitness club and Electric Lemon restaurant carry that wellness-minded approach beyond the bedroom."
+  },
+  {
+    "slug": "hotel-cafe-royal",
+    "name": "Hotel Café Royal",
+    "file": "imports/hotels/wave-1/hotel-cafe-royal.json",
+    "sourceUrl": "https://www.hotelcaferoyal.com/",
+    "verifiedAt": "2026-12-03",
+    "previousDescription": null,
+    "description": "On Regent Street, where Soho, Mayfair and St James’s meet, Hotel Café Royal combines a central London address with more than 160 years of history. Its guest list has included Oscar Wilde, Winston Churchill and David Bowie. Today, its rooms and suites pair that heritage with contemporary comforts."
+  },
+  {
+    "slug": "pan-pacific-london",
+    "name": "Pan Pacific London",
+    "file": "imports/hotels/wave-1/pan-pacific-london.json",
+    "sourceUrl": "https://www.panpacific.com/en/hotels-and-resorts/pp-london.html",
+    "verifiedAt": "2026-12-03",
+    "previousDescription": null,
+    "description": "Pan Pacific London offers a contemporary retreat in the Square Mile, with the City’s markets, restaurants and landmarks within reach. Understated interiors and a focus on wellbeing shape the stay. SENSORY Spa & Wellbeing includes treatment rooms, saunas, steam rooms and an 18.5-metre infinity pool overlooking the city."
+  },
+  {
+    "slug": "the-chancery-rosewood",
+    "name": "The Chancery Rosewood",
+    "file": "imports/hotels/wave-1/the-chancery-rosewood.json",
+    "sourceUrl": "https://www.rosewoodhotels.com/en/the-chancery-rosewood/overview/our-story",
+    "verifiedAt": "2026-12-03",
+    "previousDescription": null,
+    "description": "The former US Embassy on Grosvenor Square has become an all-suite Mayfair hotel, with Eero Saarinen’s modernist building reimagined by David Chipperfield Architects and interiors by Joseph Dirand. The Chancery Rosewood brings together art, music, eight restaurants and bars, and the Asaya Spa, beneath the landmark’s familiar rooftop eagle."
+  },
+  {
+    "slug": "the-milestone-hotel-and-residences",
+    "name": "The Milestone Hotel and Residences",
+    "file": "imports/hotels/wave-1/the-milestone-hotel-and-residences.json",
+    "sourceUrl": "https://milestonehotel.com/",
+    "verifiedAt": "2026-12-03",
+    "previousDescription": null,
+    "description": "Opposite Kensington Palace, The Milestone looks across Kensington Gardens from a historic London setting. Individually decorated rooms, suites and two- or three-bedroom residences feature antiques, rich fabrics and original art. Cheneston’s restaurant, the intimate Stables Bar and afternoon tea in the Park Lounge give the hotel a distinctly traditional character."
+  }
+]
