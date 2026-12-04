@@ -67,6 +67,69 @@ export function sleepingDescription(room: RoomOption): string {
   }
 }
 
+const numberWords = ["Zero", "One", "Two", "Three", "Four", "Five", "Six"];
+
+/** Separate hotel rooms in a connecting setup: one more than the interior doors we know of, at least two. */
+function connectedRoomCount(room: RoomOption): number {
+  const doors = room.sleepingSpaces?.filter((space) => space.connectsToNext).length ?? 0;
+  return Math.max(2, doors + 1);
+}
+
+/** Short setup name, e.g. "Two-bedroom suite" or "Two connecting rooms". Null when the layout is unverified. */
+export function setupLabel(room: RoomOption): string | null {
+  const layout = roomLayout(room);
+  if (layout === "unknown") return null;
+  if (layout === "connecting") {
+    const count = connectedRoomCount(room);
+    return `${numberWords[count] ?? count} connecting rooms`;
+  }
+  // A "family suite" with two bedrooms is better described as that, than as a generic suite.
+  if (layout === "two_bedroom" && /family suite/i.test(room.roomType)) {
+    return "Two-bedroom family suite";
+  }
+  return layoutLabels[layout];
+}
+
+/** The "At a glance" setup line. Derived from the verified fields, never stored. */
+export function setupAndConnection(room: RoomOption): string | null {
+  const label = setupLabel(room);
+  const parts: string[] = [];
+  if (label) parts.push(label);
+  if (["single_unit", "not_connecting"].includes(room.connectingStatus)) {
+    parts.push("one private entrance");
+  } else if (room.connectingStatus === "connecting") {
+    parts.push(
+      room.connectionGuarantee === "guaranteed"
+        ? "interior door, guaranteed"
+        : "interior door, guarantee to confirm",
+    );
+  } else if (room.connectingStatus === "adjoining") {
+    parts.push("separate hallway entrances");
+  }
+  return parts.length > 0 ? parts.join(" · ") : null;
+}
+
+export function bathroomText(room: RoomOption): string | null {
+  if (room.bathroomSummary) return room.bathroomSummary;
+  if (room.bathrooms == null) return null;
+  return `${room.bathrooms} ${room.bathrooms === 1 ? "bathroom" : "bathrooms"}`;
+}
+
+/** Hero line under the hotel name. */
+export function heroSummary(rooms: RoomOption[]): string | null {
+  if (rooms.length === 0) return null;
+  const capacities = rooms.map((room) => room.maxOccupancy);
+  const min = Math.min(...capacities);
+  const max = Math.max(...capacities);
+  const sleeps = min === max ? `Sleeps ${min}` : `Sleeps ${min}–${max}`;
+  const [only] = rooms;
+  if (only && rooms.length === 1) {
+    const label = setupLabel(only);
+    return label ? `${label} · ${sleeps}` : sleeps;
+  }
+  return `${rooms.length} family setups · ${sleeps}`;
+}
+
 export type RoomFilters = { occupancy: number; separateBedrooms: boolean };
 export const defaultRoomFilters: RoomFilters = { occupancy: 5, separateBedrooms: false };
 export function matchingRooms(rooms: RoomOption[], filters: RoomFilters): RoomOption[] {

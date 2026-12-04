@@ -15,6 +15,24 @@ export type Destination = {
   lastVerifiedAt: string | null;
 };
 
+/** One place people sleep within a room option (a bedroom, a living room, a connecting room). */
+export type SleepingSpace = {
+  name: string;
+  /** Short grey note under the name, e.g. "Off the entrance hall". */
+  note?: string | null;
+  /** Main bed choices, joined with "or" (e.g. ["King"]). */
+  beds: string[];
+  /** Alternative to `beds`, shown after "or" (e.g. ["2 twins"]). */
+  bedsAlt?: string[];
+  /** Extra beds, shown as blush tags (e.g. ["Rollaway"]). */
+  extraBeds?: string[];
+  bathroom?: string | null;
+  /** Optional grey line under the bathroom. */
+  detail?: string | null;
+  /** True draws the "interior connecting door" rule after this space. */
+  connectsToNext?: boolean;
+};
+
 export type RoomOption = {
   id: string;
   slug: string;
@@ -22,6 +40,10 @@ export type RoomOption = {
   maxOccupancy: number;
   beds: string;
   bathrooms: number | null;
+  /** Free-text bathroom summary, e.g. "2 full baths + powder room". Falls back to the count. */
+  bathroomSummary?: string | null;
+  /** Where everyone sleeps, space by space. Null until the hotel's layout is confirmed. */
+  sleepingSpaces?: SleepingSpace[] | null;
   /** Total size of the room or setup in square feet (null when unknown). */
   sizeSqFt: number | null;
   connectingStatus: string;

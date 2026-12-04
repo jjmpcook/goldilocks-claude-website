@@ -441,6 +441,8 @@ export type Database = {
           additional_sleeping_spaces: number | null;
           connection_guarantee: string;
           sleeping_arrangement: string | null;
+          bathroom_summary: string | null;
+          sleeping_spaces: Json | null;
           created_at: string;
           description: string | null;
           fifth_bed_details: string;
@@ -463,6 +465,8 @@ export type Database = {
           additional_sleeping_spaces?: number | null;
           connection_guarantee?: string;
           sleeping_arrangement?: string | null;
+          bathroom_summary?: string | null;
+          sleeping_spaces?: Json | null;
           created_at?: string;
           description?: string | null;
           fifth_bed_details: string;
@@ -485,6 +489,8 @@ export type Database = {
           additional_sleeping_spaces?: number | null;
           connection_guarantee?: string;
           sleeping_arrangement?: string | null;
+          bathroom_summary?: string | null;
+          sleeping_spaces?: Json | null;
           created_at?: string;
           description?: string | null;
           fifth_bed_details?: string;

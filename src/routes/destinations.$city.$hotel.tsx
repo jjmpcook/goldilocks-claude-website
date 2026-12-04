@@ -1,4 +1,3 @@
-import { RoomLayoutDetails } from "@/components/rooms/RoomLayoutDetails";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import waterfrontFloorPlanImage from "@/assets/floorplan-waterfront.png";
@@ -7,6 +6,7 @@ import { ListingImage } from "@/components/hotels/ListingImage";
 import { PhotoCarousel } from "@/components/hotels/PhotoCarousel";
 import { PriceLevel } from "@/components/hotels/PriceLevel";
 import { ResearchBasis } from "@/components/hotels/ResearchBasis";
+import { RoomCard } from "@/components/rooms/RoomCard";
 import { CitySketch } from "@/components/cities/CitySketch";
 import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import { BOOKING_PORTAL_URL } from "@/config/links";
@@ -16,6 +16,7 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { getFaqsForPage } from "@/content/faq";
 import type { HotelMedia } from "@/data/listing-types";
 import { getPublishedHotel } from "@/data/listings";
+import { heroSummary } from "@/data/room-layout";
 import { faqPageJsonLd } from "@/lib/faq";
 import { HOME_SOCIAL_IMAGE, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
 
@@ -127,18 +128,12 @@ export const Route = createFileRoute("/destinations/$city/$hotel")({
 });
 
 const blockClasses: Record<string, string> = {
-  "bg-mint": "bg-mint",
-  "bg-mustard": "bg-mustard",
-  "bg-sky-pastel": "bg-sky-pastel",
-  "bg-blush": "bg-blush",
+  "bg-mint": "bg-cream",
+  "bg-mustard": "bg-cream",
+  "bg-sky-pastel": "bg-cream",
+  "bg-blush": "bg-cream",
   "bg-cream": "bg-cream",
 };
-
-/** "870 sq ft / 81 m²" */
-function formatRoomSize(sqFt: number): string {
-  const sqM = Math.round(sqFt / 10.7639);
-  return `${sqFt.toLocaleString("en-US")} sq ft / ${sqM.toLocaleString("en-US")} m²`;
-}
 
 function formatReviewedDate(value: string | null) {
   if (!value) return null;
@@ -148,26 +143,10 @@ function formatReviewedDate(value: string | null) {
   }).format(new Date(value));
 }
 
-function hasRealValue(value: string | null | undefined) {
-  if (!value?.trim()) return false;
-  return !/^(tbd|not yet confirmed|unknown|n\/?a|confirm with hotel)$/i.test(value.trim());
-}
-
-function hasUsefulFifthBedAnswer(value: string) {
-  if (!hasRealValue(value)) return false;
-  if (
-    /^(sleeps five|floor plan verified|connecting doors|true connecting|one door|two full bathrooms|kitchenette|museums|separate living room|adjoining rooms|rare five-person occupancy)/i.test(
-      value,
-    )
-  ) {
-    return false;
-  }
-  return /(sofa bed|daybed|bunk|queen|king|twin|double|window alcove)/i.test(value);
-}
-
 function HotelPage() {
   const { destination, hotel, navigationDestinations } = Route.useLoaderData();
   const reviewedDate = formatReviewedDate(hotel.lastVerifiedAt);
+  const heroLine = heroSummary(hotel.roomOptions) ?? hotel.fitNote;
   const hotelPhotos = hotel.media.filter((item) => item.kind === "hotel_photo");
   const roomPhotos = hotel.media.filter((item) => item.kind === "room_photo");
   const heroPhotos = hotelPhotos.length > 0 ? hotelPhotos : roomPhotos;
@@ -224,7 +203,14 @@ function HotelPage() {
           className={`${blockClasses[destination.block] ?? "bg-cream"} grid min-h-[70vh] pt-24 md:grid-cols-2 md:pt-0`}
         >
           <div className="flex flex-col justify-end px-6 py-14 md:px-12 md:py-20">
-            <ResearchBasis basis={hotel.researchBasis} link />
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <ResearchBasis basis={hotel.researchBasis} link />
+              {reviewedDate && (
+                <span className="text-sm text-muted-foreground">
+                  <span aria-hidden="true">· </span>Room details reviewed {reviewedDate}
+                </span>
+              )}
+            </div>
             <p className="eyebrow text-muted-foreground">
               {destination.name} · {hotel.neighborhood}
               {hotel.priceLevel && (
@@ -236,7 +222,7 @@ function HotelPage() {
             </p>
             <h1 className="poster mt-6 max-w-2xl text-chocolate">{hotel.name}</h1>
             <p className="display mt-8 max-w-xl text-[clamp(1.25rem,2.7vw,1.8rem)] leading-[1.15] text-muted-foreground">
-              {hotel.fitNote}
+              {heroLine}
             </p>
             {hotel.summary && (
               <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
@@ -319,139 +305,59 @@ function HotelPage() {
 
         <section className="border-t-4 border-chocolate bg-ivory">
           <div className="section-pad mx-auto max-w-6xl px-6">
-            <div className="grid gap-10 md:grid-cols-[0.7fr_1.3fr]">
-              <div>
-                <p className="eyebrow text-coral">Rooms that fit</p>
-                <h2 className="poster mt-4 text-chocolate">The practical details</h2>
-                {reviewedDate && (
-                  <p className="mt-5 text-sm text-muted-foreground">
-                    Room details reviewed {reviewedDate}
-                  </p>
-                )}
-                <Link
-                  to="/about"
-                  className="mt-5 inline-block border-b border-chocolate/40 pb-0.5 text-xs tracking-[0.18em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"
-                >
-                  How room details are researched →
-                </Link>
-              </div>
+            <div className="space-y-8">
+              {hotel.roomOptions.map((room) => {
+                const rawPhotosForRoom = roomPhotos.filter(
+                  (photo) => photo.roomOptionId === room.id,
+                );
+                const photosForRoom =
+                  isOneHotelSanFrancisco && room.slug === "connecting-king-two-queens"
+                    ? rawPhotosForRoom.filter(
+                        (photo) =>
+                          ![
+                            "1 Hotel San Francisco: A king bed facing windows over the bay",
+                            "1 Hotel San Francisco: Two queen beds overlooking the waterfront",
+                          ].includes(photo.altText),
+                      )
+                    : rawPhotosForRoom;
+                const floorPlansForRoom = floorPlans.filter(
+                  (plan) => plan.roomOptionId === room.id,
+                );
+                const roomCarouselMedia = isOneHotelSanFrancisco
+                  ? [
+                      ...photosForRoom.map((photo) => ({
+                        ...photo,
+                        caption:
+                          room.slug === "connecting-king-two-queens" &&
+                          photo.altText === "Hotel room with a king bed and a window sofa"
+                            ? "Parents’ side"
+                            : room.slug === "connecting-king-two-queens" &&
+                                photo.altText ===
+                                  "Hotel room with two queen beds and a bay view window"
+                              ? "Kids’ side"
+                              : photo.caption,
+                        credit: ONE_HOTEL_PHOTO_CREDIT,
+                      })),
+                      ...(floorPlansForRoom.length > 0
+                        ? floorPlansForRoom.map((plan) => ({
+                            ...plan,
+                            credit: ONE_HOTEL_PHOTO_CREDIT,
+                          }))
+                        : room.slug === "connecting-king-two-queens" && waterfrontFloorPlan
+                          ? [waterfrontFloorPlan]
+                          : []),
+                    ]
+                  : photosForRoom;
 
-              <div className="space-y-6">
-                {hotel.roomOptions.map((room) => {
-                  const rawPhotosForRoom = roomPhotos.filter(
-                    (photo) => photo.roomOptionId === room.id,
-                  );
-                  const photosForRoom =
-                    isOneHotelSanFrancisco && room.slug === "connecting-king-two-queens"
-                      ? rawPhotosForRoom.filter(
-                          (photo) =>
-                            ![
-                              "1 Hotel San Francisco: A king bed facing windows over the bay",
-                              "1 Hotel San Francisco: Two queen beds overlooking the waterfront",
-                            ].includes(photo.altText),
-                        )
-                      : rawPhotosForRoom;
-                  const floorPlansForRoom = floorPlans.filter(
-                    (plan) => plan.roomOptionId === room.id,
-                  );
-                  const roomCarouselMedia = isOneHotelSanFrancisco
-                    ? [
-                        ...photosForRoom.map((photo) => ({
-                          ...photo,
-                          caption:
-                            room.slug === "connecting-king-two-queens" &&
-                            photo.altText === "Hotel room with a king bed and a window sofa"
-                              ? "Parents’ side"
-                              : room.slug === "connecting-king-two-queens" &&
-                                  photo.altText ===
-                                    "Hotel room with two queen beds and a bay view window"
-                                ? "Kids’ side"
-                                : photo.caption,
-                          credit: ONE_HOTEL_PHOTO_CREDIT,
-                        })),
-                        ...(floorPlansForRoom.length > 0
-                          ? floorPlansForRoom.map((plan) => ({
-                              ...plan,
-                              credit: ONE_HOTEL_PHOTO_CREDIT,
-                            }))
-                          : room.slug === "connecting-king-two-queens" && waterfrontFloorPlan
-                            ? [waterfrontFloorPlan]
-                            : []),
-                      ]
-                    : photosForRoom;
-
-                  return (
-                    <article
-                      key={room.id}
-                      className="border-4 border-chocolate bg-cream p-6 md:p-8"
-                    >
-                      {roomCarouselMedia.length > 0 && (
-                        <PhotoCarousel photos={roomCarouselMedia} aspect="3/2" className="mb-6" />
-                      )}
-                      <p className="eyebrow text-goldenrod-ink">Sleeps {room.maxOccupancy}</p>
-                      <h3 className="display mt-3 text-chocolate">{room.roomType}</h3>
-                      <dl className="mt-6 grid gap-5 text-sm sm:grid-cols-2">
-                        {hasRealValue(room.beds) && (
-                          <div>
-                            <dt className="eyebrow text-muted-foreground">Beds</dt>
-                            <dd className="mt-2 text-chocolate">{room.beds}</dd>
-                          </div>
-                        )}
-                        {room.bathrooms !== null && (
-                          <div>
-                            <dt className="eyebrow text-muted-foreground">Bathrooms</dt>
-                            <dd className="mt-2 text-chocolate">{room.bathrooms}</dd>
-                          </div>
-                        )}
-                        {room.sizeSqFt !== null && (
-                          <div>
-                            <dt className="eyebrow text-muted-foreground">Size</dt>
-                            <dd className="mt-2 text-chocolate">{formatRoomSize(room.sizeSqFt)}</dd>
-                          </div>
-                        )}
-                        {hasUsefulFifthBedAnswer(room.fifthBedDetails) && (
-                          <div>
-                            <dt className="eyebrow text-muted-foreground">The fifth bed</dt>
-                            <dd className="mt-2 text-chocolate">{room.fifthBedDetails}</dd>
-                          </div>
-                        )}
-                      </dl>
-                      <RoomLayoutDetails room={room} />
-                      {room.description && (
-                        <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-                          {room.description}
-                        </p>
-                      )}
-                      {!isOneHotelSanFrancisco && floorPlansForRoom.length > 0 && (
-                        <div className="mt-8 border-t border-chocolate/20 pt-6">
-                          <p className="eyebrow text-muted-foreground">
-                            {floorPlansForRoom.length > 1 ? "Floor plans" : "Floor plan"}
-                          </p>
-                          <div className="mt-4 grid gap-6">
-                            {floorPlansForRoom.map((plan) => (
-                              <figure key={plan.id}>
-                                <ListingImage
-                                  sources={[plan.url]}
-                                  alt={plan.altText}
-                                  loading="lazy"
-                                  width={plan.width ?? undefined}
-                                  height={plan.height ?? undefined}
-                                  className="gl-floor-plan max-h-[40rem] w-full object-contain"
-                                />
-                                {plan.caption && (
-                                  <figcaption className="gl-caption mt-3 text-muted-foreground">
-                                    {plan.caption}
-                                  </figcaption>
-                                )}
-                              </figure>
-                            ))}
-                          </div>
-                        </div>
-                      )}
-                    </article>
-                  );
-                })}
-              </div>
+                return (
+                  <RoomCard
+                    key={room.id}
+                    room={room}
+                    media={roomCarouselMedia}
+                    floorPlans={isOneHotelSanFrancisco ? [] : floorPlansForRoom}
+                  />
+                );
+              })}
             </div>
             <div className="mt-12 border-t border-chocolate/20 pt-8 text-sm leading-relaxed text-muted-foreground">
               <p className="max-w-3xl">

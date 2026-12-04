@@ -7,10 +7,11 @@ import type {
   HotelMedia,
   ListingsPayload,
   RoomOption,
+  SleepingSpace,
 } from "@/data/listing-types";
 import mediaDimensions from "@/data/media-dimensions.json";
 import { supabase } from "@/integrations/supabase/client";
-import type { Tables } from "@/integrations/supabase/types";
+import type { Json, Tables } from "@/integrations/supabase/types";
 
 type DestinationRow = Tables<"destinations">;
 type HotelRow = Tables<"hotels">;
@@ -83,6 +84,40 @@ function hotelSummary(value: string | null) {
   return publicCopy(value);
 }
 
+function textList(value: unknown): string[] {
+  return Array.isArray(value)
+    ? value.filter((item): item is string => typeof item === "string" && item.trim() !== "")
+    : [];
+}
+
+function optionalText(value: unknown): string | null {
+  return typeof value === "string" && value.trim() !== "" ? publicCopy(value) : null;
+}
+
+/** The jsonb column is hand-imported, so read it defensively and drop anything malformed. */
+function mapSleepingSpaces(value: Json | null | undefined): SleepingSpace[] | null {
+  if (!Array.isArray(value)) return null;
+  const spaces = value.flatMap((item): SleepingSpace[] => {
+    if (!item || typeof item !== "object" || Array.isArray(item)) return [];
+    const raw: Record<string, unknown> = item;
+    const name = optionalText(raw["name"]);
+    if (!name) return [];
+    return [
+      {
+        name,
+        note: optionalText(raw["note"]),
+        beds: textList(raw["beds"]).map(publicCopy),
+        bedsAlt: textList(raw["bedsAlt"]).map(publicCopy),
+        extraBeds: textList(raw["extraBeds"]).map(publicCopy),
+        bathroom: optionalText(raw["bathroom"]),
+        detail: optionalText(raw["detail"]),
+        connectsToNext: raw["connectsToNext"] === true,
+      },
+    ];
+  });
+  return spaces.length > 0 ? spaces : null;
+}
+
 function mapRoomOption(row: RoomOptionRow): RoomOption {
   return {
     id: row.id,
@@ -91,6 +126,8 @@ function mapRoomOption(row: RoomOptionRow): RoomOption {
     maxOccupancy: row.max_occupancy,
     beds: row.beds,
     bathrooms: row.bathrooms,
+    bathroomSummary: optionalText(row.bathroom_summary),
+    sleepingSpaces: mapSleepingSpaces(row.sleeping_spaces),
     sizeSqFt: row.size_sq_ft ?? null,
     connectingStatus: row.connecting_status,
     enclosedBedrooms: row.enclosed_bedrooms ?? null,
