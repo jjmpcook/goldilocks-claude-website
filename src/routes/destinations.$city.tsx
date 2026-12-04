@@ -118,6 +118,9 @@ function DestinationPage() {
   if (childMatches.length > 0) return <Outlet />;
 
   const { destination, navigationDestinations, hotels } = destinationData;
+  const heroBackground = ["san-francisco", "new-york"].includes(destination.slug)
+    ? "bg-cream"
+    : (blockClasses[destination.block] ?? "bg-cream");
   const journalPosts = JOURNAL_CITIES.includes(destination.slug as JournalCity)
     ? getJournalPostsForCity(destination.slug as JournalCity).slice(0, 3)
     : [];
@@ -130,9 +133,7 @@ function DestinationPage() {
         {/* Poster hero: poster one side, city copy the other. Fits one viewport on
             desktop and stacks on mobile. */}
         {destination.posterImage ? (
-          <section
-            className={`${blockClasses[destination.block] ?? "bg-cream"} grid md:min-h-screen md:grid-cols-2`}
-          >
+          <section className={`${heroBackground} grid md:min-h-screen md:grid-cols-2`}>
             <div className="flex items-center justify-center px-6 pt-28 pb-10 md:px-10 md:pt-32 md:pb-12">
               <img
                 src={destination.posterImage}
@@ -184,7 +185,7 @@ function DestinationPage() {
         ) : (
           <section className="grid pt-28 md:grid-cols-2 md:pt-40">
             <div
-              className={`${blockClasses[destination.block] ?? "bg-cream"} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
+              className={`${heroBackground} flex flex-col items-center justify-center px-6 pt-20 pb-14 text-center md:px-12 md:pt-28 md:pb-20`}
             >
               <p className="eyebrow text-muted-foreground">{destination.country}</p>
               <h1 className="poster mt-5 text-ember">{destination.name}</h1>
