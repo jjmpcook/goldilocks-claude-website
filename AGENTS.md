@@ -28,6 +28,14 @@ Cloudflare Workers via Nitro's `cloudflare-module` preset.
   generic 500. `src/lib/error-capture.ts` is what makes that work — it patches
   `console.error` to stash the last real Error. Both are ours, not framework code.
 
+## Preserve the live design during deployment
+
+- Before every deployment, compare the proposed release with the current live site and inspect local design, component and route changes, including untracked files. Follow the analytics exclusion policy for live browser checks.
+- Treat design and behavior already live as part of the release baseline, even when their source changes are still uncommitted. A clean Git checkout or archive of `HEAD` is not proof that a release preserves the live site.
+- If live design depends on uncommitted changes, preserve those changes and their required dependencies in the release, with a focused commit after review. Keep unrelated hotel data, media and unfinished work out of the release. If the live baseline cannot be reconciled safely, stop before deployment and explain the specific discrepancy.
+- Do not replace a live design with an older committed version unless Justine explicitly requests that rollback.
+- Before release, compare representative preview pages with the live baseline on desktop and mobile. After deployment, verify that existing layouts (including the “At a glance” room cards) and the requested changes both remain visible after client hydration, on direct visits and internal navigation. A successful build or correct prerendered HTML alone is insufficient.
+
 ## Analytics during testing
 
 - Before any live-site browser testing, open `https://goldilockslist.com/?analytics=off` in that browser/profile and confirm the exclusion notice. Do this even when using automation.
