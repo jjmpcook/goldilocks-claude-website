@@ -1,6 +1,6 @@
 ---
-title: "Connecting rooms vs. adjoining rooms vs. family rooms: what hotels actually mean"
-description: "Connecting rooms share a private inside door; adjoining rooms are only next to each other. What families of five or more should confirm before booking."
+title: "Connecting vs. Adjoining Rooms: Family Guide"
+description: "Connecting or adjoining hotel rooms? Compare inside doors, beds, bathrooms and suites, plus what families of five should confirm before booking."
 date: 2026-10-06
 heroImage: /images/journal/connecting-rooms-explained.png
 heroAlt: "Floor plan of two hotel rooms joined by an inside connecting door"
@@ -28,6 +28,15 @@ draft: false
 ---
 
 **Connecting rooms are two hotel rooms joined by a private inside door. Adjoining rooms are only next to each other, with no inside door. A “family room” has no standard meaning at all.** For a family of five or more, that difference decides whether you can reach your kids at night without stepping into a hotel hallway, so it is worth knowing exactly what you are booking.
+
+## Connecting rooms vs. adjoining rooms vs. family rooms vs. suites
+
+| Room type            | Inside door between rooms       | Bathrooms                   | Beds for 5                            | Typical price              |
+| -------------------- | ------------------------------- | --------------------------- | ------------------------------------- | -------------------------- |
+| **Connecting rooms** | Yes                             | Usually 2                   | Usually real beds                     | Two room rates             |
+| **Adjoining rooms**  | No                              | Usually 2                   | Usually real beds                     | Two room rates             |
+| **Family room**      | Varies                          | Usually 1                   | Often a sofa bed or rollaway          | One room rate              |
+| **Suite**            | Between bedroom and living room | Often 1, sometimes 1.5 or 2 | Often a sofa bed for the fifth person | Usually more than one room |
 
 I’m Justine Cook, a Fora travel advisor and a mother of three. Room names are the single most common thing that trips up large families when they book hotels, so here is what each term means and how to make sure you get the room you think you are getting.
 
@@ -67,15 +76,6 @@ The name tells you very little. What matters is in the details underneath it:
 3. **The number of bathrooms.**
 4. **Whether there is a door** between sleeping areas.
 
-## Connecting rooms vs. adjoining rooms vs. family rooms vs. suites
-
-|                      | Inside door between rooms       | Bathrooms                   | Beds for 5                            | Typical price              |
-| -------------------- | ------------------------------- | --------------------------- | ------------------------------------- | -------------------------- |
-| **Connecting rooms** | Yes                             | Usually 2                   | Usually real beds                     | Two room rates             |
-| **Adjoining rooms**  | No                              | Usually 2                   | Usually real beds                     | Two room rates             |
-| **Family room**      | Varies                          | Usually 1                   | Often a sofa bed or rollaway          | One room rate              |
-| **Suite**            | Between bedroom and living room | Often 1, sometimes 1.5 or 2 | Often a sofa bed for the fifth person | Usually more than one room |
-
 ## Are connecting rooms guaranteed?
 
 **Often they are not.** Many hotels treat a connecting room as a _request_, even when you book both rooms at the same time. You can arrive and find your rooms on the same floor but not connected, or on different floors entirely.
@@ -93,7 +93,7 @@ When I book a hotel for a family, confirming the connection is one of the first 
 
 Usually, yes, especially outside the United States. In much of Europe and Asia, every person counts toward the room’s maximum occupancy, including babies. A room listed for “up to 4 guests” means four people, not two adults and however many children.
 
-This is why a family of five often cannot fit in one standard room abroad, even with a crib or rollaway. Two connecting rooms solve it cleanly: each room stays within its limit.
+This is why a family of five often cannot fit in one standard room abroad, even with a crib or rollaway. Two connecting rooms can solve it when each room stays within its limit. For more on counting children and checking room limits, see the [hotel occupancy questions for families of five](/faq#family-of-five-one-room).
 
 ## A booking trick: a two-bedroom suite can be connecting rooms
 
@@ -116,7 +116,9 @@ At **1 Hotel San Francisco**, on the Embarcadero, the setup I look for is a **co
 - **A real bed for every child**, with two queens on the kids’ side.
 - **Parents’ side and kids’ side**, with a door in between.
 
-This is exactly the kind of layout that a “family room” label would never tell you about. See the full floor plan and details on the [1 Hotel San Francisco page](/destinations/san-francisco/1-hotel-san-francisco).
+This is exactly the kind of layout that a “family room” label would never tell you about. See the full floor plan and details on the [1 Hotel San Francisco connecting-room floor plan](/destinations/san-francisco/1-hotel-san-francisco).
+
+Comparing options for another city? Explore [London hotels for families of five](/destinations/london), [Paris hotels for families of five](/destinations/paris) and [Tokyo hotels for families of five](/destinations/tokyo). Check each hotel’s room details for the beds, bathrooms and connecting-door policy.
 
 ## How to book connecting rooms: a quick checklist
 
@@ -136,4 +138,4 @@ This is exactly the kind of layout that a “family room” label would never te
 - **Family room** can mean almost anything, so read the beds, bathrooms and occupancy instead of the name.
 - **Connecting rooms are often only a request. Some bookable two-bedroom suites include a connecting pair, but verify the exact category and door in writing.**
 
-If you would rather not chase hotels for confirmations, that is what I do. I can book a hotel from [the list](/book) with the connection confirmed, or plan your whole trip around rooms that fit.
+If you would rather not chase hotels for confirmations, that is what I do. I can book a hotel from [the family hotel directory](/book) with the connection confirmed, or [plan your whole trip around rooms that fit](/plan).
