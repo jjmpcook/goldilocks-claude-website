@@ -5,7 +5,9 @@ import { createFileRoute, Link, notFound, Outlet, useChildMatches } from "@tanst
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { CitySketch } from "@/components/cities/CitySketch";
+import { LondonFamilyGuide } from "@/components/cities/LondonFamilyGuide";
+import { londonFaqs, londonSeo } from "@/content/london";
+import { faqPageJsonLd } from "@/lib/faq";
 import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import { HotelListRow } from "@/components/hotels/HotelListRow";
 import { PriceLevelKey } from "@/components/hotels/PriceLevel";
@@ -32,8 +34,13 @@ export const Route = createFileRoute("/destinations/$city")({
       };
     }
     const { destination, hotels } = loaderData;
-    const title = `${destination.name} Hotels for Families of 5+ | Goldilocks List`;
-    const description = `Browse ${hotels.length} ${hotels.length === 1 ? "hotel" : "hotels"} in ${destination.name} with room configurations that may fit families of five or more.`;
+    const isLondon = destination.slug === "london";
+    const title = isLondon
+      ? londonSeo.title
+      : `${destination.name} Hotels for Families of 5+ | Goldilocks List`;
+    const description = isLondon
+      ? londonSeo.description
+      : `Browse ${hotels.length} ${hotels.length === 1 ? "hotel" : "hotels"} in ${destination.name} with room configurations that may fit families of five or more.`;
     const url = siteUrl(`/destinations/${encodeURIComponent(destination.slug)}`);
     return {
       meta: [
@@ -44,10 +51,19 @@ export const Route = createFileRoute("/destinations/$city")({
         { property: "og:type", content: "website" },
         { property: "og:url", content: url },
         { name: "twitter:card", content: "summary_large_image" },
+        ...(isLondon
+          ? [
+              { name: "twitter:title", content: title },
+              { name: "twitter:description", content: description },
+            ]
+          : []),
         ...socialImageMeta(HOME_SOCIAL_IMAGE),
       ],
       links: [{ rel: "canonical", href: url }],
       scripts: [
+        ...(isLondon
+          ? [{ type: "application/ld+json", children: JSON.stringify(faqPageJsonLd(londonFaqs)) }]
+          : []),
         {
           type: "application/ld+json",
           children: JSON.stringify({
@@ -158,8 +174,26 @@ function DestinationPage() {
                 {destination.note}
               </p>
               <p className="mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">
-                Each listing focuses on the room category, sleeping arrangement, occupancy, and
-                connection details that matter for a family of five or more.
+                {destination.slug === "london" ? (
+                  <>
+                    Compare London family suites and connecting rooms that can accommodate five or
+                    more. Check the beds, bathrooms and age limits for each room category, then
+                    confirm the setup for your dates. Start with our{" "}
+                    <Link
+                      to="/journal/$slug"
+                      params={{ slug: "connecting-rooms-explained" }}
+                      className="text-goldenrod-ink underline underline-offset-4 hover:text-ember"
+                    >
+                      guide to connecting and adjoining rooms
+                    </Link>
+                    .
+                  </>
+                ) : (
+                  <>
+                    Each listing focuses on the room category, sleeping arrangement, occupancy, and
+                    connection details that matter for a family of five or more.
+                  </>
+                )}
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-5">
                 <div className="inline-flex flex-col items-center gap-2">
@@ -258,6 +292,7 @@ function DestinationPage() {
         )}
 
         <DestinationHotels destination={destination} hotels={hotels} />
+        {destination.slug === "london" && <LondonFamilyGuide hotels={hotels} />}
         {journalPosts.length > 0 && (
           <section className="section-pad border-t border-border bg-cream px-6">
             <div className="mx-auto max-w-6xl">
