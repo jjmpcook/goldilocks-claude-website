@@ -8,17 +8,22 @@
   // keeps the workers.dev subdomain stable: goldilocks-list.<account>.workers.dev
   "name": "goldilocks-list",
   "workers_dev": true,
+  // Match the established no-trailing-slash canonicals and sitemap URLs.
+  // Nitro supplies the assets binding and directory when generating the release config.
+  "assets": {
+    "html_handling": "drop-trailing-slash",
+  },
   "routes": [
     {
       "pattern": "goldilockslist.com",
-      "custom_domain": true
+      "custom_domain": true,
     },
     {
       "pattern": "www.goldilockslist.com",
-      "custom_domain": true
-    }
+      "custom_domain": true,
+    },
   ],
   "observability": {
-    "enabled": true
-  }
+    "enabled": true,
+  },
 }

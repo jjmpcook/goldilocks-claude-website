@@ -16,10 +16,13 @@ export const Route = createFileRoute("/guides/")({
     category: z.string().optional().catch(undefined),
   }),
   loader: () => getGuideIndex(),
-  head: () => ({
+  head: ({ loaderData }) => ({
     meta: [
       { title },
       { name: "description", content: description },
+      ...(!loaderData?.some((guide) => guide.status === "published")
+        ? [{ name: "robots", content: "noindex, follow" }]
+        : []),
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },

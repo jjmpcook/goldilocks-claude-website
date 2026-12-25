@@ -19,14 +19,15 @@ export const Route = createFileRoute("/sitemap.xml")({
     handlers: {
       GET: async () => {
         const { destinations, hotels } = await getPublishedSitemapEntries();
+        const guides = getPublishedGuides();
         const paths = [
           "/",
           "/about",
           "/book",
           "/faq",
           "/journal",
-          "/guides",
-          ...getPublishedGuides().map((guide) => `/guides/${guide.slug}`),
+          ...(guides.length > 0 ? ["/guides"] : []),
+          ...guides.map((guide) => `/guides/${guide.slug}`),
           "/plan",
           "/portal",
           "/privacy",
