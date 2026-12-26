@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 
+import type { StreetPlan } from "@/content/london-streets";
 import type { Destination } from "@/data/listing-types";
 import sketches from "@/assets/london-neighborhoods.svg";
 import { areaDetails, landmark, streetPlan } from "./map-data";
@@ -9,10 +10,18 @@ import type { HotelAreaGroup } from "@/data/city-areas";
 function StreetIllustration({ city, id }: { city: string; id: string }) {
   const plan = areaDetails(city, id)?.plan;
   if (!plan) return null;
-  const [x, y, name] = plan.landmark;
   return (
     <svg className="london-streets" viewBox="0 0 1000 840" aria-hidden="true">
       <image width="1000" height="840" href={streetPlan(city, id)} />
+      <StreetArtwork plan={plan} icon={landmark(city, id)} />
+    </svg>
+  );
+}
+
+export function StreetArtwork({ plan, icon }: { plan: StreetPlan; icon: string }) {
+  const [x, y, name] = plan.landmark;
+  return (
+    <>
       {plan.sketches.map(([symbol, x, y]) => (
         <use key={`${x}-${y}`} href={`${sketches}#${symbol}`} x={x} y={y} />
       ))}
@@ -24,7 +33,7 @@ function StreetIllustration({ city, id }: { city: string; id: string }) {
       ))}
       <g transform={`translate(${x} ${y})`}>
         <use
-          href={landmark(city, id)}
+          href={icon}
           x={-90}
           y={-109}
           fill="none"
@@ -46,7 +55,7 @@ function StreetIllustration({ city, id }: { city: string; id: string }) {
           </text>
         </g>
       ))}
-    </svg>
+    </>
   );
 }
 
@@ -111,26 +120,7 @@ export function HotelMap({
                 aria-label={`${number}. ${name}, ${pin.street}`}
                 style={{ left: `${pin.x / 10}%`, top: `${pin.y / 8.4}%` }}
               >
-                <svg aria-hidden="true" viewBox="0 0 90 114">
-                  <path
-                    d="M45 111C37 96 4 67 4 43 3 18 22 3 45 3 69 2 88 19 86 45 85 67 56 96 45 111Z"
-                    fill="currentColor"
-                    stroke="var(--ink)"
-                    strokeWidth="4"
-                  />
-                  <circle
-                    cx="45"
-                    cy="44"
-                    r="30"
-                    fill="#fffaf0"
-                    stroke="var(--ink)"
-                    strokeWidth="2"
-                  />
-                  <text x="45" y="59" textAnchor="middle" fill="var(--ink)">
-                    {number}
-                  </text>
-                </svg>
-                <span data-side={pin.side}>{pin.label}</span>
+                <HotelMarker number={number} label={pin.label} side={pin.side} />
               </Link>
             ),
         )}
@@ -176,5 +166,33 @@ export function MapCredits() {
       <a href="https://openmaptiles.org/">© OpenMapTiles</a> ·{" "}
       <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
     </p>
+  );
+}
+
+export function HotelMarker({
+  number,
+  label,
+  side,
+}: {
+  number: number;
+  label: string;
+  side: string;
+}) {
+  return (
+    <>
+      <svg aria-hidden="true" viewBox="0 0 90 114">
+        <path
+          d="M45 111C37 96 4 67 4 43 3 18 22 3 45 3 69 2 88 19 86 45 85 67 56 96 45 111Z"
+          fill="currentColor"
+          stroke="var(--ink)"
+          strokeWidth="4"
+        />
+        <circle cx="45" cy="44" r="30" fill="#fffaf0" stroke="var(--ink)" strokeWidth="2" />
+        <text x="45" y="59" textAnchor="middle" fill="var(--ink)">
+          {number}
+        </text>
+      </svg>
+      <span data-side={side}>{label}</span>
+    </>
   );
 }

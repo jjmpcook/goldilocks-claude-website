@@ -6,6 +6,7 @@ import { createFileRoute, Link, notFound, Outlet, useChildMatches } from "@tanst
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { neighborhoodMap } from "@/content/city-maps";
+import { TokyoAreaMap } from "@/components/cities/TokyoAreaMap";
 import { DestinationMap } from "@/components/cities/LondonNeighborhoodMap";
 import { LondonFamilyGuide, LondonGuideLinks } from "@/components/cities/LondonFamilyGuide";
 import { londonFaqs, londonSeo } from "@/content/london";
@@ -42,7 +43,9 @@ export const Route = createFileRoute("/destinations/$city")({
       : `${destination.name} Hotels for Families of 5+ | Goldilocks List`;
     const description = isLondon
       ? londonSeo.description
-      : `Browse ${hotels.length} ${hotels.length === 1 ? "hotel" : "hotels"} in ${destination.name} with room configurations that may fit families of five or more.`;
+      : destination.slug === "tokyo"
+        ? `Compare ${hotels.length} Tokyo hotels for families of five or more. Explore neighborhood maps from Asakusa to Shinjuku and check room layouts and sleeping arrangements.`
+        : `Browse ${hotels.length} ${hotels.length === 1 ? "hotel" : "hotels"} in ${destination.name} with room configurations that may fit families of five or more.`;
     const url = siteUrl(`/destinations/${encodeURIComponent(destination.slug)}`);
     return {
       meta: [
@@ -336,6 +339,7 @@ function DestinationHotels({
   const [filters, setFilters] = useState(defaultRoomFilters);
   const hotels = filterHotels(allHotels, filters);
   const areaGroups = groupHotelsByArea(destination.slug, destination.name, hotels);
+  const showSingleArea = destination.slug === "london" || destination.slug === "tokyo";
 
   return (
     <section id="hotel-list" className="scroll-mt-24 border-t-4 border-chocolate bg-ivory">
@@ -353,7 +357,7 @@ function DestinationHotels({
             the full trip with Justine now, or browse another city.
           </p>
         )}
-        {areaGroups && areaGroups.length >= (destination.slug === "london" ? 1 : 2) ? (
+        {areaGroups && areaGroups.length >= (showSingleArea ? 1 : 2) ? (
           <>
             {areaGroups.length > 1 && (
               <nav aria-label={`${destination.name} areas`} className="mt-8">
@@ -400,6 +404,7 @@ function DestinationHotels({
                 {group.blurb && (
                   <p className="gl-body-sm mt-2 max-w-2xl text-muted-foreground">{group.blurb}</p>
                 )}
+                {destination.slug === "tokyo" && <TokyoAreaMap group={group} />}
                 <ul className="mt-5 divide-y divide-chocolate/15 border-y border-chocolate/15">
                   {group.hotels.map((hotel) => (
                     <HotelListRow key={hotel.id} hotel={hotel} destination={destination} />

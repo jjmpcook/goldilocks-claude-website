@@ -268,3 +268,28 @@ for (const folder of readdirSync(cityAssets, { withFileTypes: true })) {
     `PASS ${city} map, ${areaLinks.length} neighborhood guides and ${mapped.length} hotels`,
   );
 }
+
+// Verify the area navigation is usable directly from the server-rendered page.
+const tokyoRoot = "/destinations/tokyo";
+const { html: tokyo } = await get(tokyoRoot);
+assert.equal((tokyo.match(/<h1\b/g) ?? []).length, 1);
+assert.ok(tokyo.includes(`rel="canonical" href="${publicOrigin}${tokyoRoot}"`));
+assert.ok(!/name="robots" content="[^"]*noindex/i.test(tokyo));
+const tokyoGroups = [...tokyo.matchAll(/<section id="area-([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)];
+assert.equal(tokyoGroups.length, 4);
+const linkedMaps = [];
+for (const [, id, body] of tokyoGroups) {
+  assert.ok(tokyo.includes(`href="#area-${id}"`));
+  assert.ok(body.includes(`<h3 id="area-${id}-title"`));
+  assert.ok(body.indexOf("</h3>") < body.indexOf('<figure class="tokyo-area-map'));
+  const pins = linksByClass(body, "london-hotel-pin");
+  assert.ok(pins.length);
+  assert.deepEqual(pins, listedHotels(body, "tokyo"), id);
+  const closeups = [
+    ...body.matchAll(/href="(\/destinations\/tokyo\/neighborhoods\/([a-z-]+))#map-\2"/g),
+  ];
+  assert.ok(closeups.length, id);
+  linkedMaps.push(...closeups.map(([, link]) => link));
+}
+assert.deepEqual(linkedMaps.sort(), linksByClass(tokyo, "london-map-pin").sort());
+console.log("PASS Tokyo section headings, map links, matching hotel pins and canonical URL");
