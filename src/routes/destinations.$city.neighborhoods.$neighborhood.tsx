@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { createFileRoute, getRouteApi, Link, notFound } from "@tanstack/react-router";
 
+import { LondonHotelMap } from "@/components/cities/LondonHotelMap";
 import { HotelListRow } from "@/components/hotels/HotelListRow";
 import { ListingImage } from "@/components/hotels/ListingImage";
 import { PriceLevelKey } from "@/components/hotels/PriceLevel";
@@ -72,7 +73,8 @@ function NeighborhoodPage() {
   const area = Route.useLoaderData();
   const { destination, hotels, navigationDestinations } = cityRoute.useLoaderData();
   const groups = groupHotelsByArea("london", "London", hotels);
-  const listings = groups?.find(({ id }) => id === area.id)?.hotels ?? [];
+  const group = groups?.find(({ id }) => id === area.id);
+  const listings = group?.hotels ?? [];
   const lead = listings[0];
   const photo = lead?.media.find(({ url }) => url === lead.imageUrl);
   return (
@@ -92,6 +94,11 @@ function NeighborhoodPage() {
             <h1>{area.name}</h1>
             <p className="gl-subhead mt-4 text-goldenrod-ink">{area.blurb}</p>
             <p className="gl-body mt-5">{area.intro}</p>
+            {group && (
+              <a href={`#map-${area.id}`} className={`mt-3 inline-block ${textLink}`}>
+                View {listings.length === 1 ? "the hotel" : "hotels"} on the map ↓
+              </a>
+            )}
             <aside className="mt-6 border-l-2 border-goldenrod pl-5">
               <h2 className="sr-only">Family room advice</h2>
               <span className="eyebrow">Before you book</span>
@@ -117,6 +124,14 @@ function NeighborhoodPage() {
             </figure>
           )}
         </div>
+        {group && (
+          <section
+            className="london-map -mx-6 mt-12 md:mx-0 md:mt-16"
+            aria-label={`Hotel map of ${area.name}`}
+          >
+            <LondonHotelMap key={area.id} area={group} onGuide />
+          </section>
+        )}
         <NeighborhoodHotels key={area.id} hotels={listings} destination={destination} />
         <nav className="mt-12 border-t border-border pt-8" aria-label="More London neighborhoods">
           <h2>Elsewhere in London</h2>

@@ -356,7 +356,7 @@
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .london-closeup {
+  nav.london-map > .london-closeup {
     animation: reveal-streets 240ms ease-out;
   }
 }

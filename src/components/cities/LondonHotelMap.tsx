@@ -54,7 +54,13 @@ function StreetIllustration({ id }: { id: string }) {
 type HotelPin = { x: number; y: number; label: string; side: string; street: string };
 const positions: Record<string, Record<string, HotelPin>> = pins;
 
-export function LondonHotelMap({ area }: { area: HotelAreaGroup }) {
+export function LondonHotelMap({
+  area,
+  onGuide = false,
+}: {
+  area: HotelAreaGroup;
+  onGuide?: boolean;
+}) {
   const [highlight, setHighlight] = useState<string | null>(null);
   const entries = area.hotels.map(({ slug, name }, index) => ({
     slug,
@@ -74,18 +80,24 @@ export function LondonHotelMap({ area }: { area: HotelAreaGroup }) {
   return (
     <div className="london-closeup" id={`map-${area.id}`}>
       <div className="london-key-title">
-        <Link
-          className="london-all-areas"
-          to="/destinations/$city"
-          params={{ city: "london" }}
-          hash="neighborhoods"
-          replace
-          resetScroll={false}
-          hashScrollIntoView={false}
-        >
-          ← All London
-        </Link>
-        <h3>{area.name}</h3>
+        {onGuide ? (
+          <h2>Hotel map</h2>
+        ) : (
+          <>
+            <Link
+              className="london-all-areas"
+              to="/destinations/$city"
+              params={{ city: "london" }}
+              hash="neighborhoods"
+              replace
+              resetScroll={false}
+              hashScrollIntoView={false}
+            >
+              ← All London
+            </Link>
+            <h3>{area.name}</h3>
+          </>
+        )}
       </div>
       <div className="london-street-map">
         <StreetIllustration id={area.id} />
@@ -140,13 +152,17 @@ export function LondonHotelMap({ area }: { area: HotelAreaGroup }) {
             </li>
           ))}
         </ol>
-        <Link
-          className="gl-caption underline underline-offset-4"
-          to="/destinations/$city/neighborhoods/$neighborhood"
-          params={{ city: "london", neighborhood: area.id }}
-        >
-          Read the neighborhood guide →
-        </Link>
+        {onGuide ? (
+          <p className="gl-body-sm text-muted-foreground italic">Hotel locations are approximate</p>
+        ) : (
+          <Link
+            className="gl-caption underline underline-offset-4"
+            to="/destinations/$city/neighborhoods/$neighborhood"
+            params={{ city: "london", neighborhood: area.id }}
+          >
+            Read the neighborhood guide →
+          </Link>
+        )}
       </div>
       <p className="london-credits">
         <a href="https://openfreemap.org/">OpenFreeMap</a> ·{" "}

@@ -178,6 +178,13 @@ for (const path of allAreas) {
   const area = path.slice(neighborhoodRoot.length);
   const plan = plans[area];
   const hotels = listedHotels(html);
+  assert.ok(html.includes(`id="map-${area}"`), `Street map for ${area}`);
+  assert.ok(html.includes(`href="#map-${area}"`), `Jump link for ${area}`);
+  assert.ok(!neighborhoodLinks(html).includes(path), `No guide self-link for ${area}`);
+  const hotelPins = [...html.matchAll(/<a\b[^>]*class="london-hotel-pin"[^>]*>/g)].map(
+    ([tag]) => attributes(tag).href,
+  );
+  assert.deepEqual(hotelPins, hotels, `Pins link to the listed hotels in ${area} in order`);
   const streetMap = readFileSync(
     new URL(`../src/assets/london-streets/${area}.svg`, import.meta.url),
     "utf8",
