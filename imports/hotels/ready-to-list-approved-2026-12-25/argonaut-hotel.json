@@ -1,0 +1,244 @@
+{
+  "onHold": "Connection not guaranteed. Justine moved this out of the approved group on 2026-12-25. Do not publish.",
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "argonaut-hotel",
+    "name": "Argonaut Hotel",
+    "neighborhood": "Fisherman's Wharf",
+    "description": "A nautical-style hotel in the brick Haslett Warehouse at Fisherman's Wharf, with wood beams and views of the Bay. Ghirardelli Square, the cable car turnaround and the beach at Aquatic Park are next door.",
+    "bookingUrl": "https://www.argonauthotel.com/san-francisco-hotel-suites/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "placeId": "ChIJJ__3qOGAhYAR1YzR-QVD4WY",
+    "address": "495 Jefferson St, San Francisco, CA 94109",
+    "familyHighlights": [
+      "One-bedroom suites that can connect to a room with two queen beds",
+      "A queen sleeper sofa in every suite",
+      "Entry to the San Francisco Maritime Visitor Center included",
+      "Free cribs",
+      "Treasure chests of toys, scavenger hunts and board games",
+      "Beside the beach at Aquatic Park and the Powell-Hyde cable car",
+      "Breakfast and dinner room service every day"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "king-suite-and-deluxe-two-queen-room",
+      "roomType": "King One-Bedroom Suite connecting to a Two Queen Room",
+      "maxOccupancy": 6,
+      "beds": "King and queen sleeper sofa in the suite; two queen beds in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two queen beds in the connecting room, plus a queen sleeper sofa",
+      "description": "A loft-style suite of about 950 sq ft with a separate bedroom, a living room and dining table, connected to a room with two queen beds. The rooms are two separate reservations, and the hotel takes requests to connect them but does not guarantee it.",
+      "connectionGuarantee": "request_only",
+      "sleepingSpaces": [
+        {
+          "name": "Suite bedroom",
+          "beds": [
+            "King"
+          ],
+          "bathroom": "Oversized bathroom with jetted tub"
+        },
+        {
+          "name": "Suite living room",
+          "beds": [],
+          "extraBeds": [
+            "Queen sleeper sofa"
+          ],
+          "connectsToNext": true
+        },
+        {
+          "name": "Two Queen room",
+          "beds": [
+            "2 queens"
+          ]
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "bay-view-suite-and-two-queen-room",
+      "roomType": "Bay View One-Bedroom Suite connecting to a Two Queen Room",
+      "maxOccupancy": 6,
+      "beds": "King and queen sleeper sofa in the suite; two queen beds in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two queen beds in the connecting room, plus a queen sleeper sofa",
+      "description": "A corner suite of about 950 sq ft with San Francisco Bay views, connected to a room with two queen beds. The rooms are two separate reservations, and the hotel takes requests to connect them but does not guarantee it.",
+      "connectionGuarantee": "request_only",
+      "sleepingSpaces": [
+        {
+          "name": "Suite bedroom",
+          "beds": [
+            "King"
+          ],
+          "bathroom": "Oversized bathroom with jetted tub and water view"
+        },
+        {
+          "name": "Suite living room",
+          "beds": [],
+          "extraBeds": [
+            "Queen sleeper sofa"
+          ],
+          "connectsToNext": true
+        },
+        {
+          "name": "Two Queen room",
+          "beds": [
+            "2 queens"
+          ]
+        }
+      ],
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/argonaut-hotel/exterior.jpg",
+      "storagePath": "hotels/argonaut-hotel/exterior.jpg",
+      "altText": "Argonaut Hotel: The hotel in the Haslett Warehouse",
+      "caption": "The hotel in the Haslett Warehouse",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/argonaut-hotel/exterior-bay.jpg",
+      "storagePath": "hotels/argonaut-hotel/exterior-bay.jpg",
+      "altText": "Argonaut Hotel: The hotel beside the Bay",
+      "caption": "The hotel beside the Bay",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/argonaut-hotel/bay-view.jpg",
+      "storagePath": "hotels/argonaut-hotel/bay-view.jpg",
+      "altText": "Argonaut Hotel: The hotel and Fisherman's Wharf",
+      "caption": "The hotel and Fisherman's Wharf",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/argonaut-hotel/lobby-fireplace.jpg",
+      "storagePath": "hotels/argonaut-hotel/lobby-fireplace.jpg",
+      "altText": "Argonaut Hotel: Lobby fireplace",
+      "caption": "Lobby fireplace",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/argonaut-hotel/lobby-seating.jpg",
+      "storagePath": "hotels/argonaut-hotel/lobby-seating.jpg",
+      "altText": "Argonaut Hotel: Lobby seating",
+      "caption": "Lobby seating",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/argonaut-hotel/blue-mermaid-booths.jpg",
+      "storagePath": "hotels/argonaut-hotel/blue-mermaid-booths.jpg",
+      "altText": "Argonaut Hotel: Booths at Blue Mermaid",
+      "caption": "Booths at Blue Mermaid",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/argonaut-hotel/patio.jpg",
+      "storagePath": "hotels/argonaut-hotel/patio.jpg",
+      "altText": "Argonaut Hotel: Patio with a fire pit",
+      "caption": "Patio with a fire pit",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/argonaut-hotel/rooms/king-suite-and-deluxe-two-queen-room/living-room.jpg",
+      "storagePath": "hotels/argonaut-hotel/rooms/king-suite-and-deluxe-two-queen-room/living-room.jpg",
+      "altText": "Argonaut Hotel: King Suite living room",
+      "caption": "King Suite living room",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": "king-suite-and-deluxe-two-queen-room",
+      "sortOrder": 110,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/argonaut-hotel/rooms/king-suite-and-deluxe-two-queen-room/two-queen-room.jpg",
+      "storagePath": "hotels/argonaut-hotel/rooms/king-suite-and-deluxe-two-queen-room/two-queen-room.jpg",
+      "altText": "Argonaut Hotel: Two Queen room",
+      "caption": "Two Queen room",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": "king-suite-and-deluxe-two-queen-room",
+      "sortOrder": 120,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/argonaut-hotel/rooms/king-suite-and-deluxe-two-queen-room/two-queen-room-2.jpg",
+      "storagePath": "hotels/argonaut-hotel/rooms/king-suite-and-deluxe-two-queen-room/two-queen-room-2.jpg",
+      "altText": "Argonaut Hotel: Two queen beds and brick walls",
+      "caption": "Two queen beds and brick walls",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": "king-suite-and-deluxe-two-queen-room",
+      "sortOrder": 130,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/argonaut-hotel/rooms/king-suite-and-deluxe-two-queen-room/two-queen-bathroom.jpg",
+      "storagePath": "hotels/argonaut-hotel/rooms/king-suite-and-deluxe-two-queen-room/two-queen-bathroom.jpg",
+      "altText": "Argonaut Hotel: Two Queen room bathroom",
+      "caption": "Two Queen room bathroom",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": "king-suite-and-deluxe-two-queen-room",
+      "sortOrder": 140,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/argonaut-hotel/rooms/bay-view-suite-and-two-queen-room/living-room.jpg",
+      "storagePath": "hotels/argonaut-hotel/rooms/bay-view-suite-and-two-queen-room/living-room.jpg",
+      "altText": "Argonaut Hotel: Bay View Suite living and dining area",
+      "caption": "Bay View Suite living and dining area",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": "bay-view-suite-and-two-queen-room",
+      "sortOrder": 210,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/argonaut-hotel/rooms/bay-view-suite-and-two-queen-room/two-queen-room.jpg",
+      "storagePath": "hotels/argonaut-hotel/rooms/bay-view-suite-and-two-queen-room/two-queen-room.jpg",
+      "altText": "Argonaut Hotel: Two Queen room",
+      "caption": "Two Queen room",
+      "credit": "Photo courtesy of Argonaut Hotel",
+      "roomOptionSlug": "bay-view-suite-and-two-queen-room",
+      "sortOrder": 220,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

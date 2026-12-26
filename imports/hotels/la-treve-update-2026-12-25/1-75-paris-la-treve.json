@@ -1,0 +1,365 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "1-75-paris-la-treve",
+    "name": "1.75 Paris La Trêve",
+    "neighborhood": "7th arrondissement (Invalides / Rue Cler)",
+    "description": "Five apartments, one on each floor of a classic building near Les Invalides, about 17 minutes on foot from the Eiffel Tower. Each apartment is about 120 m² (1,292 sq ft), with three or four private suites, every one with its own bathroom, around a shared living room, dining area and full kitchen. A house manager and butler look after guests, and an elevator serves every floor. The 17 suites can also be booked one by one, so reserve the whole apartment to keep it to your family.",
+    "bookingUrl": "https://175paris.com/latreve/en/la-treve-paris-apartments",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "address": "5 avenue de Lowendal, 75007 Paris",
+    "priceLevel": 2,
+    "familyHighlights": [
+      "Whole apartments with three or four suites, each with its own private bathroom",
+      "About 50 m² of shared living space in each apartment",
+      "Full kitchen: oven, microwave, dishwasher, refrigerator, toaster, coffee machine and kettle",
+      "Baby cots available in every bedroom",
+      "Breakfast served at the table, and daily housekeeping",
+      "House manager and butler service",
+      "Elevator to all five floors",
+      "Air conditioning, high-speed Wi-Fi, and a smart TV with Canal+ and Netflix",
+      "Premium bedding, towels, toiletries, slippers and a hairdryer in every suite",
+      "Maison MAM, the on-site delicatessen, with daily dishes by Stéphanie Le Quellec and pastries by Pierre Chirac",
+      "Winter garden for quiet time, plus a street-facing bar and wine library with events every Thursday",
+      "Private office for meetings or confidential appointments"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-apartment",
+      "roomType": "Three-Bedroom Apartment (1st & 2nd floors)",
+      "maxOccupancy": 7,
+      "beds": "3 suites, each with a 180 cm king/double bed; sofa bed in the Deluxe Suite; cots available",
+      "bathrooms": 3,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the Deluxe Suite, plus a cot available in each bedroom",
+      "description": "There are two of these apartments, one on the 1st floor and one on the 2nd. Each has one City View Suite, one Standard Suite over the quieter courtyard, and one 32 m² Deluxe Suite with a sitting area, the largest suite in the building. All three open onto about 50 m² of shared space with a living room, dining area and full kitchen. About 120 m² (1,292 sq ft) in total.",
+      "lastVerifiedAt": "2026-12-25",
+      "sizeSqFt": 1292,
+      "sortOrder": 10,
+      "bathroomSummary": "3 private bathrooms, one per suite",
+      "enclosedBedrooms": 3,
+      "sleepingSpaces": [
+        {
+          "name": "City View Suite",
+          "note": "City view · 18 m² (194 sq ft)",
+          "beds": [
+            "King (180 cm)"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite"
+        },
+        {
+          "name": "Standard Suite",
+          "note": "Courtyard view · 18 m² (194 sq ft)",
+          "beds": [
+            "King (180 cm)"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite"
+        },
+        {
+          "name": "Deluxe Suite",
+          "note": "32 m² (344 sq ft), with sitting area",
+          "beds": [
+            "King (180 cm)"
+          ],
+          "extraBeds": [
+            "Sofa bed"
+          ],
+          "bathroom": "Private, inside the suite",
+          "detail": "Sleeps up to 3"
+        }
+      ]
+    },
+    {
+      "slug": "three-bedroom-penthouse",
+      "roomType": "Three-Bedroom Penthouse (5th floor)",
+      "maxOccupancy": 6,
+      "beds": "3 suites, each with a double bed; cots available",
+      "bathrooms": 3,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Third bedroom with a double bed, plus a cot available in each bedroom",
+      "description": "The only apartment on the 5th floor, and the one with the big views: its wraparound balcony looks over the Dome of Les Invalides and across to the basilica at Montmartre. It has one City View Suite and two Standard Suites, with a living room, dining room and open kitchen that also suits a private chef's dinner. About 120 m² (1,292 sq ft) in total.",
+      "lastVerifiedAt": "2026-12-25",
+      "sizeSqFt": 1292,
+      "sortOrder": 20,
+      "bathroomSummary": "3 private bathrooms, one per suite",
+      "enclosedBedrooms": 3,
+      "sleepingSpaces": [
+        {
+          "name": "City View Suite",
+          "note": "City view · 18 m² (194 sq ft)",
+          "beds": [
+            "Double"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite",
+          "detail": "Its own balcony with city views"
+        },
+        {
+          "name": "Standard Suite 1",
+          "note": "18 m² (194 sq ft)",
+          "beds": [
+            "Double"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite"
+        },
+        {
+          "name": "Standard Suite 2",
+          "note": "18 m² (194 sq ft)",
+          "beds": [
+            "Double"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite"
+        }
+      ]
+    },
+    {
+      "slug": "four-bedroom-apartment",
+      "roomType": "Four-Bedroom Apartment (3rd & 4th floors)",
+      "maxOccupancy": 7,
+      "beds": "4 suites: three with 180 cm king beds and one with a single bed; cots available",
+      "bathrooms": 4,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Four separate suites, plus a cot available in each",
+      "description": "There are two of these apartments, one on the 3rd floor and one on the 4th. Each has one City View Suite and three Standard Suites over the quieter courtyard, so four bedrooms with four private bathrooms. They share about 48 m² of living space with a dining area and full kitchen. Three suites have 180 cm king beds and one Standard Suite has a single bed. About 120 m² (1,292 sq ft) in total.",
+      "lastVerifiedAt": "2026-12-25",
+      "sizeSqFt": 1292,
+      "sortOrder": 30,
+      "bathroomSummary": "4 private bathrooms, one per suite",
+      "sleepingArrangement": "Four enclosed bedrooms within one apartment.",
+      "sleepingSpaces": [
+        {
+          "name": "City View Suite",
+          "note": "City view · 18 m² (194 sq ft)",
+          "beds": [
+            "King (180 cm)"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite"
+        },
+        {
+          "name": "Standard Suite 1",
+          "note": "Courtyard view · 18 m² (194 sq ft)",
+          "beds": [
+            "King (180 cm)"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite"
+        },
+        {
+          "name": "Standard Suite 2",
+          "note": "Courtyard view · 18 m² (194 sq ft)",
+          "beds": [
+            "King (180 cm)"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite"
+        },
+        {
+          "name": "Standard Suite 3",
+          "note": "Courtyard view · 18 m² (194 sq ft)",
+          "beds": [
+            "Single"
+          ],
+          "extraBeds": [],
+          "bathroom": "Private, inside the suite"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-75-paris-la-treve/exterior.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/exterior.jpg",
+      "altText": "1.75 Paris La Trêve: The building on avenue de Lowendal",
+      "caption": "The building on avenue de Lowendal",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-75-paris-la-treve/living-and-dining.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/living-and-dining.jpg",
+      "altText": "1.75 Paris La Trêve: Living and dining area in an apartment",
+      "caption": "Living and dining area in an apartment",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-75-paris-la-treve/open-kitchen.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/open-kitchen.jpg",
+      "altText": "1.75 Paris La Trêve: Open kitchen",
+      "caption": "Open kitchen",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-75-paris-la-treve/kitchen-green-tiles.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/kitchen-green-tiles.jpg",
+      "altText": "1.75 Paris La Trêve: Kitchen with green tiles",
+      "caption": "Kitchen with green tiles",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-75-paris-la-treve/lounge-sofa.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/lounge-sofa.jpg",
+      "altText": "1.75 Paris La Trêve: Lounge sofa",
+      "caption": "Lounge sofa",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-75-paris-la-treve/suite-with-lounge.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/suite-with-lounge.jpg",
+      "altText": "1.75 Paris La Trêve: Deluxe Suite with sitting area, in the 1st- and 2nd-floor apartments",
+      "caption": "Deluxe Suite with sitting area, in the 1st- and 2nd-floor apartments",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-75-paris-la-treve/standard-suite.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/standard-suite.jpg",
+      "altText": "1.75 Paris La Trêve: A Standard Suite bedroom",
+      "caption": "A Standard Suite bedroom",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/deluxe-apartment/city-view-bedroom.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/deluxe-apartment/city-view-bedroom.jpg",
+      "altText": "1.75 Paris La Trêve: City View Suite, 18 m²",
+      "caption": "City View Suite, 18 m²",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "deluxe-apartment",
+      "sortOrder": 110,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/deluxe-apartment/standard-suite.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/deluxe-apartment/standard-suite.jpg",
+      "altText": "1.75 Paris La Trêve: Standard Suite, 18 m²",
+      "caption": "Standard Suite, 18 m²",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "deluxe-apartment",
+      "sortOrder": 120,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/deluxe-apartment/deluxe-suite-lounge.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/deluxe-apartment/deluxe-suite-lounge.jpg",
+      "altText": "1.75 Paris La Trêve: Deluxe Suite, 32 m², with sitting area",
+      "caption": "Deluxe Suite, 32 m², with sitting area",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "deluxe-apartment",
+      "sortOrder": 130,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/deluxe-apartment/deluxe-suite-bed.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/deluxe-apartment/deluxe-suite-bed.jpg",
+      "altText": "1.75 Paris La Trêve: Deluxe Suite bed",
+      "caption": "Deluxe Suite bed",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "deluxe-apartment",
+      "sortOrder": 140,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/deluxe-apartment/deluxe-suite-desk.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/deluxe-apartment/deluxe-suite-desk.jpg",
+      "altText": "1.75 Paris La Trêve: Deluxe Suite desk, with its private bathroom beyond",
+      "caption": "Deluxe Suite desk, with its private bathroom beyond",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "deluxe-apartment",
+      "sortOrder": 150,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/deluxe-apartment/deluxe-suite-bathroom.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/deluxe-apartment/deluxe-suite-bathroom.jpg",
+      "altText": "1.75 Paris La Trêve: Deluxe Suite bathroom",
+      "caption": "Deluxe Suite bathroom",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "deluxe-apartment",
+      "sortOrder": 160,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/three-bedroom-penthouse/city-view-suite.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/three-bedroom-penthouse/city-view-suite.jpg",
+      "altText": "1.75 Paris La Trêve: City View Suite, 18 m²",
+      "caption": "City View Suite, 18 m²",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "three-bedroom-penthouse",
+      "sortOrder": 210,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/three-bedroom-penthouse/standard-suite.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/three-bedroom-penthouse/standard-suite.jpg",
+      "altText": "1.75 Paris La Trêve: Standard Suite, 18 m²",
+      "caption": "Standard Suite, 18 m²",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "three-bedroom-penthouse",
+      "sortOrder": 220,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/four-bedroom-apartment/city-view-suite.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/four-bedroom-apartment/city-view-suite.jpg",
+      "altText": "1.75 Paris La Trêve: City View Suite, 18 m²",
+      "caption": "City View Suite, 18 m²",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "four-bedroom-apartment",
+      "sortOrder": 310,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-75-paris-la-treve/rooms/four-bedroom-apartment/standard-suite.jpg",
+      "storagePath": "hotels/1-75-paris-la-treve/rooms/four-bedroom-apartment/standard-suite.jpg",
+      "altText": "1.75 Paris La Trêve: Standard Suite, 18 m²",
+      "caption": "Standard Suite, 18 m²",
+      "credit": "Photo courtesy of 1.75 Paris La Trêve",
+      "roomOptionSlug": "four-bedroom-apartment",
+      "sortOrder": 320,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

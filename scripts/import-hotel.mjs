@@ -353,11 +353,24 @@ async function importHotel(configPath, data, options) {
     last_verified_at: room.lastVerifiedAt ?? null,
     status: desiredStatus(existingRoomBySlug.get(room.slug)?.status, options),
   }));
-  const { data: savedRooms, error: roomError } = await supabase
-    .from("room_options")
-    .upsert(roomRows, { onConflict: "hotel_id,slug" })
-    .select("id, slug, status");
-  if (roomError) throw roomError;
+  // PostgREST fills missing keys with null in heterogeneous bulk inserts.
+  // Group matching columns so omitted layout fields retain database defaults
+  // for new rooms and existing values when updating a room.
+  const roomGroups = new Map();
+  for (const row of roomRows) {
+    const columns = Object.keys(row).sort().join(",");
+    if (!roomGroups.has(columns)) roomGroups.set(columns, []);
+    roomGroups.get(columns).push(row);
+  }
+  const savedRooms = [];
+  for (const group of roomGroups.values()) {
+    const { data: saved, error: roomError } = await supabase
+      .from("room_options")
+      .upsert(group, { onConflict: "hotel_id,slug" })
+      .select("id, slug, status");
+    if (roomError) throw roomError;
+    savedRooms.push(...saved);
+  }
   const roomIdBySlug = new Map(savedRooms.map((room) => [room.slug, room.id]));
 
   const storagePaths = data.media.map((item) => item.storagePath);
