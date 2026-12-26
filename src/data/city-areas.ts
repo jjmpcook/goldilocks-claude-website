@@ -45,6 +45,44 @@ export const CITY_AREAS: Record<string, CityArea[]> = {
       match: /akasaka|roppongi|azabu|toranomon|minato|gotanda|shinagawa/i,
     },
   ],
+  london: [
+    {
+      id: "mayfair-st-james",
+      name: "Mayfair & St James's",
+      blurb:
+        "Classic London between Hyde Park and Green Park, a short walk from Buckingham Palace and Piccadilly.",
+      match: /mayfair|park lane|st\.? james['’]?s(?! park)|haymarket|piccadilly|marylebone/i,
+    },
+    {
+      id: "westminster",
+      name: "Westminster",
+      blurb:
+        "Big Ben, Westminster Abbey and St James's Park on the doorstep, with the London Eye just across the river.",
+      match: /westminster|whitehall|victoria|pimlico|st\.? james['’]?s park/i,
+    },
+    {
+      id: "soho-covent-garden-fitzrovia",
+      name: "Soho, Covent Garden & Fitzrovia",
+      blurb:
+        "Theatreland, Covent Garden's street performers and Hamleys toy shop, with the British Museum close by.",
+      match: /soho|covent garden|fitzrovia|bloomsbury|leicester square|seven dials|strand/i,
+    },
+    {
+      id: "knightsbridge-south-kensington",
+      name: "Knightsbridge & South Kensington",
+      blurb:
+        "The Natural History, Science and V&A museums, Hyde Park and Harrods, all within walking distance.",
+      match: /knightsbridge|kensington|chelsea|belgravia/i,
+    },
+    {
+      id: "city-holborn-kings-cross",
+      name: "The City, Holborn & King's Cross",
+      blurb:
+        "The Tower of London, Tower Bridge and St Paul's Cathedral, plus the Eurostar at St Pancras.",
+      match:
+        /city of london|holborn|king['’]?s cross|st\.? pancras|bishopsgate|shoreditch|clerkenwell|southwark|bankside/i,
+    },
+  ],
 };
 
 export type HotelAreaGroup = {

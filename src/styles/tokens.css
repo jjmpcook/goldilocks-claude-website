@@ -29,6 +29,7 @@
   --gold: #d69b19;
   --gold-deep: #8a6210;
   --blush: #f4dae6;
+  --blush-ink: #64374d;
   --orange: #f53d00;
   --orange-deep: #c43100;
   --on-orange: #ffffff;
@@ -44,6 +45,7 @@
   --gold: #d69b19;
   --gold-deep: #d69b19;
   --blush: #4a3340;
+  --blush-ink: #f4dae6;
   --orange: #f53d00;
   --orange-deep: #ff6a33;
   --on-orange: #1f1f1f;
@@ -73,6 +75,12 @@
   --font-size-body-mobile: 17px;
   --font-size-secondary: 16px;
   --font-size-eyebrow: 13px;
+  --font-size-control: 16px;
+  --font-size-hero-action: 22.1px;
+  --line-height-control: 1.4;
+  --line-height-title: 1.1;
+  --control-padding-y: 10px;
+  --control-padding-x: 20px;
 }
 
 body {
@@ -85,7 +93,7 @@ body {
 .gl-title {
   font-family: var(--font-display);
   font-size: clamp(2.5rem, 5vw, 3.5rem);
-  line-height: 1.08;
+  line-height: var(--line-height-title);
   font-weight: 400;
   letter-spacing: -0.01em;
 }
@@ -181,8 +189,7 @@ body {
   font-size: clamp(2.25rem, 3.2vw, 2.5rem);
 }
 
-/* Notes are divs, not <p>, so the .wes paragraph sizing doesn't flatten them.
-   Set color with a utility (text-ember, text-chocolate). */
+/* Set accent color with a utility (text-ember, text-chocolate). */
 .gl-tilt {
   transform: rotate(-3deg);
   transform-origin: left center;

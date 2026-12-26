@@ -10,19 +10,26 @@ const day = z.object({
   title: text,
   neighborhoods: z.array(text).min(1),
   timing: text,
-  transportation: text,
+  transportation: text.optional(),
   logistics: text,
   sources: z
     .array(z.object({ label: text, url: z.string().url().startsWith("https://") }))
     .default([]),
 });
-const reference = z.object({ destination: slug, hotel: slug, rooms: z.array(slug).default([]) });
+const reference = z.object({
+  destination: slug,
+  hotel: slug,
+  rooms: z.array(slug).default([]),
+  stayNote: text.optional(),
+  draftName: text.optional(),
+});
 const internalLink = z.object({ label: text, path: text.regex(/^\/(?!\/)[a-z0-9/#_-]*$/) });
 
 const fields = z.object({
   title: text,
   description: text.max(160),
   seoTitle: text.optional(),
+  featured: z.boolean().default(false),
   category: z.enum(["itineraries", "where-to-stay", "practical-travel", "room-and-bedding"]),
   destination: z.object({ slug, name: text }).optional(),
   duration: z.number().int().positive().optional(),
@@ -73,12 +80,18 @@ const guides = Object.entries(sources).map(([path, source]) => {
 
 export type Guide = (typeof guides)[number];
 
+function compareGuides(a: Guide, b: Guide) {
+  return (
+    Number(b.featured) - Number(a.featured) ||
+    (b.publishedAt ?? "").localeCompare(a.publishedAt ?? "") ||
+    a.title.localeCompare(b.title)
+  );
+}
+
 export function getPublishedGuides() {
-  return guides
-    .filter((guide) => guide.status === "published")
-    .sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
+  return guides.filter((guide) => guide.status === "published").sort(compareGuides);
 }
 
 export function getVisibleGuides() {
-  return import.meta.env.DEV ? guides : getPublishedGuides();
+  return import.meta.env.DEV ? [...guides].sort(compareGuides) : getPublishedGuides();
 }

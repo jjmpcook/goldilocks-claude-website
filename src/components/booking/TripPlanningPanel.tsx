@@ -7,7 +7,7 @@ export function TripPlanningPanel() {
       aria-label="Whole-trip planning"
     >
       <div className="mx-auto max-w-4xl">
-        <article className="rounded-md border border-border bg-card p-6 text-center md:p-10">
+        <article className="rounded-md border border-border bg-card p-6 text-left md:p-10">
           <p className="gl-section-label text-muted-foreground">Planning the whole trip?</p>
           <h2 className="gl-heading mt-4 text-chocolate">Explore my trip options</h2>
           <p className="gl-body-sm mx-auto mt-4 max-w-3xl text-foreground">

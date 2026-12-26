@@ -9,7 +9,7 @@ export function FoundHotelPanel({ hotelName }: { hotelName?: string }) {
       aria-labelledby="found-hotel-heading"
     >
       <div className="mx-auto max-w-4xl">
-        <article className="min-w-0 rounded-md border border-border bg-card p-6 text-center md:p-10">
+        <article className="min-w-0 rounded-md border border-border bg-card p-6 text-left md:p-10">
           <h2 id="found-hotel-heading" className="gl-heading text-chocolate">
             Found a hotel you like?
           </h2>
@@ -19,7 +19,7 @@ export function FoundHotelPanel({ hotelName }: { hotelName?: string }) {
               : "Use the Client Portal to search live rates and book supported inventory."}
           </p>
 
-          <div className="mt-7 flex flex-col items-center">
+          <div className="mt-7 flex flex-col items-start">
             <Link
               to={BOOKING_PORTAL_URL}
               className="primary-cta"
@@ -27,7 +27,7 @@ export function FoundHotelPanel({ hotelName }: { hotelName?: string }) {
                 hotelName ? `Open the Client Portal to search for ${hotelName}` : undefined
               }
             >
-              Open the Client Portal
+              Open client portal
             </Link>
           </div>
 

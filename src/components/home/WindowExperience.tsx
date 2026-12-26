@@ -6,7 +6,7 @@ import waterfrontKidsImage from "@/assets/room-two-queens.jpg";
 import { PhotoCarousel } from "@/components/hotels/PhotoCarousel";
 import type { Hotel, HotelMedia } from "@/data/listing-types";
 
-const heroHeading = "Hotels that fit your family of 5+, with help booking the right room.";
+const heroHeading = "Hotels that fit your family of 5+.";
 const heroSupport =
   "Browse researched hotels and floorplans, then let Justine confirm and book the right fit.";
 const oneHotelCredit = "Photo courtesy of 1 Hotel San Francisco";
@@ -42,10 +42,10 @@ function HomeServicePaths() {
       aria-labelledby="home-service-paths-heading"
     >
       <p className="gl-section-label text-muted-foreground">Two ways to work with me</p>
-      <h2 id="home-service-paths-heading" className="gl-heading mt-4 max-w-3xl text-foreground">
+      <h2 id="home-service-paths-heading" className="gl-heading mt-6 max-w-3xl text-foreground">
         Start with the hotel, or plan the whole trip.
       </h2>
-      <p className="gl-body mt-5 max-w-4xl text-muted-foreground">
+      <p className="gl-body mt-3 max-w-4xl text-muted-foreground">
         Larger families are my specialty, and I also book and plan travel for couples and families
         of every size. Choose the level of help that fits your trip.
       </p>
@@ -56,8 +56,8 @@ function HomeServicePaths() {
           className="group border border-border bg-card p-6 transition-colors hover:border-goldenrod focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:p-8"
         >
           <p className="gl-section-label text-goldenrod-ink">Complimentary hotel booking</p>
-          <h3 className="gl-heading-sm mt-3 text-foreground">Find and book the right hotel</h3>
-          <p className="gl-body-sm mt-4 text-muted-foreground">
+          <h3 className="gl-heading-sm mt-6 text-foreground">Find and book the right hotel</h3>
+          <p className="gl-body-sm mt-3 text-muted-foreground">
             Browse the directory, or ask me to narrow the options, confirm the room setup and handle
             the reservation. This assistance is included when you book through Goldilocks List.
           </p>
@@ -71,8 +71,8 @@ function HomeServicePaths() {
           className="group border border-border bg-card p-6 transition-colors hover:border-goldenrod focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:p-8"
         >
           <p className="gl-section-label text-muted-foreground">Custom trip planning</p>
-          <h3 className="gl-heading-sm mt-3 text-foreground">Design the whole trip</h3>
-          <p className="gl-body-sm mt-4 text-muted-foreground">
+          <h3 className="gl-heading-sm mt-6 text-foreground">Design the whole trip</h3>
+          <p className="gl-body-sm mt-3 text-muted-foreground">
             Add itinerary design, transportation, multi-city logistics and broader trip
             coordination. A planning fee applies.
           </p>
@@ -94,7 +94,7 @@ export function WindowExperience({ hotel }: { hotel: Hotel | null }) {
           <h1 className="gl-title mt-4 max-w-3xl text-chocolate">{heroHeading}</h1>
           <p className="gl-body mt-5 max-w-xl text-foreground">{heroSupport}</p>
           <div className="mt-7 flex flex-wrap items-center gap-5">
-            <Link to="/book" className="primary-cta w-fit">
+            <Link to="/book" className="primary-cta home-hero-primary w-fit">
               Browse hotels
             </Link>
             <Link to="/plan" className="gl-caption border-b border-chocolate pb-1 text-chocolate">
@@ -113,14 +113,14 @@ export function WindowExperience({ hotel }: { hotel: Hotel | null }) {
     <section className="bg-cream pt-16 md:pt-20" aria-label="Goldilocks List">
       <div className="pb-16 md:pb-24">
         <figure className="w-full bg-cream">
-          <div className="relative min-h-[50rem] w-full overflow-hidden bg-chocolate sm:min-h-[38rem] md:aspect-[4/3] md:min-h-0 lg:aspect-[16/9]">
+          <div className="relative min-h-[38rem] w-full overflow-hidden bg-chocolate sm:min-h-[38rem] md:aspect-[4/3] md:min-h-0 lg:aspect-[16/9]">
             <img
               src={homeHeroImage}
               alt="1 Hotel San Francisco king room with waterfront and Bay Bridge views"
               className="home-hero-image gl-photo absolute inset-0 h-full w-full object-cover"
             />
             <div className="home-hero-overlay absolute inset-0" aria-hidden="true" />
-            <div className="home-hero-copy absolute inset-0 flex flex-col justify-end p-6 sm:p-10 md:justify-start md:p-14">
+            <div className="home-hero-copy absolute inset-0 flex flex-col justify-center px-6 py-14 sm:p-10 md:justify-start md:p-14">
               <p className="home-hero-eyebrow gl-section-label max-w-56 !text-ivory lg:max-w-none">
                 Hotel research + booking
               </p>
@@ -131,7 +131,7 @@ export function WindowExperience({ hotel }: { hotel: Hotel | null }) {
                 {heroSupport}
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-5 md:translate-y-8 lg:translate-y-0">
-                <Link to="/book" className="home-hero-action primary-cta w-fit">
+                <Link to="/book" className="home-hero-primary primary-cta w-fit">
                   Browse hotels
                 </Link>
                 <Link

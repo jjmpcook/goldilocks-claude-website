@@ -25,6 +25,54 @@ const examples = [
   },
 ];
 
+export function LondonGuideLinks() {
+  return (
+    <section
+      className="border-t border-border bg-cream px-6 py-10 md:py-12"
+      aria-labelledby="london-itinerary-heading"
+    >
+      <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-[2fr_1fr] md:items-start">
+        <div>
+          <p className="gl-section-label text-muted-foreground">Featured London itinerary</p>
+          <h2 id="london-itinerary-heading" className="gl-heading mt-6">
+            <Link
+              to="/guides/$slug"
+              params={{ slug: "4-days-in-london-with-kids" }}
+              className={textLink}
+            >
+              4 Days in London with Kids: A Family Itinerary
+            </Link>
+          </h2>
+          <p className="gl-body mt-3 max-w-3xl text-foreground">
+            Beyond the classics: four relaxed days of museums, Parliament and Greenwich. Follow the
+            whole itinerary or choose one outing for your family.
+          </p>
+          <Link
+            to="/guides/$slug"
+            params={{ slug: "4-days-in-london-with-kids" }}
+            className="secondary-cta mt-6"
+          >
+            Read the four-day itinerary
+          </Link>
+        </div>
+        <aside className="border-t border-border pt-6 md:border-t-0 md:border-l md:pl-8 md:pt-0">
+          <h3 className="gl-heading-sm">Where to stay</h3>
+          <p className="gl-body-sm mt-3 text-muted-foreground">
+            Compare London areas and the family-room details to check before you book.
+          </p>
+          <Link
+            to="/guides/$slug"
+            params={{ slug: "where-to-stay-in-london-with-kids" }}
+            className={`gl-body-sm mt-4 inline-block ${textLink}`}
+          >
+            Where to stay in London with kids →
+          </Link>
+        </aside>
+      </div>
+    </section>
+  );
+}
+
 export function LondonFamilyGuide({ hotels }: { hotels: Hotel[] }) {
   const availableExamples = examples.flatMap((example) => {
     const hotel = hotels.find((candidate) => candidate.slug === example.slug);

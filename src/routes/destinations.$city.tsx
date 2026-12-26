@@ -5,7 +5,7 @@ import { createFileRoute, Link, notFound, Outlet, useChildMatches } from "@tanst
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { LondonFamilyGuide } from "@/components/cities/LondonFamilyGuide";
+import { LondonFamilyGuide, LondonGuideLinks } from "@/components/cities/LondonFamilyGuide";
 import { londonFaqs, londonSeo } from "@/content/london";
 import { faqPageJsonLd } from "@/lib/faq";
 import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
@@ -119,10 +119,10 @@ export const Route = createFileRoute("/destinations/$city")({
 });
 
 const blockClasses: Record<string, string> = {
-  "bg-mint": "bg-mint",
-  "bg-mustard": "bg-mustard",
-  "bg-sky-pastel": "bg-sky-pastel",
-  "bg-blush": "bg-blush",
+  "bg-mint": "bg-cream",
+  "bg-mustard": "bg-cream",
+  "bg-sky-pastel": "bg-cream",
+  "bg-blush": "bg-cream",
   "bg-cream": "bg-cream",
 };
 
@@ -291,6 +291,7 @@ function DestinationPage() {
           </section>
         )}
 
+        {destination.slug === "london" && <LondonGuideLinks />}
         <DestinationHotels destination={destination} hotels={hotels} />
         {destination.slug === "london" && <LondonFamilyGuide hotels={hotels} />}
         {journalPosts.length > 0 && (

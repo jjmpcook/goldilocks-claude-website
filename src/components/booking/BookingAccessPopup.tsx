@@ -51,7 +51,7 @@ export function BookingAccessPopup() {
             setOpen(false);
           }}
         >
-          Register for booking access
+          Register to book
         </a>
       </DialogContent>
     </Dialog>

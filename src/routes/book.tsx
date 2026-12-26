@@ -81,14 +81,14 @@ function BookPage() {
 
       <main>
         <section className="bg-mint">
-          <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-center md:pt-44 md:pb-20">
+          <div className="mx-auto max-w-5xl px-6 pt-40 pb-16 text-left md:pt-44 md:pb-20">
             <p className="eyebrow text-muted-foreground">Premium hotels for families of 5+</p>
-            <h1 className="poster mx-auto mt-6 max-w-4xl text-ember">Find the room that fits</h1>
-            <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground">
+            <h1 className="poster mt-6 max-w-4xl text-ember">Find the room that fits</h1>
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
               Choose your guest count to see hotels with a room that sleeps that many or more. Each
               listing shows the matching room category and sleeping arrangement.
             </p>
-            <div className="mt-9 flex flex-wrap items-center justify-center gap-5">
+            <div className="mt-9 flex flex-wrap items-center gap-5">
               <Link
                 to="/about"
                 className="inline-block border-b border-chocolate pb-1 text-xs tracking-[0.22em] text-chocolate uppercase transition-colors hover:border-ember hover:text-ember"

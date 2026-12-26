@@ -36,6 +36,8 @@ sections:
       | Mayfair | A central base near Green Park | Is the connecting pair included or only requested? |
       | King’s Cross and St Pancras | A trip built around rail arrival or departure | Does the room work as well as the station location? |
 
+      For a day-by-day plan, use our [4 Days in London with Kids: A Family Itinerary](/guides/4-days-in-london-with-kids). Choose the outings first, then use the areas below to narrow your hotel search.
+
       These are starting points, not a ranking. Once you have a shortlist, use the [London family hotel directory](/destinations/london) to compare the exact room categories. A family of five can find a good area and still need a different room setup at the hotel.
   - title: "South Kensington: start with the museums"
     body: |
@@ -95,6 +97,8 @@ sources:
   - label: TfL — Journey planner and accessibility settings
     url: https://tfl.gov.uk/plan-a-journey/
 links:
+  - label: "4 Days in London with Kids: A Family Itinerary"
+    path: /guides/4-days-in-london-with-kids
   - label: Compare all London family hotel listings
     path: /destinations/london
   - label: Choose a room for a family of five

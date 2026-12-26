@@ -85,11 +85,11 @@ assert.equal(
   2,
   "Both existing room cards remain",
 );
-for (const path of ["/guides/4-days-in-london-with-kids", "/guides/not-a-published-guide"]) {
+for (const path of ["/guides/not-a-published-guide"]) {
   assert.equal(
     (await get(path)).response.status,
     404,
-    "Draft and nonexistent guides remain unavailable in production",
+    "Nonexistent guides remain unavailable in production",
   );
   assert.ok(!sitemap.includes(`<loc>${publicOrigin}${path}</loc>`));
   assert.ok(!hub.includes(`href="${path}"`));
@@ -101,4 +101,26 @@ assert.ok(
 );
 console.log(
   `Guide publication checks passed; ${allInternalLinks.size} internal destinations resolve.`,
+);
+
+const itineraryPath = "/guides/4-days-in-london-with-kids";
+const stayPath = "/guides/where-to-stay-in-london-with-kids";
+const itineraryTitle = "4 Days in London with Kids: A Family Itinerary";
+const { html: itinerary, response: itineraryResponse } = await get(itineraryPath);
+assert.equal(itineraryResponse.status, 200);
+assert.ok(itinerary.includes(`<h1 class="gl-title mt-4">${itineraryTitle}</h1>`));
+assert.ok(itinerary.includes(`href="${stayPath}"`));
+assert.ok((await get(stayPath)).html.includes(`href="${itineraryPath}"`));
+assert.ok(sitemap.includes(`<loc>${publicOrigin}${itineraryPath}</loc>`));
+const guideCardLinks = [...hub.matchAll(/href="(\/guides\/[^"?#]+)"/g)].map((match) => match[1]);
+assert.equal(guideCardLinks[0], itineraryPath, "Itinerary is the first guide card");
+assert.ok(
+  london.indexOf(`href="${itineraryPath}"`) < london.indexOf(`href="${stayPath}"`),
+  "Itinerary is the first London guide link",
+);
+assert.equal((itinerary.replace(/<!--[\s\S]*?-->/g, "").match(/Day [1-4] ·/g) ?? []).length, 4);
+assert.ok(itinerary.includes(`href="${publicOrigin}${itineraryPath}"`));
+assert.ok(!/name="robots" content="[^"]*noindex/i.test(itinerary));
+console.log(
+  "PASS London itinerary: title, all four days, featured order, reciprocal links, canonical and sitemap",
 );

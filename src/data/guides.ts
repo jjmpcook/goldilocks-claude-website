@@ -13,7 +13,7 @@ export const guideCategories = {
 
 export const getGuideIndex = createServerFn({ method: "GET" }).handler(() =>
   getVisibleGuides().map(
-    ({ slug, title, description, category, destination, travelers, duration, status, hotels }) => ({
+    ({
       slug,
       title,
       description,
@@ -22,6 +22,18 @@ export const getGuideIndex = createServerFn({ method: "GET" }).handler(() =>
       travelers,
       duration,
       status,
+      hotels,
+      featured,
+    }) => ({
+      slug,
+      title,
+      description,
+      category,
+      destination,
+      travelers,
+      duration,
+      status,
+      featured,
       hotels,
     }),
   ),
@@ -39,11 +51,21 @@ export const getGuideDetail = createServerFn({ method: "GET" })
         (candidate) =>
           candidate.city === reference.destination && candidate.slug === reference.hotel,
       );
-      if (!hotel) return [];
-      const rooms = hotel.roomOptions.filter(
+      const name = hotel?.name ?? (guide.status === "draft" ? reference.draftName : undefined);
+      if (!name) return [];
+      const rooms = (hotel?.roomOptions ?? []).filter(
         (room) => room.lastVerifiedAt && reference.rooms.includes(room.slug),
       );
-      return [{ name: hotel.name, destination: hotel.city, slug: hotel.slug, rooms }];
+      return [
+        {
+          name,
+          destination: reference.destination,
+          slug: reference.hotel,
+          hasListing: Boolean(hotel),
+          rooms,
+          stayNote: reference.stayNote,
+        },
+      ];
     });
     return { guide, relatedHotels };
   });

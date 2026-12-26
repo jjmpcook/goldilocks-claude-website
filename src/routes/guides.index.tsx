@@ -142,6 +142,7 @@ function GuidesIndex() {
             {visible.map((guide) => (
               <li key={guide.slug} className="rounded-md border border-border bg-card p-6">
                 <p className="gl-caption text-muted-foreground">
+                  {guide.featured ? "Featured · " : ""}
                   {guideCategories[guide.category]}
                   {guide.status === "draft" ? " · Draft preview" : ""}
                 </p>

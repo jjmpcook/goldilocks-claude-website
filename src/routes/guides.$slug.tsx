@@ -158,6 +158,44 @@ function GuidePage() {
           </dl>
         </section>
 
+        {relatedHotels.length > 0 && (
+          <section className="mt-12">
+            <h2 className={heading}>Where to stay</h2>
+            <ul className="mt-4 divide-y divide-border">
+              {relatedHotels.map((hotel) => (
+                <li key={`${hotel.destination}/${hotel.slug}`} className="py-5">
+                  <h3 className="gl-heading-sm">
+                    {hotel.hasListing ? (
+                      <Link
+                        to="/destinations/$city/$hotel"
+                        params={{ city: hotel.destination, hotel: hotel.slug }}
+                        className={textLink}
+                      >
+                        {hotel.name}
+                      </Link>
+                    ) : (
+                      hotel.name
+                    )}
+                  </h3>
+                  {hotel.stayNote && <p className="gl-body mt-2">{hotel.stayNote}</p>}
+                  {!hotel.hasListing && (
+                    <p className="gl-caption mt-2">Goldilocks listing currently unavailable.</p>
+                  )}
+                  {hotel.rooms.map((room) => (
+                    <div key={room.id} className="mt-5">
+                      <h4 className="gl-body font-semibold">{room.roomType}</h4>
+                      <p className="gl-body-sm mt-2">
+                        Sleeps up to {room.maxOccupancy} · {room.beds}
+                      </p>
+                      <RoomLayoutDetails room={room} />
+                    </div>
+                  ))}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {guide.sections.map((section) => (
           <section key={section.title} className="mt-12">
             <h2 className={heading}>{section.title}</h2>
@@ -185,10 +223,12 @@ function GuidePage() {
                       <dt className="font-semibold">Approximate timing</dt>
                       <dd>{day.timing}</dd>
                     </div>
-                    <div>
-                      <dt className="font-semibold">Transportation</dt>
-                      <dd>{day.transportation}</dd>
-                    </div>
+                    {day.transportation && (
+                      <div>
+                        <dt className="font-semibold">Transportation</dt>
+                        <dd>{day.transportation}</dd>
+                      </div>
+                    )}
                     <div>
                       <dt className="font-semibold">Logistics</dt>
                       <dd>{day.logistics}</dd>
@@ -219,36 +259,6 @@ function GuidePage() {
                 <li key={label}>
                   <h3 className="font-display text-xl! leading-snug font-medium">{label}</h3>
                   <p className="gl-body mt-2">{value}</p>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        {relatedHotels.length > 0 && (
-          <section className="mt-12">
-            <h2 className={heading}>Related Goldilocks hotel listings</h2>
-            <ul className="mt-4 divide-y divide-border">
-              {relatedHotels.map((hotel) => (
-                <li key={`${hotel.destination}/${hotel.slug}`} className="py-5">
-                  <h3 className="gl-heading-sm">
-                    <Link
-                      to="/destinations/$city/$hotel"
-                      params={{ city: hotel.destination, hotel: hotel.slug }}
-                      className={textLink}
-                    >
-                      {hotel.name}
-                    </Link>
-                  </h3>
-                  {hotel.rooms.map((room) => (
-                    <div key={room.id} className="mt-5">
-                      <h4 className="gl-body font-semibold">{room.roomType}</h4>
-                      <p className="gl-body-sm mt-2">
-                        Sleeps up to {room.maxOccupancy} · {room.beds}
-                      </p>
-                      <RoomLayoutDetails room={room} />
-                    </div>
-                  ))}
                 </li>
               ))}
             </ul>
