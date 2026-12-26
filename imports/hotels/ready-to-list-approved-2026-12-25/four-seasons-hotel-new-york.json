@@ -19,7 +19,8 @@
       "Childproofing items for the room",
       "Babysitting can be arranged",
       "Central Park is steps away"
-    ]
+    ],
+    "priceLevel": 5
   },
   "roomOptions": [
     {

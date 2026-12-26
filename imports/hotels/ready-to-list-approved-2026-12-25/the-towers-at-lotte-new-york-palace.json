@@ -17,7 +17,8 @@
       "Butler service, with packing and unpacking in the largest suites",
       "Children under 12 stay free when sharing with their parents",
       "The hotel can help arrange stroller rentals and babysitting"
-    ]
+    ],
+    "priceLevel": 3
   },
   "roomOptions": [
     {
@@ -481,6 +482,215 @@
       "credit": "Photo courtesy of The Towers at Lotte New York Palace",
       "roomOptionSlug": "jewel-suite",
       "sortOrder": 510,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/living-room.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/living-room.jpg",
+      "altText": "The Towers at Lotte New York Palace: Double-height living room",
+      "caption": "Double-height living room",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "champagne-suite",
+      "sortOrder": 520,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/king-bedroom.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/king-bedroom.jpg",
+      "altText": "The Towers at Lotte New York Palace: King bedroom",
+      "caption": "King bedroom",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "champagne-suite",
+      "sortOrder": 530,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/two-queen-bedroom.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/two-queen-bedroom.jpg",
+      "altText": "The Towers at Lotte New York Palace: Guest bedroom with two queen beds",
+      "caption": "Guest bedroom with two queen beds",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "champagne-suite",
+      "sortOrder": 540,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/dining-room.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/dining-room.jpg",
+      "altText": "The Towers at Lotte New York Palace: Dining room",
+      "caption": "Dining room",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "champagne-suite",
+      "sortOrder": 550,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/library.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/library.jpg",
+      "altText": "The Towers at Lotte New York Palace: Library",
+      "caption": "Library",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "champagne-suite",
+      "sortOrder": 560,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/bathroom.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/bathroom.jpg",
+      "altText": "The Towers at Lotte New York Palace: Bathroom with shower and tub",
+      "caption": "Bathroom with shower and tub",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "champagne-suite",
+      "sortOrder": 570,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/terrace.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/terrace.jpg",
+      "altText": "The Towers at Lotte New York Palace: Rooftop terrace",
+      "caption": "Rooftop terrace",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "champagne-suite",
+      "sortOrder": 580,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/floor-plan.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/champagne-suite/floor-plan.jpg",
+      "altText": "The Towers at Lotte New York Palace: Floor plan over three floors",
+      "caption": "Floor plan over three floors",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "champagne-suite",
+      "sortOrder": 590,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/two-queen-bedroom.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/two-queen-bedroom.jpg",
+      "altText": "The Towers at Lotte New York Palace: Guest bedroom with two queen beds",
+      "caption": "Guest bedroom with two queen beds",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "jewel-suite",
+      "sortOrder": 600,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/living-room.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/living-room.jpg",
+      "altText": "The Towers at Lotte New York Palace: Living room with a grand piano",
+      "caption": "Living room with a grand piano",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "jewel-suite",
+      "sortOrder": 610,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/dining-room.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/dining-room.jpg",
+      "altText": "The Towers at Lotte New York Palace: Dining room",
+      "caption": "Dining room",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "jewel-suite",
+      "sortOrder": 620,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/fireplace-lounge.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/fireplace-lounge.jpg",
+      "altText": "The Towers at Lotte New York Palace: Lounge with a fireplace",
+      "caption": "Lounge with a fireplace",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "jewel-suite",
+      "sortOrder": 630,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/terrace.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/terrace.jpg",
+      "altText": "The Towers at Lotte New York Palace: Rooftop terrace",
+      "caption": "Rooftop terrace",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "jewel-suite",
+      "sortOrder": 640,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/floor-plan.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/jewel-suite/floor-plan.jpg",
+      "altText": "The Towers at Lotte New York Palace: Floor plan over three floors",
+      "caption": "Floor plan over three floors",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "jewel-suite",
+      "sortOrder": 650,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/penthouse-suite/terrace.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/penthouse-suite/terrace.jpg",
+      "altText": "The Towers at Lotte New York Palace: Rooftop terrace",
+      "caption": "Rooftop terrace",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "penthouse-suite",
+      "sortOrder": 660,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/penthouse-suite/bathroom.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/penthouse-suite/bathroom.jpg",
+      "altText": "The Towers at Lotte New York Palace: Bathroom with a walk-in shower",
+      "caption": "Bathroom with a walk-in shower",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "penthouse-suite",
+      "sortOrder": 670,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/penthouse-suite/gym.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/penthouse-suite/gym.jpg",
+      "altText": "The Towers at Lotte New York Palace: Private gym",
+      "caption": "Private gym",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "penthouse-suite",
+      "sortOrder": 680,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/the-towers-at-lotte-new-york-palace/rooms/towers-two-bedroom-corner-suite/floor-plan.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/rooms/towers-two-bedroom-corner-suite/floor-plan.jpg",
+      "altText": "The Towers at Lotte New York Palace: Two-bedroom corner suite floor plan",
+      "caption": "Two-bedroom corner suite floor plan",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": "towers-two-bedroom-corner-suite",
+      "sortOrder": 690,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-towers-at-lotte-new-york-palace/lobby-staircase.jpg",
+      "storagePath": "hotels/the-towers-at-lotte-new-york-palace/lobby-staircase.jpg",
+      "altText": "The Towers at Lotte New York Palace: The grand staircase",
+      "caption": "The grand staircase",
+      "credit": "Photo courtesy of The Towers at Lotte New York Palace",
+      "roomOptionSlug": null,
+      "sortOrder": 25,
       "lastVerifiedAt": "2026-12-25"
     }
   ]

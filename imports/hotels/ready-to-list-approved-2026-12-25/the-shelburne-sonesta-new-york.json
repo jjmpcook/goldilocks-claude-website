@@ -21,7 +21,8 @@
       "Take Care restaurant serves breakfast, lunch and dinner",
       "Fitness center",
       "Walkable to the Empire State Building and Grand Central"
-    ]
+    ],
+    "priceLevel": 1
   },
   "roomOptions": [
     {

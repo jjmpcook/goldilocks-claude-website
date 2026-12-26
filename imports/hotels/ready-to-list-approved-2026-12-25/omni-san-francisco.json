@@ -8,32 +8,20 @@
     "bookingUrl": "https://www.omnihotels.com/hotels/san-francisco",
     "featured": false,
     "sortOrder": 100,
-    "lastVerifiedAt": "2026-11-17",
+    "lastVerifiedAt": "2026-12-25",
     "placeId": "ChIJDzxeQ4qAhYARgfW57Tq2YeY",
     "address": "500 California St, San Francisco, CA 94104",
     "familyHighlights": [
       "Stay Together: book directly with Omni to guarantee connecting rooms at the time of booking",
       "Connecting room pairs of a king room with a two-double room, or two rooms with two double beds each",
       "Omni Kids for children 10 and under, with an activity book from Ollie the golden retriever at check-in, kids' meals and keepsakes",
-      "Pets under 25 lbs are welcome",
+      "Dogs up to 50 pounds are welcome, for a fee",
       "Near the historic cable car line, Union Square and Chinatown",
       "24-hour fitness center"
-    ]
+    ],
+    "priceLevel": 2
   },
   "roomOptions": [
-    {
-      "slug": "california-suite-and-premier-two-doubles",
-      "roomType": "California Suite connecting to a Premier Room with Two Doubles",
-      "maxOccupancy": 8,
-      "beds": "King and sofa bed in the suite; two full beds in the connecting room",
-      "bathrooms": 2,
-      "connectingStatus": "connecting",
-      "fifthBedDetails": "Two full beds in the connecting room, plus a sofa bed",
-      "description": "A one-bedroom California Suite (600 sq ft, king bed and sofa bed) connected to a Premier Room with two double beds, booked together. About 985 sq ft in total.",
-      "sortOrder": 10,
-      "lastVerifiedAt": "2026-11-17",
-      "sizeSqFt": 985
-    },
     {
       "slug": "king-room-and-two-double-room",
       "roomType": "King Room connecting to a Room with Two Double Beds",
@@ -43,9 +31,10 @@
       "connectingStatus": "connecting",
       "connectionGuarantee": "guaranteed",
       "fifthBedDetails": "Two double beds in the connecting room",
-      "description": "Two connecting rooms, booked together. With Omni's Stay Together, the connection is guaranteed when you book directly with Omni.",
+      "description": "Two connecting rooms of about 385 sq ft each, booked together. With Omni's Stay Together, the connection is guaranteed when you book directly with Omni, for a nightly fee.",
       "sortOrder": 20,
-      "lastVerifiedAt": "2026-11-17"
+      "lastVerifiedAt": "2026-12-25",
+      "sizeSqFt": 770
     },
     {
       "slug": "two-connecting-two-double-rooms",
@@ -56,9 +45,10 @@
       "connectingStatus": "connecting",
       "connectionGuarantee": "guaranteed",
       "fifthBedDetails": "Four double beds across the two rooms",
-      "description": "Two connecting rooms, booked together. With Omni's Stay Together, the connection is guaranteed when you book directly with Omni.",
+      "description": "Two connecting rooms of about 385 sq ft each, booked together. With Omni's Stay Together, the connection is guaranteed when you book directly with Omni, for a nightly fee.",
       "sortOrder": 30,
-      "lastVerifiedAt": "2026-11-17"
+      "lastVerifiedAt": "2026-12-25",
+      "sizeSqFt": 770
     }
   ],
   "media": [
@@ -126,94 +116,6 @@
       "credit": "Photo courtesy of Omni San Francisco",
       "roomOptionSlug": null,
       "sortOrder": 60,
-      "lastVerifiedAt": "2026-11-17"
-    },
-    {
-      "kind": "room_photo",
-      "file": "../nyc-sf-2/media/omni-san-francisco/california-suite-living-room.jpg",
-      "storagePath": "hotels/omni-san-francisco/rooms/california-suite-and-premier-two-doubles/california-suite-living-room.jpg",
-      "altText": "Omni San Francisco: California Suite living room",
-      "caption": "California Suite living room",
-      "credit": "Photo courtesy of Omni San Francisco",
-      "roomOptionSlug": "california-suite-and-premier-two-doubles",
-      "sortOrder": 10,
-      "lastVerifiedAt": "2026-11-17"
-    },
-    {
-      "kind": "room_photo",
-      "file": "../nyc-sf-2/media/omni-san-francisco/california-suite-sitting-area.jpg",
-      "storagePath": "hotels/omni-san-francisco/rooms/california-suite-and-premier-two-doubles/california-suite-sitting-area.jpg",
-      "altText": "Omni San Francisco: California Suite sitting area",
-      "caption": "California Suite sitting area",
-      "credit": "Photo courtesy of Omni San Francisco",
-      "roomOptionSlug": "california-suite-and-premier-two-doubles",
-      "sortOrder": 20,
-      "lastVerifiedAt": "2026-11-17"
-    },
-    {
-      "kind": "room_photo",
-      "file": "../nyc-sf-2/media/omni-san-francisco/california-suite-bedroom.jpg",
-      "storagePath": "hotels/omni-san-francisco/rooms/california-suite-and-premier-two-doubles/california-suite-bedroom.jpg",
-      "altText": "Omni San Francisco: California Suite bedroom",
-      "caption": "California Suite bedroom",
-      "credit": "Photo courtesy of Omni San Francisco",
-      "roomOptionSlug": "california-suite-and-premier-two-doubles",
-      "sortOrder": 30,
-      "lastVerifiedAt": "2026-11-17"
-    },
-    {
-      "kind": "room_photo",
-      "file": "../nyc-sf-2/media/omni-san-francisco/california-suite-bedroom-2.jpg",
-      "storagePath": "hotels/omni-san-francisco/rooms/california-suite-and-premier-two-doubles/california-suite-bedroom-2.jpg",
-      "altText": "Omni San Francisco: California Suite bedroom",
-      "caption": "California Suite bedroom",
-      "credit": "Photo courtesy of Omni San Francisco",
-      "roomOptionSlug": "california-suite-and-premier-two-doubles",
-      "sortOrder": 40,
-      "lastVerifiedAt": "2026-11-17"
-    },
-    {
-      "kind": "room_photo",
-      "file": "../nyc-sf-2/media/omni-san-francisco/premier-two-doubles.jpg",
-      "storagePath": "hotels/omni-san-francisco/rooms/california-suite-and-premier-two-doubles/premier-two-doubles.jpg",
-      "altText": "Omni San Francisco: Premier Room with two double beds",
-      "caption": "Premier Room with two double beds",
-      "credit": "Photo courtesy of Omni San Francisco",
-      "roomOptionSlug": "california-suite-and-premier-two-doubles",
-      "sortOrder": 50,
-      "lastVerifiedAt": "2026-11-17"
-    },
-    {
-      "kind": "room_photo",
-      "file": "../nyc-sf-2/media/omni-san-francisco/premier-two-doubles-2.jpg",
-      "storagePath": "hotels/omni-san-francisco/rooms/california-suite-and-premier-two-doubles/premier-two-doubles-2.jpg",
-      "altText": "Omni San Francisco: Premier Room with two double beds",
-      "caption": "Premier Room with two double beds",
-      "credit": "Photo courtesy of Omni San Francisco",
-      "roomOptionSlug": "california-suite-and-premier-two-doubles",
-      "sortOrder": 60,
-      "lastVerifiedAt": "2026-11-17"
-    },
-    {
-      "kind": "room_photo",
-      "file": "../nyc-sf-2/media/omni-san-francisco/premier-two-doubles-3.jpg",
-      "storagePath": "hotels/omni-san-francisco/rooms/california-suite-and-premier-two-doubles/premier-two-doubles-3.jpg",
-      "altText": "Omni San Francisco: Premier Room with two double beds",
-      "caption": "Premier Room with two double beds",
-      "credit": "Photo courtesy of Omni San Francisco",
-      "roomOptionSlug": "california-suite-and-premier-two-doubles",
-      "sortOrder": 70,
-      "lastVerifiedAt": "2026-11-17"
-    },
-    {
-      "kind": "room_photo",
-      "file": "../nyc-sf-2/media/omni-san-francisco/premier-bathroom.jpg",
-      "storagePath": "hotels/omni-san-francisco/rooms/california-suite-and-premier-two-doubles/premier-bathroom.jpg",
-      "altText": "Omni San Francisco: Premier Room bathroom",
-      "caption": "Premier Room bathroom",
-      "credit": "Photo courtesy of Omni San Francisco",
-      "roomOptionSlug": "california-suite-and-premier-two-doubles",
-      "sortOrder": 80,
       "lastVerifiedAt": "2026-11-17"
     },
     {
