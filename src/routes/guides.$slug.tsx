@@ -1,4 +1,6 @@
 import { Link, createFileRoute, notFound } from "@tanstack/react-router";
+import ReactMarkdown, { type Components } from "react-markdown";
+import remarkGfm from "remark-gfm";
 
 import { FoundHotelPanel } from "@/components/booking/FoundHotelPanel";
 import { TripPlanningPanel } from "@/components/booking/TripPlanningPanel";
@@ -66,6 +68,33 @@ export const Route = createFileRoute("/guides/$slug")({
 const heading = "gl-heading text-chocolate";
 const textLink = "text-chocolate underline underline-offset-4 hover:text-ember";
 
+const markdownComponents: Components = {
+  p: ({ children }) => <p className="gl-body mt-4">{children}</p>,
+  a: ({ children, href }) => (
+    <a href={href} className={textLink}>
+      {children}
+    </a>
+  ),
+  ul: ({ children }) => <ul className="gl-body mt-4 list-disc space-y-2 pl-6">{children}</ul>,
+  ol: ({ children }) => <ol className="gl-body mt-4 list-decimal space-y-2 pl-6">{children}</ol>,
+  table: ({ children }) => (
+    <div
+      className="mt-6 overflow-x-auto rounded-md border border-border"
+      role="region"
+      aria-label="Comparison table"
+      tabIndex={0}
+    >
+      <table className="gl-body-sm w-full min-w-[36rem] border-collapse">{children}</table>
+    </div>
+  ),
+  th: ({ children }) => (
+    <th scope="col" className="border-b border-border bg-card px-4 py-3 text-left">
+      {children}
+    </th>
+  ),
+  td: ({ children }) => <td className="border-b border-border px-4 py-3 align-top">{children}</td>,
+};
+
 function GuidePage() {
   const { guide, relatedHotels } = Route.useLoaderData();
 
@@ -129,6 +158,15 @@ function GuidePage() {
           </dl>
         </section>
 
+        {guide.sections.map((section) => (
+          <section key={section.title} className="mt-12">
+            <h2 className={heading}>{section.title}</h2>
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+              {section.body}
+            </ReactMarkdown>
+          </section>
+        ))}
+
         {guide.days.length > 0 && (
           <section className="mt-12">
             <h2 className={heading}>Day-by-day itinerary</h2>
@@ -179,7 +217,7 @@ function GuidePage() {
             <ul className="mt-5 grid gap-5">
               {guide.highlights.map(({ label, value }) => (
                 <li key={label}>
-                  <h3 className="gl-heading-sm">{label}</h3>
+                  <h3 className="font-display text-xl! leading-snug font-medium">{label}</h3>
                   <p className="gl-body mt-2">{value}</p>
                 </li>
               ))}
@@ -222,10 +260,25 @@ function GuidePage() {
             <h2 className={heading}>Frequently asked questions</h2>
             {guide.faq.map(({ question, answer }) => (
               <div key={question} className="mt-5">
-                <h3 className="gl-heading-sm">{question}</h3>
+                <h3 className="font-display text-xl! leading-snug font-medium">{question}</h3>
                 <p className="gl-body mt-2">{answer}</p>
               </div>
             ))}
+          </section>
+        )}
+
+        {guide.sources.length > 0 && (
+          <section className="mt-12">
+            <h2 className={heading}>Sources and further reading</h2>
+            <ul className="gl-body-sm mt-4 space-y-3">
+              {guide.sources.map(({ label, url }) => (
+                <li key={url}>
+                  <a href={url} className={textLink}>
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

@@ -13,7 +13,7 @@ export const guideCategories = {
 
 export const getGuideIndex = createServerFn({ method: "GET" }).handler(() =>
   getVisibleGuides().map(
-    ({ slug, title, description, category, destination, travelers, duration, status }) => ({
+    ({ slug, title, description, category, destination, travelers, duration, status, hotels }) => ({
       slug,
       title,
       description,
@@ -22,6 +22,7 @@ export const getGuideIndex = createServerFn({ method: "GET" }).handler(() =>
       travelers,
       duration,
       status,
+      hotels,
     }),
   ),
 );

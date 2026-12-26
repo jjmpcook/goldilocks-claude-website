@@ -31,6 +31,10 @@ const fields = z.object({
   summary: z.array(summary).min(1),
   days: z.array(day).default([]),
   highlights: z.array(summary).max(10).default([]),
+  sections: z.array(z.object({ title: text, body: text })).default([]),
+  sources: z
+    .array(z.object({ label: text, url: z.string().url().startsWith("https://") }))
+    .default([]),
   hotels: z.array(reference).default([]),
   faq: z.array(z.object({ question: text, answer: text })).default([]),
   links: z.array(internalLink).default([]),

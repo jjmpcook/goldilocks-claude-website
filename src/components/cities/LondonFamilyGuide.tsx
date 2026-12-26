@@ -55,6 +55,25 @@ export function LondonFamilyGuide({ hotels }: { hotels: Hotel[] }) {
             . Each hotel listing identifies a specific room setup to investigate, rather than a
             promise that every room at that hotel sleeps five.
           </p>
+          <p className="gl-body mt-5 max-w-3xl text-foreground">
+            Still choosing your base? Compare museum, theatre and rail-friendly areas in our{" "}
+            <Link
+              to="/guides/$slug"
+              params={{ slug: "where-to-stay-in-london-with-kids" }}
+              className={textLink}
+            >
+              guide to where to stay in London with kids
+            </Link>
+            , then use the{" "}
+            <Link
+              to="/guides/$slug"
+              params={{ slug: "hotel-room-for-family-of-five" }}
+              className={textLink}
+            >
+              family-of-five room checklist
+            </Link>{" "}
+            to compare the fifth bed, bathrooms and sleeping areas.
+          </p>
           {availableExamples.length > 0 && (
             <div className="mt-10 grid gap-8 md:grid-cols-3">
               {availableExamples.map(({ hotel, area, note }) => (

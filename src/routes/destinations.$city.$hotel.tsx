@@ -16,6 +16,8 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { getFaqsForPage } from "@/content/faq";
 import type { HotelMedia } from "@/data/listing-types";
 import { getPublishedHotel } from "@/data/listings";
+import { getGuideIndex } from "@/data/guides";
+import { RelatedGuides } from "@/components/guides/RelatedGuides";
 import { heroSummary } from "@/data/room-layout";
 import { faqPageJsonLd } from "@/lib/faq";
 import { HOME_SOCIAL_IMAGE, SITE_ORIGIN, siteUrl, socialImageMeta } from "@/lib/seo";
@@ -30,7 +32,13 @@ export const Route = createFileRoute("/destinations/$city/$hotel")({
       data: { citySlug: params.city, hotelSlug: params.hotel },
     });
     if (!result) throw notFound();
-    return result;
+    const guides = await getGuideIndex();
+    const relatedGuides = guides.filter((guide) =>
+      guide.hotels.some(
+        (reference) => reference.destination === params.city && reference.hotel === params.hotel,
+      ),
+    );
+    return { ...result, relatedGuides };
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
@@ -144,7 +152,7 @@ function formatReviewedDate(value: string | null) {
 }
 
 function HotelPage() {
-  const { destination, hotel, navigationDestinations } = Route.useLoaderData();
+  const { destination, hotel, navigationDestinations, relatedGuides } = Route.useLoaderData();
   const reviewedDate = formatReviewedDate(hotel.lastVerifiedAt);
   const heroLine = heroSummary(hotel.roomOptions) ?? hotel.fitNote;
   const hotelPhotos = hotel.media.filter((item) => item.kind === "hotel_photo");
@@ -402,6 +410,7 @@ function HotelPage() {
           </section>
         )}
 
+        <RelatedGuides guides={relatedGuides} />
         <FoundHotelPanel hotelName={hotel.name} />
         <FaqSection page="hotel" />
       </main>

@@ -145,7 +145,7 @@ function GuidesIndex() {
                   {guideCategories[guide.category]}
                   {guide.status === "draft" ? " · Draft preview" : ""}
                 </p>
-                <h2 className="gl-heading-sm mt-3">
+                <h2 className="font-display mt-3 text-2xl! leading-snug md:text-3xl!">
                   <Link
                     to="/guides/$slug"
                     params={{ slug: guide.slug }}

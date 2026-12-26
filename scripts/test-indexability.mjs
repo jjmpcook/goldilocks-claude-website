@@ -32,9 +32,11 @@ const get = async (path) => {
 const { response: sitemapResponse, html: sitemap } = await get("/sitemap.xml");
 assert.equal(sitemapResponse.status, 200, "Sitemap must be accessible");
 assert.match(sitemapResponse.headers.get("content-type"), /xml/);
-assert.ok(
-  !sitemap.includes(`<loc>${publicOrigin}/guides</loc>`),
-  "Empty guide hub must not be submitted",
+const hasPublishedGuides = sitemap.includes(`<loc>${publicOrigin}/guides/`);
+assert.equal(
+  sitemap.includes(`<loc>${publicOrigin}/guides</loc>`),
+  hasPublishedGuides,
+  "Only a guide hub with published content belongs in the sitemap",
 );
 
 for (const url of affected) {
@@ -54,8 +56,8 @@ for (const url of affected) {
   assert.equal((html.match(/<h1\b/gi) ?? []).length, 1, `${path}: one H1`);
   if (path === "/guides") {
     assert.ok(
-      robots.some((tag) => /noindex/i.test(tag.content)),
-      "Empty guide hub must be noindex",
+      robots.some((tag) => /noindex/i.test(tag.content)) === !hasPublishedGuides,
+      "Guide hub indexability must follow its published content",
     );
     assert.ok(
       !/nofollow/i.test(robots.map((tag) => tag.content).join(" ")),

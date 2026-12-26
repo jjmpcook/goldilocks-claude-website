@@ -22,6 +22,20 @@ function journalPrerenderRoutes() {
   return ["/journal", ...publishedPostRoutes];
 }
 
+function guidePrerenderRoutes() {
+  const directory = join(process.cwd(), "content/guides");
+  if (!existsSync(directory)) return [];
+  const published = readdirSync(directory)
+    .filter((file) => file.endsWith(".md"))
+    .filter((file) => {
+      const frontmatter =
+        readFileSync(join(directory, file), "utf8").match(/^---\s*\n([\s\S]*?)\n---/)?.[1] ?? "";
+      return /^status:\s*published\s*$/im.test(frontmatter);
+    })
+    .map((file) => `/guides/${file.replace(/\.md$/, "")}`);
+  return published.length ? ["/guides", ...published] : [];
+}
+
 const staticPrerenderRoutes = ["/", "/plan", "/about", "/book", "/faq", "/portal", "/privacy"];
 const fallbackDestinationRoutes = [
   "/destinations/paris",
@@ -137,6 +151,7 @@ export default defineConfig(async ({ command, mode, isPreview }) => {
     ...new Set([
       ...staticPrerenderRoutes,
       ...journalPrerenderRoutes(),
+      ...guidePrerenderRoutes(),
       ...(await publishedListingPrerenderRoutes(clientEnv)),
     ]),
   ];

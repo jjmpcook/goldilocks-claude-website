@@ -122,6 +122,8 @@ Comparing options for another city? Explore [London hotels for families of five]
 
 ## How to book connecting rooms: a quick checklist
 
+For the full confirmation process, including what to ask the hotel and which booking details to save, use our [guide to booking and confirming connecting rooms](/guides/how-to-book-connecting-rooms). If you are still comparing a suite with two rooms, work through the [hotel-room checklist for a family of five](/guides/hotel-room-for-family-of-five).
+
 1. Confirm there is an **inside door**, not just neighboring rooms.
 2. Book the **specific categories** that connect.
 3. Ask whether the connection is **guaranteed or requested**.
@@ -139,3 +141,5 @@ Comparing options for another city? Explore [London hotels for families of five]
 - **Connecting rooms are often only a request. Some bookable two-bedroom suites include a connecting pair, but verify the exact category and door in writing.**
 
 If you would rather not chase hotels for confirmations, that is what I do. I can book a hotel from [the family hotel directory](/book) with the connection confirmed, or [plan your whole trip around rooms that fit](/plan).
+
+Planning London? Our [guide to where to stay in London with kids](/guides/where-to-stay-in-london-with-kids) connects the neighborhood choice with the room setup your family needs.
