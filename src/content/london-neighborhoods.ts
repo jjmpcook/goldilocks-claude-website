@@ -3,15 +3,15 @@ import type { CityArea } from "../data/city-areas.ts";
 type LondonNeighborhood = CityArea & {
   intro: string;
   roomTip: string;
-  // The four bases in the comparison table in Where to Stay in London with Kids.
-  map?: { label: string; x: number; y: number };
+  // Centers of the clickable illustrations, in percentages of each map.
+  map: { x: number; y: number; phoneX: number; phoneY: number; tilt: number };
 };
 
 export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "south-kensington",
     name: "South Kensington",
-    map: { label: "South Kensington", x: 22, y: 82 },
+    map: { x: 20, y: 78, phoneX: 17, phoneY: 81, tilt: -4 },
     match: /south kensington/i,
     blurb: "Museum mornings and a short trip back for a nap.",
     intro:
@@ -22,7 +22,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "covent-garden-and-the-strand",
     name: "Covent Garden & the Strand",
-    map: { label: "Covent Garden", x: 71, y: 49 },
+    map: { x: 68, y: 44, phoneX: 70, phoneY: 51.8, tilt: 3 },
     match: /covent garden|seven dials|\bstrand\b/i,
     blurb: "West End shows and the London Transport Museum.",
     intro:
@@ -33,7 +33,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "mayfair",
     name: "Mayfair",
-    map: { label: "Mayfair", x: 40, y: 38 },
+    map: { x: 39, y: 38, phoneX: 42, phoneY: 36.5, tilt: -4 },
     match: /mayfair|park lane/i,
     blurb: "Green Park picnics and walks to Buckingham Palace.",
     intro:
@@ -44,7 +44,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "kings-cross-and-st-pancras",
     name: "King’s Cross & St Pancras",
-    map: { label: "King’s Cross", x: 66, y: 21 },
+    map: { x: 72, y: 15, phoneX: 72, phoneY: 12, tilt: 3 },
     match: /king['’]?s cross|st\.? pancras/i,
     blurb: "Early trains, late arrivals and luggage in tow.",
     intro:
@@ -55,6 +55,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "westminster-and-st-james",
     name: "Westminster & St James’s",
+    map: { x: 56, y: 76, phoneX: 58, phoneY: 79.5, tilt: 2 },
     match: /westminster|whitehall|st\.? james['’]?s|haymarket/i,
     blurb: "Parliament, Big Ben and a break in St James’s Park.",
     intro:
@@ -65,6 +66,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "soho-and-fitzrovia",
     name: "Soho & Fitzrovia",
+    map: { x: 54, y: 21, phoneX: 35, phoneY: 15, tilt: -4 },
     match: /soho|fitzrovia/i,
     blurb: "Regent Street toy shopping and West End evenings.",
     intro:
@@ -75,6 +77,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "knightsbridge-and-belgravia",
     name: "Knightsbridge & Belgravia",
+    map: { x: 37, y: 64, phoneX: 32, phoneY: 59.5, tilt: 3 },
     match: /knightsbridge|belgravia/i,
     blurb: "Hyde Park walks and a stop at Harrods.",
     intro:
@@ -85,6 +88,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "kensington",
     name: "Kensington",
+    map: { x: 11, y: 49, phoneX: 15, phoneY: 40, tilt: -4 },
     match: /kensington/i,
     blurb: "Kensington Palace and a long afternoon in the gardens.",
     intro:
@@ -95,6 +99,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
   {
     id: "holborn-and-the-city",
     name: "Holborn & the City",
+    map: { x: 89, y: 31, phoneX: 83, phoneY: 32, tilt: -3 },
     match: /city of london|holborn|bishopsgate/i,
     blurb: "The British Museum, St Paul’s and the Thames.",
     intro:

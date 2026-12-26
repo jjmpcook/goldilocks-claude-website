@@ -144,9 +144,15 @@ const pins = [...london.matchAll(/<a\b[^>]*class="london-map-pin"[^>]*>/g)].map(
 );
 const guideBases = neighborhoodLinks((await get(stayPath)).html);
 assert.equal(guideBases.length, 4);
-assert.deepEqual(pins, guideBases, "The pins follow the four recommendations in the London guide");
-for (const pin of pins) assert.ok(neighborhoodLinks(itinerary).includes(pin));
+for (const base of guideBases) {
+  assert.ok(pins.includes(base));
+  assert.ok(neighborhoodLinks(itinerary).includes(base));
+}
+assert.equal(pins.length, 9);
+assert.equal(new Set(pins).size, pins.length, "One map link per neighborhood");
+assert.ok(!london.includes("Pause animation"));
 const allAreas = neighborhoodLinks(london);
+assert.deepEqual(new Set(pins), new Set(allAreas), "Every area has a map link");
 const fromAreas = [];
 for (const path of allAreas) {
   const { response, html } = await get(path);

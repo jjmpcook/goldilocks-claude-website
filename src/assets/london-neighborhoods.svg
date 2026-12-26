@@ -1,184 +1,187 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 580" fill="#fcf6ea" stroke="#513d39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 675" preserveAspectRatio="none">
+  <style>
+    .phone { display: none; }
+    @media (max-aspect-ratio: 1/1) {
+      .wide { display: none; }
+      .phone { display: inline; }
+    }
+  </style>
   <defs>
-    <pattern id="streets" width="122" height="102" patternUnits="userSpaceOnUse" patternTransform="rotate(-23)">
-      <path fill="#ece0cc" stroke="#dacbb8" stroke-width="1" d="M3 3h40v26H3zm46 0h66v26H49zM3 35h24v60H3zm30 0h55v26H33zm0 32h55v28H33zm61-32h21v60H94z"/>
-      <path fill="none" stroke="#f9f1e6" stroke-width="2" d="M37 48h46M37 81h46M17 39v52M55 15h55"/>
-    </pattern>
-    <pattern id="east" width="111" height="89" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
-      <path fill="#eadcc9" stroke="#dacbb8" stroke-width="1" d="M3 3h27v40H3zm33 0h35v40H36zm41 0h27v40H77zM3 49h42v33H3zm48 0h53v33H51z"/>
-      <path fill="none" stroke="#f9f1e6" stroke-width="2.5" d="M16 7v31M55 7v31M90 7v31M6 65h35M55 65h45"/>
-    </pattern>
-    <g id="tree" stroke-width="1.6">
-      <ellipse cx="1" cy="1" rx="10" ry="3" fill="#acaf80" stroke="none"/>
-      <path fill="#98a66c" d="M0-34c8 0 10 8 10 12 9 11-3 18-10 15-9 3-15-6-10-14 0-8 5-13 10-13Z"/>
-      <path fill="none" d="M0 0v-21m0 8 6-6m-6 3-5-6"/>
-      <path stroke="#e5dfb0" d="M-6-24q1-6 6-6"/>
+    <filter id="paper" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".46" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="ink" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency=".048" numOctaves="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <g id="tree">
+      <path d="M1 1Q2-13 0-25" stroke="#22202d" fill="none" stroke-width="3" stroke-linecap="round"/>
+      <path d="M2-14C-7-12-16-19-11-28Q-18-36-10-43C-13-58 9-59 10-44Q19-39 12-30C20-20 12-12 2-14Z" fill="#f78082"/>
     </g>
-    <g id="grove">
-      <use xlink:href="#tree" transform="translate(-12 -6) scale(.9)"/>
-      <use xlink:href="#tree" transform="translate(10 -3) scale(1.2)"/>
-      <use xlink:href="#tree" transform="translate(0 4) scale(.8)"/>
+    <g id="trees">
+      <use xlink:href="#tree" transform="translate(-14 -10) scale(.75)"/>
+      <use xlink:href="#tree" transform="translate(9 0) rotate(3) scale(1.12)"/>
+      <use xlink:href="#tree" transform="translate(26 3) scale(.67)"/>
     </g>
-    <g id="bridge" stroke-width="1.5">
-      <path d="M-8-33H8v66H-8zM-12-26h24v5h-24zM-12 23h24v5h-24z"/>
-      <path d="M-4-31v62M4-31v62" stroke="#ceae83"/>
+    <g id="fir" stroke="#292637" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M0 0 1-43M-8-25 1-43 9-27M-9-15 1-32 10-15M-10-6 1-20 10-6"/>
     </g>
-    <g id="clock">
-      <circle r="10"/><path fill="none" d="M-4-4 0 0 5-3M0-10v2M10 0H8M0 10V8M-10 0h2"/>
+    <g id="lamp" stroke="#24212b" stroke-width="2" fill="#24212b" stroke-linejoin="round">
+      <path d="M0 0v-44M-4 0l4-9L4 0ZM-8-55h16L0-61ZM0-61v-4"/>
+      <path d="m-6-55 3 14h6l3-14Zm6 1v13" fill="#fffdf3"/>
     </g>
-    <g id="window" stroke-width="1.4">
-      <path fill="#f4d9d8" d="M0 0v-12q4-5 8 0V0Z"/>
-      <path d="M4 0v-13M0-7h8M-1 0h10"/>
+    <g id="swifts" fill="none" stroke="#242132" stroke-width="2.7" stroke-linecap="round">
+      <path d="M-3 0q12-4 17 5 3-8 14-9m8 16q8-2 11 4 2-6 11-6M41-10q6-1 9 4 3-7 11-8"/>
     </g>
-    <g id="house">
-      <path fill="#e4b19b" d="M0 0v-62h41V0Z"/>
-      <path fill="#937176" d="m-2-62 7-20h30l7 20z"/>
-      <path d="M9-80v-10h7v10M-3-62h47v4H-3zM-2-21h45v4H-2Z"/>
-      <use xlink:href="#window" x="16" y="-63"/>
-      <use xlink:href="#window" x="6" y="-39"/><use xlink:href="#window" x="25" y="-39"/>
-      <path fill="#74555a" d="M14 0v-11q6-10 12 0V0Z"/>
-      <path d="M4-27h32v4H4zM4-35h32v3H4zM8-32v5m6-5v5m6-5v5m6-5v5m6-5v5"/>
+    <g id="cycle" fill="none" stroke="#242132" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle r="10"/><circle cx="32" r="10"/>
+      <path d="m0 0 9-14 7 14H0Zm16 0 9-15H9L6-21m-4 0h8m22 21L22-24h9q4 3 0 6"/>
     </g>
-    <g id="tower">
-      <path fill="#e7ab75" d="M-12 0v-64h24V0Z"/>
-      <path fill="#987579" d="M-14-64 0-87l14 23Z"/>
-      <path d="M-15-65h30v5h-30zM-14-33h28v4h-28zM0-86v-6"/>
-      <use xlink:href="#window" x="-4" y="-40"/>
-      <use xlink:href="#window" x="-4" y="-7"/>
+    <g id="dog" fill="#28232b">
+      <path d="M0 0Q6 2 8 8L21 6Q27 8 30 6L40 1Q44 2 44 5L52 5Q54 12 43 12L39 17 45 25 42 28 34 19 32 28 28 28 29 17 16 16 10 24 7 24 9 16 4 23 0 21 5 14 5 10Q-2 6 0 0"/>
+      <path d="M37 3Q32 5 36 12" stroke="#fff" fill="none" stroke-width="1.3"/>
     </g>
-    <g id="arches">
-      <path fill="#eac084" d="M0 0v-37h40V0Z"/>
-      <path d="M4 0v-20q6-13 13 0V0Zm19 0v-20q7-13 13 0V0ZM-2-35h44v5H-2z"/>
-      <path fill="#72565d" d="M7 0v-18q3-6 7 0V0Zm19 0v-18q4-6 7 0V0Z"/>
+    <g id="bridge" stroke="#6878a6" stroke-width="1.8" stroke-linecap="round">
+      <path fill="#fffdf4" d="M-7-19 6-20 7 19-6 20Z"/>
+      <path d="M-10-13h19M-9 13l18-1M-3-17l.5 34M2-17l1 33" fill="none"/>
     </g>
-    <clipPath id="print"><rect x="17" y="17" width="766" height="546"/></clipPath>
+    <g id="north" fill="#211e28" stroke="#211e28" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-11-44q3-12 13 1t13 2M-6-48l-2 18M9-51 8-32" fill="none"/>
+      <path d="M0-22C33-22 27 24 0 24S-33-22 0-22Z" stroke="none" fill="#fffdf9"/>
+      <path d="M0 17V-13M-8-1 0-14 7-1M-6 10 0 6 6 10" fill="none"/>
+    </g>
+    <g id="eye" stroke="#343149" fill="none" stroke-width="1.8">
+      <path d="M-19 58 0-1 18 58M-27 59h53" stroke-width="4"/>
+      <circle r="45" stroke-width="3.4"/>
+      <circle r="41" stroke="#7586bc"/>
+      <circle r="48" stroke-width="5" stroke-dasharray="5 13.85" stroke-linecap="round" stroke="#5f74a6"/>
+      <path d="M-41 0h82M0-41v82M-29-29l58 58m0-58-58 58M-16-38l32 76m-54-22 76-32m-76 0 76 32m-54 22 32-76" stroke-width="1.25"/>
+      <circle r="5" fill="#ff9694"/>
+    </g>
   </defs>
 
-  <path d="M7 8H793V572H7Z" fill="#fbf4e7" stroke="#7d5850"/>
-  <g clip-path="url(#print)">
-    <g opacity=".71" stroke="none">
-      <path fill="url(#streets)" d="M0 0H800V580H0Z"/>
-      <path fill="url(#east)" d="M220 0h600v252l-327 88-190 33-83-198ZM550 481l250-165v264H427Z"/>
+  <rect width="1200" height="675" fill="#eee8d8"/>
+  <g filter="url(#ink)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Loose washes of color trace the built-up parts of the city. -->
+    <g fill="#ffc4be">
+      <path d="M-5 268 14 262Q32 239 60 254l22-10 22 11 18-11 53 23 17 41-6 17 31 9 10 30 51 4 11 32 37-9 10-27 20 3 8-28 47-5 10-31 53-13 34 11 38-17 32 31-8 25-66 12-9 36 46 45 10 55-20 6-22 36-36-17-30 18-70-11-25 14-21-24-38 17-15 24-35 2-10 31-29-5-26 12-6-27-31-20-1-31-31 11-22-19-18 2-26-40-31-1-5-30-47-29 6-23-38-9-10-36Z"/>
+      <path d="M351 158q15-28 56-22l44 11 44-28 30-6 8-36 51-9 30-32 42 13 32-28 26 41 26 4 23 32 20-11 17 26 33 5 16-30 35-11 18-55 57-34 19 37-12 42 6 35-30 35 2 32 19 14 42-7 22-33 43 5 23-17 45 14 28-24 25 35 44-2 27 45-15 23 18 26-42 24-35-8-15 27-31-5-10 22-53-19-55 13-24-10-38 28-72-1-7 29-33 11-19 30-24-10-41 29 10 34-24 28-1 48-65 28-44-12-23-28-39-39 9-41-19-5-1-30 25-44-24-29 7-35-45-3-31-20-58 13-21-28-37 12-29-21 12-31-21-17Z"/>
+      <path d="M943 704 925 665 939 631 906 583 942 551 965 561 1000 512 1053 534 1084 502 1143 514 1159 483 1207 471 1226 603 1193 608 1174 643 1116 634 1087 682Z"/>
+      <path d="M-8 39 82-8 193-8 182 21 201 44 153 67 118 49 104 85 57 91 28 120-16 104Z"/>
     </g>
-    <!-- Broad avenues and squares -->
-    <g fill="none" stroke="#fdf9ee" stroke-width="10">
-      <path d="M-9 124 308 66 429 76 620 38 821 139M182-8l84 176 36 116 24 85-79 225M46 572l98-196L479 9M329 581l39-127 152-175 79-121 213 11M227 599l204-341 57-258M-28 207l253-4 176 63 205 158 82 152M1 370l385-78 183 30L800 190"/>
-      <path d="M30 503 245 380 425 434 533 392 722 520M405 0 577 315 666 601M669-10l13 94-66 156 98 96 114 42"/>
+    <g fill="#eee8d8">
+      <path d="M379 369q26-6 49 13l-5 17-21 11-28-23ZM322 472l36-16 9 20-22 10-19-6ZM566 357l28-29 49 15-8 23 36 38-43 19-20-18-7-23-19 9ZM777 79l-38-8-19-36 16-13 27 16ZM966 202l24-36 40 6-19 40-21 12ZM432 187l19-3 15 15-14 11-26-9Z"/>
     </g>
-    <g stroke="#9caa78" fill="#cbd2a5" stroke-width="1.8">
-      <path d="M8 142 193 102 260 264 38 295 10 261Z"/>
-      <path d="M244 17 205 68 125 82 114 5Z"/>
-      <path d="M287 282 392 261 360 348 316 351Z"/>
-      <path d="M380 339 400 296 469 339 426 394 359 367Z"/>
-      <path d="M69 523 112 544 99 585H35ZM678 427l41-38 51 38-9 40-59 10Z"/>
-      <path d="M704 78l42 14-9 24-41-13ZM131 89l35-8-4-15-32 8Z"/>
+    <!-- Roads and roundabouts -->
+    <g fill="none" stroke="#fffef9">
+      <g stroke-width="11">
+        <path d="M-23 503Q57 444 128 422T281 389L386 349Q454 346 523 288L691 227Q778 169 862 165T1047 152Q1139 107 1213 112"/>
+        <path d="M-11 215Q140 179 191 187T350 155Q504 126 612 106L720 92 812 52 908-5"/>
+        <path d="M265-19Q207 74 128 143T8 263L-4 315M306-8 348 158Q340 232 369 301L388 348 397 445 548 561 619 668M1030-18Q969 58 944 162T908 304Q900 341 1003 441L1061 514 1198 655"/>
+        <path d="M497 699 491 630Q485 606 549 562L719 415 817 340 864 307Q888 288 929 290L1001 298 1098 264 1220 224"/>
+      </g>
+      <g stroke-width="5.6">
+        <path d="M-9 67Q84 58 128 143L171 188 244 266 293 376 204 560 170 648M-14 131 65 112 128 143M26-9Q56 80 101 104M75 213 65 290 85 356 168 405 84 558 82 683M-8 592Q60 591 84 557L169 546 269 578 390 550 453 486 491 451"/>
+        <path d="M-4 383Q78 346 95 285T175 236L247 260 318 307 369 301M175 236Q198 207 247 177L264 122 226 73M318 307 284 165M188 410 200 336 256 342"/>
+        <path d="M347 155 423 237 495 207 553 226 655 173 683 105 640 0M345 74 431 70 487 25 470-13M459 127 430 69M515 125 555 223 580 265 642 334 745 394 830 463 892 524 964 534 1020 620 1096 688M422 238 457 278 504 299 547 343 529 362 397 445 366 503 329 534 264 578 281 678"/>
+        <path d="M487 24 545 58 659 10 756 44 739 79 780 161 820 241 794 289 808 353M601 111Q577 60 615 14M545 58l6 53M691 227Q730 278 796 289l111 7M555 225Q649 231 692 228L734 343 749 384 731 448 766 670M580 264 545 343 639 335 667 368 605 416 570 504 553 560M388 348 313 448 247 458 181 504M507 299 563 396 605 416 660 481 717 416"/>
+        <path d="M832-5 811 53 842 128 858 177 821 243 901 258 994 227 1045 154 1010 102 1241 4M923-14 937 58 1010 102 1131 187 1155 257 1250 315M1023 32 1088 59 1167 54M1131 187 1042 220 1001 298 992 383 1096 434 1153 538 1218 571M1208 178 1170 163 1133 187"/>
+        <path d="M1217 465 1096 435Q1045 469 1010 519L962 535 912 645 874 695M955 529 853 604 766 612 697 674M1030 676l21-114 104-25M574 581 678 615 732 612"/>
+      </g>
+      <g stroke-width="8" fill="#eee8d8">
+        <circle cx="350" cy="156" r="17"/><circle cx="387" cy="348" r="16"/>
+        <circle cx="686" cy="226" r="11"/><circle cx="550" cy="561" r="14"/>
+        <circle cx="127" cy="143" r="14"/><circle cx="944" cy="164" r="13"/>
+      </g>
     </g>
-    <g stroke="#f7efcf" fill="none" stroke-width="4">
-      <path d="M18 148 114 213 232 267M23 248 114 213 185 109M108 127l6 86-56 78M300 284l49 25 36-42M398 308l37 37-61 13"/>
+    <path fill="#889acd" d="M163 288q28-2 50 12c31 13 54 6 82-2 17-4 30-4 23 3-44 18-79 34-107 15-20-14-24-21-48-19Z"/>
+    <!-- The same bend in the Thames, re-spaced for the portrait map. -->
+    <g class="phone">
+      <path d="M-22 642Q92 612 221 656T545 645Q837 650 881 556C909 482 878 426 1070 401T1228 389" fill="none" stroke="#788bc1" stroke-width="16"/>
+      <path d="M43 632l49 2m13 2 28 3m252 39 47-6m367-60 17-6m70-62 3-18m3 9 2-13m211-114 45-3" fill="none" stroke="#f5f2ea" stroke-width="2"/>
+      <use xlink:href="#bridge" transform="translate(639 641) scale(2 .72) rotate(-9)"/>
+      <use xlink:href="#bridge" transform="translate(888 531) scale(1.65 .82) rotate(-81)"/>
+      <use xlink:href="#bridge" transform="translate(980 427) scale(1.7 .8) rotate(-36)"/>
+      <use xlink:href="#bridge" transform="translate(1129 394) scale(2 .7) rotate(-14)"/>
     </g>
-    <path stroke="#86aba9" stroke-width="1.4" fill="#a0c5c4" d="M75 208c32 5 67 29 95 14s46-9 46 0c-24-4-28 16-56 13s-65-8-85-27Zm310 145q39-21 66-10-34 5-66 10Z"/>
-    <g font-family="Georgia,serif" font-size="21" fill="#536241" stroke="none" font-style="italic" text-anchor="middle">
-      <text transform="translate(134 184) rotate(-12)">Hyde Park</text>
+    <g class="wide">
+    <path d="M-22 618C85 574 143 699 262 675S409 692 520 642 647 655 743 581C808 530 763 452 854 403S1027 389 1105 356Q1167 329 1222 389" fill="none" stroke="#788bc1" stroke-width="23"/>
+    <path d="m103 630 20 9m-12-12 21 12m191 26 37-3m138-12 22-11m-9 11 18-9m141-27 22-6m57-31 9-12m16-38 7-21m0 6 4-14m73-98 23-10m45-1 19-4m193-35 22 7" fill="none" stroke="#e3e4ef" stroke-width="2"/>
+    <use xlink:href="#bridge" transform="translate(459 659) rotate(-11)"/>
+    <use xlink:href="#bridge" transform="translate(622 621) rotate(-8)"/>
+    <use xlink:href="#bridge" transform="translate(782 506) rotate(-75)"/>
+    <use xlink:href="#bridge" transform="translate(802 451) rotate(-56)"/>
+    <use xlink:href="#bridge" transform="translate(923 384) rotate(-12)"/>
+    <use xlink:href="#bridge" transform="translate(1056 368) rotate(-10)"/>
+    <use xlink:href="#bridge" transform="translate(1147 348) rotate(7)"/>
     </g>
-    <use xlink:href="#grove" x="44" y="201"/>
-    <use xlink:href="#tree" x="95" y="145"/>
-    <use xlink:href="#grove" x="185" y="144"/>
-    <use xlink:href="#tree" x="208" y="201"/>
-    <use xlink:href="#grove" x="361" y="320"/>
-    <use xlink:href="#tree" x="401" y="344"/>
-    <use xlink:href="#grove" x="732" y="448"/>
-    <use xlink:href="#tree" x="697" y="456"/>
-    <use xlink:href="#tree" x="202" y="57"/>
-    <use xlink:href="#grove" x="66" y="552"/>
-    <use xlink:href="#tree" x="683" y="116"/>
-    <use xlink:href="#grove" x="440" y="95"/>
-    <use xlink:href="#grove" x="642" y="209"/>
-    <path fill="none" stroke="#b49a80" stroke-width="24" d="M-10 298 316 265"/>
-    <path fill="none" stroke="#fbf3da" stroke-width="21" d="M-10 298 316 265"/>
-    <path fill="none" stroke="#c7a481" stroke-dasharray="8 6" stroke-width="1.6" d="M-10 298 316 265"/>
-
-    <!-- Thames, quays and bridges -->
-    <path d="M103 604Q121 510 173 540C310 621 444 538 488 420S670 393 819 266" fill="none" stroke="#89aaaf" stroke-width="46"/>
-    <path d="M103 604Q121 510 173 540C310 621 444 538 488 420S670 393 819 266" fill="none" stroke="#a3cbcf" stroke-width="42"/>
-    <g stroke="#dbe7df" fill="none">
-      <path d="M190 559q20 10 47 15M423 497l15-17m6-8 8-14M492 437l8-16M547 371l42-14M738 306l21-13M618 375l47-10m-9-27 27-8"/>
-      <path d="M410 524l22-17m10-9 13-17M394 526l14-12M453 442l12-28M722 343l26-14"/>
-    </g>
-    <use xlink:href="#bridge" transform="translate(405 519) rotate(-36)"/>
-    <use xlink:href="#bridge" transform="translate(477 446) rotate(-63)"/>
-    <use xlink:href="#bridge" transform="translate(529 381) rotate(-23)"/>
-    <use xlink:href="#bridge" transform="translate(718 326) rotate(-22)"/>
-    <text font-family="Georgia,serif" font-style="italic" font-size="22" letter-spacing="2" fill="#41666a" stroke="none" transform="translate(655 401) rotate(-22)">Thames</text>
-
-    <!-- South Kensington museum -->
-    <g transform="translate(177 426)">
-      <path d="M-94 0h189M-79 5H81" stroke-width="3"/>
-      <path d="m-78-35 10-18h135l11 18Z" fill="#886a6d"/>
-      <use xlink:href="#arches" x="-83"/><use xlink:href="#arches" x="43"/>
-      <path d="M-34 0v-55L0-83l34 28V0Z" fill="#f2c185"/>
-      <path d="m-35-55 35-30 36 30M-32-50 0-76l32 26M-34-36h68" fill="none"/>
-      <path d="M-23 0v-14a23 23 0 0 1 46 0V0Z"/>
-      <path fill="#835759" d="M-17 0v-14a17 17 0 0 1 34 0V0Z"/>
-      <path d="M-11 0v-12q5-9 10 0V0ZM2 0v-12q5-9 10 0V0Z" fill="#e4af60"/>
-      <circle cy="-52" r="10"/><path d="M-9-52h18M0-42v-20m-7 3 14 14m-14 0 14-14"/>
-      <use xlink:href="#tower" x="-33"/><use xlink:href="#tower" x="33"/>
-      <use xlink:href="#tower" transform="translate(-83) scale(.65)"/>
-      <use xlink:href="#tower" transform="translate(83) scale(.65)"/>
-      <use xlink:href="#grove" x="-107"/><use xlink:href="#tree" x="98"/>
-    </g>
-
-    <!-- Mayfair townhouses -->
-    <g transform="translate(328 182)">
-      <use xlink:href="#house" x="-62"/>
-      <use xlink:href="#house" x="20"/>
-      <use xlink:href="#house" transform="translate(-21) scale(1 1.14)"/>
-      <path d="M-74 0H72m-135 4h117"/>
-      <use xlink:href="#tree" x="-64"/><use xlink:href="#grove" x="64"/>
-    </g>
-
-    <!-- St Pancras station -->
-    <g transform="translate(528 90)">
-      <path fill="#d89175" d="M-64 0v-44h128V0Z"/>
-      <path fill="#846872" d="m-66-44 15-19H54l12 19Z"/>
-      <path fill="#e2abb0" d="M-11 0v-23a21 21 0 0 1 42 0V0Z"/>
-      <path d="M-10-20h40M0 0v-39M10 0v-43M20 0v-39M-73 0H75"/>
-      <use xlink:href="#tower" transform="translate(-43) scale(1.2 .78)"/>
-      <use xlink:href="#clock" transform="translate(-43 -36) scale(.94)"/>
-      <use xlink:href="#window" x="-26" y="-6"/><use xlink:href="#window" x="-26" y="-23"/>
-      <use xlink:href="#window" x="36" y="-6"/><use xlink:href="#window" x="36" y="-23"/>
-      <use xlink:href="#tower" transform="translate(57) scale(.83 .7)"/>
-    </g>
-
-    <!-- Covent Garden market -->
-    <g transform="translate(555 247)">
-      <path d="M-74 0h147m-136 4H59"/>
-      <path d="M-59-29v-23Q0-100 59-52v23Z" fill="#a9c3b9"/>
-      <path d="M-55-29v-21Q0-93 55-50v21ZM-40-29v-30m14 30v-36m13 36v-38M0-29v-40m13 40v-38m13 38v-35m14 35v-29" fill="none"/>
-      <use xlink:href="#arches" x="-60"/><use xlink:href="#arches" x="-20"/><use xlink:href="#arches" x="20"/>
-      <path fill="#abbeaa" d="M-67-30h135l-8-10H-59Z"/>
-      <path d="M-60-30v29m40-29v29m40-29v29m40-29v29" stroke-width="4"/>
-      <path fill="#f25526" d="M0-72v-18l24 7L0-78Z"/>
-    </g>
-
-    <!-- Westminster and the Elizabeth Tower -->
-    <g transform="translate(432 469)">
-      <path d="M-86 0h105m-98 4h82"/>
-      <use xlink:href="#arches" x="-83"/><use xlink:href="#arches" x="-43"/>
-      <path fill="#d5a34d" d="M-87 0v-56l5 7 5-7v56Zm39 0v-56l5 7 5-7v56ZM-13 0v-92h26V0Z"/>
-      <path d="M-6-1v-54M0-1v-54M6-1v-54M-15-55h30v-6h-30zM-15-87h30v-6h-30Z"/>
-      <use xlink:href="#clock" y="-74"/>
-      <path fill="#647d74" d="m-15-93 9-17v-8l6-21 6 21v8l9 17Z"/>
-      <path d="M-6-110H6M-7-118H7M0-139v-5"/>
-    </g>
-    <path d="M556 524h88m-72 5h65M128 320h55M688 526h40" fill="none" stroke="#b49b7e"/>
-    <!-- Compass -->
-    <g transform="translate(68 79)">
-      <circle r="28"/><circle r="24" stroke="#c39a4d"/>
-      <path fill="#9a6964" d="M0-34 6-5 32 0 6 6 0 34-5 6-32 0-6-5Z"/>
-      <path d="M0-34V0l-6-5ZM0 0h32L6-5ZM0 0v34l6-28ZM0 0h-32l27 6Z"/>
-      <text x="-7" y="-38" font-family="Georgia,serif" font-size="18" fill="#513d39" stroke="none">N</text>
+    <g fill="none" stroke="#363039" stroke-width="1.6" stroke-linecap="butt">
+      <path id="rail" d="M-20 564Q104 490 56 383T124 217M709-31Q738 71 849 114"/>
+      <use xlink:href="#rail" stroke-dasharray="1.5 6" stroke-width="7"/>
+      <g class="wide">
+        <path id="south-rail" d="M1229 625Q1077 605 1028 567T929 481L900 432"/>
+        <use xlink:href="#south-rail" stroke-dasharray="1.5 6" stroke-width="7"/>
+      </g>
     </g>
   </g>
-  <rect x="14" y="14" width="772" height="552" fill="none" stroke="#e78d66" stroke-width="6" stroke-dasharray="3 8" stroke-linecap="butt"/>
-  <path d="M2 8h796M2 572h796M7 2v576M793 2v576" stroke="#765858" stroke-width="1.5"/>
+  <g class="wide">
+    <use xlink:href="#trees" x="80" y="168"/>
+    <use xlink:href="#tree" x="40" y="209"/>
+    <use xlink:href="#fir" x="292" y="62"/>
+    <use xlink:href="#fir" x="310" y="75"/>
+    <use xlink:href="#swifts" x="175" y="105"/>
+    <use xlink:href="#trees" x="237" y="219"/>
+    <use xlink:href="#tree" x="301" y="259"/>
+    <use xlink:href="#dog" transform="translate(276 349) scale(.7)"/>
+    <use xlink:href="#cycle" transform="translate(152 438) rotate(-22) scale(.74)"/>
+    <use xlink:href="#lamp" x="108" y="529"/>
+    <use xlink:href="#trees" x="63" y="582"/>
+    <use xlink:href="#tree" x="302" y="433"/>
+    <use xlink:href="#trees" x="412" y="80"/>
+    <use xlink:href="#fir" x="478" y="69"/>
+    <use xlink:href="#tree" x="360" y="259"/>
+    <use xlink:href="#lamp" x="549" y="242"/>
+    <use xlink:href="#trees" x="556" y="385"/>
+    <use xlink:href="#tree" x="599" y="418"/>
+    <use xlink:href="#swifts" x="569" y="302"/>
+    <use xlink:href="#tree" x="553" y="470"/>
+    <use xlink:href="#fir" x="434" y="591"/>
+    <use xlink:href="#trees" x="388" y="616"/>
+    <use xlink:href="#swifts" x="600" y="42"/>
+    <use xlink:href="#tree" x="758" y="210"/>
+    <use xlink:href="#cycle" transform="translate(873 211) rotate(-8) scale(.8)"/>
+    <use xlink:href="#lamp" x="713" y="307"/>
+    <use xlink:href="#trees" x="931" y="298"/>
+    <use xlink:href="#tree" x="993" y="336"/>
+    <use xlink:href="#swifts" x="1078" y="78"/>
+    <use xlink:href="#trees" x="1016" y="106"/>
+    <use xlink:href="#fir" x="1173" y="215"/>
+    <use xlink:href="#tree" x="1160" y="328"/>
+    <use xlink:href="#eye" transform="translate(874 510) rotate(2)"/>
+    <use xlink:href="#lamp" x="964" y="541"/>
+    <use xlink:href="#trees" x="1104" y="471"/>
+    <use xlink:href="#tree" x="1154" y="462"/>
+    <use xlink:href="#fir" x="1030" y="559"/>
+    <use xlink:href="#trees" x="828" y="625"/>
+    <use xlink:href="#dog" transform="translate(938 600) scale(.8)"/>
+    <use xlink:href="#north" transform="translate(1134 613) rotate(7)"/>
+  </g>
+  <g class="phone">
+    <use xlink:href="#trees" transform="translate(81 102) scale(2.1 .91)"/>
+    <use xlink:href="#swifts" transform="translate(96 50) scale(1.5 .68)"/>
+    <use xlink:href="#trees" transform="translate(315 200) scale(1.55 .70)"/>
+    <use xlink:href="#fir" transform="translate(740 186) scale(2.2 .9)"/>
+    <use xlink:href="#tree" transform="translate(1080 144) scale(2 .85)"/>
+    <use xlink:href="#cycle" transform="translate(364 323) scale(2 .8) rotate(-18)"/>
+    <use xlink:href="#lamp" transform="translate(692 270) scale(2.3 1)"/>
+    <use xlink:href="#trees" transform="translate(565 416) scale(1.7 .71)"/>
+    <use xlink:href="#tree" transform="translate(126 385) scale(2.5 1)"/>
+    <use xlink:href="#dog" transform="translate(77 449) scale(1.8 .75)"/>
+    <use xlink:href="#tree" transform="translate(417 510) scale(2.1 .89)"/>
+    <use xlink:href="#eye" transform="translate(1006 538) scale(1.95 .83)"/>
+    <use xlink:href="#trees" transform="translate(898 636) scale(1.8 .78)"/>
+    <use xlink:href="#north" transform="translate(1103 624) scale(1.9 .8)"/>
+  </g>
+  <rect width="1200" height="675" filter="url(#paper)" opacity=".145" style="mix-blend-mode:multiply"/>
 </svg>
