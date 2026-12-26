@@ -66,7 +66,7 @@ export function TokyoAreaMap({ group }: { group: HotelAreaGroup }) {
                 ),
             )}
           </svg>
-          {pins.map(({ slug, name, number, pinX, pinY, street, side, label }) => (
+          {pins.map(({ slug, name, number, x, y, pinX, pinY, street, side, label }) => (
             <Link
               key={slug}
               className="london-hotel-pin"
@@ -76,6 +76,18 @@ export function TokyoAreaMap({ group }: { group: HotelAreaGroup }) {
               style={{ left: `${pinX / 10}%`, top: `${pinY / 8.4}%` }}
             >
               <HotelMarker number={number} label={label} side={side} />
+              {/* Extend the same link to the dot at the other end of the leader.
+                  The street sheet is 1000 units wide, so 10 units equal 1cqw on both axes. */}
+              {(x !== pinX || y !== pinY) && (
+                <i
+                  aria-hidden="true"
+                  className="absolute size-[2.6cqw] -translate-1/2 rounded-full"
+                  style={{
+                    left: `calc(50% + ${(x - pinX) / 10}cqw)`,
+                    top: `calc(100% + ${(y - pinY) / 10}cqw)`,
+                  }}
+                />
+              )}
             </Link>
           ))}
         </div>

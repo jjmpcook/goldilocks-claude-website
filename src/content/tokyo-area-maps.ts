@@ -75,7 +75,7 @@ export const tokyoAreaMaps: Record<string, AreaSheet> = {
       ],
     },
     points: {
-      "mimaru-suites-tokyo-nihombashi": [621, 126, "left", 616, 145],
+      "mimaru-suites-tokyo-nihombashi": [621, 126, "left"],
       "mimaru-tokyo-nihombashi-suitengumae": [710, 397, "right"],
       "mimaru-tokyo-ginza-east": [336, 678, "right"],
       "mimaru-tokyo-hatchobori": [496, 509, "left", 423, 486],
@@ -106,7 +106,7 @@ export const tokyoAreaMaps: Record<string, AreaSheet> = {
       ],
     },
     points: {
-      "mimaru-tokyo-ikebukuro": [578, 126, "right", 564, 155],
+      "mimaru-tokyo-ikebukuro": [578, 126, "right"],
       "mimaru-tokyo-shinjuku-west": [457, 516, "left"],
     },
   },
