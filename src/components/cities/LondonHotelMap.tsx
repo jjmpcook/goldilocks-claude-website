@@ -40,7 +40,7 @@ function StreetIllustration({ city, id }: { city: string; id: string }) {
       {plan.stations?.map(([station, x, y, dx, dy = 53]) => (
         <g key={station} transform={`translate(${x} ${y})`}>
           <circle r="16" fill="white" stroke="#da4817" strokeWidth="9" />
-          <path d="M-25 -5L25 -6 24 5-24 6Z" fill="#624754" />
+          <path d="M-25 -5L25 -6 24 5-24 6Z" fill="#B3BDC2" />
           <text x={dx} y={dy}>
             {station}
           </text>
