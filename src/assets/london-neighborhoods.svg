@@ -16,61 +16,61 @@
       <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
     <g id="tree">
-      <path d="M1 1Q2-13 0-25" stroke="#22202d" fill="none" stroke-width="3" stroke-linecap="round"/>
-      <path d="M2-14C-7-12-16-19-11-28Q-18-36-10-43C-13-58 9-59 10-44Q19-39 12-30C20-20 12-12 2-14Z" fill="#f78082"/>
+      <path d="M1 1Q2-13 0-25" stroke="#483337" fill="none" stroke-width="3" stroke-linecap="round"/>
+      <path d="M2-14C-7-12-16-19-11-28Q-18-36-10-43C-13-58 9-59 10-44Q19-39 12-30C20-20 12-12 2-14Z" fill="#848c57"/>
     </g>
     <g id="trees">
       <use xlink:href="#tree" transform="translate(-14 -10) scale(.75)"/>
       <use xlink:href="#tree" transform="translate(9 0) rotate(3) scale(1.12)"/>
       <use xlink:href="#tree" transform="translate(26 3) scale(.67)"/>
     </g>
-    <g id="fir" stroke="#292637" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g id="fir" stroke="#483337" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <path d="M0 0 1-43M-8-25 1-43 9-27M-9-15 1-32 10-15M-10-6 1-20 10-6"/>
     </g>
-    <g id="lamp" stroke="#24212b" stroke-width="2" fill="#24212b" stroke-linejoin="round">
+    <g id="lamp" stroke="#483337" stroke-width="2" fill="#483337" stroke-linejoin="round">
       <path d="M0 0v-44M-4 0l4-9L4 0ZM-8-55h16L0-61ZM0-61v-4"/>
-      <path d="m-6-55 3 14h6l3-14Zm6 1v13" fill="#fffdf3"/>
+      <path d="m-6-55 3 14h6l3-14Zm6 1v13" fill="#e8b548"/>
     </g>
-    <g id="swifts" fill="none" stroke="#242132" stroke-width="2.7" stroke-linecap="round">
+    <g id="swifts" fill="none" stroke="#483337" stroke-width="2.7" stroke-linecap="round">
       <path d="M-3 0q12-4 17 5 3-8 14-9m8 16q8-2 11 4 2-6 11-6M41-10q6-1 9 4 3-7 11-8"/>
     </g>
-    <g id="cycle" fill="none" stroke="#242132" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g id="cycle" fill="none" stroke="#483337" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
       <circle r="10"/><circle cx="32" r="10"/>
       <path d="m0 0 9-14 7 14H0Zm16 0 9-15H9L6-21m-4 0h8m22 21L22-24h9q4 3 0 6"/>
     </g>
-    <g id="dog" fill="#28232b">
+    <g id="dog" fill="#483337">
       <path d="M0 0Q6 2 8 8L21 6Q27 8 30 6L40 1Q44 2 44 5L52 5Q54 12 43 12L39 17 45 25 42 28 34 19 32 28 28 28 29 17 16 16 10 24 7 24 9 16 4 23 0 21 5 14 5 10Q-2 6 0 0"/>
       <path d="M37 3Q32 5 36 12" stroke="#fff" fill="none" stroke-width="1.3"/>
     </g>
-    <g id="bridge" stroke="#6878a6" stroke-width="1.8" stroke-linecap="round">
+    <g id="bridge" stroke="#795663" stroke-width="1.8" stroke-linecap="round">
       <path fill="#fffdf4" d="M-7-19 6-20 7 19-6 20Z"/>
       <path d="M-10-13h19M-9 13l18-1M-3-17l.5 34M2-17l1 33" fill="none"/>
     </g>
-    <g id="north" fill="#211e28" stroke="#211e28" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <g id="north" fill="#483337" stroke="#483337" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
       <path d="M-11-44q3-12 13 1t13 2M-6-48l-2 18M9-51 8-32" fill="none"/>
       <path d="M0-22C33-22 27 24 0 24S-33-22 0-22Z" stroke="none" fill="#fffdf9"/>
       <path d="M0 17V-13M-8-1 0-14 7-1M-6 10 0 6 6 10" fill="none"/>
     </g>
-    <g id="eye" stroke="#343149" fill="none" stroke-width="1.8">
+    <g id="eye" stroke="#483337" fill="none" stroke-width="1.8">
       <path d="M-19 58 0-1 18 58M-27 59h53" stroke-width="4"/>
       <circle r="45" stroke-width="3.4"/>
-      <circle r="41" stroke="#7586bc"/>
-      <circle r="48" stroke-width="5" stroke-dasharray="5 13.85" stroke-linecap="round" stroke="#5f74a6"/>
+      <circle r="41" stroke="#795663"/>
+      <circle r="48" stroke-width="5" stroke-dasharray="5 13.85" stroke-linecap="round" stroke="#795663"/>
       <path d="M-41 0h82M0-41v82M-29-29l58 58m0-58-58 58M-16-38l32 76m-54-22 76-32m-76 0 76 32m-54 22 32-76" stroke-width="1.25"/>
-      <circle r="5" fill="#ff9694"/>
+      <circle r="5" fill="#e4a828"/>
     </g>
   </defs>
 
-  <rect width="1200" height="675" fill="#eee8d8"/>
+  <rect width="1200" height="675" fill="#f5e7db"/>
   <g filter="url(#ink)" stroke-linejoin="round" stroke-linecap="round">
     <!-- Loose washes of color trace the built-up parts of the city. -->
-    <g fill="#ffc4be">
+    <g fill="#f4d2da">
       <path d="M-5 268 14 262Q32 239 60 254l22-10 22 11 18-11 53 23 17 41-6 17 31 9 10 30 51 4 11 32 37-9 10-27 20 3 8-28 47-5 10-31 53-13 34 11 38-17 32 31-8 25-66 12-9 36 46 45 10 55-20 6-22 36-36-17-30 18-70-11-25 14-21-24-38 17-15 24-35 2-10 31-29-5-26 12-6-27-31-20-1-31-31 11-22-19-18 2-26-40-31-1-5-30-47-29 6-23-38-9-10-36Z"/>
       <path d="M351 158q15-28 56-22l44 11 44-28 30-6 8-36 51-9 30-32 42 13 32-28 26 41 26 4 23 32 20-11 17 26 33 5 16-30 35-11 18-55 57-34 19 37-12 42 6 35-30 35 2 32 19 14 42-7 22-33 43 5 23-17 45 14 28-24 25 35 44-2 27 45-15 23 18 26-42 24-35-8-15 27-31-5-10 22-53-19-55 13-24-10-38 28-72-1-7 29-33 11-19 30-24-10-41 29 10 34-24 28-1 48-65 28-44-12-23-28-39-39 9-41-19-5-1-30 25-44-24-29 7-35-45-3-31-20-58 13-21-28-37 12-29-21 12-31-21-17Z"/>
       <path d="M943 704 925 665 939 631 906 583 942 551 965 561 1000 512 1053 534 1084 502 1143 514 1159 483 1207 471 1226 603 1193 608 1174 643 1116 634 1087 682Z"/>
       <path d="M-8 39 82-8 193-8 182 21 201 44 153 67 118 49 104 85 57 91 28 120-16 104Z"/>
     </g>
-    <g fill="#eee8d8">
+    <g fill="#f5e7db">
       <path d="M379 369q26-6 49 13l-5 17-21 11-28-23ZM322 472l36-16 9 20-22 10-19-6ZM566 357l28-29 49 15-8 23 36 38-43 19-20-18-7-23-19 9ZM777 79l-38-8-19-36 16-13 27 16ZM966 202l24-36 40 6-19 40-21 12ZM432 187l19-3 15 15-14 11-26-9Z"/>
     </g>
     <!-- Roads and roundabouts -->
@@ -89,16 +89,16 @@
         <path d="M832-5 811 53 842 128 858 177 821 243 901 258 994 227 1045 154 1010 102 1241 4M923-14 937 58 1010 102 1131 187 1155 257 1250 315M1023 32 1088 59 1167 54M1131 187 1042 220 1001 298 992 383 1096 434 1153 538 1218 571M1208 178 1170 163 1133 187"/>
         <path d="M1217 465 1096 435Q1045 469 1010 519L962 535 912 645 874 695M955 529 853 604 766 612 697 674M1030 676l21-114 104-25M574 581 678 615 732 612"/>
       </g>
-      <g stroke-width="8" fill="#eee8d8">
+      <g stroke-width="8" fill="#f5e7db">
         <circle cx="350" cy="156" r="17"/><circle cx="387" cy="348" r="16"/>
         <circle cx="686" cy="226" r="11"/><circle cx="550" cy="561" r="14"/>
         <circle cx="127" cy="143" r="14"/><circle cx="944" cy="164" r="13"/>
       </g>
     </g>
-    <path fill="#889acd" d="M163 288q28-2 50 12c31 13 54 6 82-2 17-4 30-4 23 3-44 18-79 34-107 15-20-14-24-21-48-19Z"/>
+    <path fill="#ae95a2" d="M163 288q28-2 50 12c31 13 54 6 82-2 17-4 30-4 23 3-44 18-79 34-107 15-20-14-24-21-48-19Z"/>
     <!-- The same bend in the Thames, re-spaced for the portrait map. -->
     <g class="phone">
-      <path d="M-22 642Q92 612 221 656T545 645Q837 650 881 556C909 482 878 426 1070 401T1228 389" fill="none" stroke="#788bc1" stroke-width="16"/>
+      <path d="M-22 642Q92 612 221 656T545 645Q837 650 881 556C909 482 878 426 1070 401T1228 389" fill="none" stroke="#ae95a2" stroke-width="16"/>
       <path d="M43 632l49 2m13 2 28 3m252 39 47-6m367-60 17-6m70-62 3-18m3 9 2-13m211-114 45-3" fill="none" stroke="#f5f2ea" stroke-width="2"/>
       <use xlink:href="#bridge" transform="translate(639 641) scale(2 .72) rotate(-9)"/>
       <use xlink:href="#bridge" transform="translate(888 531) scale(1.65 .82) rotate(-81)"/>
@@ -106,8 +106,8 @@
       <use xlink:href="#bridge" transform="translate(1129 394) scale(2 .7) rotate(-14)"/>
     </g>
     <g class="wide">
-    <path d="M-22 618C85 574 143 699 262 675S409 692 520 642 647 655 743 581C808 530 763 452 854 403S1027 389 1105 356Q1167 329 1222 389" fill="none" stroke="#788bc1" stroke-width="23"/>
-    <path d="m103 630 20 9m-12-12 21 12m191 26 37-3m138-12 22-11m-9 11 18-9m141-27 22-6m57-31 9-12m16-38 7-21m0 6 4-14m73-98 23-10m45-1 19-4m193-35 22 7" fill="none" stroke="#e3e4ef" stroke-width="2"/>
+    <path d="M-22 618C85 574 143 699 262 675S409 692 520 642 647 655 743 581C808 530 763 452 854 403S1027 389 1105 356Q1167 329 1222 389" fill="none" stroke="#ae95a2" stroke-width="23"/>
+    <path d="m103 630 20 9m-12-12 21 12m191 26 37-3m138-12 22-11m-9 11 18-9m141-27 22-6m57-31 9-12m16-38 7-21m0 6 4-14m73-98 23-10m45-1 19-4m193-35 22 7" fill="none" stroke="#f6e6da" stroke-width="2"/>
     <use xlink:href="#bridge" transform="translate(459 659) rotate(-11)"/>
     <use xlink:href="#bridge" transform="translate(622 621) rotate(-8)"/>
     <use xlink:href="#bridge" transform="translate(782 506) rotate(-75)"/>
@@ -116,7 +116,7 @@
     <use xlink:href="#bridge" transform="translate(1056 368) rotate(-10)"/>
     <use xlink:href="#bridge" transform="translate(1147 348) rotate(7)"/>
     </g>
-    <g fill="none" stroke="#363039" stroke-width="1.6" stroke-linecap="butt">
+    <g fill="none" stroke="#483337" stroke-width="1.6" stroke-linecap="butt">
       <path id="rail" d="M-20 564Q104 490 56 383T124 217M709-31Q738 71 849 114"/>
       <use xlink:href="#rail" stroke-dasharray="1.5 6" stroke-width="7"/>
       <g class="wide">

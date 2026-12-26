@@ -296,7 +296,7 @@ function DestinationPage() {
           </section>
         )}
 
-        {destination.slug === "london" && <LondonNeighborhoodMap />}
+        {destination.slug === "london" && <LondonNeighborhoodMap hotels={hotels} />}
         {destination.slug === "london" && <LondonGuideLinks />}
         <DestinationHotels destination={destination} hotels={hotels} />
         {destination.slug === "london" && <LondonFamilyGuide hotels={hotels} />}

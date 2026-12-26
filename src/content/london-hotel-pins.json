@@ -1,0 +1,167 @@
+{
+  "south-kensington": {
+    "the-ampersand-hotel": {
+      "x": 516,
+      "y": 472,
+      "street": "Harrington Road",
+      "label": "The Ampersand",
+      "side": "left"
+    },
+    "the-kensington-hotel-doyle-collection": {
+      "x": 348,
+      "y": 660,
+      "street": "Queen’s Gate",
+      "label": "The Kensington",
+      "side": "right"
+    }
+  },
+  "covent-garden-and-the-strand": {
+    "the-savoy": {
+      "x": 545,
+      "y": 508,
+      "street": "Strand",
+      "label": "The Savoy",
+      "side": "right"
+    }
+  },
+  "mayfair": {
+    "browns-hotel": {
+      "x": 595,
+      "y": 443,
+      "street": "Albemarle Street",
+      "label": "Brown’s",
+      "side": "left"
+    },
+    "claridges": {
+      "x": 385,
+      "y": 226,
+      "street": "Brook Street",
+      "label": "Claridge’s",
+      "side": "right"
+    },
+    "flemings-mayfair": {
+      "x": 481,
+      "y": 603,
+      "street": "Half Moon Street",
+      "label": "Flemings",
+      "side": "left"
+    },
+    "hotel-cafe-royal": {
+      "x": 848,
+      "y": 373,
+      "street": "Regent Street",
+      "label": "Café Royal",
+      "side": "below"
+    },
+    "the-chancery-rosewood": {
+      "x": 162,
+      "y": 317,
+      "street": "Grosvenor Square",
+      "label": "The Chancery",
+      "side": "below"
+    }
+  },
+  "kings-cross-and-st-pancras": {
+    "st-pancras-london-autograph-collection": {
+      "x": 425,
+      "y": 578,
+      "street": "Euston Road",
+      "label": "St. Pancras",
+      "side": "below"
+    }
+  },
+  "westminster-and-st-james": {
+    "haymarket-hotel": {
+      "x": 495,
+      "y": 181,
+      "street": "Suffolk Place",
+      "label": "Haymarket Hotel",
+      "side": "left"
+    },
+    "st-ermins-hotel-autograph-collection": {
+      "x": 402,
+      "y": 667,
+      "street": "Caxton Street",
+      "label": "St. Ermin’s",
+      "side": "left"
+    }
+  },
+  "soho-and-fitzrovia": {
+    "broadwick-soho": {
+      "x": 445,
+      "y": 690,
+      "street": "Broadwick Street",
+      "label": "Broadwick Soho",
+      "side": "left"
+    },
+    "charlotte-street-hotel": {
+      "x": 471,
+      "y": 132,
+      "street": "Charlotte Street",
+      "label": "Charlotte Street Hotel",
+      "side": "below"
+    },
+    "the-soho-hotel": {
+      "x": 568,
+      "y": 670,
+      "street": "Richmond Mews",
+      "label": "The Soho Hotel",
+      "side": "right"
+    }
+  },
+  "knightsbridge-and-belgravia": {
+    "the-berkeley": {
+      "x": 507,
+      "y": 350,
+      "street": "Wilton Place",
+      "label": "The Berkeley",
+      "side": "left"
+    },
+    "the-carlton-tower-jumeirah": {
+      "x": 363,
+      "y": 619,
+      "street": "Cadogan Place",
+      "label": "Carlton Tower",
+      "side": "right"
+    },
+    "the-peninsula-london": {
+      "x": 723,
+      "y": 389,
+      "street": "Grosvenor Place",
+      "label": "The Peninsula",
+      "side": "below"
+    }
+  },
+  "kensington": {
+    "the-milestone-hotel-and-residences": {
+      "x": 507,
+      "y": 497,
+      "street": "Kensington Court",
+      "label": "The Milestone",
+      "side": "right"
+    }
+  },
+  "holborn-and-the-city": {
+    "pan-pacific-london": {
+      "x": 828,
+      "y": 357,
+      "street": "Houndsditch",
+      "label": "Pan Pacific",
+      "side": "left"
+    },
+    "rosewood-london": {
+      "x": 162,
+      "y": 327,
+      "street": "High Holborn",
+      "label": "Rosewood London",
+      "side": "below"
+    },
+    "the-westin-london-city": {
+      "x": 567,
+      "y": 511,
+      "street": "Upper Thames Street",
+      "label": "The Westin",
+      "side": "right"
+    }
+  }
+}

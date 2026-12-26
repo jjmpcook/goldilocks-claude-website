@@ -1,9 +1,13 @@
-import { Link, useNavigate } from "@tanstack/react-router";
+import { Link, useHydrated, useLocation, useNavigate } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type CSSProperties, type MouseEvent } from "react";
 
 import londonMap from "@/assets/london-neighborhoods.svg";
 import landmarks from "@/assets/london-landmarks.svg?no-inline";
 import { londonNeighborhoods } from "@/content/london-neighborhoods";
+import { groupHotelsByArea } from "@/data/city-areas";
+import type { Hotel } from "@/data/listing-types";
+import { streetPlan } from "@/content/london-streets";
+import { LondonHotelMap } from "./LondonHotelMap";
 import "./london-map.css";
 
 const neighborhoodLink = (id: string) => ({
@@ -24,16 +28,43 @@ function zoomTransform(layer: HTMLElement, pin: HTMLElement) {
   return `translate(${x}px, ${y}px) scale(${scale})`;
 }
 
-export function LondonNeighborhoodMap() {
+export function LondonNeighborhoodMap({ hotels }: { hotels: Hotel[] }) {
+  // Keep the close-up in the URL so Back from a listing restores the same map.
+  const hash = useLocation({ select: (location) => location.hash });
+  const hydrated = useHydrated();
+  const areas = groupHotelsByArea("london", "London", hotels) ?? [];
+  const area = hydrated ? areas.find((a) => hash === `map-${a.id}` && streetPlan(a.id)) : undefined;
+  const areaId = area?.id;
+  const region = useRef<HTMLElement>(null);
+  const lastArea = useRef<string | undefined>(undefined);
   const navigate = useNavigate();
   const layer = useRef<HTMLDivElement>(null);
   const zoom = useRef<Animation | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
 
   useEffect(() => {
+    const map = region.current;
+    if (!map) return;
+    const previous = lastArea.current;
+    lastArea.current = areaId;
+    if (areaId) {
+      map.querySelector<HTMLElement>(".london-all-areas")?.focus({ preventScroll: true });
+      const { top, bottom } = map.getBoundingClientRect();
+      if (top < 74 || bottom > window.innerHeight) {
+        map.scrollIntoView({ block: "start", behavior: "instant" });
+      }
+    } else if (previous && hash === "neighborhoods") {
+      map.querySelector<HTMLElement>(`[data-area="${previous}"]`)?.focus({ preventScroll: true });
+    }
+  }, [areaId, hash]);
+
+  useEffect(() => {
     const cancel = () => zoom.current?.cancel();
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") cancel();
+      if (event.key !== "Escape" || event.defaultPrevented) return;
+      if (zoom.current) cancel();
+      else if (region.current?.contains(document.activeElement))
+        region.current.querySelector<HTMLElement>(".london-all-areas")?.click();
     };
     window.addEventListener("keydown", onKey);
     window.addEventListener("popstate", cancel);
@@ -47,29 +78,44 @@ export function LondonNeighborhoodMap() {
   async function openNeighborhood(event: MouseEvent<HTMLAnchorElement>, id: string) {
     const map = layer.current;
     if (
-      !map?.animate ||
+      !map ||
+      !streetPlan(id) ||
+      !areas.some((a) => a.id === id) ||
       event.defaultPrevented ||
       event.button !== 0 ||
       event.metaKey ||
       event.ctrlKey ||
       event.altKey ||
-      event.shiftKey ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      event.shiftKey
     )
       return;
 
     event.preventDefault();
     zoom.current?.cancel();
+    const showHotels = () =>
+      navigate({
+        to: "/destinations/$city",
+        params: { city: "london" },
+        hash: `map-${id}`,
+        hashScrollIntoView: false,
+        resetScroll: false,
+      });
+    if (!map.animate || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      await showHotels();
+      return;
+    }
+    const image = new Image();
+    image.src = streetPlan(id)!;
     const transform = zoomTransform(map, event.currentTarget);
     const animation = map.animate(
       [{ transform: "translate(0, 0) scale(1)" }, { transform, offset: 0.9 }, { transform }],
-      { duration: 740, easing: "cubic-bezier(.35, 0, .2, 1)", fill: "forwards" },
+      { duration: 610, easing: "cubic-bezier(.35, 0, .2, 1)", fill: "forwards" },
     );
     zoom.current = animation;
     setSelected(id);
     try {
       await animation.finished;
-      if (zoom.current === animation) await navigate(neighborhoodLink(id));
+      if (zoom.current === animation) await showHotels();
     } catch (error) {
       if (!(error instanceof DOMException && error.name === "AbortError")) throw error;
     } finally {
@@ -94,49 +140,60 @@ export function LondonNeighborhoodMap() {
             <h2 id="london-map-title" className="mt-3">
               London by neighborhood
             </h2>
-            <p className="gl-body mt-3">Choose a neighborhood to explore its family hotels.</p>
+            <p className="gl-body mt-3">
+              {area ? area.blurb : "Choose a neighborhood to zoom in and find a hotel."}
+            </p>
           </div>
           <a href="#hotel-list" className="gl-caption border-b border-current pb-1">
             Browse all London hotels ↓
           </a>
         </div>
-        <nav className="london-map" aria-label="London neighborhood map">
-          <div className="london-map-art" ref={layer}>
-            <img src={londonMap} width={1200} height={675} className="london-map-paper" alt="" />
-            <div aria-hidden="true" className="london-map-notes">
-              <span className="london-hyde">Hyde Park</span>
-              <span className="london-regent">Regent’s Park</span>
-              <span className="london-river">River Thames</span>
-              <span className="london-oxford">Oxford St.</span>
+        <nav
+          ref={region}
+          className="london-map"
+          aria-label={area ? `Hotels in ${area.name}` : "London neighborhood map"}
+        >
+          {area ? (
+            <LondonHotelMap area={area} />
+          ) : (
+            <div className="london-map-art" ref={layer}>
+              <img src={londonMap} width={1200} height={675} className="london-map-paper" alt="" />
+              <div aria-hidden="true" className="london-map-notes">
+                <span className="london-hyde">Hyde Park</span>
+                <span className="london-regent">Regent’s Park</span>
+                <span className="london-river">River Thames</span>
+                <span className="london-oxford">Oxford St.</span>
+              </div>
+              {londonNeighborhoods.map(({ id, name, map }) => (
+                <Link
+                  key={id}
+                  {...neighborhoodLink(id)}
+                  data-area={id}
+                  preload={false}
+                  data-selected={selected ? id === selected : undefined}
+                  className="london-map-pin"
+                  style={
+                    {
+                      "--x": map.x + "%",
+                      "--y": map.y + "%",
+                      "--phone-x": map.phoneX + "%",
+                      "--phone-y": map.phoneY + "%",
+                      "--tilt": map.tilt + "deg",
+                    } as CSSProperties
+                  }
+                  onClick={(event) => openNeighborhood(event, id)}
+                >
+                  <svg viewBox="0 0 180 110" aria-hidden="true">
+                    <use href={`${landmarks}#${id}`} />
+                  </svg>
+                  <span>{name}</span>
+                </Link>
+              ))}
             </div>
-            {londonNeighborhoods.map(({ id, name, map }) => (
-              <Link
-                key={id}
-                {...neighborhoodLink(id)}
-                preload="intent"
-                data-selected={selected ? id === selected : undefined}
-                className="london-map-pin"
-                style={
-                  {
-                    "--x": map.x + "%",
-                    "--y": map.y + "%",
-                    "--phone-x": map.phoneX + "%",
-                    "--phone-y": map.phoneY + "%",
-                    "--tilt": map.tilt + "deg",
-                  } as CSSProperties
-                }
-                onClick={(event) => openNeighborhood(event, id)}
-              >
-                <svg viewBox="0 0 180 110" aria-hidden="true">
-                  <use href={`${landmarks}#${id}`} />
-                </svg>
-                <span>{name}</span>
-              </Link>
-            ))}
-          </div>
+          )}
         </nav>
         <p className="gl-body-sm mt-2 px-5 text-right text-muted-foreground italic xl:px-0">
-          Map not to scale
+          {area ? "Hotel locations are approximate" : "Map not to scale"}
         </p>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 
 const origin = process.argv[2] ?? "http://127.0.0.1:4195";
 const guides = [
@@ -153,6 +154,13 @@ assert.equal(new Set(pins).size, pins.length, "One map link per neighborhood");
 assert.ok(!london.includes("Pause animation"));
 const allAreas = neighborhoodLinks(london);
 assert.deepEqual(new Set(pins), new Set(allAreas), "Every area has a map link");
+const plans = JSON.parse(
+  readFileSync(new URL("../src/content/london-hotel-pins.json", import.meta.url), "utf8"),
+);
+assert.deepEqual(
+  new Set(Object.keys(plans)),
+  new Set(allAreas.map((path) => path.slice(neighborhoodRoot.length))),
+);
 const fromAreas = [];
 for (const path of allAreas) {
   const { response, html } = await get(path);
@@ -167,7 +175,26 @@ for (const path of allAreas) {
     [publicOrigin + path],
   );
   assert.ok(html.includes('href="/destinations/london#neighborhoods"'));
-  fromAreas.push(...listedHotels(html));
+  const area = path.slice(neighborhoodRoot.length);
+  const plan = plans[area];
+  const hotels = listedHotels(html);
+  const streetMap = readFileSync(
+    new URL(`../src/assets/london-streets/${area}.svg`, import.meta.url),
+    "utf8",
+  );
+  assert.ok(streetMap.includes('viewBox="0 0 1000 840"'));
+  assert.deepEqual(
+    Object.keys(plan)
+      .map((slug) => `/destinations/london/${slug}`)
+      .sort(),
+    hotels.sort(),
+    `Every hotel in ${area} has a matching pin`,
+  );
+  for (const [slug, point] of Object.entries(plan)) {
+    assert.ok(point.x > 0 && point.x < 1000 && point.y > 0 && point.y < 840, slug);
+    assert.ok(point.label && point.street && ["below", "left", "right"].includes(point.side), slug);
+  }
+  fromAreas.push(...hotels);
 }
 assert.equal(
   new Set(fromAreas).size,
