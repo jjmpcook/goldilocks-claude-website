@@ -124,3 +124,58 @@ assert.ok(!/name="robots" content="[^"]*noindex/i.test(itinerary));
 console.log(
   "PASS London itinerary: title, all four days, featured order, reciprocal links, canonical and sitemap",
 );
+
+const neighborhoodRoot = "/destinations/london/neighborhoods/";
+const neighborhoodLinks = (html) => [
+  ...new Set(
+    [...html.matchAll(/href="(\/destinations\/london\/neighborhoods\/[a-z-]+)"/g)].map((m) => m[1]),
+  ),
+];
+const listedHotels = (html) =>
+  [...html.matchAll(/<a\b[^>]+>/g)]
+    .map(([tag]) => attributes(tag))
+    .filter(
+      (link) =>
+        link["aria-label"]?.startsWith("View ") && link.href?.startsWith("/destinations/london/"),
+    )
+    .map((link) => link.href);
+const pins = [...london.matchAll(/<a\b[^>]*class="london-map-pin"[^>]*>/g)].map(
+  ([tag]) => attributes(tag).href,
+);
+const guideBases = neighborhoodLinks((await get(stayPath)).html);
+assert.equal(guideBases.length, 4);
+assert.deepEqual(pins, guideBases, "The pins follow the four recommendations in the London guide");
+for (const pin of pins) assert.ok(neighborhoodLinks(itinerary).includes(pin));
+const allAreas = neighborhoodLinks(london);
+const fromAreas = [];
+for (const path of allAreas) {
+  const { response, html } = await get(path);
+  assert.equal(response.status, 200, path);
+  assert.ok(sitemap.includes(`<loc>${publicOrigin}${path}</loc>`));
+  assert.equal((html.match(/<h1\b/g) ?? []).length, 1);
+  assert.deepEqual(
+    [...html.matchAll(/<link\b[^>]*>/g)]
+      .map(([tag]) => attributes(tag))
+      .filter((link) => link.rel === "canonical")
+      .map((link) => link.href),
+    [publicOrigin + path],
+  );
+  assert.ok(html.includes('href="/destinations/london#neighborhoods"'));
+  fromAreas.push(...listedHotels(html));
+}
+assert.equal(
+  new Set(fromAreas).size,
+  fromAreas.length,
+  "Each listing belongs to only one neighborhood",
+);
+assert.ok(fromAreas.length > 0);
+assert.deepEqual(
+  fromAreas.sort(),
+  listedHotels(london).sort(),
+  "All London listings have a neighborhood page",
+);
+assert.equal((await get(neighborhoodRoot + "missing-area")).response.status, 404);
+assert.equal((await get("/destinations/paris/neighborhoods/mayfair")).response.status, 404);
+console.log(
+  `PASS London map, ${allAreas.length} neighborhood guides and ${fromAreas.length} hotels`,
+);

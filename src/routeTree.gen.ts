@@ -28,6 +28,7 @@ import { Route as JournalIndexRouteImport } from './routes/journal.index'
 import { Route as JournalSlugRouteImport } from './routes/journal.$slug'
 import { Route as StoriesSlugRouteImport } from './routes/stories.$slug'
 import { Route as DestinationsCityHotelRouteImport } from './routes/destinations.$city.$hotel'
+import { Route as DestinationsCityNeighborhoodsNeighborhoodRouteImport } from './routes/destinations.$city.neighborhoods.$neighborhood'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -124,6 +125,12 @@ const DestinationsCityHotelRoute = DestinationsCityHotelRouteImport.update({
   path: '/$hotel',
   getParentRoute: () => DestinationsCityRoute,
 } as any)
+const DestinationsCityNeighborhoodsNeighborhoodRoute =
+  DestinationsCityNeighborhoodsNeighborhoodRouteImport.update({
+    id: '/neighborhoods/$neighborhood',
+    path: '/neighborhoods/$neighborhood',
+    getParentRoute: () => DestinationsCityRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -145,6 +152,7 @@ export interface FileRoutesByFullPath {
   '/guides/': typeof GuidesIndexRoute
   '/journal/': typeof JournalIndexRoute
   '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
+  '/destinations/$city/neighborhoods/$neighborhood': typeof DestinationsCityNeighborhoodsNeighborhoodRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -164,6 +172,7 @@ export interface FileRoutesByTo {
   '/guides': typeof GuidesIndexRoute
   '/journal': typeof JournalIndexRoute
   '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
+  '/destinations/$city/neighborhoods/$neighborhood': typeof DestinationsCityNeighborhoodsNeighborhoodRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -186,6 +195,7 @@ export interface FileRoutesById {
   '/guides/': typeof GuidesIndexRoute
   '/journal/': typeof JournalIndexRoute
   '/destinations/$city/$hotel': typeof DestinationsCityHotelRoute
+  '/destinations/$city/neighborhoods/$neighborhood': typeof DestinationsCityNeighborhoodsNeighborhoodRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -209,6 +219,7 @@ export interface FileRouteTypes {
     | '/guides/'
     | '/journal/'
     | '/destinations/$city/$hotel'
+    | '/destinations/$city/neighborhoods/$neighborhood'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -228,6 +239,7 @@ export interface FileRouteTypes {
     | '/guides'
     | '/journal'
     | '/destinations/$city/$hotel'
+    | '/destinations/$city/neighborhoods/$neighborhood'
   id:
     | '__root__'
     | '/'
@@ -249,6 +261,7 @@ export interface FileRouteTypes {
     | '/guides/'
     | '/journal/'
     | '/destinations/$city/$hotel'
+    | '/destinations/$city/neighborhoods/$neighborhood'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -403,6 +416,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DestinationsCityHotelRouteImport
       parentRoute: typeof DestinationsCityRoute
     }
+    '/destinations/$city/neighborhoods/$neighborhood': {
+      id: '/destinations/$city/neighborhoods/$neighborhood'
+      path: '/neighborhoods/$neighborhood'
+      fullPath: '/destinations/$city/neighborhoods/$neighborhood'
+      preLoaderRoute: typeof DestinationsCityNeighborhoodsNeighborhoodRouteImport
+      parentRoute: typeof DestinationsCityRoute
+    }
   }
 }
 
@@ -434,10 +454,13 @@ const JournalRouteWithChildren =
 
 interface DestinationsCityRouteChildren {
   DestinationsCityHotelRoute: typeof DestinationsCityHotelRoute
+  DestinationsCityNeighborhoodsNeighborhoodRoute: typeof DestinationsCityNeighborhoodsNeighborhoodRoute
 }
 
 const DestinationsCityRouteChildren: DestinationsCityRouteChildren = {
   DestinationsCityHotelRoute: DestinationsCityHotelRoute,
+  DestinationsCityNeighborhoodsNeighborhoodRoute:
+    DestinationsCityNeighborhoodsNeighborhoodRoute,
 }
 
 const DestinationsCityRouteWithChildren =

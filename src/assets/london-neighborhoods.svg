@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 580" fill="#fcf6ea" stroke="#513d39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="streets" width="122" height="102" patternUnits="userSpaceOnUse" patternTransform="rotate(-23)">
+      <path fill="#ece0cc" stroke="#dacbb8" stroke-width="1" d="M3 3h40v26H3zm46 0h66v26H49zM3 35h24v60H3zm30 0h55v26H33zm0 32h55v28H33zm61-32h21v60H94z"/>
+      <path fill="none" stroke="#f9f1e6" stroke-width="2" d="M37 48h46M37 81h46M17 39v52M55 15h55"/>
+    </pattern>
+    <pattern id="east" width="111" height="89" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <path fill="#eadcc9" stroke="#dacbb8" stroke-width="1" d="M3 3h27v40H3zm33 0h35v40H36zm41 0h27v40H77zM3 49h42v33H3zm48 0h53v33H51z"/>
+      <path fill="none" stroke="#f9f1e6" stroke-width="2.5" d="M16 7v31M55 7v31M90 7v31M6 65h35M55 65h45"/>
+    </pattern>
+    <g id="tree" stroke-width="1.6">
+      <ellipse cx="1" cy="1" rx="10" ry="3" fill="#acaf80" stroke="none"/>
+      <path fill="#98a66c" d="M0-34c8 0 10 8 10 12 9 11-3 18-10 15-9 3-15-6-10-14 0-8 5-13 10-13Z"/>
+      <path fill="none" d="M0 0v-21m0 8 6-6m-6 3-5-6"/>
+      <path stroke="#e5dfb0" d="M-6-24q1-6 6-6"/>
+    </g>
+    <g id="grove">
+      <use xlink:href="#tree" transform="translate(-12 -6) scale(.9)"/>
+      <use xlink:href="#tree" transform="translate(10 -3) scale(1.2)"/>
+      <use xlink:href="#tree" transform="translate(0 4) scale(.8)"/>
+    </g>
+    <g id="bridge" stroke-width="1.5">
+      <path d="M-8-33H8v66H-8zM-12-26h24v5h-24zM-12 23h24v5h-24z"/>
+      <path d="M-4-31v62M4-31v62" stroke="#ceae83"/>
+    </g>
+    <g id="clock">
+      <circle r="10"/><path fill="none" d="M-4-4 0 0 5-3M0-10v2M10 0H8M0 10V8M-10 0h2"/>
+    </g>
+    <g id="window" stroke-width="1.4">
+      <path fill="#f4d9d8" d="M0 0v-12q4-5 8 0V0Z"/>
+      <path d="M4 0v-13M0-7h8M-1 0h10"/>
+    </g>
+    <g id="house">
+      <path fill="#e4b19b" d="M0 0v-62h41V0Z"/>
+      <path fill="#937176" d="m-2-62 7-20h30l7 20z"/>
+      <path d="M9-80v-10h7v10M-3-62h47v4H-3zM-2-21h45v4H-2Z"/>
+      <use xlink:href="#window" x="16" y="-63"/>
+      <use xlink:href="#window" x="6" y="-39"/><use xlink:href="#window" x="25" y="-39"/>
+      <path fill="#74555a" d="M14 0v-11q6-10 12 0V0Z"/>
+      <path d="M4-27h32v4H4zM4-35h32v3H4zM8-32v5m6-5v5m6-5v5m6-5v5m6-5v5"/>
+    </g>
+    <g id="tower">
+      <path fill="#e7ab75" d="M-12 0v-64h24V0Z"/>
+      <path fill="#987579" d="M-14-64 0-87l14 23Z"/>
+      <path d="M-15-65h30v5h-30zM-14-33h28v4h-28zM0-86v-6"/>
+      <use xlink:href="#window" x="-4" y="-40"/>
+      <use xlink:href="#window" x="-4" y="-7"/>
+    </g>
+    <g id="arches">
+      <path fill="#eac084" d="M0 0v-37h40V0Z"/>
+      <path d="M4 0v-20q6-13 13 0V0Zm19 0v-20q7-13 13 0V0ZM-2-35h44v5H-2z"/>
+      <path fill="#72565d" d="M7 0v-18q3-6 7 0V0Zm19 0v-18q4-6 7 0V0Z"/>
+    </g>
+    <clipPath id="print"><rect x="17" y="17" width="766" height="546"/></clipPath>
+  </defs>
+
+  <path d="M7 8H793V572H7Z" fill="#fbf4e7" stroke="#7d5850"/>
+  <g clip-path="url(#print)">
+    <g opacity=".71" stroke="none">
+      <path fill="url(#streets)" d="M0 0H800V580H0Z"/>
+      <path fill="url(#east)" d="M220 0h600v252l-327 88-190 33-83-198ZM550 481l250-165v264H427Z"/>
+    </g>
+    <!-- Broad avenues and squares -->
+    <g fill="none" stroke="#fdf9ee" stroke-width="10">
+      <path d="M-9 124 308 66 429 76 620 38 821 139M182-8l84 176 36 116 24 85-79 225M46 572l98-196L479 9M329 581l39-127 152-175 79-121 213 11M227 599l204-341 57-258M-28 207l253-4 176 63 205 158 82 152M1 370l385-78 183 30L800 190"/>
+      <path d="M30 503 245 380 425 434 533 392 722 520M405 0 577 315 666 601M669-10l13 94-66 156 98 96 114 42"/>
+    </g>
+    <g stroke="#9caa78" fill="#cbd2a5" stroke-width="1.8">
+      <path d="M8 142 193 102 260 264 38 295 10 261Z"/>
+      <path d="M244 17 205 68 125 82 114 5Z"/>
+      <path d="M287 282 392 261 360 348 316 351Z"/>
+      <path d="M380 339 400 296 469 339 426 394 359 367Z"/>
+      <path d="M69 523 112 544 99 585H35ZM678 427l41-38 51 38-9 40-59 10Z"/>
+      <path d="M704 78l42 14-9 24-41-13ZM131 89l35-8-4-15-32 8Z"/>
+    </g>
+    <g stroke="#f7efcf" fill="none" stroke-width="4">
+      <path d="M18 148 114 213 232 267M23 248 114 213 185 109M108 127l6 86-56 78M300 284l49 25 36-42M398 308l37 37-61 13"/>
+    </g>
+    <path stroke="#86aba9" stroke-width="1.4" fill="#a0c5c4" d="M75 208c32 5 67 29 95 14s46-9 46 0c-24-4-28 16-56 13s-65-8-85-27Zm310 145q39-21 66-10-34 5-66 10Z"/>
+    <g font-family="Georgia,serif" font-size="21" fill="#536241" stroke="none" font-style="italic" text-anchor="middle">
+      <text transform="translate(134 184) rotate(-12)">Hyde Park</text>
+    </g>
+    <use xlink:href="#grove" x="44" y="201"/>
+    <use xlink:href="#tree" x="95" y="145"/>
+    <use xlink:href="#grove" x="185" y="144"/>
+    <use xlink:href="#tree" x="208" y="201"/>
+    <use xlink:href="#grove" x="361" y="320"/>
+    <use xlink:href="#tree" x="401" y="344"/>
+    <use xlink:href="#grove" x="732" y="448"/>
+    <use xlink:href="#tree" x="697" y="456"/>
+    <use xlink:href="#tree" x="202" y="57"/>
+    <use xlink:href="#grove" x="66" y="552"/>
+    <use xlink:href="#tree" x="683" y="116"/>
+    <use xlink:href="#grove" x="440" y="95"/>
+    <use xlink:href="#grove" x="642" y="209"/>
+    <path fill="none" stroke="#b49a80" stroke-width="24" d="M-10 298 316 265"/>
+    <path fill="none" stroke="#fbf3da" stroke-width="21" d="M-10 298 316 265"/>
+    <path fill="none" stroke="#c7a481" stroke-dasharray="8 6" stroke-width="1.6" d="M-10 298 316 265"/>
+
+    <!-- Thames, quays and bridges -->
+    <path d="M103 604Q121 510 173 540C310 621 444 538 488 420S670 393 819 266" fill="none" stroke="#89aaaf" stroke-width="46"/>
+    <path d="M103 604Q121 510 173 540C310 621 444 538 488 420S670 393 819 266" fill="none" stroke="#a3cbcf" stroke-width="42"/>
+    <g stroke="#dbe7df" fill="none">
+      <path d="M190 559q20 10 47 15M423 497l15-17m6-8 8-14M492 437l8-16M547 371l42-14M738 306l21-13M618 375l47-10m-9-27 27-8"/>
+      <path d="M410 524l22-17m10-9 13-17M394 526l14-12M453 442l12-28M722 343l26-14"/>
+    </g>
+    <use xlink:href="#bridge" transform="translate(405 519) rotate(-36)"/>
+    <use xlink:href="#bridge" transform="translate(477 446) rotate(-63)"/>
+    <use xlink:href="#bridge" transform="translate(529 381) rotate(-23)"/>
+    <use xlink:href="#bridge" transform="translate(718 326) rotate(-22)"/>
+    <text font-family="Georgia,serif" font-style="italic" font-size="22" letter-spacing="2" fill="#41666a" stroke="none" transform="translate(655 401) rotate(-22)">Thames</text>
+
+    <!-- South Kensington museum -->
+    <g transform="translate(177 426)">
+      <path d="M-94 0h189M-79 5H81" stroke-width="3"/>
+      <path d="m-78-35 10-18h135l11 18Z" fill="#886a6d"/>
+      <use xlink:href="#arches" x="-83"/><use xlink:href="#arches" x="43"/>
+      <path d="M-34 0v-55L0-83l34 28V0Z" fill="#f2c185"/>
+      <path d="m-35-55 35-30 36 30M-32-50 0-76l32 26M-34-36h68" fill="none"/>
+      <path d="M-23 0v-14a23 23 0 0 1 46 0V0Z"/>
+      <path fill="#835759" d="M-17 0v-14a17 17 0 0 1 34 0V0Z"/>
+      <path d="M-11 0v-12q5-9 10 0V0ZM2 0v-12q5-9 10 0V0Z" fill="#e4af60"/>
+      <circle cy="-52" r="10"/><path d="M-9-52h18M0-42v-20m-7 3 14 14m-14 0 14-14"/>
+      <use xlink:href="#tower" x="-33"/><use xlink:href="#tower" x="33"/>
+      <use xlink:href="#tower" transform="translate(-83) scale(.65)"/>
+      <use xlink:href="#tower" transform="translate(83) scale(.65)"/>
+      <use xlink:href="#grove" x="-107"/><use xlink:href="#tree" x="98"/>
+    </g>
+
+    <!-- Mayfair townhouses -->
+    <g transform="translate(328 182)">
+      <use xlink:href="#house" x="-62"/>
+      <use xlink:href="#house" x="20"/>
+      <use xlink:href="#house" transform="translate(-21) scale(1 1.14)"/>
+      <path d="M-74 0H72m-135 4h117"/>
+      <use xlink:href="#tree" x="-64"/><use xlink:href="#grove" x="64"/>
+    </g>
+
+    <!-- St Pancras station -->
+    <g transform="translate(528 90)">
+      <path fill="#d89175" d="M-64 0v-44h128V0Z"/>
+      <path fill="#846872" d="m-66-44 15-19H54l12 19Z"/>
+      <path fill="#e2abb0" d="M-11 0v-23a21 21 0 0 1 42 0V0Z"/>
+      <path d="M-10-20h40M0 0v-39M10 0v-43M20 0v-39M-73 0H75"/>
+      <use xlink:href="#tower" transform="translate(-43) scale(1.2 .78)"/>
+      <use xlink:href="#clock" transform="translate(-43 -36) scale(.94)"/>
+      <use xlink:href="#window" x="-26" y="-6"/><use xlink:href="#window" x="-26" y="-23"/>
+      <use xlink:href="#window" x="36" y="-6"/><use xlink:href="#window" x="36" y="-23"/>
+      <use xlink:href="#tower" transform="translate(57) scale(.83 .7)"/>
+    </g>
+
+    <!-- Covent Garden market -->
+    <g transform="translate(555 247)">
+      <path d="M-74 0h147m-136 4H59"/>
+      <path d="M-59-29v-23Q0-100 59-52v23Z" fill="#a9c3b9"/>
+      <path d="M-55-29v-21Q0-93 55-50v21ZM-40-29v-30m14 30v-36m13 36v-38M0-29v-40m13 40v-38m13 38v-35m14 35v-29" fill="none"/>
+      <use xlink:href="#arches" x="-60"/><use xlink:href="#arches" x="-20"/><use xlink:href="#arches" x="20"/>
+      <path fill="#abbeaa" d="M-67-30h135l-8-10H-59Z"/>
+      <path d="M-60-30v29m40-29v29m40-29v29m40-29v29" stroke-width="4"/>
+      <path fill="#f25526" d="M0-72v-18l24 7L0-78Z"/>
+    </g>
+
+    <!-- Westminster and the Elizabeth Tower -->
+    <g transform="translate(432 469)">
+      <path d="M-86 0h105m-98 4h82"/>
+      <use xlink:href="#arches" x="-83"/><use xlink:href="#arches" x="-43"/>
+      <path fill="#d5a34d" d="M-87 0v-56l5 7 5-7v56Zm39 0v-56l5 7 5-7v56ZM-13 0v-92h26V0Z"/>
+      <path d="M-6-1v-54M0-1v-54M6-1v-54M-15-55h30v-6h-30zM-15-87h30v-6h-30Z"/>
+      <use xlink:href="#clock" y="-74"/>
+      <path fill="#647d74" d="m-15-93 9-17v-8l6-21 6 21v8l9 17Z"/>
+      <path d="M-6-110H6M-7-118H7M0-139v-5"/>
+    </g>
+    <path d="M556 524h88m-72 5h65M128 320h55M688 526h40" fill="none" stroke="#b49b7e"/>
+    <!-- Compass -->
+    <g transform="translate(68 79)">
+      <circle r="28"/><circle r="24" stroke="#c39a4d"/>
+      <path fill="#9a6964" d="M0-34 6-5 32 0 6 6 0 34-5 6-32 0-6-5Z"/>
+      <path d="M0-34V0l-6-5ZM0 0h32L6-5ZM0 0v34l6-28ZM0 0h-32l27 6Z"/>
+      <text x="-7" y="-38" font-family="Georgia,serif" font-size="18" fill="#513d39" stroke="none">N</text>
+    </g>
+  </g>
+  <rect x="14" y="14" width="772" height="552" fill="none" stroke="#e78d66" stroke-width="6" stroke-dasharray="3 8" stroke-linecap="butt"/>
+  <path d="M2 8h796M2 572h796M7 2v576M793 2v576" stroke="#765858" stroke-width="1.5"/>
+</svg>

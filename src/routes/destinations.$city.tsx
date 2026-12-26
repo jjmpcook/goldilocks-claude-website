@@ -5,6 +5,7 @@ import { createFileRoute, Link, notFound, Outlet, useChildMatches } from "@tanst
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { LondonNeighborhoodMap } from "@/components/cities/LondonNeighborhoodMap";
 import { LondonFamilyGuide, LondonGuideLinks } from "@/components/cities/LondonFamilyGuide";
 import { londonFaqs, londonSeo } from "@/content/london";
 import { faqPageJsonLd } from "@/lib/faq";
@@ -27,7 +28,7 @@ export const Route = createFileRoute("/destinations/$city")({
     return result;
   },
   head: ({ loaderData, matches }) => {
-    if (matches.some((match) => String(match.routeId) === "/destinations/$city/$hotel")) return {};
+    if (matches.some((match) => match.routeId.startsWith("/destinations/$city/"))) return {};
     if (!loaderData) {
       return {
         meta: [{ title: "Destination not found" }, { name: "robots", content: "noindex" }],
@@ -128,7 +129,7 @@ const blockClasses: Record<string, string> = {
 
 function DestinationPage() {
   const destinationData = Route.useLoaderData();
-  // A matched child (the hotel page) takes over; this works with or without a trailing slash.
+  // A matched child takes over; this works with or without a trailing slash.
   const childMatches = useChildMatches();
 
   if (childMatches.length > 0) return <Outlet />;
@@ -205,10 +206,12 @@ function DestinationPage() {
                   </span>
                 </div>
                 <a
-                  href="#hotel-list"
+                  href={destination.slug === "london" ? "#neighborhoods" : "#hotel-list"}
                   className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
                 >
-                  Browse the hotels below →
+                  {destination.slug === "london"
+                    ? "Explore the neighborhood map ↓"
+                    : "Browse the hotels below →"}
                 </a>
               </div>
               <div className="gl-script gl-trip-note gl-tilt mt-5 ml-2 text-chocolate">
@@ -282,15 +285,18 @@ function DestinationPage() {
                 </span>
               </div>
               <a
-                href="#hotel-list"
+                href={destination.slug === "london" ? "#neighborhoods" : "#hotel-list"}
                 className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
               >
-                Browse the hotels below →
+                {destination.slug === "london"
+                  ? "Explore the neighborhood map ↓"
+                  : "Browse the hotels below →"}
               </a>
             </div>
           </section>
         )}
 
+        {destination.slug === "london" && <LondonNeighborhoodMap />}
         {destination.slug === "london" && <LondonGuideLinks />}
         <DestinationHotels destination={destination} hotels={hotels} />
         {destination.slug === "london" && <LondonFamilyGuide hotels={hotels} />}
@@ -342,23 +348,25 @@ function DestinationHotels({
             the full trip with Justine now, or browse another city.
           </p>
         )}
-        {areaGroups && areaGroups.length > 1 ? (
+        {areaGroups && areaGroups.length >= (destination.slug === "london" ? 1 : 2) ? (
           <>
-            <nav aria-label={`${destination.name} areas`} className="mt-8">
-              <p className="eyebrow text-muted-foreground">Jump to an area</p>
-              <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
-                {areaGroups.map((group) => (
-                  <li key={group.id}>
-                    <a
-                      href={`#area-${group.id}`}
-                      className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
-                    >
-                      {group.name} ({group.hotels.length})
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
+            {areaGroups.length > 1 && (
+              <nav aria-label={`${destination.name} areas`} className="mt-8">
+                <p className="eyebrow text-muted-foreground">Jump to an area</p>
+                <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
+                  {areaGroups.map((group) => (
+                    <li key={group.id}>
+                      <a
+                        href={`#area-${group.id}`}
+                        className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
+                      >
+                        {group.name} ({group.hotels.length})
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
             {areaGroups.map((group) => (
               <section
                 key={group.id}
@@ -368,7 +376,17 @@ function DestinationHotels({
               >
                 <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
                   <h3 id={`area-${group.id}-title`} className="display text-chocolate">
-                    {group.name}
+                    {destination.slug === "london" && group.id !== "more" ? (
+                      <Link
+                        to="/destinations/$city/neighborhoods/$neighborhood"
+                        params={{ city: "london", neighborhood: group.id }}
+                        className="underline decoration-chocolate/25 underline-offset-4 hover:text-ember"
+                      >
+                        {group.name} <span aria-hidden="true">→</span>
+                      </Link>
+                    ) : (
+                      group.name
+                    )}
                   </h3>
                   <span className="eyebrow text-muted-foreground">
                     {group.hotels.length} {group.hotels.length === 1 ? "hotel" : "hotels"}

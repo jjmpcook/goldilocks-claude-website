@@ -1,3 +1,4 @@
+import { londonNeighborhoods } from "@/content/london-neighborhoods";
 import type { Hotel } from "@/data/listing-types";
 
 /**
@@ -16,6 +17,7 @@ export type CityArea = {
 };
 
 export const CITY_AREAS: Record<string, CityArea[]> = {
+  london: londonNeighborhoods,
   tokyo: [
     {
       id: "asakusa-ueno-skytree",
@@ -43,44 +45,6 @@ export const CITY_AREAS: Record<string, CityArea[]> = {
       name: "Akasaka & Roppongi",
       blurb: "Quieter streets close to Roppongi and the Imperial Palace.",
       match: /akasaka|roppongi|azabu|toranomon|minato|gotanda|shinagawa/i,
-    },
-  ],
-  london: [
-    {
-      id: "mayfair-st-james",
-      name: "Mayfair & St James's",
-      blurb:
-        "Classic London between Hyde Park and Green Park, a short walk from Buckingham Palace and Piccadilly.",
-      match: /mayfair|park lane|st\.? james['’]?s(?! park)|haymarket|piccadilly|marylebone/i,
-    },
-    {
-      id: "westminster",
-      name: "Westminster",
-      blurb:
-        "Big Ben, Westminster Abbey and St James's Park on the doorstep, with the London Eye just across the river.",
-      match: /westminster|whitehall|victoria|pimlico|st\.? james['’]?s park/i,
-    },
-    {
-      id: "soho-covent-garden-fitzrovia",
-      name: "Soho, Covent Garden & Fitzrovia",
-      blurb:
-        "Theatreland, Covent Garden's street performers and Hamleys toy shop, with the British Museum close by.",
-      match: /soho|covent garden|fitzrovia|bloomsbury|leicester square|seven dials|strand/i,
-    },
-    {
-      id: "knightsbridge-south-kensington",
-      name: "Knightsbridge & South Kensington",
-      blurb:
-        "The Natural History, Science and V&A museums, Hyde Park and Harrods, all within walking distance.",
-      match: /knightsbridge|kensington|chelsea|belgravia/i,
-    },
-    {
-      id: "city-holborn-kings-cross",
-      name: "The City, Holborn & King's Cross",
-      blurb:
-        "The Tower of London, Tower Bridge and St Paul's Cathedral, plus the Eurostar at St Pancras.",
-      match:
-        /city of london|holborn|king['’]?s cross|st\.? pancras|bishopsgate|shoreditch|clerkenwell|southwark|bankside/i,
     },
   ],
 };
@@ -119,7 +83,7 @@ export function groupHotelsByArea(
     const index = areas.findIndex(
       (area) => area.slugs?.includes(hotel.slug) || area.match.test(hotel.neighborhood ?? ""),
     );
-    (index === -1 ? other : groups[index]).hotels.push(hotel);
+    (groups[index] ?? other).hotels.push(hotel);
   }
 
   return [...groups, other].filter((group) => group.hotels.length > 0);

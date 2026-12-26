@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import { londonNeighborhoodPaths } from "@/content/london-neighborhoods";
 import { getPublishedSitemapEntries } from "@/data/listings";
 import { getPublishedGuides } from "@/data/guides.server";
 import { getPublishedJournalPosts } from "@/data/journal";
@@ -33,6 +34,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           "/privacy",
           ...getPublishedJournalPosts().map((post) => `/journal/${encodeURIComponent(post.slug)}`),
           ...destinations.map((slug) => `/destinations/${encodeURIComponent(slug)}`),
+          ...(destinations.includes("london") ? londonNeighborhoodPaths : []),
           ...hotels.map(
             ({ destinationSlug, hotelSlug }) =>
               `/destinations/${encodeURIComponent(destinationSlug)}/${encodeURIComponent(hotelSlug)}`,

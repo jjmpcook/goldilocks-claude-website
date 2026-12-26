@@ -59,7 +59,7 @@ days:
 sections:
   - title: "Choose your London base"
     body: |
-      Match your hotel base to the outings your family most wants to do. Our [guide to where to stay in London with kids](/guides/where-to-stay-in-london-with-kids) compares South Kensington, Covent Garden and the Strand, Mayfair, and King’s Cross and St Pancras, with specific family-room options to research.
+      Match your hotel base to the outings your family most wants to do. Our [guide to where to stay in London with kids](/guides/where-to-stay-in-london-with-kids) compares four bases. Explore [South Kensington](/destinations/london/neighborhoods/south-kensington), [Covent Garden and the Strand](/destinations/london/neighborhoods/covent-garden-and-the-strand), [Mayfair](/destinations/london/neighborhoods/mayfair) and [King’s Cross and St Pancras](/destinations/london/neighborhoods/kings-cross-and-st-pancras) on the [London neighborhood map](/destinations/london#neighborhoods). If Parliament is the highlight of your trip, see the family rooms in [Westminster and St James’s](/destinations/london/neighborhoods/westminster-and-st-james).
 highlights:
   - label: Plan routes from your hotel
     value: Use Citymapper or Google Maps to plan from your hotel. If you need a step-free route for a stroller, check the Transport for London (TfL) Go app before leaving.

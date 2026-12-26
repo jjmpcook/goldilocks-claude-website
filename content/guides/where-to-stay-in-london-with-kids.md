@@ -31,14 +31,14 @@ sections:
 
       | Area | A useful starting point for | Room question to carry into your search |
       | --- | --- | --- |
-      | South Kensington | Repeated museum visits | Is the family category suitable for all your children’s ages? |
-      | Covent Garden and the Strand | Theatre and central outings | Does the setup provide the beds and bedtime separation you need? |
-      | Mayfair | A central base near Green Park | Is the connecting pair included or only requested? |
-      | King’s Cross and St Pancras | A trip built around rail arrival or departure | Does the room work as well as the station location? |
+      | [South Kensington](/destinations/london/neighborhoods/south-kensington) | Repeated museum visits | Is the family category suitable for all your children’s ages? |
+      | [Covent Garden and the Strand](/destinations/london/neighborhoods/covent-garden-and-the-strand) | Theatre and central outings | Does the setup provide the beds and bedtime separation you need? |
+      | [Mayfair](/destinations/london/neighborhoods/mayfair) | A central base near Green Park | Is the connecting pair included or only requested? |
+      | [King’s Cross and St Pancras](/destinations/london/neighborhoods/kings-cross-and-st-pancras) | A trip built around rail arrival or departure | Does the room work as well as the station location? |
 
       For a day-by-day plan, use our [4 Days in London with Kids: A Family Itinerary](/guides/4-days-in-london-with-kids). Choose the outings first, then use the areas below to narrow your hotel search.
 
-      These are starting points, not a ranking. Once you have a shortlist, use the [London family hotel directory](/destinations/london) to compare the exact room categories. A family of five can find a good area and still need a different room setup at the hotel.
+      See all four on the [London neighborhood map](/destinations/london#neighborhoods). Once you have a shortlist, use the [London family hotel directory](/destinations/london) to compare the exact room categories. A family of five can find a good area and still need a different room setup at the hotel.
   - title: "South Kensington: start with the museums"
     body: |
       South Kensington is a useful base if the Natural History Museum, Science Museum or V&A will shape your days. Returning to the same part of the city can make a short outing easier to plan around a younger child’s energy. Visit London’s [family accommodation guide](https://www.visitlondon.com/where-to-stay/where-to-stay-in-london-with-kids) highlights this museum cluster when discussing where to stay with children.
