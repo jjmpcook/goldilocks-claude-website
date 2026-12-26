@@ -1,0 +1,184 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "the-shelburne-sonesta-new-york",
+    "name": "The Shelburne Sonesta New York",
+    "neighborhood": "Murray Hill",
+    "description": "A Murray Hill hotel on Lexington Avenue, within walking distance of the Empire State Building and Grand Central. Rooms and apartment-style suites have kitchenettes or minibars, and the Vintage Green rooftop looks out at the Empire State Building.",
+    "bookingUrl": "https://nyc.sonesta.com/the-shelburne/rooms-suites/one-two-bedroom-apartments/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "placeId": "ChIJCdj3vAZZwokRC6_23bTOr5s",
+    "address": "303 Lexington Ave, New York, NY 10016",
+    "lat": 40.7484444,
+    "lng": -73.978038,
+    "familyHighlights": [
+      "One- and two-bedroom apartments for up to six",
+      "A sleeper sofa in the living room",
+      "Kitchenette with a granite counter in the apartments",
+      "Separate living and sleeping areas",
+      "Take Care restaurant serves breakfast, lunch and dinner",
+      "Fitness center",
+      "Walkable to the Empire State Building and Grand Central"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "2-bedroom-suite",
+      "roomType": "Two Bedroom Apartment",
+      "maxOccupancy": 6,
+      "beds": "Two queen beds in two bedrooms, plus a sleeper sofa",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeper sofa in the living room",
+      "description": "An apartment of 700 to 950 sq ft with two bedrooms, a separate living area, a kitchenette and a workspace.",
+      "sizeSqFt": 700,
+      "enclosedBedrooms": 2,
+      "additionalSleepingSpaces": 1,
+      "sleepingSpaces": [
+        {
+          "name": "Bedroom 1",
+          "beds": [
+            "Queen"
+          ]
+        },
+        {
+          "name": "Bedroom 2",
+          "beds": [
+            "Queen"
+          ]
+        },
+        {
+          "name": "Living room",
+          "beds": [],
+          "extraBeds": [
+            "Sleeper sofa"
+          ]
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "1-bedroom-apartment",
+      "roomType": "One Bedroom Apartment with Two Queen Beds",
+      "maxOccupancy": 6,
+      "beds": "Two queen beds and a sleeper sofa",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sleeper sofa in the living room",
+      "description": "An apartment of 450 to 650 sq ft with a separate bedroom and living area, a kitchenette and a workspace. Ask for the two-queen version: the one-bed version sleeps 4.",
+      "sizeSqFt": 450,
+      "enclosedBedrooms": 1,
+      "additionalSleepingSpaces": 1,
+      "sleepingSpaces": [
+        {
+          "name": "Bedroom",
+          "beds": [
+            "2 queens"
+          ]
+        },
+        {
+          "name": "Living room",
+          "beds": [],
+          "extraBeds": [
+            "Sleeper sofa"
+          ]
+        }
+      ],
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-shelburne-sonesta-new-york/empire-state-view.jpg",
+      "storagePath": "hotels/the-shelburne-sonesta-new-york/empire-state-view.jpg",
+      "altText": "The Shelburne Sonesta New York: Empire State Building view from a terrace",
+      "caption": "Empire State Building view from a terrace",
+      "credit": "Photo courtesy of The Shelburne Sonesta New York",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-shelburne-sonesta-new-york/window-view.jpg",
+      "storagePath": "hotels/the-shelburne-sonesta-new-york/window-view.jpg",
+      "altText": "The Shelburne Sonesta New York: Empire State Building from a guest room window",
+      "caption": "Empire State Building from a guest room window",
+      "credit": "Photo courtesy of The Shelburne Sonesta New York",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-shelburne-sonesta-new-york/library-corner.jpg",
+      "storagePath": "hotels/the-shelburne-sonesta-new-york/library-corner.jpg",
+      "altText": "The Shelburne Sonesta New York: Library corner with a computer",
+      "caption": "Library corner with a computer",
+      "credit": "Photo courtesy of The Shelburne Sonesta New York",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-shelburne-sonesta-new-york/fitness-center.jpg",
+      "storagePath": "hotels/the-shelburne-sonesta-new-york/fitness-center.jpg",
+      "altText": "The Shelburne Sonesta New York: The fitness center",
+      "caption": "The fitness center",
+      "credit": "Photo courtesy of The Shelburne Sonesta New York",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-shelburne-sonesta-new-york/rooms/2-bedroom-suite/living-room.jpg",
+      "storagePath": "hotels/the-shelburne-sonesta-new-york/rooms/2-bedroom-suite/living-room.jpg",
+      "altText": "The Shelburne Sonesta New York: Living room with sofa",
+      "caption": "Living room with sofa",
+      "credit": "Photo courtesy of The Shelburne Sonesta New York",
+      "roomOptionSlug": "2-bedroom-suite",
+      "sortOrder": 110,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-shelburne-sonesta-new-york/rooms/2-bedroom-suite/bedroom.jpg",
+      "storagePath": "hotels/the-shelburne-sonesta-new-york/rooms/2-bedroom-suite/bedroom.jpg",
+      "altText": "The Shelburne Sonesta New York: Bedroom",
+      "caption": "Bedroom",
+      "credit": "Photo courtesy of The Shelburne Sonesta New York",
+      "roomOptionSlug": "2-bedroom-suite",
+      "sortOrder": 120,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-shelburne-sonesta-new-york/rooms/2-bedroom-suite/kitchenette.jpg",
+      "storagePath": "hotels/the-shelburne-sonesta-new-york/rooms/2-bedroom-suite/kitchenette.jpg",
+      "altText": "The Shelburne Sonesta New York: Kitchenette",
+      "caption": "Kitchenette",
+      "credit": "Photo courtesy of The Shelburne Sonesta New York",
+      "roomOptionSlug": "2-bedroom-suite",
+      "sortOrder": 130,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "floor_plan",
+      "file": "media/the-shelburne-sonesta-new-york/rooms/2-bedroom-suite/floor-plan.jpg",
+      "storagePath": "hotels/the-shelburne-sonesta-new-york/rooms/2-bedroom-suite/floor-plan.jpg",
+      "altText": "The Shelburne Sonesta New York: Two-bedroom apartment floor plan",
+      "caption": "Two-bedroom apartment floor plan",
+      "credit": "Floor plan courtesy of The Shelburne Sonesta New York",
+      "roomOptionSlug": "2-bedroom-suite",
+      "sortOrder": 140,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

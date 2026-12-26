@@ -1,0 +1,301 @@
+{
+  "hotel": {
+    "destinationSlug": "san-francisco",
+    "slug": "fairmont-san-francisco",
+    "name": "Fairmont San Francisco",
+    "neighborhood": "Nob Hill",
+    "description": "Fairmont San Francisco is a 5-star luxury hotel and iconic Beaux Arts landmark atop Nob Hill. For more than a century, generations of San Franciscans and travelers have gathered here for celebrations and historic occasions, with sweeping city and Bay views, grand surroundings and warm, genuine service. Its 606 guestrooms and suites are spread across the historic Main Building and the contemporary Tower.",
+    "bookingUrl": "https://www.fairmont.com/san-francisco/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "placeId": "ChIJN2S4EI2AhYAR9J4Qeh1U8Aw",
+    "address": "950 Mason St, San Francisco, CA 94108",
+    "familyHighlights": [
+      "Fairmont Family rooms with two queen beds and a bunk bed (twin over full), for up to 7 guests",
+      "Junior Family Suites with two queen beds and a sofa bed, for up to 6",
+      "Two-bedroom Napoleon Suite with a second bedroom of two queen beds",
+      "Cable cars run right past the hotel on Nob Hill",
+      "Rooftop garden",
+      "Cribs and rollaway beds available on request",
+      "Afternoon tea in Laurel Court",
+      "Tonga Room & Hurricane Bar, the hotel's famous tiki restaurant"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "fairmont-family-two-queen-bunk-bed",
+      "roomType": "Fairmont Family Two Queen with Bunk Bed",
+      "maxOccupancy": 7,
+      "beds": "Two queen beds plus a bunk bed (twin over full)",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk bed (twin over full)",
+      "description": "These spacious family rooms in the main building (floors 2–6) have two queen beds and a bunk bed. The hotel accommodates up to 7 guests here, with a maximum of 5 adults.",
+      "sortOrder": 5,
+      "lastVerifiedAt": "2026-12-25",
+      "sizeSqFt": 425
+    },
+    {
+      "slug": "junior-family-suite-two-queen-sofa-bed",
+      "roomType": "Junior Family Suite, 2 Queen Beds + 1 Sofabed",
+      "maxOccupancy": 6,
+      "beds": "Two queen beds and a double sofa bed",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Double sofa bed",
+      "description": "An open-plan suite on floors 5 and 6 of the Main Building, with a sitting area. Sleeps up to six.",
+      "enclosedBedrooms": 0,
+      "additionalSleepingSpaces": 0,
+      "sleepingSpaces": [
+        {
+          "name": "One open room",
+          "beds": [
+            "2 queens"
+          ],
+          "extraBeds": [
+            "Double sofa bed"
+          ]
+        }
+      ],
+      "sortOrder": 8,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "napoleon-two-bedroom-suite",
+      "roomType": "Napoleon Two-Bedroom Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed in the main bedroom; two queen beds in the second bedroom",
+      "bathrooms": 2.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Second bedroom has two queen beds",
+      "description": "On the 2nd floor of the Main Building, with a wet bar, living room and spa-style main bathroom. City skyline and rooftop garden views.",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25",
+      "sizeSqFt": 1500
+    },
+    {
+      "slug": "penthouse-suite",
+      "roomType": "Penthouse Suite",
+      "maxOccupancy": 6,
+      "beds": "King bed in the main bedroom, king in the second and queen in the third",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Third bedroom with a queen bed",
+      "description": "A three-bedroom suite on the 8th floor of the Main Building, with a two-story library, a billiards room and a terrace.",
+      "enclosedBedrooms": 3,
+      "additionalSleepingSpaces": 0,
+      "sleepingSpaces": [
+        {
+          "name": "Main bedroom",
+          "beds": [
+            "King"
+          ]
+        },
+        {
+          "name": "Second bedroom",
+          "beds": [
+            "King"
+          ]
+        },
+        {
+          "name": "Third bedroom",
+          "beds": [
+            "Queen"
+          ]
+        }
+      ],
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/exterior.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/exterior.jpg",
+      "altText": "Fairmont San Francisco: The hotel on Nob Hill",
+      "caption": "The hotel on Nob Hill",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/exterior-dusk.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/exterior-dusk.jpg",
+      "altText": "Fairmont San Francisco: The hotel at dusk",
+      "caption": "The hotel at dusk",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/lobby.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/lobby.jpg",
+      "altText": "Fairmont San Francisco: The lobby",
+      "caption": "The lobby",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/laurel-court.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/laurel-court.jpg",
+      "altText": "Fairmont San Francisco: Laurel Court",
+      "caption": "Laurel Court",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/laurel-court-dining.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/laurel-court-dining.jpg",
+      "altText": "Fairmont San Francisco: Laurel Court restaurant",
+      "caption": "Laurel Court restaurant",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/rooftop-garden.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/rooftop-garden.jpg",
+      "altText": "Fairmont San Francisco: The rooftop garden",
+      "caption": "The rooftop garden",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/tonga-room.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/tonga-room.jpg",
+      "altText": "Fairmont San Francisco: Tonga Room & Hurricane Bar",
+      "caption": "Tonga Room & Hurricane Bar",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/tonga-room-lagoon.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/tonga-room-lagoon.jpg",
+      "altText": "Fairmont San Francisco: The Tonga Room lagoon",
+      "caption": "The Tonga Room lagoon",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/cafe.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/cafe.jpg",
+      "altText": "Fairmont San Francisco: The hotel café",
+      "caption": "The hotel café",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/turndown-treats.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/turndown-treats.jpg",
+      "altText": "Fairmont San Francisco: Milk, cookies and plush toys in a guest room",
+      "caption": "Milk, cookies and plush toys in a guest room",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": null,
+      "sortOrder": 100,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "room_photo",
+      "file": "../nyc-sf-2/media/fairmont-san-francisco/napoleon-suite-bedroom.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/rooms/napoleon-two-bedroom-suite/napoleon-suite-bedroom.jpg",
+      "altText": "Fairmont San Francisco: Napoleon Two-Bedroom Suite bedroom",
+      "caption": "Napoleon Two-Bedroom Suite bedroom",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": "napoleon-two-bedroom-suite",
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-11-17"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/fairmont-san-francisco/rooms/fairmont-family-two-queen-bunk-bed/family-room.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/rooms/fairmont-family-two-queen-bunk-bed/family-room.jpg",
+      "altText": "Fairmont San Francisco: Queen beds and the twin-over-full bunk",
+      "caption": "Queen beds and the twin-over-full bunk",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": "fairmont-family-two-queen-bunk-bed",
+      "sortOrder": 210,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/fairmont-san-francisco/rooms/junior-family-suite-two-queen-sofa-bed/junior-family-suite.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/rooms/junior-family-suite-two-queen-sofa-bed/junior-family-suite.jpg",
+      "altText": "Fairmont San Francisco: Two queen beds with a sofa",
+      "caption": "Two queen beds with a sofa",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": "junior-family-suite-two-queen-sofa-bed",
+      "sortOrder": 220,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/fairmont-san-francisco/rooms/junior-family-suite-two-queen-sofa-bed/junior-family-suite-sofa-bed.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/rooms/junior-family-suite-two-queen-sofa-bed/junior-family-suite-sofa-bed.jpg",
+      "altText": "Fairmont San Francisco: The sofa opened as a bed",
+      "caption": "The sofa opened as a bed",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": "junior-family-suite-two-queen-sofa-bed",
+      "sortOrder": 230,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/fairmont-san-francisco/rooms/penthouse-suite/library.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/rooms/penthouse-suite/library.jpg",
+      "altText": "Fairmont San Francisco: The two-story library",
+      "caption": "The two-story library",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": "penthouse-suite",
+      "sortOrder": 240,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/fairmont-san-francisco/rooms/penthouse-suite/dining-room.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/rooms/penthouse-suite/dining-room.jpg",
+      "altText": "Fairmont San Francisco: Penthouse dining room",
+      "caption": "Penthouse dining room",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": "penthouse-suite",
+      "sortOrder": 250,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/fairmont-san-francisco/rooms/penthouse-suite/billiards-room.jpg",
+      "storagePath": "hotels/fairmont-san-francisco/rooms/penthouse-suite/billiards-room.jpg",
+      "altText": "Fairmont San Francisco: The billiards room",
+      "caption": "The billiards room",
+      "credit": "Photo courtesy of Fairmont San Francisco",
+      "roomOptionSlug": "penthouse-suite",
+      "sortOrder": 260,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

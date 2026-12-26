@@ -1,0 +1,310 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "four-seasons-hotel-new-york",
+    "name": "Four Seasons Hotel New York",
+    "neighborhood": "Midtown East (57th Street)",
+    "description": "A Midtown tower on 57th Street, close to Central Park, with fewer than 12 suites on each floor. The Garden serves Italian-inspired food among African acacia trees, and TY Bar looks over the Art Deco lobby.",
+    "bookingUrl": "https://www.fourseasons.com/newyork/",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "placeId": "ChIJ68J3tfpYwokR2HaRoBcB4xg",
+    "address": "57 E 57th St, New York, NY 10022",
+    "familyHighlights": [
+      "Two- and three-bedroom suites for five to eight guests",
+      "Cribs and rollaway beds available",
+      "Welcome amenities for children, with coloring books and toys",
+      "Games to borrow",
+      "Childproofing items for the room",
+      "Babysitting can be arranged",
+      "Central Park is steps away"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "manhattan-two-bedroom-suite",
+      "roomType": "Manhattan Two-Bedroom Suite",
+      "maxOccupancy": 5,
+      "beds": "Two king beds, or one king and two twin beds; one rollaway or crib",
+      "bathrooms": 2.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "One rollaway bed (or a crib) can be added",
+      "description": "A 1,500 sq ft suite on floors 33 to 49 with a large living area, a dining table for four and Chrysler Building views. Sleeps 5 adults, or 3 adults and 2 children.",
+      "sizeSqFt": 1500,
+      "bathroomSummary": "2 full baths + powder room",
+      "enclosedBedrooms": 2,
+      "sleepingSpaces": [
+        {
+          "name": "Main bedroom",
+          "beds": [
+            "King"
+          ],
+          "bathroom": "Marble bathroom with soaking tub and separate shower"
+        },
+        {
+          "name": "Second bedroom",
+          "beds": [
+            "King"
+          ],
+          "bedsAlt": [
+            "2 twins"
+          ],
+          "bathroom": "Full bathroom with shower"
+        },
+        {
+          "name": "Rollaway",
+          "beds": [],
+          "extraBeds": [
+            "Rollaway"
+          ],
+          "note": "One per suite, location to confirm"
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "royal-suite",
+      "roomType": "Royal Suite",
+      "maxOccupancy": 6,
+      "beds": "Two king beds and a double sofa bed; one rollaway or crib per bedroom",
+      "bathrooms": 3.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Double sofa bed, plus a rollaway or crib in each bedroom",
+      "description": "A two-bedroom suite on the 32nd floor with a private terrace and a den that converts to a third bedroom. Sleeps 6, including up to 4 children.",
+      "sizeSqFt": 2150,
+      "bathroomSummary": "3 full baths + powder room",
+      "enclosedBedrooms": 2,
+      "sleepingSpaces": [
+        {
+          "name": "Bedroom 1",
+          "beds": [
+            "King"
+          ],
+          "extraBeds": [
+            "Rollaway"
+          ]
+        },
+        {
+          "name": "Bedroom 2",
+          "beds": [
+            "King"
+          ],
+          "extraBeds": [
+            "Rollaway"
+          ]
+        },
+        {
+          "name": "Sofa bed",
+          "beds": [],
+          "extraBeds": [
+            "Double sofa bed"
+          ],
+          "note": "The den converts to a third bedroom"
+        }
+      ],
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "gotham-suite",
+      "roomType": "Gotham Suite",
+      "maxOccupancy": 8,
+      "beds": "Three king beds; two rollaways or cribs",
+      "bathrooms": 4.5,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Three bedrooms with king beds; two rollaways available",
+      "description": "A three-bedroom suite on the 50th floor with four terraces, two libraries, a fireplace and a grand piano. Sleeps 8 adults, or 6 adults and 2 children.",
+      "sizeSqFt": 4300,
+      "bathroomSummary": "4 full baths + powder room",
+      "enclosedBedrooms": 3,
+      "sleepingSpaces": [
+        {
+          "name": "Bedroom 1",
+          "beds": [
+            "King"
+          ]
+        },
+        {
+          "name": "Bedroom 2",
+          "beds": [
+            "King"
+          ]
+        },
+        {
+          "name": "Bedroom 3",
+          "beds": [
+            "King"
+          ]
+        },
+        {
+          "name": "Rollaways",
+          "beds": [],
+          "extraBeds": [
+            "2 rollaways"
+          ],
+          "note": "Location to confirm"
+        }
+      ],
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/four-seasons-hotel-new-york/tower-exterior.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/tower-exterior.jpg",
+      "altText": "Four Seasons Hotel New York: The hotel tower and Central Park",
+      "caption": "The hotel tower and Central Park",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/four-seasons-hotel-new-york/lobby.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/lobby.jpg",
+      "altText": "Four Seasons Hotel New York: The lobby",
+      "caption": "The lobby",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/four-seasons-hotel-new-york/lobby-staircase.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/lobby-staircase.jpg",
+      "altText": "Four Seasons Hotel New York: Lobby staircase",
+      "caption": "Lobby staircase",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/four-seasons-hotel-new-york/the-garden.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/the-garden.jpg",
+      "altText": "Four Seasons Hotel New York: The Garden restaurant",
+      "caption": "The Garden restaurant",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/four-seasons-hotel-new-york/ty-bar.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/ty-bar.jpg",
+      "altText": "Four Seasons Hotel New York: TY Bar",
+      "caption": "TY Bar",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/royal-suite/living-room.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/royal-suite/living-room.jpg",
+      "altText": "Four Seasons Hotel New York: Royal Suite living and dining area",
+      "caption": "Royal Suite living and dining area",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "royal-suite",
+      "sortOrder": 210,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/royal-suite/den.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/royal-suite/den.jpg",
+      "altText": "Four Seasons Hotel New York: Royal Suite sitting room",
+      "caption": "Royal Suite sitting room",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "royal-suite",
+      "sortOrder": 220,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/royal-suite/terrace.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/royal-suite/terrace.jpg",
+      "altText": "Four Seasons Hotel New York: Royal Suite terrace",
+      "caption": "Royal Suite terrace",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "royal-suite",
+      "sortOrder": 230,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/royal-suite/bathroom.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/royal-suite/bathroom.jpg",
+      "altText": "Four Seasons Hotel New York: Royal Suite bathroom",
+      "caption": "Royal Suite bathroom",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "royal-suite",
+      "sortOrder": 240,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/gotham-suite/living-room.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/gotham-suite/living-room.jpg",
+      "altText": "Four Seasons Hotel New York: Gotham Suite living room",
+      "caption": "Gotham Suite living room",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "gotham-suite",
+      "sortOrder": 310,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/gotham-suite/living-room-piano.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/gotham-suite/living-room-piano.jpg",
+      "altText": "Four Seasons Hotel New York: Living room with grand piano",
+      "caption": "Living room with grand piano",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "gotham-suite",
+      "sortOrder": 320,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/gotham-suite/sitting-area.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/gotham-suite/sitting-area.jpg",
+      "altText": "Four Seasons Hotel New York: Sitting area with fireplace and chess table",
+      "caption": "Sitting area with fireplace and chess table",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "gotham-suite",
+      "sortOrder": 330,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/gotham-suite/central-park-view.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/gotham-suite/central-park-view.jpg",
+      "altText": "Four Seasons Hotel New York: Central Park view",
+      "caption": "Central Park view",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "gotham-suite",
+      "sortOrder": 340,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/four-seasons-hotel-new-york/rooms/gotham-suite/bathroom.jpg",
+      "storagePath": "hotels/four-seasons-hotel-new-york/rooms/gotham-suite/bathroom.jpg",
+      "altText": "Four Seasons Hotel New York: Gotham Suite bathroom",
+      "caption": "Gotham Suite bathroom",
+      "credit": "Photo courtesy of Four Seasons Hotel New York",
+      "roomOptionSlug": "gotham-suite",
+      "sortOrder": 350,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

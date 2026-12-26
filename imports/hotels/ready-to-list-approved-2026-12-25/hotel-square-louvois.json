@@ -1,0 +1,131 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "hotel-square-louvois",
+    "name": "Hôtel Square Louvois",
+    "neighborhood": "2nd Arrondissement (Opéra / Bourse)",
+    "description": "A 4-star hotel of 50 rooms near the Opéra Garnier, with Art Deco details and a book-lined lounge. There is a small pool under the building's stone vaults and a buffet breakfast each morning.",
+    "bookingUrl": "https://www.hotel-louvois-paris.com/en/rooms",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "placeId": "ChIJb-ch_Tpu5kcRW5GyuHL1OnI",
+    "address": "12 rue de Louvois, 75002 Paris",
+    "priceLevel": 1,
+    "familyHighlights": [
+      "A two-bedroom family room with five real beds",
+      "Two bathrooms, one for each bedroom",
+      "Beds set up as singles or pushed together as doubles",
+      "Vaulted underground pool",
+      "Buffet breakfast with pastries, fruit and hot dishes",
+      "French pastries in the afternoon",
+      "A short walk from the Opéra Garnier"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite",
+      "roomType": "Family Room",
+      "maxOccupancy": 5,
+      "beds": "Five single beds, which can be joined into doubles",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Five single beds, so everyone has a proper bed",
+      "description": "A 47 m² room with two bedrooms, each with its own bathroom. Beds are arranged to suit your family.",
+      "sizeSqM": 47,
+      "enclosedBedrooms": 2,
+      "additionalSleepingSpaces": 0,
+      "sleepingSpaces": [
+        {
+          "name": "Two bedrooms",
+          "beds": [
+            "5 singles"
+          ],
+          "bathroom": "Each bedroom has its own bathroom, with bath or shower",
+          "note": "Split between the two rooms to suit you"
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-square-louvois/exterior.jpg",
+      "storagePath": "hotels/hotel-square-louvois/exterior.jpg",
+      "altText": "Hôtel Square Louvois: The hotel entrance at dusk",
+      "caption": "The hotel entrance at dusk",
+      "credit": "Photo courtesy of Hôtel Square Louvois",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-square-louvois/reception.jpg",
+      "storagePath": "hotels/hotel-square-louvois/reception.jpg",
+      "altText": "Hôtel Square Louvois: Reception and library wall",
+      "caption": "Reception and library wall",
+      "credit": "Photo courtesy of Hôtel Square Louvois",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-square-louvois/lounge.jpg",
+      "storagePath": "hotels/hotel-square-louvois/lounge.jpg",
+      "altText": "Hôtel Square Louvois: Lounge and library",
+      "caption": "Lounge and library",
+      "credit": "Photo courtesy of Hôtel Square Louvois",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-square-louvois/pool.jpg",
+      "storagePath": "hotels/hotel-square-louvois/pool.jpg",
+      "altText": "Hôtel Square Louvois: The vaulted pool",
+      "caption": "The vaulted pool",
+      "credit": "Photo courtesy of Hôtel Square Louvois",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-square-louvois/fitness-room.jpg",
+      "storagePath": "hotels/hotel-square-louvois/fitness-room.jpg",
+      "altText": "Hôtel Square Louvois: The fitness room",
+      "caption": "The fitness room",
+      "credit": "Photo courtesy of Hôtel Square Louvois",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-square-louvois/rooms/family-suite/bedroom.jpg",
+      "storagePath": "hotels/hotel-square-louvois/rooms/family-suite/bedroom.jpg",
+      "altText": "Hôtel Square Louvois: Bedroom in the Family Room",
+      "caption": "Bedroom in the Family Room",
+      "credit": "Photo courtesy of Hôtel Square Louvois",
+      "roomOptionSlug": "family-suite",
+      "sortOrder": 110,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-square-louvois/rooms/family-suite/sitting-area.jpg",
+      "storagePath": "hotels/hotel-square-louvois/rooms/family-suite/sitting-area.jpg",
+      "altText": "Hôtel Square Louvois: Sitting area and desk",
+      "caption": "Sitting area and desk",
+      "credit": "Photo courtesy of Hôtel Square Louvois",
+      "roomOptionSlug": "family-suite",
+      "sortOrder": 120,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}
