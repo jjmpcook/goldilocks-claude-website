@@ -1,0 +1,231 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "the-wall-street-hotel-new-york-city",
+    "name": "The Wall Street Hotel New York City",
+    "neighborhood": "Financial District",
+    "description": "A 178-room hotel in the landmark Tontine Building on Wall Street, near the East River. La Marchande serves French bistro cooking from breakfast to dinner, and the Lounge on Pearl is open all day.",
+    "bookingUrl": "https://www.thewallsthotel.com/rooms-and-suites/connecting-rooms",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "placeId": "ChIJgdS9yu1bwokRQqyymeQoiyU",
+    "address": "88 Wall St, New York, NY 10005",
+    "lat": 40.7055706,
+    "lng": -74.007662,
+    "priceLevel": 3,
+    "familyHighlights": [
+      "Connecting suites and rooms for six guests",
+      "A room with two queen beds, or three king bedrooms",
+      "Heated bathroom floors",
+      "Board games on request",
+      "Nanny services on request",
+      "24-hour room service",
+      "Financial District sights within a few minutes on foot"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "edison-suite-and-2-queen-deluxe",
+      "roomType": "Edison Suite and Two Queen Deluxe",
+      "maxOccupancy": 6,
+      "beds": "King in the suite; two queen beds in the connecting room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two queen beds in the connecting room",
+      "description": "A 470 sq ft Edison Suite with a separate living area and a large built-in desk, connected to a Deluxe Two Queen room. About 795 sq ft in total.",
+      "sizeSqFt": 795,
+      "connectionGuarantee": "unknown",
+      "sleepingSpaces": [
+        {
+          "name": "Edison Suite",
+          "beds": [
+            "King"
+          ],
+          "bathroom": "Marble bathroom with walk-in rain shower",
+          "connectsToNext": true
+        },
+        {
+          "name": "Deluxe Two Queen",
+          "beds": [
+            "2 queens"
+          ],
+          "bathroom": "Marble bathroom"
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "nesbitt-suite-harbor-king-carnegie-suite",
+      "roomType": "Nesbitt Suite, Harbor King & Carnegie Suite",
+      "maxOccupancy": 6,
+      "beds": "Three king beds, one in each room",
+      "bathrooms": 3,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Third bedroom with a king bed",
+      "description": "A three-bedroom, three-bathroom setup with harbor views: a Carnegie Suite linked by a private vestibule to a Nesbitt Suite and Harbor King. About 1,245 sq ft in total.",
+      "sizeSqFt": 1245,
+      "connectionGuarantee": "unknown",
+      "sleepingSpaces": [
+        {
+          "name": "Carnegie Suite",
+          "beds": [
+            "King"
+          ],
+          "bathroom": "Bathroom with deep soaking tub",
+          "connectsToNext": true
+        },
+        {
+          "name": "Nesbitt Suite",
+          "beds": [
+            "King"
+          ],
+          "connectsToNext": true
+        },
+        {
+          "name": "Harbor King",
+          "beds": [
+            "King"
+          ]
+        }
+      ],
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/exterior.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/exterior.jpg",
+      "altText": "The Wall Street Hotel New York City: The hotel at dusk",
+      "caption": "The hotel at dusk",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/lobby.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/lobby.jpg",
+      "altText": "The Wall Street Hotel New York City: The lobby",
+      "caption": "The lobby",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/lobby-seating.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/lobby-seating.jpg",
+      "altText": "The Wall Street Hotel New York City: Lobby seating and front desk",
+      "caption": "Lobby seating and front desk",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/lounge-on-pearl.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/lounge-on-pearl.jpg",
+      "altText": "The Wall Street Hotel New York City: Lounge on Pearl",
+      "caption": "Lounge on Pearl",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/reading-corner.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/reading-corner.jpg",
+      "altText": "The Wall Street Hotel New York City: Reading corner with a New York mural",
+      "caption": "Reading corner with a New York mural",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/la-marchande.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/la-marchande.jpg",
+      "altText": "The Wall Street Hotel New York City: La Marchande restaurant",
+      "caption": "La Marchande restaurant",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/la-marchande-bar.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/la-marchande-bar.jpg",
+      "altText": "The Wall Street Hotel New York City: The bar at La Marchande",
+      "caption": "The bar at La Marchande",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/cardio-room.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/cardio-room.jpg",
+      "altText": "The Wall Street Hotel New York City: Peloton bikes and treadmills",
+      "caption": "Peloton bikes and treadmills",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/rooms/edison-suite-and-2-queen-deluxe/two-queen-room.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/rooms/edison-suite-and-2-queen-deluxe/two-queen-room.jpg",
+      "altText": "The Wall Street Hotel New York City: Deluxe Two Queen room",
+      "caption": "Deluxe Two Queen room",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": "edison-suite-and-2-queen-deluxe",
+      "sortOrder": 110,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/rooms/edison-suite-and-2-queen-deluxe/two-queen-room-2.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/rooms/edison-suite-and-2-queen-deluxe/two-queen-room-2.jpg",
+      "altText": "The Wall Street Hotel New York City: Two queen beds and desk",
+      "caption": "Two queen beds and desk",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": "edison-suite-and-2-queen-deluxe",
+      "sortOrder": 120,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/rooms/edison-suite-and-2-queen-deluxe/sitting-area.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/rooms/edison-suite-and-2-queen-deluxe/sitting-area.jpg",
+      "altText": "The Wall Street Hotel New York City: Sitting area",
+      "caption": "Sitting area",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": "edison-suite-and-2-queen-deluxe",
+      "sortOrder": 130,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/the-wall-street-hotel-new-york-city/rooms/edison-suite-and-2-queen-deluxe/bathroom.jpg",
+      "storagePath": "hotels/the-wall-street-hotel-new-york-city/rooms/edison-suite-and-2-queen-deluxe/bathroom.jpg",
+      "altText": "The Wall Street Hotel New York City: Bathroom",
+      "caption": "Bathroom",
+      "credit": "Photo courtesy of The Wall Street Hotel New York City",
+      "roomOptionSlug": "edison-suite-and-2-queen-deluxe",
+      "sortOrder": 140,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

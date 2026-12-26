@@ -1,0 +1,202 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "hotel-odeon-saint-germain",
+    "name": "Hôtel Odéon Saint-Germain",
+    "neighborhood": "6th arrondissement (Saint-Germain-des-Prés)",
+    "description": "A 27-room, 4-star hotel in a 16th-century building in Saint-Germain, decorated by Jacques Garcia with rich fabrics and old beams. A stone fireplace warms the lounge, and the Luxembourg Gardens are about 10 minutes away on foot.",
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "address": "13 rue Saint-Sulpice, 75006 Paris",
+    "priceLevel": 1,
+    "familyHighlights": [
+      "Family rooms for five or six",
+      "Two bathrooms in each family room",
+      "Different bed setups, with up to four single beds",
+      "Library and fireplace lounge",
+      "Buffet breakfast",
+      "About 10 minutes on foot from the Luxembourg Gardens",
+      "Two minutes from Odéon metro"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "family-suite",
+      "roomType": "Family Room for 6 People",
+      "maxOccupancy": 6,
+      "beds": "Two queens and two singles, one queen and four singles, or six singles",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two, four or six single beds, depending on the setup you choose",
+      "description": "Connecting bedrooms with two bathrooms, about 35 m² in total. Bed setup is chosen when you book.",
+      "sizeSqM": 35,
+      "connectionGuarantee": "unknown",
+      "sleepingSpaces": [
+        {
+          "name": "Connecting bedrooms",
+          "beds": [
+            "2 queens + 2 singles"
+          ],
+          "bedsAlt": [
+            "1 queen + 4 singles",
+            "6 singles"
+          ],
+          "bathroom": "Two bathrooms"
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "family-room-for-5",
+      "roomType": "Family Room for 5 People",
+      "maxOccupancy": 5,
+      "beds": "Two queen beds and one single bed, or one queen and three singles",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "A single bed for the fifth guest",
+      "description": "Connecting bedrooms with two bathrooms, about 35 m² in total. Bed setup is chosen when you book.",
+      "sizeSqM": 35,
+      "connectionGuarantee": "unknown",
+      "sleepingSpaces": [
+        {
+          "name": "Connecting bedrooms",
+          "beds": [
+            "2 queens + 1 single"
+          ],
+          "bedsAlt": [
+            "1 queen + 3 singles"
+          ],
+          "bathroom": "Two bathrooms"
+        }
+      ],
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-odeon-saint-germain/fireplace-lounge.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/fireplace-lounge.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Fireplace lounge",
+      "caption": "Fireplace lounge",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-odeon-saint-germain/lounge.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/lounge.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: The lounge",
+      "caption": "The lounge",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-odeon-saint-germain/reception.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/reception.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Reception",
+      "caption": "Reception",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-odeon-saint-germain/bar-lounge.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/bar-lounge.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Bar and lounge",
+      "caption": "Bar and lounge",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-odeon-saint-germain/courtyard.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/courtyard.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Courtyard fountain",
+      "caption": "Courtyard fountain",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-odeon-saint-germain/rooms/family-suite/connecting-bedrooms.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/rooms/family-suite/connecting-bedrooms.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Two connecting bedrooms",
+      "caption": "Two connecting bedrooms",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": "family-suite",
+      "sortOrder": 110,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-odeon-saint-germain/rooms/family-suite/bedroom-with-daybed.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/rooms/family-suite/bedroom-with-daybed.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Bedroom with a daybed",
+      "caption": "Bedroom with a daybed",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": "family-suite",
+      "sortOrder": 120,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-odeon-saint-germain/rooms/family-suite/bedroom-with-daybed-2.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/rooms/family-suite/bedroom-with-daybed-2.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Second bedroom with a daybed",
+      "caption": "Second bedroom with a daybed",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": "family-suite",
+      "sortOrder": 130,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-odeon-saint-germain/rooms/family-suite/red-bedroom-with-daybed.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/rooms/family-suite/red-bedroom-with-daybed.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Another family bedroom, in red",
+      "caption": "Another family bedroom, in red",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": "family-suite",
+      "sortOrder": 140,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-odeon-saint-germain/rooms/family-room-for-5/connecting-bedrooms.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/rooms/family-room-for-5/connecting-bedrooms.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Two connecting bedrooms",
+      "caption": "Two connecting bedrooms",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": "family-room-for-5",
+      "sortOrder": 210,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/hotel-odeon-saint-germain/rooms/family-room-for-5/bedroom-with-daybed.jpg",
+      "storagePath": "hotels/hotel-odeon-saint-germain/rooms/family-room-for-5/bedroom-with-daybed.jpg",
+      "altText": "Hôtel Odéon Saint-Germain: Bedroom with a daybed",
+      "caption": "Bedroom with a daybed",
+      "credit": "Photo courtesy of Hôtel Odéon Saint-Germain",
+      "roomOptionSlug": "family-room-for-5",
+      "sortOrder": 220,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

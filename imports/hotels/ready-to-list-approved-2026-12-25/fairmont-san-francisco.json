@@ -108,6 +108,19 @@
       ],
       "sortOrder": 40,
       "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "one-bedroom-suite-king-sofa-bed",
+      "roomType": "One Bedroom Suite, King with Sofa Bed",
+      "maxOccupancy": 5,
+      "beds": "King bed and a queen sofa bed, with space for a rollaway",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "A rollaway bed, on request: ask the hotel to confirm it when you book",
+      "description": "A suite of about 750 sq ft with a king bedroom, a separate parlor with a queen sofa bed, and city views. It sleeps five with a rollaway on request, and can connect to a Fairmont King for more space.",
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-12-25",
+      "sizeSqFt": 750
     }
   ],
   "media": [

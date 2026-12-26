@@ -1,0 +1,131 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "1-hotel-brooklyn-bridge",
+    "name": "1 Hotel Brooklyn Bridge",
+    "neighborhood": "Brooklyn Bridge Park",
+    "description": "On the waterfront at Pier 1 of Brooklyn Bridge Park, this hotel looks across the East River to the Manhattan skyline. Interiors mix reclaimed local materials with living greenery, and there is a rooftop pool, a Bamford spa and a café for easy breakfasts.",
+    "bookingUrl": "https://www.1hotels.com/brooklyn-bridge",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "placeId": "ChIJI3iV7jlawokRGIVhEkj651U",
+    "address": "60 Furman St, Brooklyn, NY 11201",
+    "familyHighlights": [
+      "A suite and a two-double room that sleep six",
+      "One private entrance foyer shared by both rooms",
+      "Two bathrooms",
+      "Rooftop plunge pool with skyline views for hotel guests, weather permitting",
+      "Set at Pier 1 of Brooklyn Bridge Park, with playgrounds and Jane's Carousel in the park",
+      "Grab-and-go breakfast from 7am at Neighbors, the hotel café"
+    ],
+    "priceLevel": 2
+  },
+  "roomOptions": [
+    {
+      "slug": "neighboring-skyline-suite-and-2-bed",
+      "roomType": "Neighboring Skyline Suite & 2 Bed",
+      "maxOccupancy": 6,
+      "beds": "King and queen sofa bed in the suite; two double beds in the second room",
+      "bathrooms": 2,
+      "connectingStatus": "connecting",
+      "fifthBedDetails": "Two double beds in the second room, so all five have a proper bed; the queen sofa bed is extra",
+      "description": "A corner Skyline Suite and a two-double room that share one private entrance foyer. The suite has a separate living area and Manhattan skyline views through floor-to-ceiling windows. About 899 sq ft in total.",
+      "sizeSqFt": 899,
+      "connectionGuarantee": "guaranteed",
+      "sleepingSpaces": [
+        {
+          "name": "Skyline Suite bedroom",
+          "beds": [
+            "King"
+          ],
+          "extraBeds": []
+        },
+        {
+          "name": "Suite living area",
+          "beds": [],
+          "extraBeds": [
+            "Queen sofa bed"
+          ]
+        },
+        {
+          "name": "Second room",
+          "beds": [
+            "2 doubles"
+          ],
+          "extraBeds": []
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-hotel-brooklyn-bridge/entrance.jpg",
+      "storagePath": "hotels/1-hotel-brooklyn-bridge/entrance.jpg",
+      "altText": "1 Hotel Brooklyn Bridge: Hotel entrance",
+      "caption": "Hotel entrance",
+      "credit": "Photo courtesy of 1 Hotel Brooklyn Bridge",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-hotel-brooklyn-bridge/lounge-and-marble-counter.jpg",
+      "storagePath": "hotels/1-hotel-brooklyn-bridge/lounge-and-marble-counter.jpg",
+      "altText": "1 Hotel Brooklyn Bridge: Lounge seating beside a carved marble counter",
+      "caption": "Lounge seating beside a carved marble counter",
+      "credit": "Photo courtesy of 1 Hotel Brooklyn Bridge",
+      "roomOptionSlug": null,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/1-hotel-brooklyn-bridge/brooklyn-bridge-view.jpg",
+      "storagePath": "hotels/1-hotel-brooklyn-bridge/brooklyn-bridge-view.jpg",
+      "altText": "1 Hotel Brooklyn Bridge: Brooklyn Bridge view from a guest room",
+      "caption": "Brooklyn Bridge view from a guest room",
+      "credit": "Photo courtesy of 1 Hotel Brooklyn Bridge",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-brooklyn-bridge/rooms/neighboring-skyline-suite-and-2-bed/king-bedroom-skyline.jpg",
+      "storagePath": "hotels/1-hotel-brooklyn-bridge/rooms/neighboring-skyline-suite-and-2-bed/king-bedroom-skyline.jpg",
+      "altText": "1 Hotel Brooklyn Bridge: King bed facing the Manhattan skyline",
+      "caption": "King bed facing the Manhattan skyline",
+      "credit": "Photo courtesy of 1 Hotel Brooklyn Bridge",
+      "roomOptionSlug": "neighboring-skyline-suite-and-2-bed",
+      "sortOrder": 110,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-brooklyn-bridge/rooms/neighboring-skyline-suite-and-2-bed/two-bed-room.jpg",
+      "storagePath": "hotels/1-hotel-brooklyn-bridge/rooms/neighboring-skyline-suite-and-2-bed/two-bed-room.jpg",
+      "altText": "1 Hotel Brooklyn Bridge: The second room, with two beds",
+      "caption": "The second room, with two beds",
+      "credit": "Photo courtesy of 1 Hotel Brooklyn Bridge",
+      "roomOptionSlug": "neighboring-skyline-suite-and-2-bed",
+      "sortOrder": 120,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/1-hotel-brooklyn-bridge/rooms/neighboring-skyline-suite-and-2-bed/bedroom-and-bathroom.jpg",
+      "storagePath": "hotels/1-hotel-brooklyn-bridge/rooms/neighboring-skyline-suite-and-2-bed/bedroom-and-bathroom.jpg",
+      "altText": "1 Hotel Brooklyn Bridge: Bedroom opening to the bathroom",
+      "caption": "Bedroom opening to the bathroom",
+      "credit": "Photo courtesy of 1 Hotel Brooklyn Bridge",
+      "roomOptionSlug": "neighboring-skyline-suite-and-2-bed",
+      "sortOrder": 130,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

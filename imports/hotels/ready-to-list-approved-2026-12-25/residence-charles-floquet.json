@@ -1,0 +1,469 @@
+{
+  "hotel": {
+    "destinationSlug": "paris",
+    "slug": "residence-charles-floquet",
+    "name": "Résidence Charles Floquet",
+    "neighborhood": "7th arrondissement (Champ de Mars)",
+    "description": "A 16-apartment, 4-star residence beside the Champ de Mars, about five minutes on foot from the Eiffel Tower. Every apartment has a full kitchen, a living room and a washer and dryer.",
+    "bookingUrl": null,
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "address": "8 avenue Charles Floquet, 75007 Paris",
+    "priceLevel": 1,
+    "familyHighlights": [
+      "Six apartment types for five to eight guests",
+      "Full kitchen in every apartment",
+      "Washer and dryer in every apartment",
+      "Free cribs",
+      "Eiffel Tower views from the duplex and penthouse",
+      "Beside the Champ de Mars, with the Eiffel Tower minutes away"
+    ]
+  },
+  "roomOptions": [
+    {
+      "slug": "classic-2-bedroom-apartment",
+      "roomType": "Classic Apartment, 2 Bedrooms",
+      "maxOccupancy": 5,
+      "beds": "One king bed, two twin beds and a sofa bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the living room",
+      "description": "A 105 m² apartment with two bedrooms, two bathrooms, a living room, dining area and full kitchen.",
+      "sizeSqM": 105,
+      "enclosedBedrooms": 2,
+      "additionalSleepingSpaces": 1,
+      "sleepingSpaces": [
+        {
+          "name": "Bedroom 1",
+          "beds": [
+            "King"
+          ]
+        },
+        {
+          "name": "Bedroom 2",
+          "beds": [
+            "2 twins"
+          ]
+        },
+        {
+          "name": "Living room",
+          "beds": [],
+          "extraBeds": [
+            "Sofa bed"
+          ]
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "superior-2-bedroom-apartment",
+      "roomType": "Superior Apartment, 2 Bedrooms",
+      "maxOccupancy": 5,
+      "beds": "Two bedrooms, plus a sofa bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed in the living room",
+      "description": "A 100 m² apartment with two bedrooms, two bathrooms, a living room, dining area and full kitchen, with city views.",
+      "sizeSqM": 100,
+      "enclosedBedrooms": 2,
+      "additionalSleepingSpaces": 1,
+      "sortOrder": 20,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "classic-3-bedroom-apartment",
+      "roomType": "Classic Apartment, 3 Bedrooms",
+      "maxOccupancy": 6,
+      "beds": "One king bed, two twin beds and a bunk bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk bed in the third bedroom",
+      "description": "A 110 m² apartment with three bedrooms, two bathrooms, a living room, dining area and full kitchen.",
+      "sizeSqM": 110,
+      "enclosedBedrooms": 3,
+      "additionalSleepingSpaces": 0,
+      "sleepingSpaces": [
+        {
+          "name": "Bedroom 1",
+          "beds": [
+            "King"
+          ]
+        },
+        {
+          "name": "Bedroom 2",
+          "beds": [
+            "2 twins"
+          ]
+        },
+        {
+          "name": "Bedroom 3",
+          "beds": [
+            "Bunk bed"
+          ]
+        }
+      ],
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "superior-3-bedroom-apartment",
+      "roomType": "Superior Apartment, 3 Bedrooms",
+      "maxOccupancy": 6,
+      "beds": "One king bed, two twin beds and a bunk bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Bunk bed in the third bedroom",
+      "description": "A 110 m² apartment with three bedrooms, two bathrooms, a living room, dining area and full kitchen, with city views.",
+      "sizeSqM": 110,
+      "enclosedBedrooms": 3,
+      "additionalSleepingSpaces": 0,
+      "sleepingSpaces": [
+        {
+          "name": "Bedroom 1",
+          "beds": [
+            "King"
+          ]
+        },
+        {
+          "name": "Bedroom 2",
+          "beds": [
+            "2 twins"
+          ]
+        },
+        {
+          "name": "Bedroom 3",
+          "beds": [
+            "Bunk bed"
+          ]
+        }
+      ],
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "duplex-3-bedrooms-eiffel-tower",
+      "roomType": "Duplex, 3 Bedrooms (Eiffel Tower view)",
+      "maxOccupancy": 8,
+      "beds": "One full bed, four twin beds and a sofa bed",
+      "bathrooms": 2,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Four twin beds across two bedrooms, plus a sofa bed",
+      "description": "A 120 m² duplex with three bedrooms, two bathrooms, a full kitchen, air conditioning and Eiffel Tower views.",
+      "sizeSqM": 120,
+      "enclosedBedrooms": 3,
+      "additionalSleepingSpaces": 1,
+      "sleepingSpaces": [
+        {
+          "name": "Bedroom 1",
+          "beds": [
+            "Full"
+          ]
+        },
+        {
+          "name": "Bedroom 2",
+          "beds": [
+            "2 twins"
+          ]
+        },
+        {
+          "name": "Bedroom 3",
+          "beds": [
+            "2 twins"
+          ]
+        },
+        {
+          "name": "Living room",
+          "beds": [],
+          "extraBeds": [
+            "Sofa bed"
+          ]
+        }
+      ],
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "slug": "penthouse-4-bedrooms-eiffel-tower-view",
+      "roomType": "Penthouse, 4 Bedrooms (Eiffel Tower view)",
+      "maxOccupancy": 8,
+      "beds": "One king bed, one double bed and four twin beds",
+      "bathrooms": null,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Four bedrooms, so everyone has a bed",
+      "description": "A 150 m² penthouse with four bedrooms, a full kitchen, air conditioning and Eiffel Tower views.",
+      "sizeSqM": 150,
+      "enclosedBedrooms": 4,
+      "additionalSleepingSpaces": 0,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/residence-charles-floquet/eiffel-tower-view.jpg",
+      "storagePath": "hotels/residence-charles-floquet/eiffel-tower-view.jpg",
+      "altText": "Résidence Charles Floquet: The Eiffel Tower from an apartment",
+      "caption": "The Eiffel Tower from an apartment",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/classic-2-bedroom-apartment/living-room.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/classic-2-bedroom-apartment/living-room.jpg",
+      "altText": "Résidence Charles Floquet: Living room",
+      "caption": "Living room",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "classic-2-bedroom-apartment",
+      "sortOrder": 110,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/classic-2-bedroom-apartment/living-room-eiffel-tower.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/classic-2-bedroom-apartment/living-room-eiffel-tower.jpg",
+      "altText": "Résidence Charles Floquet: Eiffel Tower from the living room",
+      "caption": "Eiffel Tower from the living room",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "classic-2-bedroom-apartment",
+      "sortOrder": 120,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/classic-2-bedroom-apartment/dining-room.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/classic-2-bedroom-apartment/dining-room.jpg",
+      "altText": "Résidence Charles Floquet: Dining room",
+      "caption": "Dining room",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "classic-2-bedroom-apartment",
+      "sortOrder": 130,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/classic-2-bedroom-apartment/twin-bedroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/classic-2-bedroom-apartment/twin-bedroom.jpg",
+      "altText": "Résidence Charles Floquet: Twin bedroom",
+      "caption": "Twin bedroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "classic-2-bedroom-apartment",
+      "sortOrder": 140,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/classic-2-bedroom-apartment/kitchen.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/classic-2-bedroom-apartment/kitchen.jpg",
+      "altText": "Résidence Charles Floquet: Kitchen",
+      "caption": "Kitchen",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "classic-2-bedroom-apartment",
+      "sortOrder": 150,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/classic-2-bedroom-apartment/bathroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/classic-2-bedroom-apartment/bathroom.jpg",
+      "altText": "Résidence Charles Floquet: Bathroom",
+      "caption": "Bathroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "classic-2-bedroom-apartment",
+      "sortOrder": 160,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/superior-3-bedroom-apartment/living-room.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/superior-3-bedroom-apartment/living-room.jpg",
+      "altText": "Résidence Charles Floquet: Living room",
+      "caption": "Living room",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "superior-3-bedroom-apartment",
+      "sortOrder": 410,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/superior-3-bedroom-apartment/dining-room.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/superior-3-bedroom-apartment/dining-room.jpg",
+      "altText": "Résidence Charles Floquet: Dining room",
+      "caption": "Dining room",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "superior-3-bedroom-apartment",
+      "sortOrder": 420,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/superior-3-bedroom-apartment/king-bedroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/superior-3-bedroom-apartment/king-bedroom.jpg",
+      "altText": "Résidence Charles Floquet: King bedroom",
+      "caption": "King bedroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "superior-3-bedroom-apartment",
+      "sortOrder": 430,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/superior-3-bedroom-apartment/twin-bedroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/superior-3-bedroom-apartment/twin-bedroom.jpg",
+      "altText": "Résidence Charles Floquet: Twin bedroom",
+      "caption": "Twin bedroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "superior-3-bedroom-apartment",
+      "sortOrder": 440,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/superior-3-bedroom-apartment/bunk-bedroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/superior-3-bedroom-apartment/bunk-bedroom.jpg",
+      "altText": "Résidence Charles Floquet: Bunk bedroom",
+      "caption": "Bunk bedroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "superior-3-bedroom-apartment",
+      "sortOrder": 450,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/superior-3-bedroom-apartment/kitchen.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/superior-3-bedroom-apartment/kitchen.jpg",
+      "altText": "Résidence Charles Floquet: Kitchen",
+      "caption": "Kitchen",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "superior-3-bedroom-apartment",
+      "sortOrder": 460,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/superior-3-bedroom-apartment/bathroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/superior-3-bedroom-apartment/bathroom.jpg",
+      "altText": "Résidence Charles Floquet: Bathroom",
+      "caption": "Bathroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "superior-3-bedroom-apartment",
+      "sortOrder": 470,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/dining-eiffel-tower.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/dining-eiffel-tower.jpg",
+      "altText": "Résidence Charles Floquet: Dining table facing the Eiffel Tower",
+      "caption": "Dining table facing the Eiffel Tower",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "duplex-3-bedrooms-eiffel-tower",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/living-room.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/living-room.jpg",
+      "altText": "Résidence Charles Floquet: Living and dining area",
+      "caption": "Living and dining area",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "duplex-3-bedrooms-eiffel-tower",
+      "sortOrder": 520,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/bedroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/bedroom.jpg",
+      "altText": "Résidence Charles Floquet: Bedroom",
+      "caption": "Bedroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "duplex-3-bedrooms-eiffel-tower",
+      "sortOrder": 530,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/twin-bedroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/twin-bedroom.jpg",
+      "altText": "Résidence Charles Floquet: Twin bedroom",
+      "caption": "Twin bedroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "duplex-3-bedrooms-eiffel-tower",
+      "sortOrder": 540,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/kitchen.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/kitchen.jpg",
+      "altText": "Résidence Charles Floquet: Kitchen with washing machine",
+      "caption": "Kitchen with washing machine",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "duplex-3-bedrooms-eiffel-tower",
+      "sortOrder": 550,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/bathroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/duplex-3-bedrooms-eiffel-tower/bathroom.jpg",
+      "altText": "Résidence Charles Floquet: Bathroom with Eiffel Tower view",
+      "caption": "Bathroom with Eiffel Tower view",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "duplex-3-bedrooms-eiffel-tower",
+      "sortOrder": 560,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/penthouse-4-bedrooms-eiffel-tower-view/dining-room.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/penthouse-4-bedrooms-eiffel-tower-view/dining-room.jpg",
+      "altText": "Résidence Charles Floquet: Dining area and Eiffel Tower view",
+      "caption": "Dining area and Eiffel Tower view",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "penthouse-4-bedrooms-eiffel-tower-view",
+      "sortOrder": 610,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/penthouse-4-bedrooms-eiffel-tower-view/living-area.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/penthouse-4-bedrooms-eiffel-tower-view/living-area.jpg",
+      "altText": "Résidence Charles Floquet: Living area with balcony",
+      "caption": "Living area with balcony",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "penthouse-4-bedrooms-eiffel-tower-view",
+      "sortOrder": 620,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/penthouse-4-bedrooms-eiffel-tower-view/bedroom.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/penthouse-4-bedrooms-eiffel-tower-view/bedroom.jpg",
+      "altText": "Résidence Charles Floquet: Bedroom",
+      "caption": "Bedroom",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "penthouse-4-bedrooms-eiffel-tower-view",
+      "sortOrder": 630,
+      "lastVerifiedAt": "2026-12-25"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/residence-charles-floquet/rooms/penthouse-4-bedrooms-eiffel-tower-view/rooftop-view.jpg",
+      "storagePath": "hotels/residence-charles-floquet/rooms/penthouse-4-bedrooms-eiffel-tower-view/rooftop-view.jpg",
+      "altText": "Résidence Charles Floquet: View over the 7th arrondissement",
+      "caption": "View over the 7th arrondissement",
+      "credit": "Photo courtesy of Résidence Charles Floquet",
+      "roomOptionSlug": "penthouse-4-bedrooms-eiffel-tower-view",
+      "sortOrder": 640,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}

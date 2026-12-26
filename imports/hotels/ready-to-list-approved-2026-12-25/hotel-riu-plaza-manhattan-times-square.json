@@ -1,0 +1,64 @@
+{
+  "hotel": {
+    "destinationSlug": "new-york",
+    "slug": "hotel-riu-plaza-manhattan-times-square",
+    "name": "Hotel Riu Plaza Manhattan Times Square",
+    "neighborhood": "Times Square / Midtown Manhattan",
+    "description": "A modern city hotel on West 47th Street, a short walk from Times Square, Broadway theaters and Rockefeller Center. It has a buffet breakfast, a gym and a bar with a terrace.",
+    "bookingUrl": "https://www.riu.com/en/hotel/united-states/new-york/hotel-riu-plaza-manhattan-times-square",
+    "featured": false,
+    "sortOrder": 100,
+    "lastVerifiedAt": "2026-12-25",
+    "address": "145 West 47th Street, New York, NY 10036",
+    "familyHighlights": [
+      "A family room with two queen beds and a sofa bed, for five in one room",
+      "Buffet breakfast restaurant",
+      "A small fridge in the family room",
+      "A short walk from Times Square, Broadway and Rockefeller Center",
+      "24-hour front desk"
+    ],
+    "priceLevel": 1
+  },
+  "roomOptions": [
+    {
+      "slug": "deluxe-family-twin",
+      "roomType": "Deluxe Family Twin",
+      "maxOccupancy": 5,
+      "beds": "Two queen beds and a sofa bed",
+      "bathrooms": 1,
+      "connectingStatus": "single_unit",
+      "fifthBedDetails": "Sofa bed",
+      "description": "A 25 m² (269 sq ft) family room with two beds and a sofa bed, air conditioning, a desk and a small fridge.",
+      "sizeSqM": 25,
+      "enclosedBedrooms": 0,
+      "additionalSleepingSpaces": 0,
+      "sleepingSpaces": [
+        {
+          "name": "One open room",
+          "beds": [
+            "2 queens"
+          ],
+          "extraBeds": [
+            "Sofa bed"
+          ],
+          "bathroom": "Bathroom with shower"
+        }
+      ],
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ],
+  "media": [
+    {
+      "kind": "hotel_photo",
+      "file": "media/hotel-riu-plaza-manhattan-times-square/exterior.jpg",
+      "storagePath": "hotels/hotel-riu-plaza-manhattan-times-square/exterior.jpg",
+      "altText": "Hotel Riu Plaza Manhattan Times Square: The hotel on West 47th Street",
+      "caption": "The hotel on West 47th Street",
+      "credit": "Photo courtesy of Hotel Riu Plaza Manhattan Times Square",
+      "roomOptionSlug": null,
+      "sortOrder": 10,
+      "lastVerifiedAt": "2026-12-25"
+    }
+  ]
+}
