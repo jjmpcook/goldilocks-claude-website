@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 
 const origin = process.argv[2] ?? "http://127.0.0.1:4195";
 const guides = [
@@ -132,12 +132,12 @@ const neighborhoodLinks = (html) => [
     [...html.matchAll(/href="(\/destinations\/london\/neighborhoods\/[a-z-]+)"/g)].map((m) => m[1]),
   ),
 ];
-const listedHotels = (html) =>
+const listedHotels = (html, city = "london") =>
   [...html.matchAll(/<a\b[^>]+>/g)]
     .map(([tag]) => attributes(tag))
     .filter(
       (link) =>
-        link["aria-label"]?.startsWith("View ") && link.href?.startsWith("/destinations/london/"),
+        link["aria-label"]?.startsWith("View ") && link.href?.startsWith(`/destinations/${city}/`),
     )
     .map((link) => link.href);
 const pins = [...london.matchAll(/<a\b[^>]*class="london-map-pin"[^>]*>/g)].map(
@@ -219,3 +219,52 @@ assert.equal((await get("/destinations/paris/neighborhoods/mayfair")).response.s
 console.log(
   `PASS London map, ${allAreas.length} neighborhood guides and ${fromAreas.length} hotels`,
 );
+
+const cityAssets = new URL("../src/assets/city-maps/", import.meta.url);
+const art = readFileSync(new URL("../src/assets/city-landmarks.svg", import.meta.url), "utf8");
+const linksByClass = (html, name) =>
+  [...html.matchAll(/<a\b[^>]+>/g)]
+    .map(([tag]) => attributes(tag))
+    .filter((link) => link.class === name)
+    .map((link) => link.href);
+
+for (const folder of readdirSync(cityAssets, { withFileTypes: true })) {
+  if (!folder.isDirectory()) continue;
+  const city = folder.name;
+  const root = `/destinations/${city}`;
+  const { html: overview } = await get(root);
+  const sheets = readdirSync(new URL(city + "/", cityAssets)).filter((file) =>
+    file.endsWith(".svg"),
+  );
+  assert.ok(sheets.includes("overview.svg"));
+  const areaLinks = linksByClass(overview, "london-map-pin");
+  assert.deepEqual(
+    areaLinks.slice().sort(),
+    sheets
+      .filter((file) => file !== "overview.svg")
+      .map((file) => `${root}/neighborhoods/${file.slice(0, -4)}`)
+      .sort(),
+    city,
+  );
+  const mapped = [];
+  for (const path of areaLinks) {
+    const id = path.split("/").at(-1);
+    const { response, html } = await get(path);
+    assert.equal(response.status, 200, path);
+    assert.ok(art.includes(`id="${id}"`), path);
+    assert.ok(sitemap.includes(`<loc>${publicOrigin}${path}</loc>`), path);
+    assert.ok(html.includes(`rel="canonical" href="${publicOrigin}${path}"`), path);
+    assert.ok(html.includes(`href="${root}#neighborhoods"`), path);
+    assert.ok(html.includes(`id="map-${id}"`), path);
+    assert.ok(html.includes("https://www.openstreetmap.org/copyright"), path);
+    const links = linksByClass(html, "london-hotel-pin");
+    assert.ok(links.length, path);
+    assert.deepEqual(links, listedHotels(html, city), path);
+    mapped.push(...links);
+  }
+  assert.equal(new Set(mapped).size, mapped.length, city);
+  assert.deepEqual(mapped.sort(), listedHotels(overview, city).sort(), city);
+  console.log(
+    `PASS ${city} map, ${areaLinks.length} neighborhood guides and ${mapped.length} hotels`,
+  );
+}

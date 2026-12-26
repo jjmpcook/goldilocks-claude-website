@@ -5,7 +5,8 @@ import { createFileRoute, Link, notFound, Outlet, useChildMatches } from "@tanst
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { LondonNeighborhoodMap } from "@/components/cities/LondonNeighborhoodMap";
+import { neighborhoodMap } from "@/content/city-maps";
+import { DestinationMap } from "@/components/cities/LondonNeighborhoodMap";
 import { LondonFamilyGuide, LondonGuideLinks } from "@/components/cities/LondonFamilyGuide";
 import { londonFaqs, londonSeo } from "@/content/london";
 import { faqPageJsonLd } from "@/lib/faq";
@@ -135,6 +136,7 @@ function DestinationPage() {
   if (childMatches.length > 0) return <Outlet />;
 
   const { destination, navigationDestinations, hotels } = destinationData;
+  const map = neighborhoodMap(destination.slug);
   const heroBackground = ["san-francisco", "new-york"].includes(destination.slug)
     ? "bg-cream"
     : (blockClasses[destination.block] ?? "bg-cream");
@@ -206,12 +208,10 @@ function DestinationPage() {
                   </span>
                 </div>
                 <a
-                  href={destination.slug === "london" ? "#neighborhoods" : "#hotel-list"}
+                  href={map ? "#neighborhoods" : "#hotel-list"}
                   className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
                 >
-                  {destination.slug === "london"
-                    ? "Explore the neighborhood map ↓"
-                    : "Browse the hotels below →"}
+                  {map ? "Explore the neighborhood map ↓" : "Browse the hotels below →"}
                 </a>
               </div>
               <div className="gl-script gl-trip-note gl-tilt mt-5 ml-2 text-chocolate">
@@ -285,18 +285,23 @@ function DestinationPage() {
                 </span>
               </div>
               <a
-                href={destination.slug === "london" ? "#neighborhoods" : "#hotel-list"}
+                href={map ? "#neighborhoods" : "#hotel-list"}
                 className="gl-caption border-b border-chocolate pb-1 text-chocolate transition-colors hover:border-ember hover:text-ember"
               >
-                {destination.slug === "london"
-                  ? "Explore the neighborhood map ↓"
-                  : "Browse the hotels below →"}
+                {map ? "Explore the neighborhood map ↓" : "Browse the hotels below →"}
               </a>
             </div>
           </section>
         )}
 
-        {destination.slug === "london" && <LondonNeighborhoodMap hotels={hotels} />}
+        {map && (
+          <DestinationMap
+            key={destination.slug}
+            destination={destination}
+            neighborhoods={map.areas}
+            hotels={hotels}
+          />
+        )}
         {destination.slug === "london" && <LondonGuideLinks />}
         <DestinationHotels destination={destination} hotels={hotels} />
         {destination.slug === "london" && <LondonFamilyGuide hotels={hotels} />}

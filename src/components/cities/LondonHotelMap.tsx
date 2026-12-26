@@ -1,19 +1,18 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 
-import landmarks from "@/assets/london-landmarks.svg?no-inline";
+import type { Destination } from "@/data/listing-types";
 import sketches from "@/assets/london-neighborhoods.svg";
-import pins from "@/content/london-hotel-pins.json";
-import { londonStreets, streetPlan } from "@/content/london-streets";
+import { areaDetails, landmark, streetPlan } from "./map-data";
 import type { HotelAreaGroup } from "@/data/city-areas";
 
-function StreetIllustration({ id }: { id: string }) {
-  const plan = londonStreets[id];
+function StreetIllustration({ city, id }: { city: string; id: string }) {
+  const plan = areaDetails(city, id)?.plan;
   if (!plan) return null;
   const [x, y, name] = plan.landmark;
   return (
     <svg className="london-streets" viewBox="0 0 1000 840" aria-hidden="true">
-      <image width="1000" height="840" href={streetPlan(id)} />
+      <image width="1000" height="840" href={streetPlan(city, id)} />
       {plan.sketches.map(([symbol, x, y]) => (
         <use key={`${x}-${y}`} href={`${sketches}#${symbol}`} x={x} y={y} />
       ))}
@@ -25,7 +24,7 @@ function StreetIllustration({ id }: { id: string }) {
       ))}
       <g transform={`translate(${x} ${y})`}>
         <use
-          href={`${landmarks}#${id}`}
+          href={landmark(city, id)}
           x={-90}
           y={-109}
           fill="none"
@@ -38,7 +37,7 @@ function StreetIllustration({ id }: { id: string }) {
           {name}
         </text>
       </g>
-      {plan.stations.map(([station, x, y, dx, dy = 53]) => (
+      {plan.stations?.map(([station, x, y, dx, dy = 53]) => (
         <g key={station} transform={`translate(${x} ${y})`}>
           <circle r="16" fill="white" stroke="#da4817" strokeWidth="9" />
           <path d="M-25 -5L25 -6 24 5-24 6Z" fill="#624754" />
@@ -51,25 +50,26 @@ function StreetIllustration({ id }: { id: string }) {
   );
 }
 
-type HotelPin = { x: number; y: number; label: string; side: string; street: string };
-const positions: Record<string, Record<string, HotelPin>> = pins;
-
-export function LondonHotelMap({
+export function HotelMap({
+  destination,
   area,
   onGuide = false,
 }: {
   area: HotelAreaGroup;
+  destination: Destination;
   onGuide?: boolean;
 }) {
+  const city = destination.slug;
+  const positions = areaDetails(city, area.id)?.pins;
   const [highlight, setHighlight] = useState<string | null>(null);
   const entries = area.hotels.map(({ slug, name }, index) => ({
     slug,
     name,
     number: index + 1,
-    pin: positions[area.id]?.[slug],
+    pin: positions?.[slug],
     link: {
       to: "/destinations/$city/$hotel" as const,
-      params: { city: "london", hotel: slug },
+      params: { city, hotel: slug },
       onMouseEnter: () => setHighlight(slug),
       onMouseLeave: () => setHighlight(null),
       onFocus: () => setHighlight(slug),
@@ -87,20 +87,20 @@ export function LondonHotelMap({
             <Link
               className="london-all-areas"
               to="/destinations/$city"
-              params={{ city: "london" }}
+              params={{ city }}
               hash="neighborhoods"
               replace
               resetScroll={false}
               hashScrollIntoView={false}
             >
-              ← All London
+              ← All {destination.name}
             </Link>
             <h3>{area.name}</h3>
           </>
         )}
       </div>
       <div className="london-street-map">
-        <StreetIllustration id={area.id} />
+        <StreetIllustration city={city} id={area.id} />
         {entries.map(
           ({ slug, name, link, pin, number }) =>
             pin && (
@@ -158,17 +158,23 @@ export function LondonHotelMap({
           <Link
             className="gl-caption underline underline-offset-4"
             to="/destinations/$city/neighborhoods/$neighborhood"
-            params={{ city: "london", neighborhood: area.id }}
+            params={{ city, neighborhood: area.id }}
           >
             Read the neighborhood guide →
           </Link>
         )}
       </div>
-      <p className="london-credits">
-        <a href="https://openfreemap.org/">OpenFreeMap</a> ·{" "}
-        <a href="https://openmaptiles.org/">© OpenMapTiles</a> ·{" "}
-        <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
-      </p>
+      <MapCredits />
     </div>
+  );
+}
+
+export function MapCredits() {
+  return (
+    <p className="london-credits">
+      <a href="https://openfreemap.org/">OpenFreeMap</a> ·{" "}
+      <a href="https://openmaptiles.org/">© OpenMapTiles</a> ·{" "}
+      <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+    </p>
   );
 }

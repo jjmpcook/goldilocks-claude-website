@@ -1,9 +1,9 @@
 // Street plans use the same north-up 1000 × 840 coordinate system as the hotel pins.
 // Road and station positions from OpenStreetMap via OpenFreeMap. Captions are
 // offset for legibility. The last coordinate on street labels is the angle.
-type StreetPlan = {
+export type StreetPlan = {
   landmark: [x: number, y: number, name: string];
-  stations: [name: string, x: number, y: number, dx?: number, dy?: number][];
+  stations?: [name: string, x: number, y: number, dx?: number, dy?: number][];
   labels: [name: string, x: number, y: number, angle: number][];
   sketches: [name: string, x: number, y: number][];
 };
@@ -224,13 +224,3 @@ export const londonStreets: Record<string, StreetPlan> = {
     ],
   },
 };
-
-// Vite emits separate assets so only the chosen plan needs to be downloaded.
-const plans = import.meta.glob<string>("/src/assets/london-streets/*.svg", {
-  eager: true,
-  query: "?url",
-  import: "default",
-});
-export function streetPlan(id: string) {
-  return plans[`/src/assets/london-streets/${id}.svg`];
-}

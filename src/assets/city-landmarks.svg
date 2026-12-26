@@ -1,0 +1,467 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <!-- Original pen and ink landmarks on 180 × 110 sheets. -->
+  <defs>
+    <g id="sash">
+      <path d="M0 0v-14l8-1L9 0Z" fill="#fffaf0" stroke-width="1.5"/>
+      <path d="M4-14V0M0-9h8M-1 0h11" fill="none" stroke-width="1.15"/>
+    </g>
+    <g id="arch">
+      <path d="M0 0v-16q5-13 12 0L13 0Z" fill="#e8b548" stroke-width="1.5"/>
+      <path d="M6-17V0M0-13h12" fill="none" stroke-width="1.4"/>
+    </g>
+    <g id="clock">
+      <circle r="10.5" fill="#fffaf0"/>
+      <path d="M-1-6 0 0l5-2M0-9v1M8 0h1M0 8v1M-8 0h-1" fill="none" stroke-width="1.4"/>
+    </g>
+    <g id="wing">
+      <path d="M0 0v-40l52-1L53 0Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M-3-41 4-59 48-60l8 19Z" fill="#a17987" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(3 0.0) scale(1)"/>
+      <use xlink:href="#arch" transform="translate(20 -0.6) scale(1)"/>
+      <use xlink:href="#arch" transform="translate(37 0.0) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(5 -23.0) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(22 -23.6) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(39 -23.0) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(7 -43.0) scale(0.76)"/>
+      <use xlink:href="#sash" transform="translate(24 -43.6) scale(0.76)"/>
+      <use xlink:href="#sash" transform="translate(41 -43.0) scale(0.76)"/>
+      <path d="M-1-21l54-1M1-38l52-1" fill="none" stroke-width="1.9"/>
+    </g>
+    <g id="bush">
+      <path d="M-11 0q-10-11-1-21-2-12 7-15 6-12 12 1 8 4 6 14 8 15-2 21Z" fill="#848c57" stroke-width="1.4"/>
+      <path d="M0 8v-28M-5-14l5 5 6-8" fill="none" stroke-width="1.7"/>
+    </g>
+    <g id="roof">
+      <path d="M-55 1Q-23-5-18-22h36Q25-5 55 1Q35 10 0 7t-55-6Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M-49 1q35 6 98 0M-21-22h43M-8-17l-8 14m24-14 10 14M0-18V0" fill="none" stroke-width="1.3"/>
+    </g>
+    <g id="shop">
+      <path d="M0 0l1-42 47 1 1 41Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M-3-27 2-38h45l6 11Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M3-30h44m-35-6-3 9m12-9-1 9m11-9 2 9m7-9 4 9" fill="none" stroke-width="2.9" stroke="#fffaf0"/>
+      <path d="M5 0v-21h38V0Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M13 0v-21M22 0v-21M33 0v-21M5-14h38" fill="none" stroke-width="1.5"/>
+    </g>
+  </defs>
+    <g id="eiffel-tower-and-invalides">
+      <use xlink:href="#bush" transform="translate(26 94) scale(0.95)"/>
+      <use xlink:href="#bush" transform="translate(154 94) scale(0.86)"/>
+      <use xlink:href="#bush" transform="translate(141 94) scale(0.67)"/>
+      <path d="M39 99Q78 66 86 12h8q6 54 48 88l-26-1C106 73 74 74 65 99Z" fill="#e8b548" stroke-width="2.3"/>
+      <path d="M82 67 90 37 100 67Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M89 2v11M84 13h12v6H84ZM72 48l37-1 1 5H70ZM56 72l68-2v7l-69 1Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M52 96 72 80 61 82 67 90m58 5-16-15 13 3-5 6M70 66l12-11-4 12-7-12m38 10-10-10 4 11 5-10M85 40l8-12-7-5 10 18" fill="none" stroke-width="1.45"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="saint-germain-des-pres">
+      <path d="M42 100V53l88-2 21 18v31Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M54 44l73-1 30 26-102-2Z" fill="#a17987" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(88 99.0) scale(0.92)"/>
+      <use xlink:href="#arch" transform="translate(104 98.4) scale(0.92)"/>
+      <use xlink:href="#arch" transform="translate(120 99.0) scale(0.92)"/>
+      <use xlink:href="#arch" transform="translate(136 98.4) scale(0.92)"/>
+      <path d="M36 100l1-67 43 1 1 66Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M32 34 58 4l25 31Z" fill="#a17987" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(42 60.0) scale(1)"/>
+      <use xlink:href="#arch" transform="translate(59 59.4) scale(1)"/>
+      <use xlink:href="#arch" transform="translate(51 100) scale(1.25)"/>
+      <path d="M33 64h49M58 0v8M54 4h8M35 72h45" fill="none" stroke-width="1.9"/>
+      <use xlink:href="#bush" transform="translate(21 96) scale(0.6)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="le-marais">
+      <use xlink:href="#wing" transform="translate(12 99) scale(1)"/>
+      <use xlink:href="#wing" transform="translate(115 99) scale(1)"/>
+      <path d="M59 99V34h61l1 65Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M54 35 67 12h44l14 23Z" fill="#a17987" stroke-width="1.9"/>
+      <use xlink:href="#sash" transform="translate(66 55.0) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(85 54.4) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(104 55.0) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(67 33.0) scale(0.84)"/>
+      <use xlink:href="#sash" transform="translate(86 32.4) scale(0.84)"/>
+      <use xlink:href="#sash" transform="translate(105 33.0) scale(0.84)"/>
+      <path d="M55 61h67M63 98V67h52v31" fill="#fffaf0" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(65 98.0) scale(1.1)"/>
+      <use xlink:href="#arch" transform="translate(82 97.4) scale(1.1)"/>
+      <use xlink:href="#arch" transform="translate(99 98.0) scale(1.1)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="opera-and-bourse">
+      <path d="M41 67Q41-15 137 63Z" fill="#848c57" stroke-width="1.9"/>
+      <path d="M66 44q19-50 41-4M88 22V7M82 16l6-11 7 11Z" fill="#e8b548" stroke-width="1.9"/>
+      <use xlink:href="#wing" transform="translate(8 100) scale(0.82)"/>
+      <use xlink:href="#wing" transform="translate(129 100) scale(0.82)"/>
+      <path d="M42 99 43 46l92-1v54Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M39 47 54 37h70l16 9-2 5H39Z" fill="#e8b548" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(50 99.0) scale(0.94)"/>
+      <use xlink:href="#arch" transform="translate(66 98.4) scale(0.94)"/>
+      <use xlink:href="#arch" transform="translate(82 99.0) scale(0.94)"/>
+      <use xlink:href="#arch" transform="translate(98 98.4) scale(0.94)"/>
+      <use xlink:href="#arch" transform="translate(114 99.0) scale(0.94)"/>
+      <use xlink:href="#sash" transform="translate(51 72.0) scale(1.15)"/>
+      <use xlink:href="#sash" transform="translate(68 71.4) scale(1.15)"/>
+      <use xlink:href="#sash" transform="translate(85 72.0) scale(1.15)"/>
+      <use xlink:href="#sash" transform="translate(102 71.4) scale(1.15)"/>
+      <use xlink:href="#sash" transform="translate(119 72.0) scale(1.15)"/>
+      <path d="M40 75h98M39 79h99M52 35l-8-12 9 4 5-8 1 16m59-1 1-16 5 8 9-4-7 12Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="faubourg-saint-honore">
+      <use xlink:href="#wing" transform="translate(16 100) scale(0.9)"/>
+      <use xlink:href="#wing" transform="translate(119 100) scale(0.9)"/>
+      <path d="M56 99V40h67l-1 59Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M52 42 89 23l39 20Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M89 23V2m0 2q9-4 22 0v10q-13-4-22-1Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M92 5v6" fill="none" stroke-width="5" stroke="#a17987"/>
+      <path d="M99 5v6" fill="none" stroke-width="6" stroke="#fffaf0"/>
+      <use xlink:href="#sash" transform="translate(62 66.0) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(77 65.4) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(92 66.0) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(107 65.4) scale(1)"/>
+      <use xlink:href="#arch" transform="translate(65 99.0) scale(1.1)"/>
+      <use xlink:href="#arch" transform="translate(84 98.4) scale(1.1)"/>
+      <use xlink:href="#arch" transform="translate(103 99.0) scale(1.1)"/>
+      <path d="M50 70h76M89 32v3" fill="none" stroke-width="2.8"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="midtown-east">
+      <path d="M16 100l1 -36 36 -1 -1 37Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M21 71v4M27 71v4M33 71v4M39 71v4M45 71v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M21 80v4M27 80v4M33 80v4M39 80v4M45 80v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M21 89v4M27 89v4M33 89v4M39 89v4M45 89v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M117 100l1 -47 39 -1 -1 48Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M122 60v4M128 60v4M134 60v4M140 60v4M146 60v4M152 60v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M122 69v4M128 69v4M134 69v4M140 69v4M146 69v4M152 69v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M122 78v4M128 78v4M134 78v4M140 78v4M146 78v4M152 78v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M122 87v4M128 87v4M134 87v4M140 87v4M146 87v4M152 87v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M122 96v4M128 96v4M134 96v4M140 96v4M146 96v4M152 96v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M45 100l1 -64 31 -1 -1 65Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M50 43v4M56 43v4M62 43v4M68 43v4M74 43v4" fill="none" stroke-width="2.3" stroke="#483337"/>
+      <path d="M50 52v4M56 52v4M62 52v4M68 52v4M74 52v4" fill="none" stroke-width="2.3" stroke="#483337"/>
+      <path d="M50 61v4M56 61v4M62 61v4M68 61v4M74 61v4" fill="none" stroke-width="2.3" stroke="#483337"/>
+      <path d="M50 70v4M56 70v4M62 70v4M68 70v4M74 70v4" fill="none" stroke-width="2.3" stroke="#483337"/>
+      <path d="M50 79v4M56 79v4M62 79v4M68 79v4M74 79v4" fill="none" stroke-width="2.3" stroke="#483337"/>
+      <path d="M50 88v4M56 88v4M62 88v4M68 88v4M74 88v4" fill="none" stroke-width="2.3" stroke="#483337"/>
+      <path d="M65 100 64 30h8V18h7V9h22v9h8v12h8l-1 70Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M71 96V35m6 62V25m6 71V14m6 83V13m7 85V14m6 82V26m7 70V35" fill="none" stroke-width="2.3"/>
+      <use xlink:href="#bush" transform="translate(159 95) scale(0.7)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="times-square-and-hudson-yards">
+      <path d="M26 100l1 -59 38 -1 -1 60Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M31 48v4M37 48v4M43 48v4M49 48v4M55 48v4M61 48v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M31 57v4M37 57v4M43 57v4M49 57v4M55 57v4M61 57v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M31 66v4M37 66v4M43 66v4M49 66v4M55 66v4M61 66v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M31 75v4M37 75v4M43 75v4M49 75v4M55 75v4M61 75v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M31 84v4M37 84v4M43 84v4M49 84v4M55 84v4M61 84v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M31 93v4M37 93v4M43 93v4M49 93v4M55 93v4M61 93v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M110 100l1 -77 38 -1 -1 78Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M115 30v4M121 30v4M127 30v4M133 30v4M139 30v4M145 30v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M115 39v4M121 39v4M127 39v4M133 39v4M139 39v4M145 39v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M115 48v4M121 48v4M127 48v4M133 48v4M139 48v4M145 48v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M115 57v4M121 57v4M127 57v4M133 57v4M139 57v4M145 57v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M115 66v4M121 66v4M127 66v4M133 66v4M139 66v4M145 66v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M115 75v4M121 75v4M127 75v4M133 75v4M139 75v4M145 75v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M115 84v4M121 84v4M127 84v4M133 84v4M139 84v4M145 84v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M115 93v4M121 93v4M127 93v4M133 93v4M139 93v4M145 93v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M64 100 60 20l53-2-5 82Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M58 24h57v29H58ZM62 59h49v17H62Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M68 44l7-11 9 10 12-11 9 8M68 67h35" fill="none" stroke-width="3" stroke="#fffaf0"/>
+      <path d="M88 17V4m-8 6h15M72 84h29M71 91h29" fill="none" stroke-width="2.8"/>
+      <path d="M13 98V61l39-4v32L14 94m119-40 30 6v26l-30-5Z" fill="#efa8b5" stroke-width="1.9"/>
+      <use xlink:href="#sash" transform="translate(28 83) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(144 76) scale(1)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="murray-hill">
+      <path d="M12 99V58h155v42Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M28 100V40l121-1 2 61Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M24 41q65-34 129 0ZM22 47h134" fill="#e8b548" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(37 99.0) scale(2.21)"/>
+      <use xlink:href="#arch" transform="translate(75 98.4) scale(2.21)"/>
+      <use xlink:href="#arch" transform="translate(113 99.0) scale(2.21)"/>
+      <use xlink:href="#clock" transform="translate(89 26) scale(1.22)"/>
+      <path d="M69 27 52 16l6 12-16 1 25 5m42-6 17-13-4 13 16 1-26 6" fill="#a17987" stroke-width="1.9"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="financial-district">
+      <path d="M14 100l1 -38 37 -1 -1 39Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M19 69v4M25 69v4M31 69v4M37 69v4M43 69v4M49 69v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M19 78v4M25 78v4M31 78v4M37 78v4M43 78v4M49 78v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M19 87v4M25 87v4M31 87v4M37 87v4M43 87v4M49 87v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M19 96v4M25 96v4M31 96v4M37 96v4M43 96v4M49 96v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M46 100l1 -56 27 -1 -1 57Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M51 51v4M57 51v4M63 51v4M69 51v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M51 60v4M57 60v4M63 60v4M69 60v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M51 69v4M57 69v4M63 69v4M69 69v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M51 78v4M57 78v4M63 78v4M69 78v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M51 87v4M57 87v4M63 87v4M69 87v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M51 96v4M57 96v4M63 96v4M69 96v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M111 100l1 -47 30 -1 -1 48Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M116 60v4M122 60v4M128 60v4M134 60v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M116 69v4M122 69v4M128 69v4M134 69v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M116 78v4M122 78v4M128 78v4M134 78v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M116 87v4M122 87v4M128 87v4M134 87v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M116 96v4M122 96v4M128 96v4M134 96v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M141 100l1 -25 22 -1 -1 26Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M146 82v4M152 82v4M158 82v4" fill="none" stroke-width="2.3" stroke="#483337"/>
+      <path d="M146 91v4M152 91v4M158 91v4" fill="none" stroke-width="2.3" stroke="#483337"/>
+      <path d="M65 100 75 22h30l8 78Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M66 100 90 23l22 76Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M89 21V1M76 20h28m-24 6L73 61m26-34 7 37" fill="none" stroke-width="1.9"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="brooklyn-heights">
+      <path d="M3 78Q32 52 58 22q75 75 118 55M5 88Q39 58 58 22q55 42 117 58" fill="none" stroke-width="1.6"/>
+      <path d="M38 102V21l7-6h42l7 6v81Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M45 101V51q0-11 8-19 9 7 9 19v50Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M70 101V51q0-11 8-19 9 7 9 19v50Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M34 25h62m-62 4h62M36 68h60M6 83l168-6v7L6 90Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M17 67v14M28 54v27M105 60v18m13-14v14m14-8v8m14-5v4m-119 22H5m105-3 33-1m-46 7h71" fill="none" stroke-width="1.5"/>
+    </g>
+    <g id="fishermans-wharf">
+      <path d="M15 81H139l-15 14H36Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M74 8v73M68 18 24 75l43-2Zm13-1q35 17 48 56l-48-1Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M75 6l23 6-23 7Zm7 28 29 10 7 9-36-11Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M147 92V47h9v45m-16-40h22M5 97q14-6 28 0t28 0m34 5q16-7 32-1t30 0" fill="none" stroke-width="2.6"/>
+    </g>
+    <g id="nob-hill">
+      <path d="M56 98V56L89 23l34 33v44Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M26 99V15l5 6 5-6 6 6 6-6 6 6 6-6 2 84Z" fill="#fffaf0" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(31 55.0) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(46 54.4) scale(0.85)"/>
+      <path d="M26 30h35m-35 31h36m-28 10v20m9-21v21m9-21v21" fill="none" stroke-width="1.9"/>
+      <path d="M116 99V15l5 6 5-6 6 6 6-6 6 6 6-6 2 84Z" fill="#fffaf0" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(121 55.0) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(136 54.4) scale(0.85)"/>
+      <path d="M116 30h35m-35 31h36m-28 10v20m9-21v21m9-21v21" fill="none" stroke-width="1.9"/>
+      <path d="M89 13v12m-6-7h12M63 57l26-24 26 23" fill="none" stroke-width="1.9"/>
+      <circle cx="89" cy="58" r="12" fill="#a17987"/>
+      <path d="M89 47v22M78 58h22M81 50l16 16m-16 0 16-16" fill="none" stroke-width="1.3" stroke="#fffaf0"/>
+      <use xlink:href="#arch" transform="translate(81 99) scale(1.15)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="embarcadero-and-financial-district">
+      <path d="M8 99V72h163v28Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M5 72 15 61l147 1 12 10Z" fill="#a17987" stroke-width="1.9"/>
+      <use xlink:href="#arch" transform="translate(16 99.0) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(33 98.4) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(50 99.0) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(67 98.4) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(84 99.0) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(101 98.4) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(118 99.0) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(135 98.4) scale(0.85)"/>
+      <use xlink:href="#arch" transform="translate(152 99.0) scale(0.85)"/>
+      <path d="M70 99 73 34h32l4 65Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M70 34 89 4l19 31Z" fill="#fffaf0" stroke-width="1.9"/>
+      <use xlink:href="#clock" transform="translate(89 49) scale(1)"/>
+      <use xlink:href="#arch" transform="translate(76 99.0) scale(0.94)"/>
+      <use xlink:href="#arch" transform="translate(91 98.4) scale(0.94)"/>
+      <path d="M71 65h37M89 2v9M75 31h29" fill="none" stroke-width="1.9"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="union-square-and-soma">
+      <path d="M10 99V74l131-2V41q13-14 25-1v58Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M15 99V68l28-1V53h85l2 14h17v33Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M57 53V21l56 16v16Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M57 27l56 15M58 35l55 13M58 43l27 9M24 77h38m43 1h33m-93-17h78" fill="none" stroke-width="1.9"/>
+      <path d="M64 100V67h38v33Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M73 71v27m9 0V71m10 0v27" fill="none" stroke-width="1.9" stroke="#fffaf0"/>
+      <use xlink:href="#bush" transform="translate(156 97) scale(0.7)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="ueno">
+      <path d="M67 98V29h46v69Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M77 79v8m13-8v8m13-9v8" fill="none" stroke-width="1.9" stroke="#fffaf0"/>
+      <use xlink:href="#roof" transform="translate(90 88) scale(1.12)"/>
+      <path d="M77 64v8m13-8v8m13-9v8" fill="none" stroke-width="1.9" stroke="#fffaf0"/>
+      <use xlink:href="#roof" transform="translate(90 73) scale(0.97)"/>
+      <path d="M77 49v8m13-8v8m13-9v8" fill="none" stroke-width="1.9" stroke="#fffaf0"/>
+      <use xlink:href="#roof" transform="translate(90 58) scale(0.87)"/>
+      <path d="M77 34v8m13-8v8m13-9v8" fill="none" stroke-width="1.9" stroke="#fffaf0"/>
+      <use xlink:href="#roof" transform="translate(90 43) scale(0.74)"/>
+      <path d="M77 19v8m13-8v8m13-9v8" fill="none" stroke-width="1.9" stroke="#fffaf0"/>
+      <use xlink:href="#roof" transform="translate(90 28) scale(0.66)"/>
+      <path d="M90 13V0m-4 4h8m-9 4h10" fill="none" stroke-width="1.9"/>
+      <use xlink:href="#bush" transform="translate(31 95) scale(0.86)"/>
+      <use xlink:href="#bush" transform="translate(145 95) scale(1.12)"/>
+      <use xlink:href="#bush" transform="translate(159 96) scale(0.58)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="asakusa">
+      <path d="M26 100V34h128v66h-14V61H40v39ZM49 53h12v47H49Zm71 0h12v47h-12Z" fill="#da4817" stroke-width="1.9"/>
+      <use xlink:href="#roof" transform="translate(90 42) scale(1.48)"/>
+      <path d="M65 19h49M38 53h105M26 92h36m57 0h35M68 61h44" fill="none" stroke-width="1.9"/>
+      <path d="M80 59C60 64 70 96 80 95h20c11-1 17-32 0-36Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M79 58h21M80 97h20M81 67h18m-10-1v13m-8-4v-5h17v5m-15 14v-9h15v9Zm3-4h9m-6-4v7" fill="none" stroke-width="1.9"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="kinshicho">
+      <path d="M19 100l1 -51 29 -1 -1 52Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M24 56v4M30 56v4M36 56v4M42 56v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M24 65v4M30 65v4M36 65v4M42 65v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M24 74v4M30 74v4M36 74v4M42 74v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M24 83v4M30 83v4M36 83v4M42 83v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M24 92v4M30 92v4M36 92v4M42 92v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M121 100l1 -66 31 -1 -1 67Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M126 41v4M132 41v4M138 41v4M144 41v4M150 41v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M126 50v4M132 50v4M138 50v4M144 50v4M150 50v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M126 59v4M132 59v4M138 59v4M144 59v4M150 59v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M126 68v4M132 68v4M138 68v4M144 68v4M150 68v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M126 77v4M132 77v4M138 77v4M144 77v4M150 77v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M126 86v4M132 86v4M138 86v4M144 86v4M150 86v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M126 95v4M132 95v4M138 95v4M144 95v4M150 95v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M72 99 86 43h7l14 56Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M89 36V2m-8 34-5-12h25l-4 12ZM72 42h34l-7 12H79Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M84 53l18 39M96 54 78 96M79 70h21M78 80h24" fill="none" stroke-width="1.9"/>
+      <use xlink:href="#shop" transform="translate(36 99) scale(0.8)"/>
+      <use xlink:href="#bush" transform="translate(121 96) scale(0.75)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="nihonbashi">
+      <use xlink:href="#shop" transform="translate(9 100) scale(1)"/>
+      <use xlink:href="#shop" transform="translate(123 100) scale(1)"/>
+      <path d="M54 100V36h71v64Z" fill="#efa8b5" stroke-width="1.9"/>
+      <use xlink:href="#roof" transform="translate(89 37) scale(0.92)"/>
+      <use xlink:href="#sash" transform="translate(62 62.0) scale(0.86)"/>
+      <use xlink:href="#sash" transform="translate(78 61.4) scale(0.86)"/>
+      <use xlink:href="#sash" transform="translate(94 62.0) scale(0.86)"/>
+      <use xlink:href="#sash" transform="translate(110 61.4) scale(0.86)"/>
+      <path d="M51 66h79l-7 10H57Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M72 100V75h36v25Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M73 76v11h34V76Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M84 76v11m12-11v11" fill="none" stroke-width="1.9" stroke="#fffaf0"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="ginza-east">
+      <path d="M20 100V58q59-24 138 0v42Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M16 59q67-29 146-1M21 66q63-28 138-1M22 88q63-17 136-1" fill="none" stroke-width="2.7"/>
+      <path d="M70 47V17h38v29Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M66 17Q90-5 112 17Z" fill="#e8b548" stroke-width="1.9"/>
+      <use xlink:href="#clock" transform="translate(89 31) scale(1)"/>
+      <use xlink:href="#sash" transform="translate(29 84) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(43 81) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(57 78) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(71 77) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(85 76) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(99 76) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(113 77) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(127 79) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(141 82) scale(0.88)"/>
+      <use xlink:href="#sash" transform="translate(155 85) scale(0.88)"/>
+      <path d="M76 100V83h24v17Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="hatchobori">
+      <path d="M29 100l1 -67 33 -1 -1 68Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M34 40v4M40 40v4M46 40v4M52 40v4M58 40v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M34 49v4M40 49v4M46 49v4M52 49v4M58 49v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M34 58v4M40 58v4M46 58v4M52 58v4M58 58v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M34 67v4M40 67v4M46 67v4M52 67v4M58 67v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M34 76v4M40 76v4M46 76v4M52 76v4M58 76v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M34 85v4M40 85v4M46 85v4M52 85v4M58 85v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M34 94v4M40 94v4M46 94v4M52 94v4M58 94v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M65 100l1 -86 34 -1 -1 87Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M70 21v4M76 21v4M82 21v4M88 21v4M94 21v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M70 30v4M76 30v4M82 30v4M88 30v4M94 30v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M70 39v4M76 39v4M82 39v4M88 39v4M94 39v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M70 48v4M76 48v4M82 48v4M88 48v4M94 48v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M70 57v4M76 57v4M82 57v4M88 57v4M94 57v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M70 66v4M76 66v4M82 66v4M88 66v4M94 66v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M70 75v4M76 75v4M82 75v4M88 75v4M94 75v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M70 84v4M76 84v4M82 84v4M88 84v4M94 84v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M70 93v4M76 93v4M82 93v4M88 93v4M94 93v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M119 100l1 -60 43 -1 -1 61Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M124 47v4M130 47v4M136 47v4M142 47v4M148 47v4M154 47v4M160 47v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M124 56v4M130 56v4M136 56v4M142 56v4M148 56v4M154 56v4M160 56v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M124 65v4M130 65v4M136 65v4M142 65v4M148 65v4M154 65v4M160 65v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M124 74v4M130 74v4M136 74v4M142 74v4M148 74v4M154 74v4M160 74v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M124 83v4M130 83v4M136 83v4M142 83v4M148 83v4M154 83v4M160 83v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M124 92v4M130 92v4M136 92v4M142 92v4M148 92v4M154 92v4M160 92v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M7 82q98-39 166 2v15q-64-42-166-4Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M9 75q97-41 163 0M24 70v16M44 64v16m21-20v14m22-18v18m24-17v17m23-12v17m20-10v16" fill="none" stroke-width="1.9"/>
+      <path d="M35 98h44m20 2 35-1m-68-8h31" fill="none" stroke-width="3" stroke="#a17987"/>
+    </g>
+    <g id="ikebukuro">
+      <path d="M17 100l1 -58 34 -1 -1 59Z" fill="#efa8b5" stroke-width="1.9"/>
+      <path d="M22 49v4M28 49v4M34 49v4M40 49v4M46 49v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M22 58v4M28 58v4M34 58v4M40 58v4M46 58v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M22 67v4M28 67v4M34 67v4M40 67v4M46 67v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M22 76v4M28 76v4M34 76v4M40 76v4M46 76v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M22 85v4M28 85v4M34 85v4M40 85v4M46 85v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M22 94v4M28 94v4M34 94v4M40 94v4M46 94v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M109 100l1 -85 44 -1 -1 86Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M114 22v4M120 22v4M126 22v4M132 22v4M138 22v4M144 22v4M150 22v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M114 31v4M120 31v4M126 31v4M132 31v4M138 31v4M144 31v4M150 31v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M114 40v4M120 40v4M126 40v4M132 40v4M138 40v4M144 40v4M150 40v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M114 49v4M120 49v4M126 49v4M132 49v4M138 49v4M144 49v4M150 49v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M114 58v4M120 58v4M126 58v4M132 58v4M138 58v4M144 58v4M150 58v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M114 67v4M120 67v4M126 67v4M132 67v4M138 67v4M144 67v4M150 67v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M114 76v4M120 76v4M126 76v4M132 76v4M138 76v4M144 76v4M150 76v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M114 85v4M120 85v4M126 85v4M132 85v4M138 85v4M144 85v4M150 85v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M114 94v4M120 94v4M126 94v4M132 94v4M138 94v4M144 94v4M150 94v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M51 100l1 -41 29 -1 -1 42Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M56 66v4M62 66v4M68 66v4M74 66v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M56 75v4M62 75v4M68 75v4M74 75v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M56 84v4M62 84v4M68 84v4M74 84v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M56 93v4M62 93v4M68 93v4M74 93v4" fill="none" stroke-width="2.3" stroke="#fffaf0"/>
+      <path d="M9 73h147v25H8Z" fill="#fffaf0" stroke-width="1.9"/>
+      <path d="M7 80h148v4H8Z" fill="#da4817" stroke-width="1.9"/>
+      <use xlink:href="#sash" transform="translate(13 96.0) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(27 95.4) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(41 96.0) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(55 95.4) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(69 96.0) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(83 95.4) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(97 96.0) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(111 95.4) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(125 96.0) scale(0.72)"/>
+      <use xlink:href="#sash" transform="translate(139 95.4) scale(0.72)"/>
+      <path d="M44 69V33h45v37Z" fill="#e8b548" stroke-width="1.9"/>
+      <use xlink:href="#clock" transform="translate(66 51) scale(1.26)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="shinjuku">
+      <path d="M32 100V34l5-2V15l11-6h21l11 7v19l5 2v63Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M39 22h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 30h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 38h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 46h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 54h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 62h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 70h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 78h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 86h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M39 94h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M46 14v83" fill="none" stroke-width="2.7"/>
+      <path d="M62 14v83" fill="none" stroke-width="2.7"/>
+      <path d="M97 100V34l5-2V15l11-6h21l11 7v19l5 2v63Z" fill="#a17987" stroke-width="1.9"/>
+      <path d="M104 22h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 30h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 38h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 46h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 54h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 62h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 70h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 78h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 86h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M104 94h33" fill="none" stroke-width="2" stroke="#fffaf0"/>
+      <path d="M111 14v83" fill="none" stroke-width="2.7"/>
+      <path d="M127 14v83" fill="none" stroke-width="2.7"/>
+      <path d="M77 100V62h26v38Z" fill="#fffaf0" stroke-width="1.9"/>
+      <use xlink:href="#bush" transform="translate(20 94) scale(0.85)"/>
+      <use xlink:href="#bush" transform="translate(157 96) scale(0.62)"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+    <g id="akasaka">
+      <use xlink:href="#bush" transform="translate(29 94) scale(0.97)"/>
+      <use xlink:href="#bush" transform="translate(151 96) scale(0.81)"/>
+      <path d="M48 100 55 28h12l-6 72Zm69 0-6-72h12l8 72Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M38 41h102v10H38ZM26 18q61 13 128 0l-8 14q-63 8-112 0Z" fill="#da4817" stroke-width="1.9"/>
+      <path d="M23 12q61 13 134 0l-3 7q-71 13-128-1Z" fill="#483337" stroke-width="1.9"/>
+      <path d="M82 30h14v19H82ZM46 99V88h17v11Zm69-1V88h17v11Z" fill="#e8b548" stroke-width="1.9"/>
+      <path d="M66 53q18 16 47 0M78 60v9m12-7v8m10-10v9" fill="none" stroke-width="1.65"/>
+      <path d="M9 100q49-2 87 0l74-1m-139 5 43-1m31 0 31 1" fill="none" stroke-width="1.6"/>
+    </g>
+</svg>

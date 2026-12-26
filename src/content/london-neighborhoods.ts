@@ -108,7 +108,3 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
       "For a family splitting into two rooms, confirm who can sleep in each one and whether the connecting door is guaranteed for your dates.",
   },
 ];
-
-export const londonNeighborhoodPaths = londonNeighborhoods.map(
-  ({ id }) => `/destinations/london/neighborhoods/${id}`,
-);
