@@ -61,7 +61,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     intro:
       "Give Parliament a morning of its own, then follow the river or take a picnic to St James’s Park. For a show near Haymarket, compare the walk back to St James’s with the one to Westminster.",
     roomTip:
-      "If a park break doubles as nap time for the youngest, look for a bedroom door that lets everyone else use the sitting area.",
+      "If your youngest still naps, plan a midday break back at the hotel, and look for a room or suite with a door between the bedroom and sitting area so everyone else doesn’t have to sit in the dark.",
   },
   {
     id: "soho-and-fitzrovia",
