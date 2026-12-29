@@ -2,7 +2,6 @@ import type { CityArea } from "../data/city-areas.ts";
 
 type LondonNeighborhood = CityArea & {
   intro: string;
-  roomTip: string;
   // Centers of the clickable illustrations, in percentages of each map.
   map: { x: number; y: number; phoneX: number; phoneY: number; tilt: number };
 };
@@ -15,9 +14,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /south kensington/i,
     blurb: "Museum mornings and a short trip back for a nap.",
     intro:
-      "Start with the blue whale at the Natural History Museum. If everyone still has energy after lunch, try the Science Museum or the V&A. Staying here makes it easy to save a whole museum for tomorrow.",
-    roomTip:
-      "If the children are excited about bunk beds, check the age limits for each bunk. At the Ampersand, compare the Science Family Suite with the suite that connects to a Deluxe Room.",
+      "This is London’s museum quarter, with the Natural History Museum, Science Museum and V&A within a few minutes’ walk of each other. White terraces and garden squares make the streets around them feel calm, and there are plenty of casual places to eat near the Tube station. It suits families who like to see one museum in the morning, rest, and go back out. Hyde Park and Kensington Gardens are a walk to the north.",
   },
   {
     id: "covent-garden-and-the-strand",
@@ -26,9 +23,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /covent garden|seven dials|\bstrand\b/i,
     blurb: "West End shows and the London Transport Museum.",
     intro:
-      "Take the kids to see the old buses at the London Transport Museum, then leave time for the street performers in the piazza. If you have theatre tickets, check the walk back from the theatre before you choose a hotel.",
-    roomTip:
-      "For a late return from a show, ask whether the fifth bed can be made up before you get back. At the Savoy, check the bedroom layout and permitted ages in the Two-Bedroom Family Room.",
+      "Covent Garden is lively from morning until after the theatres close. Children can climb aboard old buses at the London Transport Museum and watch street performers in the piazza, and many West End shows are close enough to walk home from. Trafalgar Square and the river are nearby too. It’s a good fit for older children and theatre lovers, though light sleepers may notice the evening crowds.",
   },
   {
     id: "mayfair",
@@ -37,9 +32,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /mayfair|park lane/i,
     blurb: "Green Park picnics and walks to Buckingham Palace.",
     intro:
-      "Choose the Green Park side of Mayfair for a walk through the trees to Buckingham Palace. If your family would rather spend an afternoon in Hyde Park, start with addresses on the Park Lane side.",
-    roomTip:
-      "For two rooms with an inside door, ask for the exact pair on your confirmation. At Brown’s, check which bed the fifth guest will use and whether the rate includes it.",
+      "Mayfair is polished and central, with quieter streets than you’d expect so close to Piccadilly. Its best feature for families is the green space on either side: Green Park leads toward Buckingham Palace, and Hyde Park has room to run, playgrounds and boats on the Serpentine in season. Regent Street’s toy shops are at the eastern edge. Restaurants here lean formal, so plan ahead for easy family dinners.",
   },
   {
     id: "kings-cross-and-st-pancras",
@@ -48,9 +41,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /king['’]?s cross|st\.? pancras/i,
     blurb: "Early trains, late arrivals and luggage in tow.",
     intro:
-      "A morning train is a good reason to sleep near the station. Check whether you leave from King’s Cross or St Pancras, then trace the walk from the hotel entrance with all your bags in mind.",
-    roomTip:
-      "For a one-night stop, ask for the extra bed to be ready on arrival. Check the suite’s sleeping arrangement and allow time to get from your room to the right departure hall.",
+      "Once mainly a place to change trains, King’s Cross now has car-free squares, canal paths and a good choice of casual restaurants. Children can run through the Granary Square fountains on a warm day and visit Platform 9¾ in the station. With Eurostar at St Pancras and six Tube lines, it’s especially practical for families arriving with luggage or adding Paris to the trip. The main sights are a Tube ride away.",
   },
   {
     id: "westminster-and-st-james",
@@ -59,9 +50,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /westminster|whitehall|st\.? james['’]?s|haymarket/i,
     blurb: "Parliament, Big Ben and a break in St James’s Park.",
     intro:
-      "Give Parliament a morning of its own, then follow the river or take a picnic to St James’s Park. For a show near Haymarket, compare the walk back to St James’s with the one to Westminster.",
-    roomTip:
-      "If your youngest still naps, plan a midday break back at the hotel, and look for a room or suite with a door between the bedroom and sitting area so everyone else doesn’t have to sit in the dark.",
+      "This is the London children recognize from books: Big Ben, Westminster Abbey and Buckingham Palace, all within walking distance. St James’s Park sits in the middle, with a playground, a lake and resident pelicans that are usually fed around 2:30pm. It works well for a first visit, when you want to see the landmarks early and on foot. Streets near Parliament get crowded by day, while St James’s is quieter in the evening.",
   },
   {
     id: "soho-and-fitzrovia",
@@ -70,9 +59,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /soho|fitzrovia/i,
     blurb: "Regent Street toy shopping and West End evenings.",
     intro:
-      "Try Hamleys early in the day and leave the afternoon free for a matinee. Look south of Oxford Street for Soho or north for Fitzrovia, especially if you’re also planning a British Museum day.",
-    roomTip:
-      "If bedtime comes before the West End crowds head home, ask which way the children’s room faces and whether your family category is available away from the street.",
+      "These neighbors sit on either side of Oxford Street and feel quite different. Soho is busy and loud at night, with theatres, Chinatown and dinner options for almost any eater. Fitzrovia, to the north, is calmer and closer to the British Museum. Hamleys toy shop is on Regent Street nearby. The area suits families with older children or teens who want to walk to shows, shops and supper.",
   },
   {
     id: "knightsbridge-and-belgravia",
@@ -81,9 +68,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /knightsbridge|belgravia/i,
     blurb: "Hyde Park walks and a stop at Harrods.",
     intro:
-      "Pair a morning in Hyde Park with a visit to Harrods. If you’re bringing a stroller, compare the hotel’s route to a park entrance with the walk to the shops.",
-    roomTip:
-      "Check how much of the sitting area remains once the sofa bed opens. Ask for a floor plan if you’ll also need space for a crib.",
+      "Knightsbridge pairs big-name shopping with Hyde Park, so an hour in Harrods can be followed by an hour outdoors. The Serpentine and the park’s playgrounds are close by, and the South Kensington museums are within walking distance of its western side. Belgravia is more residential, with white terraces, garden squares and quiet evenings. It’s a comfortable base for families who want a calm place to come back to.",
   },
   {
     id: "kensington",
@@ -92,9 +77,7 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /kensington/i,
     blurb: "Kensington Palace and a long afternoon in the gardens.",
     intro:
-      "Start at Kensington Palace and let the children set the pace through Kensington Gardens. If you’ll spend more time at the science and natural history museums, compare South Kensington too.",
-    roomTip:
-      "For a longer stay, compare a residence with a suite. Check the kitchen facilities and whether you can reach the bathroom without walking through the children’s bedroom.",
+      "Kensington feels like a neighborhood where families live, with a useful high street for groceries, pharmacies and simple dinners. Kensington Palace and its gardens are the main draw, along with the Diana Memorial Playground, which reopened in 2026 with a new pirate ship. Holland Park is another good place to run around. It’s a little farther from the West End, which many families will happily trade for space and quiet, especially on a longer stay.",
   },
   {
     id: "holborn-and-the-city",
@@ -103,8 +86,6 @@ export const londonNeighborhoods: LondonNeighborhood[] = [
     match: /city of london|holborn|bishopsgate/i,
     blurb: "The British Museum, St Paul’s and the Thames.",
     intro:
-      "Choose Holborn for a morning at the British Museum. Farther east, the City suits a day around St Paul’s Cathedral and the riverside. Check your route from the actual hotel, since these addresses cover quite a stretch of London.",
-    roomTip:
-      "For a family splitting into two rooms, confirm who can sleep in each one and whether the connecting door is guaranteed for your dates.",
+      "This stretch runs from the British Museum in the west to St Paul’s and the Tower of London in the east. History-minded children have plenty to explore, including the new London Museum at Smithfield, which is free. Holborn is handy for both Covent Garden and Bloomsbury. The City is busy on weekdays and much quieter at weekends, when some restaurants close, so check what’s open near where you’re staying.",
   },
 ];

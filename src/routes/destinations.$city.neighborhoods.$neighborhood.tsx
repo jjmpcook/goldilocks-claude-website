@@ -23,8 +23,8 @@ export const Route = createFileRoute("/destinations/$city/neighborhoods/$neighbo
     const city = neighborhoodMap(params.city);
     const area = city?.areas.find(({ id }) => id === params.neighborhood);
     if (!city || !area) throw notFound();
-    const { id, name, blurb, intro, roomTip } = area;
-    return { id, name, blurb, intro, roomTip, city: params.city, cityName: city.name };
+    const { id, name, blurb, intro } = area;
+    return { id, name, blurb, intro, city: params.city, cityName: city.name };
   },
   head: ({ loaderData: area }) => {
     if (!area)
@@ -99,13 +99,6 @@ function NeighborhoodPage() {
               <a href={`#map-${area.id}`} className={`mt-3 inline-block ${textLink}`}>
                 View {listings.length === 1 ? "the hotel" : "hotels"} on the map ↓
               </a>
-            )}
-            {area.roomTip && (
-              <aside className="mt-6 border-l-2 border-goldenrod pl-5">
-                <h2 className="sr-only">Family room advice</h2>
-                <span className="eyebrow">Before you book</span>
-                <p className="gl-body-sm mt-1">{area.roomTip}</p>
-              </aside>
             )}
           </div>
           {lead && photo && (

@@ -7,7 +7,6 @@ export type Area = {
   name: string;
   blurb: string;
   intro: string;
-  roomTip?: string;
   map: { x: number; y: number; phoneX: number; phoneY: number; tilt: number };
 };
 type IllustratedArea = Area & {
