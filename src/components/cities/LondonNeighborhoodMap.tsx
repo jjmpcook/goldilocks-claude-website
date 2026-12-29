@@ -44,6 +44,7 @@ export function DestinationMap({
     ? areas.find((a) => hash === `map-${a.id}` && streetPlan(city, a.id))
     : undefined;
   const areaId = area?.id;
+  const neighborhood = neighborhoods.find((entry) => entry.id === areaId);
   const region = useRef<HTMLElement>(null);
   const lastArea = useRef<string | undefined>(undefined);
   const navigate = useNavigate();
@@ -62,7 +63,7 @@ export function DestinationMap({
       if (top < 74 || bottom > window.innerHeight) {
         map.scrollIntoView({ block: "start", behavior: "instant" });
       }
-    } else if (previous && hash === "neighborhoods") {
+    } else if (previous && (!hash || hash === "neighborhoods")) {
       map.querySelector<HTMLElement>(`[data-area="${previous}"]`)?.focus({ preventScroll: true });
     }
   }, [areaId, hash]);
@@ -149,9 +150,7 @@ export function DestinationMap({
             <h2 id="london-map-title" className="mt-3">
               {destination.name} by neighborhood
             </h2>
-            <p className="gl-body mt-3">
-              {area ? area.blurb : "Choose a neighborhood to zoom in and find a hotel."}
-            </p>
+            <p className="gl-body mt-3">Choose a neighborhood to zoom in and find a hotel.</p>
           </div>
           <a href="#hotel-list" className="gl-caption border-b border-current pb-1">
             Browse all {destination.name} hotels ↓
@@ -163,7 +162,12 @@ export function DestinationMap({
           aria-label={area ? `Hotels in ${area.name}` : `${destination.name} neighborhood map`}
         >
           {area ? (
-            <HotelMap key={area.id} destination={destination} area={area} />
+            <HotelMap
+              key={area.id}
+              destination={destination}
+              area={area}
+              intro={neighborhood?.intro}
+            />
           ) : (
             <div className="london-map-art" data-city={city} ref={layer}>
               <img

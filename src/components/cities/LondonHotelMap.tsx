@@ -62,10 +62,12 @@ export function StreetArtwork({ plan, icon }: { plan: StreetPlan; icon: string }
 export function HotelMap({
   destination,
   area,
+  intro,
   onGuide = false,
 }: {
   area: HotelAreaGroup;
   destination: Destination;
+  intro?: string;
   onGuide?: boolean;
 }) {
   const city = destination.slug;
@@ -105,6 +107,7 @@ export function HotelMap({
               ← All {destination.name}
             </Link>
             <h3>{area.name}</h3>
+            {intro && <p className="london-intro gl-body-sm">{intro}</p>}
           </>
         )}
       </div>
@@ -150,7 +153,7 @@ export function HotelMap({
             to="/destinations/$city/neighborhoods/$neighborhood"
             params={{ city, neighborhood: area.id }}
           >
-            Read the neighborhood guide →
+            See family rooms in {area.name} →
           </Link>
         )}
       </div>

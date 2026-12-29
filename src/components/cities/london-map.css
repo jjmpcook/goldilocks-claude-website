@@ -149,7 +149,7 @@
   }
 }
 
-/* A street plan and its key occupy the same space as the city illustration. */
+/* Leave room for the sticky header when opening a street plan. */
 .london-map,
 .london-closeup {
   scroll-margin-top: 5.25rem;
@@ -319,6 +319,26 @@
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+/* Only the zoomed city map pairs a neighborhood introduction with its key. */
+.london-intro {
+  margin-top: 0.75rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+@container (width > 760px) {
+  nav.london-map > .london-closeup {
+    grid-template-columns: minmax(0, 1.55fr) minmax(20rem, 1fr);
+  }
+  nav.london-map :is(.london-key-title, .london-key) {
+    padding-inline: 2.5cqw;
+  }
+  nav.london-map .london-key ol {
+    margin-block: 0.5rem 1rem;
+  }
+  nav.london-map .london-key li a {
+    padding-block: 0.5rem;
+  }
+}
 @container (max-width:760px) {
   .london-closeup {
     grid-template-columns: 1fr;
@@ -327,11 +347,17 @@
     grid-column: 1;
     display: flex;
     align-items: center;
-    gap: 1.25rem;
-    padding: 0 1rem 1rem;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    padding: 0.25rem 1.25rem 1.25rem;
   }
   .london-key-title h3 {
+    flex: 1 1 10rem;
     font-size: clamp(18px, 5.6cqw, 24px);
+  }
+  .london-intro {
+    flex-basis: 100%;
+    margin-top: 0;
   }
   .london-all-areas {
     margin: 0;
