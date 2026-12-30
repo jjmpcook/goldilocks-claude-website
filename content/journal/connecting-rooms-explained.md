@@ -1,6 +1,7 @@
 ---
-title: "Connecting vs. Adjoining Rooms: Family Guide"
-description: "Connecting or adjoining hotel rooms? Compare inside doors, beds, bathrooms and suites, plus what families of five should confirm before booking."
+title: "Adjoining vs. Connecting Rooms: What Families Need to Know Before Booking"
+seoTitle: "Adjoining vs. Connecting Rooms: How to Actually Get the Door"
+description: "Adjoining rooms may have no door between them. Here's how families of five book connecting rooms and get the inside door confirmed in writing."
 date: 2026-10-06
 heroImage: /images/journal/connecting-rooms-explained.png
 heroAlt: "Floor plan of two hotel rooms joined by an inside connecting door"
@@ -27,7 +28,9 @@ faq:
 draft: false
 ---
 
-**Connecting rooms are two hotel rooms joined by a private inside door. Adjoining rooms are only next to each other, with no inside door. A “family room” has no standard meaning at all.** For a family of five or more, that difference decides whether you can reach your kids at night without stepping into a hotel hallway, so it is worth knowing exactly what you are booking.
+Adjoining rooms sit side by side. Connecting rooms share an inside door. Hotels and booking sites mix the two up all the time, and for a family of five that one door decides whether you can reach the kids at 2 a.m. without stepping into the hallway.
+
+Our family of five once spent a sleepless night squeezed into one hotel room, and that night is how Goldilocks List began. Below is what each term really means, why a connecting request is often only a note on your booking, and the steps I use as a travel advisor to get the door confirmed in writing.
 
 ## Connecting rooms vs. adjoining rooms vs. family rooms vs. suites
 

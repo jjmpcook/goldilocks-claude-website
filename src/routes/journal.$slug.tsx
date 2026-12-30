@@ -36,7 +36,7 @@ export const Route = createFileRoute("/journal/$slug")({
     }
 
     const { post } = loaderData;
-    const pageTitle = `${post.title} | Goldilocks List`;
+    const pageTitle = post.seoTitle ?? `${post.title} | Goldilocks List`;
     const url = siteUrl(`/journal/${encodeURIComponent(post.slug)}`);
     const image = siteUrl(post.heroImage);
     const faqJsonLd = faqPageJsonLd(post.faq);

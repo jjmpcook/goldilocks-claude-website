@@ -18,6 +18,7 @@ export const JOURNAL_CITY_NAMES: Record<JournalCity, string> = {
 export type JournalPost = {
   slug: string;
   title: string;
+  seoTitle?: string;
   description: string;
   date: string;
   heroImage: string;
@@ -165,6 +166,7 @@ function parsePost(path: string, source: string): JournalPost {
   return {
     slug,
     title,
+    seoTitle: stringValue(attributes["seoTitle"]) || undefined,
     description,
     date,
     heroImage,
