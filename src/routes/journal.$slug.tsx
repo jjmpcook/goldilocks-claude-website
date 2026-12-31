@@ -10,6 +10,7 @@ import { FaqSection } from "@/components/faq/FaqSection";
 import { HotelListRow } from "@/components/hotels/HotelListRow";
 import { JournalCard } from "@/components/journal/JournalCard";
 import { NewsletterSignup } from "@/components/journal/NewsletterSignup";
+import { BOOKING_PORTAL_URL } from "@/config/links";
 import {
   JOURNAL_CITY_NAMES,
   formatJournalDate,
@@ -104,14 +105,19 @@ const markdownComponents: Components = {
   h2: ({ children }) => <h2 className="gl-heading mt-12 text-foreground">{children}</h2>,
   h3: ({ children }) => <h3 className="gl-heading-sm mt-9 text-foreground">{children}</h3>,
   p: ({ children }) => <p className="gl-body mt-5 text-foreground">{children}</p>,
-  a: ({ children, href }) => (
-    <a
-      href={href}
-      className="gl-body text-goldenrod-ink underline decoration-current underline-offset-4 transition-colors hover:text-ember"
-    >
-      {children}
-    </a>
-  ),
+  a: ({ children, href, title }) =>
+    href === BOOKING_PORTAL_URL && title === "booking-cta" ? (
+      <Link to={BOOKING_PORTAL_URL} className="primary-cta">
+        {children}
+      </Link>
+    ) : (
+      <a
+        href={href}
+        className="gl-body text-goldenrod-ink underline decoration-current underline-offset-4 transition-colors hover:text-ember"
+      >
+        {children}
+      </a>
+    ),
   blockquote: ({ children }) => (
     <blockquote className="gl-pullquote my-10 border-l-4 border-goldenrod pl-6">
       {children}

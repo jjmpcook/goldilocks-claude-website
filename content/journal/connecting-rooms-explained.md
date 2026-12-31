@@ -104,12 +104,6 @@ Here is a booking angle many families miss. Some hotels sell a one-bedroom suite
 
 Not every two-bedroom suite works this way. Some have two bedrooms within one self-contained suite, and others offer an additional connecting room only on request. Check the exact room description or floor plan, ask whether the connecting door is included for your dates, and get that confirmation in writing.
 
-## Insider tip: a connecting-room request might lead to an upgrade
-
-A front-desk team member at Austin Proper shared another possibility with me: some connecting pairs of standard rooms may combine two different room categories. Depending on the hotel’s availability and policies, booking the lower category and requesting the connecting pair could sometimes result in a complimentary upgrade.
-
-I have not verified the exact room-category pairing or a standing upgrade policy, so I would not count on a free upgrade—or a connection—without confirmation. Before paying for the more expensive room, ask which categories connect, whether an upgrade would be needed, whether it would cost extra, and whether the connecting setup can be confirmed in writing.
-
 ## A real example: 1 Hotel San Francisco
 
 At **1 Hotel San Francisco**, on the Embarcadero, the setup I look for is a **connecting king room and two-queen room**:
@@ -123,18 +117,21 @@ This is exactly the kind of layout that a “family room” label would never te
 
 Comparing options for another city? Explore [London hotels for families of five](/destinations/london), [Paris hotels for families of five](/destinations/paris) and [Tokyo hotels for families of five](/destinations/tokyo). Check each hotel’s room details for the beds, bathrooms and connecting-door policy.
 
-## How to book connecting rooms: a quick checklist
+## Before you book connecting rooms
 
-For the full confirmation process, including what to ask the hotel and which booking details to save, use our [guide to booking and confirming connecting rooms](/guides/how-to-book-connecting-rooms). If you are still comparing a suite with two rooms, work through the [hotel-room checklist for a family of five](/guides/hotel-room-for-family-of-five).
+1. **Ask for "connecting," not "adjoining":** adjoining rooms may only sit side by side, with no door between them.
+2. **Check the room type:** many hotels only connect certain categories, so a request on the wrong room type can't be met.
+3. **Know a request isn't a guarantee:** on most booking sites, "connecting rooms" is only a note the front desk sees at check-in.
+4. **Book both rooms together:** two separate reservations are harder for the hotel to link.
 
-1. Confirm there is an **inside door**, not just neighboring rooms.
-2. Book the **specific categories** that connect.
-3. Ask whether the connection is **guaranteed or requested**.
-4. Check **maximum occupancy for every guest’s age**, including babies.
-5. Count **real beds and bathrooms**, not just the room name.
-6. Get it all **in writing**, and reconfirm before you travel.
+## What I confirm for families I book
 
-> The number on the occupancy line matters less than where the fifth person actually sleeps.
+- The exact connecting pair, by room type, and by room number where the hotel will name it
+- The inside door, confirmed by the hotel in writing
+- A reconfirmation a few days before you arrive
+- A backup plan if the hotel's rooms change
+
+[Book connecting rooms with me](/portal "booking-cta")
 
 ## The short version
 
