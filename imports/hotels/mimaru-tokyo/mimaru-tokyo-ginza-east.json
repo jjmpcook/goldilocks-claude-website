@@ -204,6 +204,83 @@
       "sortOrder": 40,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ginza-east/room-premium-japanese-apartment-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/room-premium-japanese-apartment-11.jpg",
+      "altText": "MIMARU Tokyo Ginza East Premium Japanese Apartment: dinner at the long table",
+      "caption": "Premium Japanese Apartment: dinner at the long table",
+      "roomOptionSlug": "premium-japanese-apartment",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ginza-east/room-premium-family-apartment-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/room-premium-family-apartment-11.jpg",
+      "altText": "MIMARU Tokyo Ginza East Premium Family Apartment: the dining room",
+      "caption": "Premium Family Apartment: the dining room",
+      "roomOptionSlug": "premium-family-apartment",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ginza-east/room-superior-family-apartment-for-6-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/room-superior-family-apartment-for-6-11.jpg",
+      "altText": "MIMARU Tokyo Ginza East Superior Family Apartment for 6: single beds and a bunk bed",
+      "caption": "Superior Family Apartment for 6: single beds and a bunk bed",
+      "roomOptionSlug": "superior-family-apartment-for-6",
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ginza-east/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/hotel-11.jpg",
+      "altText": "MIMARU Tokyo Ginza East: reception",
+      "caption": "Reception",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ginza-east/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/hotel-12.jpg",
+      "altText": "MIMARU Tokyo Ginza East: coin laundry",
+      "caption": "Coin laundry",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ginza-east/hotel-13.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/hotel-13.jpg",
+      "altText": "MIMARU Tokyo Ginza East: a full kitchen",
+      "caption": "A full kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ginza-east/hotel-14.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ginza-east/hotel-14.jpg",
+      "altText": "MIMARU Tokyo Ginza East: the bathroom",
+      "caption": "The bathroom",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

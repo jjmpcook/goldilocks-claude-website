@@ -148,6 +148,17 @@
       "sortOrder": 20,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ikebukuro/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ikebukuro/hotel-11.jpg",
+      "altText": "MIMARU Tokyo Ikebukuro: a full kitchen",
+      "caption": "A full kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

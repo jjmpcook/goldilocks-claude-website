@@ -114,6 +114,28 @@
       "sortOrder": 20,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-east/hotel-3.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/hotel-3.jpg",
+      "altText": "MIMARU Tokyo Ueno East: the hotel building",
+      "caption": "The hotel building and entrance",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-ueno-east/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-east/hotel-11.jpg",
+      "altText": "MIMARU Tokyo Ueno East: the kimono display in the lobby",
+      "caption": "The kimono display in the lobby",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

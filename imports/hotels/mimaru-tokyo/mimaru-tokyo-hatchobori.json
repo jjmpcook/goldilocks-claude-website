@@ -193,6 +193,17 @@
       "sortOrder": 30,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-hatchobori/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-hatchobori/hotel-11.jpg",
+      "altText": "MIMARU Tokyo Hatchobori: coin laundry",
+      "caption": "Coin laundry",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

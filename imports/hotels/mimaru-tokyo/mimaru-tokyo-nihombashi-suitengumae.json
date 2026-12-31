@@ -226,6 +226,39 @@
       "sortOrder": 30,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/hotel-11.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: the hotel at night",
+      "caption": "The hotel at night",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/hotel-12.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: the entrance hall",
+      "caption": "The entrance hall",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-nihombashi-suitengumae/hotel-13.jpg",
+      "storagePath": "hotels/mimaru-tokyo-nihombashi-suitengumae/hotel-13.jpg",
+      "altText": "MIMARU Tokyo Nihombashi Suitengumae: coin laundry",
+      "caption": "Coin laundry",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

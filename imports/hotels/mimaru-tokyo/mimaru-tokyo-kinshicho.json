@@ -159,6 +159,61 @@
       "sortOrder": 20,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-kinshicho/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/hotel-11.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: the garden walkway",
+      "caption": "The garden walkway",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-kinshicho/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/hotel-12.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: the ukiyo-e mural",
+      "caption": "The ukiyo-e mural",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-kinshicho/hotel-13.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/hotel-13.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: the lobby lounge",
+      "caption": "The lobby lounge",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-kinshicho/hotel-14.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/hotel-14.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: a full kitchen",
+      "caption": "A full kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-kinshicho/hotel-15.jpg",
+      "storagePath": "hotels/mimaru-tokyo-kinshicho/hotel-15.jpg",
+      "altText": "MIMARU Tokyo Kinshicho: the bathroom",
+      "caption": "The bathroom",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

@@ -225,6 +225,17 @@
       "sortOrder": 60,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-shinjuku-west/room-superior-one-bedroom-apartment-6-single-beds-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-shinjuku-west/room-superior-one-bedroom-apartment-6-single-beds-11.jpg",
+      "altText": "MIMARU Tokyo Shinjuku West Superior One-Bedroom Apartment (6 Single Beds): six single beds in a row",
+      "caption": "Superior One-Bedroom Apartment (6 Single Beds): six single beds in a row",
+      "roomOptionSlug": "superior-one-bedroom-apartment-6-single-beds",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

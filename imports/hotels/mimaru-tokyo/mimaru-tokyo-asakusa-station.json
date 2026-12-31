@@ -204,6 +204,61 @@
       "sortOrder": 30,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/hotel-11.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: the Sumida River from the hotel",
+      "caption": "The Sumida River from the hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/hotel-12.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: tokyo Skytree across the river at night",
+      "caption": "Tokyo Skytree across the river at night",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/hotel-13.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/hotel-13.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: the rooftop terrace and its mural",
+      "caption": "The rooftop terrace and its mural",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/hotel-14.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/hotel-14.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: river views from the rooms",
+      "caption": "River views from the rooms",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-asakusa-station/hotel-15.jpg",
+      "storagePath": "hotels/mimaru-tokyo-asakusa-station/hotel-15.jpg",
+      "altText": "MIMARU Tokyo Asakusa Station: coin laundry",
+      "caption": "Coin laundry",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

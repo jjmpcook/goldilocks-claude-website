@@ -260,6 +260,28 @@
       "sortOrder": 20,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-okachimachi/room-ninja-room-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-okachimachi/room-ninja-room-11.jpg",
+      "altText": "MIMARU Tokyo Ueno Okachimachi Ninja Room: dining area and ninja artwork",
+      "caption": "Ninja Room: dining area and ninja artwork",
+      "roomOptionSlug": "ninja-room",
+      "sortOrder": 510,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-tokyo-ueno-okachimachi/room-ninja-room-12.jpg",
+      "storagePath": "hotels/mimaru-tokyo-ueno-okachimachi/room-ninja-room-12.jpg",
+      "altText": "MIMARU Tokyo Ueno Okachimachi Ninja Room: the bedroom",
+      "caption": "Ninja Room: the bedroom",
+      "roomOptionSlug": "ninja-room",
+      "sortOrder": 520,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

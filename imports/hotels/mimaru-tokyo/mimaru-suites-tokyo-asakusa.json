@@ -70,6 +70,39 @@
       "sortOrder": 20,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "room_photo",
+      "file": "media/mimaru-suites-tokyo-asakusa/room-two-bedroom-japanese-suite-11.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-asakusa/room-two-bedroom-japanese-suite-11.jpg",
+      "altText": "MIMARU SUITES Tokyo Asakusa Two-Bedroom Japanese Suite: the tatami living area",
+      "caption": "Two-Bedroom Japanese Suite: the tatami living area",
+      "roomOptionSlug": "two-bedroom-japanese-suite",
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-tokyo-asakusa/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-asakusa/hotel-11.jpg",
+      "altText": "MIMARU SUITES Tokyo Asakusa: the bathroom",
+      "caption": "The bathroom",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-suites-tokyo-asakusa/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-suites-tokyo-asakusa/hotel-12.jpg",
+      "altText": "MIMARU SUITES Tokyo Asakusa: a full kitchen",
+      "caption": "A full kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }

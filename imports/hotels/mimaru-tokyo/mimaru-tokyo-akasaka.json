@@ -92,6 +92,83 @@
       "sortOrder": 20,
       "lastVerifiedAt": "2026-10-19",
       "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel-11.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel-11.jpg",
+      "altText": "MIMARU Tokyo Akasaka: the rooftop terrace at dusk",
+      "caption": "The rooftop terrace at dusk",
+      "roomOptionSlug": null,
+      "sortOrder": 30,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel-12.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel-12.jpg",
+      "altText": "MIMARU Tokyo Akasaka: the rooftop terrace",
+      "caption": "The rooftop terrace",
+      "roomOptionSlug": null,
+      "sortOrder": 40,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel-13.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel-13.jpg",
+      "altText": "MIMARU Tokyo Akasaka: rooftop seating with city views",
+      "caption": "Rooftop seating with city views",
+      "roomOptionSlug": null,
+      "sortOrder": 50,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel-14.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel-14.jpg",
+      "altText": "MIMARU Tokyo Akasaka: city views from the hotel",
+      "caption": "City views from the hotel",
+      "roomOptionSlug": null,
+      "sortOrder": 60,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel-15.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel-15.jpg",
+      "altText": "MIMARU Tokyo Akasaka: coin laundry",
+      "caption": "Coin laundry",
+      "roomOptionSlug": null,
+      "sortOrder": 70,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel-16.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel-16.jpg",
+      "altText": "MIMARU Tokyo Akasaka: a full kitchen",
+      "caption": "A full kitchen",
+      "roomOptionSlug": null,
+      "sortOrder": 80,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
+    },
+    {
+      "kind": "hotel_photo",
+      "file": "media/mimaru-tokyo-akasaka/hotel-17.jpg",
+      "storagePath": "hotels/mimaru-tokyo-akasaka/hotel-17.jpg",
+      "altText": "MIMARU Tokyo Akasaka: the bathroom",
+      "caption": "The bathroom",
+      "roomOptionSlug": null,
+      "sortOrder": 90,
+      "lastVerifiedAt": "2026-10-27",
+      "credit": "Photo courtesy of MIMARU"
     }
   ]
 }
