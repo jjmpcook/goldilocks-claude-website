@@ -29,12 +29,12 @@ sections:
     body: |
       Start with two or three outings your family most wants to do. Place the hotel near the part of London you expect to revisit, whether that is the museums, the West End or your departure station. Then check the journey from the hotel’s actual address; a neighborhood label is not a door-to-door route.
 
-      | Area | A useful starting point for | Room question to carry into your search |
-      | --- | --- | --- |
-      | [South Kensington](/destinations/london/neighborhoods/south-kensington) | Repeated museum visits | Is the family category suitable for all your children’s ages? |
-      | [Covent Garden and the Strand](/destinations/london/neighborhoods/covent-garden-and-the-strand) | Theatre and central outings | Does the setup provide the beds and bedtime separation you need? |
-      | [Mayfair](/destinations/london/neighborhoods/mayfair) | A central base near Green Park | Is the connecting pair included or only requested? |
-      | [King’s Cross and St Pancras](/destinations/london/neighborhoods/kings-cross-and-st-pancras) | A trip built around rail arrival or departure | Does the room work as well as the station location? |
+      | Area | A useful starting point for |
+      | --- | --- |
+      | [South Kensington](/destinations/london/neighborhoods/south-kensington) | Repeated museum visits |
+      | [Covent Garden and the Strand](/destinations/london/neighborhoods/covent-garden-and-the-strand) | Theatre and central outings |
+      | [Mayfair](/destinations/london/neighborhoods/mayfair) | A central base near Green Park |
+      | [King’s Cross and St Pancras](/destinations/london/neighborhoods/kings-cross-and-st-pancras) | A trip built around rail arrival or departure |
 
       For a day-by-day plan, use our [4 Days in London with Kids: A Family Itinerary](/guides/4-days-in-london-with-kids). Choose the outings first, then use the areas below to narrow your hotel search.
 
