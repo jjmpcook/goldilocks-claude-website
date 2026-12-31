@@ -129,7 +129,6 @@ Comparing options for another city? Explore [London hotels for families of five]
 - The exact connecting pair, by room type, and by room number where the hotel will name it
 - The inside door, confirmed by the hotel in writing
 - A reconfirmation a few days before you arrive
-- A backup plan if the hotel's rooms change
 
 [Book connecting rooms with me](/portal "booking-cta")
 
