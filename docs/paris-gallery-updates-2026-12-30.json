@@ -1,0 +1,359 @@
+{
+  "photos": [
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-3.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-3.jpg",
+      "originalSha256": "b0f22601ca0dce54370092cbe9d1af1294b82332f1d7e2890c2d59e4f3453d63",
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "credit": "Photo © Jérôme Galland · Photo courtesy of Pavillon de la Reine",
+      "caption": "Anne Restaurant: dining room with banquette seating and a floral wall panel",
+      "altText": "Pavillon de la Reine: Anne Restaurant: dining room with banquette seating and a floral wall panel",
+      "sortOrder": 30
+    },
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-4.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-4.jpg",
+      "originalSha256": "35247c996f5ad113e01bea4f0c89ece282f622e46a712d896bed1da461dd2d1f",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon de la Reine",
+      "caption": "A selection of plated dishes at Anne Restaurant",
+      "altText": "Pavillon de la Reine: A selection of plated dishes at Anne Restaurant",
+      "sortOrder": 40
+    },
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-5.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-5.jpg",
+      "originalSha256": "8589971ba7ba8c0fb1564a44b1e6f19ae663d792cff4c72c7bc65ab03122f3ea",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon de la Reine",
+      "caption": "Plated dishes and a bowl presented with flowers at Anne Restaurant",
+      "altText": "Pavillon de la Reine: Plated dishes and a bowl presented with flowers at Anne Restaurant",
+      "sortOrder": 50
+    },
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-6.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-6.jpg",
+      "originalSha256": "efa7d021fb52a201ba1c99cfec0b4eb7e8fe2885bfccd18d08a2b66059d21e34",
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "credit": "Photo © David Grimbert · Photo courtesy of Pavillon de la Reine",
+      "caption": "Junior Suite Prestige #56: sitting area with a bedroom beyond",
+      "altText": "Pavillon de la Reine: Junior Suite Prestige #56: sitting area with a bedroom beyond",
+      "sortOrder": 60
+    },
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-7.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-7.jpg",
+      "originalSha256": "6b088f8ebff266bfc2cb6e0dba40fe40b3ed623b5aeb944177c4b011b868c5a5",
+      "dimensions": [
+        1201,
+        1600
+      ],
+      "credit": "Photo © Jérôme Galland · Photo courtesy of Pavillon de la Reine",
+      "caption": "The gated entrance to the ivy-covered courtyard",
+      "altText": "Pavillon de la Reine: The gated entrance to the ivy-covered courtyard",
+      "sortOrder": 70
+    },
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-8.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-8.jpg",
+      "originalSha256": "997ce12068f6711ad97c164c652182d1e81f49893de6203fbfc4b7a07ccad48b",
+      "dimensions": [
+        1200,
+        1600
+      ],
+      "credit": "Photo © Jérôme Galland · Photo courtesy of Pavillon de la Reine",
+      "caption": "Terrace tables beneath parasols in the ivy-covered courtyard",
+      "altText": "Pavillon de la Reine: Terrace tables beneath parasols in the ivy-covered courtyard",
+      "sortOrder": 80
+    },
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-18.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-18.jpg",
+      "originalSha256": "51b281569c3b2b14b68cb03c3bcf6447b997c41b66fec6725eb948d303e75164",
+      "dimensions": [
+        1600,
+        1068
+      ],
+      "credit": "Photo © Jérôme Galland · Photo courtesy of Pavillon de la Reine",
+      "caption": "Bar Le 28: seating beside tall windows",
+      "altText": "Pavillon de la Reine: Bar Le 28: seating beside tall windows",
+      "sortOrder": 180
+    },
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-19.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-19.jpg",
+      "originalSha256": "86e66d196baf8ea48af2c198ee4904c9c6e11a9cdefd2822f377405f81236cbb",
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "credit": "Photo © David Grimbert · Photo courtesy of Pavillon de la Reine",
+      "caption": "Junior Suite #15: sitting area with a staircase",
+      "altText": "Pavillon de la Reine: Junior Suite #15: sitting area with a staircase",
+      "sortOrder": 190
+    },
+    {
+      "replaces": "hotels/pavillon-de-la-reine/hotel-23.jpg",
+      "path": "hotels/pavillon-de-la-reine/photo-revisions/vanessa-20261208/hotel-23.jpg",
+      "originalSha256": "435bde33603c48003ad15fb2eccccee4ec97e4d58d5a76e24521a95ed66b70d3",
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "credit": "Photo © David Grimbert · Photo courtesy of Pavillon de la Reine",
+      "caption": "Suite de la Reine: bedroom with a sitting area beyond",
+      "altText": "Pavillon de la Reine: Suite de la Reine: bedroom with a sitting area beyond",
+      "sortOrder": 230
+    },
+    {
+      "replaces": "hotels/pavillon-faubourg-saint-germain/hotel.jpg",
+      "path": "hotels/pavillon-faubourg-saint-germain/photo-revisions/vanessa-20261208/hotel.jpg",
+      "originalSha256": "c375473804cdbdb7e93080e110e6519060bcc4eabf9e283ffdcb45c7abadc6a9",
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "credit": "Photo © Jérôme Galland · Photo courtesy of Pavillon Faubourg Saint-Germain",
+      "caption": "The wider hotel facade and Les Parisiens sidewalk terrace",
+      "altText": "Pavillon Faubourg Saint-Germain: The wider hotel facade and Les Parisiens sidewalk terrace",
+      "sortOrder": 10,
+      "storedSourceSha256": "c10e735de1b408f2eabd58043247338512b4ce6245d012aaf957f7d890a3b5c8"
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-6.jpg",
+      "originalSha256": "f52a4673de38c0a0271b02096effa21f2c183c4b277e09ea1e87c7ac0ec34c95",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "The daytime entrance beneath a glass canopy",
+      "altText": "Pavillon des Lettres: The daytime entrance beneath a glass canopy",
+      "sortOrder": 60
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-7.jpg",
+      "originalSha256": "e4e7450a85b2ceb731e23ae0cefdd0aee6304d6ff830edc39c0d5fb2b9b28d34",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "The reception desk with red chairs",
+      "altText": "Pavillon des Lettres: The reception desk with red chairs",
+      "sortOrder": 70
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-8.jpg",
+      "originalSha256": "8d659d1ebdb36964408659ca37226b8f7fa6f02f901ce13f7fe622bc2061b145",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "Books and a clock on the library shelves",
+      "altText": "Pavillon des Lettres: Books and a clock on the library shelves",
+      "sortOrder": 80
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-9.jpg",
+      "originalSha256": "40fc04f50155ca744a876b29136fac334ecb1739ff41daa6d189c3ac726e8e61",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "A bedroom with writing above the bed",
+      "altText": "Pavillon des Lettres: A bedroom with writing above the bed",
+      "sortOrder": 90
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-10.jpg",
+      "originalSha256": "5e4079c2088d8868dd17e674afc52ea8b7e762ba98e17cb6be2a5428dab77d1a",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "The bar table with bottles, glassware and a terracotta sculpture",
+      "altText": "Pavillon des Lettres: The bar table with bottles, glassware and a terracotta sculpture",
+      "sortOrder": 100
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-11.jpg",
+      "originalSha256": "8756566c4f414b4ee2b4ff66335778655a4101b118491f194829734367cf6c12",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "Balconies and greenery on the hotel facade",
+      "altText": "Pavillon des Lettres: Balconies and greenery on the hotel facade",
+      "sortOrder": 110
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-12.jpg",
+      "originalSha256": "14b2371932fb72cc80546d40356e255b6199ba6046ff1b30b9508e67261965e1",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "The rue des Saussaies street sign beside the hotel",
+      "altText": "Pavillon des Lettres: The rue des Saussaies street sign beside the hotel",
+      "sortOrder": 120
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-13.jpg",
+      "originalSha256": "aa8b01eb664604e55ff0ec9392c73a77632b4529c634e255a6daa6a8d045c563",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "A coffee machine and cups beneath writing on the bedroom wall",
+      "altText": "Pavillon des Lettres: A coffee machine and cups beneath writing on the bedroom wall",
+      "sortOrder": 130
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-14.jpg",
+      "originalSha256": "360c756dd0b82dc68d79c426ea8fbfab38724844b5b711a5c877a154fd465a67",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "A view through a bedroom doorway to the bathroom vanity",
+      "altText": "Pavillon des Lettres: A view through a bedroom doorway to the bathroom vanity",
+      "sortOrder": 140
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-15.jpg",
+      "originalSha256": "90c6ca1c8826979270131cb2653e1b5683ff41f6dedc8d8db41a7b5d99630dda",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "Paris rooftops seen from the hotel",
+      "altText": "Pavillon des Lettres: Paris rooftops seen from the hotel",
+      "sortOrder": 150
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-16.jpg",
+      "originalSha256": "7fd1fae243e3437363319cb8ad88577bec6077f9b4d97e6cede4394eb6627adb",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "A bedside table with a lamp, clock and book",
+      "altText": "Pavillon des Lettres: A bedside table with a lamp, clock and book",
+      "sortOrder": 160
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-17.jpg",
+      "originalSha256": "06fb9620adf09b49e5289996e8135c6f2f9bbb1c6cc9b5723516281e6aae7c73",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "A bedroom with tall windows behind the bed",
+      "altText": "Pavillon des Lettres: A bedroom with tall windows behind the bed",
+      "sortOrder": 170
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-18.jpg",
+      "originalSha256": "be198addbc2f3d1f6f93958f6be4f7193b0c8cdf755f0a3f0db2b5202b23bd6f",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "A book resting on a patterned bed throw",
+      "altText": "Pavillon des Lettres: A book resting on a patterned bed throw",
+      "sortOrder": 180
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-19.jpg",
+      "originalSha256": "4b7822ada9577e99c8f3aee4545386614919e70729381d0c1143dfe1670c91de",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "The decorative lettered screen in the lounge",
+      "altText": "Pavillon des Lettres: The decorative lettered screen in the lounge",
+      "sortOrder": 190
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-20.jpg",
+      "originalSha256": "7327b70b7d924861d8a7fce312ef32ce2537df6478f8cf9b3bcbb90ab280811a",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "The lounge with armchairs, patterned carpet and tall windows",
+      "altText": "Pavillon des Lettres: The lounge with armchairs, patterned carpet and tall windows",
+      "sortOrder": 200
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-21.jpg",
+      "originalSha256": "bef90d8dfe5d29ed03760f6822fc04dc709d7928adcd901af20a0b17ccc352c5",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "Reading a photography book in the lounge",
+      "altText": "Pavillon des Lettres: Reading a photography book in the lounge",
+      "sortOrder": 210
+    },
+    {
+      "replaces": null,
+      "path": "hotels/pavillon-des-lettres/hotel-22.jpg",
+      "originalSha256": "653d68caf9e24516242f0637d636d8b3c62b41b0d0b9b90721ea26179d360452",
+      "dimensions": [
+        1067,
+        1600
+      ],
+      "credit": "Photo © Le Photographe du Dimanche (LPDD) · Photo courtesy of Pavillon des Lettres",
+      "caption": "Flames in the lounge fireplace",
+      "altText": "Pavillon des Lettres: Flames in the lounge fireplace",
+      "sortOrder": 220
+    }
+  ],
+  "retired": [
+    "hotels/pavillon-de-la-reine/hotel-24.jpg"
+  ]
+}

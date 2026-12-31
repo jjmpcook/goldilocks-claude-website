@@ -1,3 +1,4 @@
+import { corridorRoom, hasListingAccess } from "./src/data/corridor-rooms.ts";
 import { mappedCities, neighborhoodPaths } from "./src/content/city-maps.ts";
 import tailwindcss from "@tailwindcss/vite";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
@@ -76,12 +77,13 @@ async function publishedListingPrerenderRoutes(env: Record<string, string>) {
       query<
         Array<{
           hotel_id: string;
+          slug: string;
           room_type: string;
           beds: string;
           max_occupancy: number;
           connecting_status: string;
         }>
-      >("room_options", "hotel_id,room_type,beds,max_occupancy,connecting_status"),
+      >("room_options", "hotel_id,slug,room_type,beds,max_occupancy,connecting_status"),
       query<Array<{ hotel_id: string; media_kind: string }>>("hotel_media", "hotel_id,media_kind"),
     ]);
 
@@ -103,7 +105,10 @@ async function publishedListingPrerenderRoutes(env: Record<string, string>) {
         !room.room_type.trim() ||
         !room.beds.trim() ||
         room.max_occupancy < 1 ||
-        /not_confirmed|unknown|tbd/i.test(room.connecting_status) ||
+        !hasListingAccess(
+          room.connecting_status,
+          corridorRoom(destinationSlug, hotel.slug, room.slug),
+        ) ||
         !hotelsWithPhotos.has(hotel.id)
       ) {
         return [];

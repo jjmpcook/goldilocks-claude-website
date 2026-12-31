@@ -10,7 +10,7 @@ export function RoomLayoutDiagram({
   className?: string;
 }) {
   const titleId = useId();
-  if (layout === "unknown" || layout === "three_bedroom") return null;
+  if (layout === "corridor" || layout === "unknown" || layout === "three_bedroom") return null;
   const divided = layout !== "shared";
   const hallway = layout === "adjoining" || layout === "connecting";
   return (

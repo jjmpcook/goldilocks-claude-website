@@ -7,11 +7,13 @@ export const layoutLabels = {
   three_bedroom: "Three-bedroom suite",
   connecting: "Connecting rooms",
   adjoining: "Adjoining rooms",
+  corridor: "Rooms off a corridor",
   unknown: "Layout not verified",
 } as const;
 export type RoomLayout = keyof typeof layoutLabels;
 
 export function roomLayout(room: RoomOption): RoomLayout {
+  if (room.connectingStatus === "corridor") return "corridor";
   if (room.connectingStatus === "adjoining") return "adjoining";
   if (room.connectingStatus === "connecting") return "connecting";
   if (!["single_unit", "not_connecting"].includes(room.connectingStatus)) return "unknown";
@@ -92,6 +94,7 @@ export function setupLabel(room: RoomOption): string | null {
 
 /** The "At a glance" setup line. Derived from the verified fields, never stored. */
 export function setupAndConnection(room: RoomOption): string | null {
+  if (room.connectingStatus === "corridor") return "Rooms off a corridor · Direct door unconfirmed";
   const label = setupLabel(room);
   const parts: string[] = [];
   if (label) parts.push(label);

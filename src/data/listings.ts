@@ -9,6 +9,7 @@ import type {
   RoomOption,
   SleepingSpace,
 } from "@/data/listing-types";
+import { corridorRoom, corridorCopy, corridorPhoto, hasListingAccess } from "@/data/corridor-rooms";
 import mediaDimensions from "@/data/media-dimensions.json";
 import { supabase } from "@/integrations/supabase/client";
 import type { Json, Tables } from "@/integrations/supabase/types";
@@ -187,10 +188,22 @@ function mapHotel(
   roomRows: RoomOptionRow[],
   mediaRows: HotelMediaRow[],
 ): Hotel {
-  const roomOptions = roomRows.map(mapRoomOption);
+  const roomOptions = roomRows.map((raw) => {
+    const room = mapRoomOption(raw);
+    return corridorRoom(destination.slug, row.slug, room.slug) &&
+      ["connecting", "unknown"].includes(room.connectingStatus)
+      ? corridorCopy(room)
+      : room;
+  });
+  const corridorIds = new Set(
+    roomOptions.filter((room) => room.connectingStatus === "corridor").map((room) => room.id),
+  );
   const media = mediaRows
     .map((item) => mapMedia(item))
-    .filter((item): item is HotelMedia => item !== null);
+    .filter((item): item is HotelMedia => item !== null)
+    .map((item) =>
+      item.roomOptionId && corridorIds.has(item.roomOptionId) ? corridorPhoto(item) : item,
+    );
   const primaryRoom = roomOptions[0];
   const primaryImage =
     media.find((item) => item.kind === "hotel_photo") ??
@@ -215,7 +228,13 @@ function mapHotel(
     priceLevel:
       row.price_level && row.price_level >= 1 && row.price_level <= 5 ? row.price_level : null,
     familyHighlights: (row.family_highlights ?? [])
-      .map((item) => publicCopy(item.trim()))
+      .map((item) =>
+        row.slug === "pavillon-faubourg-saint-germain" &&
+        corridorIds.size &&
+        /two connecting rooms|Suite \+ Deluxe configuration/.test(item)
+          ? "The Family Junior Suite and Family Suite each include a Deluxe Room across a small hallway."
+          : publicCopy(item.trim()),
+      )
       .filter(Boolean),
     roomOptions,
     media,
@@ -229,10 +248,7 @@ export function isPublishableHotel(hotel: Hotel) {
   const room = hotel.roomOptions[0];
   if (!hotel.imageUrl || !room) return false;
   if (!room.roomType.trim() || !room.beds.trim() || room.maxOccupancy < 1) return false;
-  if (!room.connectingStatus.trim() || /not_confirmed|unknown|tbd/i.test(room.connectingStatus)) {
-    return false;
-  }
-  return true;
+  return hasListingAccess(room.connectingStatus, corridorRoom(hotel.city, hotel.slug, room.slug));
 }
 
 async function loadPublishedListings(includeUnready = false): Promise<ListingsPayload> {
